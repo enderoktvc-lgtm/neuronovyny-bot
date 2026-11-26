@@ -31,7 +31,6 @@ from email.utils import parsedate_to_datetime
 SOURCES = [
     "https://techcrunch.com/category/artificial-intelligence/feed/",
     "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-    "https://venturebeat.com/category/ai/feed/",
     "https://feeds.arstechnica.com/arstechnica/technology-lab",
     "https://www.technologyreview.com/topic/artificial-intelligence/feed",
     "https://dev.ua/rss",
@@ -41,6 +40,7 @@ SOURCES = [
 # Який ШІ переписує тексти: "gemini" (безкоштовно) або "claude" (платно, якісніше)
 AI_PROVIDER = os.getenv("AI_PROVIDER", "gemini")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-flash-latest")
+GEMINI_FALLBACK = os.getenv("GEMINI_FALLBACK", "gemini-flash-lite-latest")  # якщо основна перевантажена
 CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "claude-haiku-5-5")
 
 POST_EVERY_HOURS = float(os.getenv("POST_EVERY_HOURS", "3"))  # звичайний пост раз на N годин
@@ -234,11 +234,11 @@ def fetch_all():
 
 # ---------------------- ШІ ----------------------
 
-def ask_gemini(prompt):
+def ask_gemini(prompt, model=None):
     key = os.environ["GEMINI_API_KEY"]
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model or GEMINI_MODEL}:generateContent"
     res = json.loads(http(url, {"contents": [{"parts": [{"text": prompt}]}]},
-                          {"x-goog-api-key": key}, timeout=90))
+                          {"x-goog-api-key": key}, timeout=150))
     parts = res["candidates"][0]["content"]["parts"]
     return "".join(p.get("text", "") for p in parts if not p.get("thought"))
 
@@ -253,25 +253,36 @@ def ask_claude(prompt):
 
 
 def ask_ai(prompt):
-    ask = ask_claude if AI_PROVIDER == "claude" else ask_gemini
-    for attempt in range(3):
+    """Запит до ШІ з повторами. Gemini при перевантаженні перемикається на легшу модель."""
+    if AI_PROVIDER == "claude":
+        plan = [(ask_claude, None)] * 3
+    else:
+        models = [GEMINI_MODEL] + ([GEMINI_FALLBACK] if GEMINI_FALLBACK and GEMINI_FALLBACK != GEMINI_MODEL else [])
+        plan = [(ask_gemini, models[i % len(models)]) for i in range(4)]
+    last = None
+    for attempt, (fn, model) in enumerate(plan):
         try:
-            return ask(prompt).strip()
+            return (fn(prompt, model) if model else fn(prompt)).strip()
         except urllib.error.HTTPError as e:
-            log(f"  ШІ помилка {e.code}: {e.read()[:300]!r}")
-            if e.code in (429, 500, 503) and attempt < 2:
-                time.sleep(20 * (attempt + 1))
-                continue
-            raise
+            last = e
+            log(f"  ШІ помилка {e.code} ({model or AI_PROVIDER}): {e.read()[:200]!r}")
+            if e.code not in (404, 429, 500, 502, 503, 504):
+                raise
+        except (TimeoutError, urllib.error.URLError, OSError) as e:
+            last = e
+            log(f"  ШІ не відповів ({model or AI_PROVIDER}): {e}")
+        if attempt < len(plan) - 1:
+            time.sleep(5 if attempt == 0 else 20)
+    raise last
 
 
 def score_items(items, recent_titles):
     """Один запит на пачку новин → {індекс: оцінка}."""
     scores = {}
-    for start in range(0, len(items), 40):
-        chunk = items[start:start + 40]
+    for start in range(0, len(items), 20):
+        chunk = items[start:start + 20]
         listing = "\n".join(
-            f"{i}. {it['title']} — {it['summary'][:300]}" for i, it in enumerate(chunk)
+            f"{i}. {it['title']} — {it['summary'][:200]}" for i, it in enumerate(chunk)
         )
         raw = ask_ai(SCORE_PROMPT.format(
             items=listing, recent="; ".join(recent_titles[-15:]) or "(поки нічого)"))
