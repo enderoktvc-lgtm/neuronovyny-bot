@@ -35,6 +35,8 @@ SOURCES = [
     "https://www.technologyreview.com/topic/artificial-intelligence/feed",
     "https://dev.ua/rss",
     "https://ain.ua/feed/",
+    "https://openai.com/news/rss.xml",          # офіційний блог OpenAI
+    "https://blog.google/technology/ai/rss/",   # офіційний блог Google AI (Gemini)
 ]
 
 # Який ШІ переписує тексти: "gemini" (безкоштовно) або "claude" (платно, якісніше)
@@ -61,7 +63,8 @@ SCORE_PROMPT = """Ти — головний редактор українськ�
 7–8 — помітна новина, цікава багатьом
 5–6 — нормальна новина для стрічки
 1–4 — дрібниця, вузька тема, нецікаво
-0 — не про ШІ/технології, реклама, знижки, вакансії, або та сама подія, що вже була
+0 — не про ШІ/технології; реклама, партнерський/спонсорський матеріал чи промо конкретного продукту;
+    знижки, вакансії; або та сама подія, що вже була
 
 Будь суворим: 9–10 ставиться рідко, максимум кілька разів на тиждень.
 
@@ -78,21 +81,36 @@ PROMPT = """Ти — редактор українського Telegram-кана
 Перепиши новину нижче українською мовою своїми словами.
 
 Правила:
-- Перший рядок — короткий цікавий заголовок (до 80 символів), можна 1 емодзі на початку.
-- Далі порожній рядок і 2–4 коротких абзаци: що сталося, чому це важливо, ключові цифри/факти.
-- Загалом до 700 символів. Простою мовою, без канцеляриту, без води.
-- Не вигадуй фактів, яких немає в тексті.
-- Без хештегів, без посилань, без Markdown і HTML — тільки звичайний текст.
+- Перший рядок — короткий цікавий заголовок (до 70 символів), можна 1 емодзі на початку.
+- Далі порожній рядок і 2–3 КОРОТКІ абзаци (по 1–2 речення): що сталося і чому це важливо.
+- Загалом до 500 символів. Простою мовою, без канцеляриту, без води.
+- ФАКТИ: пиши тільки те, що прямо сказано в тексті новини. Не додавай нічого з власних знань
+  (посади людей, дати, цифри, передісторію). Якщо щось у тексті неясно — краще пропусти, ніж здогадуйся.
+- Без посилань, без Markdown і HTML — тільки звичайний текст.
+- Останній рядок: ТЕГИ: 1–3 теги через кому (назви компаній, продуктів або тем латиницею
+  чи українською, одним словом, без #), наприклад: ТЕГИ: OpenAI, ChatGPT
 
 Відповідай одним словом SKIP (і нічого більше), якщо:
 - новина не про ШІ, технології, гаджети чи IT;
-- це реклама, знижки, огляд вакансій чи дрібниця, нецікава широкій аудиторії;
+- це реклама, партнерський чи спонсорський матеріал, промо конкретного продукту чи бренду,
+  знижки, огляд вакансій чи дрібниця, нецікава широкій аудиторії;
 - це та сама подія, що й одна з уже опублікованих: {recent}
-
+{style}
 Новина:
 Заголовок: {title}
 Текст: {summary}
 """
+
+# Однозначні ознаки реклами: такі новини відкидаються ще до ШІ (решту відсіює сам ШІ)
+AD_MARKERS = [
+    "партнерський матеріал", "партнерська стаття", "на правах реклами", "спецпроєкт", "спецпроект",
+    "промокод", "sponsored", "partner content", "advertorial", "black friday", "cyber monday", "% off",
+    "#реклама", "#промо", "#партнерство", "#ad ", "erid",
+    "партнерский материал", "на правах рекламы", "#партнерство",
+]
+
+CHANNELS_FILE = "channels.txt"  # список Telegram-каналів: джерела новин і зразки стилю
+STYLE_EXAMPLES = 3              # скільки постів-зразків показувати ШІ
 
 # ============================================================
 
@@ -220,8 +238,89 @@ def parse_feed(xml_bytes):
     return items
 
 
+def load_channels():
+    """channels.txt: рядки «джерело: @name» і «стиль: @name». # — коментар."""
+    news, style = [], []
+    try:
+        with open(CHANNELS_FILE, encoding="utf-8") as f:
+            for line in f:
+                line = line.split("#", 1)[0].strip()
+                m = re.match(r"(джерело|source|стиль|style)?\s*:?\s*(?:https?://t\.me/(?:s/)?|@)?([A-Za-z0-9_]{4,})", line, re.I)
+                if not m or not line:
+                    continue
+                kind, name = (m.group(1) or "джерело").lower(), m.group(2)
+                (style if kind in ("стиль", "style") else news).append(name)
+    except FileNotFoundError:
+        pass
+    return news, style
+
+
+def tg_html_to_text(h):
+    h = re.sub(r"<br\s*/?>", "\n", h)
+    h = re.sub(r"<[^>]+>", "", h)
+    return re.sub(r"[ \t]+", " ", html.unescape(h)).strip()
+
+
+def fetch_tg_channel(name):
+    """Читає публічний канал через веб-версію t.me/s/<name> (без API і ключів)."""
+    page = http(f"https://t.me/s/{name}").decode("utf-8", "replace")
+    posts = []
+    for chunk in page.split('data-post="')[1:]:
+        post_id = chunk.split('"', 1)[0]
+        m = re.search(r'class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', chunk, re.S)
+        if not m:
+            continue
+        text = tg_html_to_text(m.group(1))
+        if len(text) < 40:
+            continue
+        d = re.search(r'<time datetime="([^"]+)"', chunk)
+        img = re.search(r"tgme_widget_message_photo_wrap[^>]*background-image:url\('([^']+)'\)", chunk)
+        first = text.split("\n", 1)[0]
+        posts.append({
+            "id": f"tg:{post_id}",
+            "title": first[:150],
+            "link": f"https://t.me/{post_id}",
+            "summary": text[:3000],
+            "date": parse_date(d.group(1)) if d else None,
+            "image": img.group(1) if img else None,
+        })
+    return posts
+
+
+def get_style_examples(channels):
+    examples = []
+    for name in channels:
+        try:
+            posts = [p for p in fetch_tg_channel(name) if 150 <= len(p["summary"]) <= 1200]
+            examples += [(name, p["summary"]) for p in posts[-2:]]  # 2 найсвіжіші з кожного
+        except Exception as e:
+            log(f"✗ стиль @{name}: {e}")
+    examples = examples[-STYLE_EXAMPLES:]
+    if not examples:
+        return ""
+    block = "\n\n".join(f"--- приклад з @{n} ---\n{t}" for n, t in examples)
+    return ("\nСТИЛЬ. Нижче — свіжі пости з каналів, на які ми рівняємося. Переймай їхню подачу: "
+            "тон, структуру, як вони починають пост, як використовують емодзі та виділення. "
+            "НЕ копіюй їхній текст і факти. Пиши українською, навіть якщо приклади іншою мовою. Правила вище (довжина, ТЕГИ, факти) — головніші.\n\n" + block + "\n")
+
+
+STYLE_BLOCK = ""
+
+
 def fetch_all():
+    global STYLE_BLOCK
     all_items = []
+    news_ch, style_ch = load_channels()
+    for name in news_ch:
+        try:
+            items = fetch_tg_channel(name)
+            log(f"✓ @{name}: {len(items)} постів")
+            all_items += items
+        except Exception as e:
+            log(f"✗ @{name}: {e}")
+    if style_ch:
+        STYLE_BLOCK = get_style_examples(style_ch)
+        log(f"Зразки стилю: {STYLE_BLOCK.count('--- приклад')} з {len(style_ch)} каналів")
     for url in SOURCES:
         try:
             items = parse_feed(http(url))
@@ -301,8 +400,9 @@ def rewrite(item, recent_titles):
         title=item["title"],
         summary=item["summary"] or "(тексту немає, тільки заголовок)",
         recent="; ".join(recent_titles[-15:]) or "(поки нічого)",
+        style=STYLE_BLOCK,
     ))
-    text = re.sub(r"[*_#`]+", "", text).strip()  # прибираємо випадковий Markdown
+    text = re.sub(r"[*_`]+", "", text).strip()  # прибираємо випадковий Markdown
     if not text or text.upper().startswith("SKIP"):
         return None
     return text
@@ -310,15 +410,36 @@ def rewrite(item, recent_titles):
 
 # ---------------------- Telegram ----------------------
 
+def split_tags(text):
+    """Відокремлює рядок «ТЕГИ: ...» від тексту і робить з нього хештеги."""
+    tags, keep = [], []
+    for line in text.split("\n"):
+        m = re.match(r"\s*(ТЕГИ|ТЕГ|TAGS)\s*:\s*(.*)", line, re.I)
+        if m:
+            for t in re.split(r"[,;]", m.group(2)):
+                t = re.sub(r"[^\w]", "", t.replace("#", ""), flags=re.U)
+                if t and t not in tags:
+                    tags.append(t)
+        else:
+            keep.append(line)
+    text = "\n".join(keep).strip()
+    text = re.sub(r"[ \t]*(?<!\w)#\w+", "", text).strip()  # випадкові хештеги посеред тексту
+    return text, ["#" + t for t in tags[:3]]
+
+
 def build_post(text, link, urgent=False):
+    text, tags = split_tags(text)
     lines = text.split("\n", 1)
     title = html.escape(lines[0].strip())
     body = html.escape(lines[1].strip()) if len(lines) > 1 else ""
     head = "⚡️ <b>ТЕРМІНОВО</b>\n\n" if urgent else ""
-    post = f"{head}<b>{title}</b>\n\n{body}\n\n<a href=\"{html.escape(link, quote=True)}\">Джерело</a>"
+    post = f"{head}<b>{title}</b>\n\n{body}"
+    if tags:
+        post += "\n\n" + " ".join(tags)
+    footer = f"<a href=\"{html.escape(link, quote=True)}\">Джерело</a>"
     if CHANNEL_SIGNATURE:
-        post += f"\n\n{html.escape(CHANNEL_SIGNATURE)}"
-    return post
+        footer += f" · {html.escape(CHANNEL_SIGNATURE)}"
+    return post + "\n\n" + footer
 
 
 def tg(method, payload):
@@ -353,6 +474,11 @@ def post_item(it, state, urgent):
 
 
 # ---------------------- Час ----------------------
+
+def is_ad(it):
+    text = f"{it['title']} {it['summary'][:400]} {it['link']}".lower()
+    return any(m in text for m in AD_MARKERS) or "/promo" in it["link"] or "/partner" in it["link"]
+
 
 def kyiv_now():
     try:
@@ -391,6 +517,10 @@ def main():
         if it["id"] in seen or it["link"] in seen or it["link"] in uniq:
             continue
         if it["date"] and it["date"] < cutoff:
+            continue
+        if is_ad(it):
+            log(f"  реклама, пропускаю: {it['title']}")
+            state["seen"] += [it["id"], it["link"]]
             continue
         uniq.add(it["link"])
         fresh.append(it)
