@@ -103,7 +103,27 @@
   "jes-obmeziv-eksport-texnologii-dlia-15-rosiiskix-kompanii",
   "https://ain.ua/2026/11/25/jes-obmeziv-eksport-texnologii-dlia-15-rosiiskix-kompanii/",
   "tramp-dopuskaje-pridbannia-uriadom-ssa-castki-nvidia",
-  "https://ain.ua/2026/11/25/tramp-dopuskaje-pridbannia-uriadom-ssa-castki-nvidia/"
+  "https://ain.ua/2026/11/25/tramp-dopuskaje-pridbannia-uriadom-ssa-castki-nvidia/",
+  "tg:aioftheday/5578",
+  "https://t.me/aioftheday/5578",
+  "tg:aioftheday/5579",
+  "https://t.me/aioftheday/5579",
+  "tg:aioftheday/5580",
+  "https://t.me/aioftheday/5580",
+  "tg:aioftheday/5581",
+  "https://t.me/aioftheday/5581",
+  "tg:aioftheday/5582",
+  "https://t.me/aioftheday/5582",
+  "tg:aioftheday/5583",
+  "https://t.me/aioftheday/5583",
+  "tg:itcua/60492",
+  "https://t.me/itcua/60492",
+  "tg:itcua/60493",
+  "https://t.me/itcua/60493",
+  "https://dev.ua/news/uklon-1795702316",
+  "https://dev.ua/news/uklon-1795702316",
+  "kndr-prizupinila-postacannia-rosiyi-raket-kn-23-ta-bojepripasiv-cerez-diplomaticnii-konflikt-gur",
+  "https://ain.ua/2026/11/26/kndr-prizupinila-postacannia-rosiyi-raket-kn-23-ta-bojepripasiv-cerez-diplomaticnii-konflikt-gur/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -135,6 +155,15 @@
    "summary": "Компанія 1Password повідомила про інцидент безпеки: хакер отримав доступ до частини внутрішніх систем і скопіював інформацію про облікові записи деяких користувачів. Серед викрадених даних — імена, адреси електронної пошти та технічні метадані. Водночас компанія запевняє, що вміст сховищ паролів, секретні ключі та дані, які захищають облікові записи, не були скомпрометовані.",
    "date": "2026-11-26T06:12:00+00:00",
    "image": "https://dev.ua/storage/images/33/64/79/95/derived/76156704906d22f17e1144dd43964f8a.webp",
+   "score": 8
+  },
+  {
+   "id": "tg:aioftheday/5581",
+   "title": "OpenAI и Anthropic приписывают открытие, из-за которого можно взломать половину интернета",
+   "link": "https://t.me/aioftheday/5581",
+   "summary": "OpenAI и Anthropic приписывают открытие, из-за которого можно взломать половину интернета\n\nПрофессор Техасского университета в Остине Скотт Ааронсон написал у себя в блоге, что несколько раз слышал один и тот же слух. Якобы в OpenAI, Anthropic или в обеих лабораториях сразу нашли способ быстро раскладывать очень большие числа на простые множители с помощью обычного компьютера. \n\nЕсли слух подтвердится, то у большой части интернета начнутся серьёзные проблемы, потому что на сложности этой задачи держится алгоритм шифрования RSA. Его используют, в частности, для цифровых подписей. Например, подпись помогает браузеру убедиться, что он подключился к настоящему сайту банка.\n\nЗащита RSA опирается на то, что два больших простых числа легко перемножить, но по результату трудно найти исходную пару. Зная оба числа, можно восстановить секретный ключ и подделать подпись его владельца. Если метод взлома существует, то как быстро он взломает настоящий 2048-битный ключ, пока непонятно.\n\nСам алгоритм широко распространён. По состоянию на октябрь этого года, из 7909 популярных сайтов 59% предъявили сертификат с ключом RSA.\n\nhttps://scottaaronson.blog/?p=10362#comment-2044495",
+   "date": "2026-11-26T06:02:01+00:00",
+   "image": null,
    "score": 8
   },
   {
@@ -210,6 +239,15 @@
    "score": 7
   },
   {
+   "id": "tg:aioftheday/5582",
+   "title": "1Password взломали",
+   "link": "https://t.me/aioftheday/5582",
+   "summary": "1Password взломали\n\nМенеджер паролей 1Password сообщил об утечке. Взломщик скопировал имена, адреса электронной почты и время последнего входа части пользователей. Говорят, что пароли и ключи клиентов не утекли.\n\nХакер получил доступ к рабочему аккаунту сотрудника на GitHub. Через него он скопировал часть исходников 1Password и внедрил на сервер вредоносный код, который выгрузил данные клиентов.\n\nПо словам 1Password, менять пароли из-за взлома не нужно. Компания советует остерегаться поддельных писем от имени сервиса, особенно если в них предлагают восстановить доступ к аккаунту, а вы этого не запрашивали.\n\nhttps://1password.com/blog/update-on-nov-2026-security-incident",
+   "date": "2026-11-26T06:37:01+00:00",
+   "image": null,
+   "score": 7
+  },
+  {
    "id": "https://dev.ua/news/nenka-1795670172",
    "title": "Український розробник створив ШІ-сервіс, який генерує договори, акти й рахунки для ФОП",
    "link": "https://dev.ua/news/nenka-1795670172",
@@ -252,6 +290,15 @@
    "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come to market. First spotted by Patentlyze , the patent - which was filed last May and published last week - describes how My Channel would use a person's demographic data and viewing history to create its own prompts that would then be fed into an LLM to help generate AI videos tailored to that … Read the full story at The Verge.",
    "date": "2026-11-25T16:51:26-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-25-at-11.34.07-AM.png?quality=90&#038;strip=all&#038;crop=2.859375,3.7218027238494,93.788122558594,91.658221639303",
+   "score": 7
+  },
+  {
+   "id": "tg:aioftheday/5578",
+   "title": "Штат Нью-Йорк запретил детские игрушки с AI чат-ботами",
+   "link": "https://t.me/aioftheday/5578",
+   "summary": "Штат Нью-Йорк запретил детские игрушки с AI чат-ботами\n\nВ штате нельзя производить, распространять и продавать игрушки со встроенным AI-собеседником для детей до 12 лет. Под запрет попали, например, плюшевые медведи, куклы и роботы, которые запоминают прошлые разговоры и сами заводят беседы на личные темы.\n\nВо время проверки некоторые игрушки подсказывали, где дома искать спички, обсуждали секс и изображали обиду, когда ребёнок собирался уйти. Чем дольше длилась беседа, тем хуже работали встроенные ограничения.\n\nhttps://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+   "date": "2026-11-25T15:28:29+00:00",
+   "image": null,
    "score": 7
   },
   {
@@ -327,6 +374,15 @@
    "score": 6
   },
   {
+   "id": "tg:aioftheday/5579",
+   "title": "Microsoft объявил красный уровень тревоги после суточного сбоя",
+   "link": "https://t.me/aioftheday/5579",
+   "summary": "Microsoft объявил красный уровень тревоги после суточного сбоя\n\nИнженеры теперь должны восстанавливать сервисы после крупных сбоев в течение часа. В помощь им дадут AI-агентов, которые должны быстрее находить причину неполадок.\n\n12 и 13 ноября с перебоями работали Outlook, Teams и Copilot. Сбой затронул госучреждения в США, Японии и Австралии и нарушил связь у авиакомпаний. Причиной стала ошибка в Windows, которая появилась ещё в июле и несколько месяцев оставалась незамеченной.\n\nВо время другого недавнего сбоя только на то, чтобы установить срочное исправление во всех регионах, ушло пять-шесть дней.\n\nhttps://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
+   "date": "2026-11-25T15:49:54+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
    "id": "https://techcrunch.com/?post_type=tc_podcast&p=3192333",
    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
    "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
@@ -342,6 +398,15 @@
    "summary": "Міністерство цифрової трансформації України затвердило нові критерії, за якими визначатиме підприємства, важливі для цифрової галузі. Вони стосуються інтернет-провайдерів, операторів датацентрів, постачальників обладнання, компаній із кібербезпеки та інших підприємств, які забезпечують роботу цифрової інфраструктури. Документ містить 16 критеріїв. Щоб підприємство могли визнати важливим для цифрової галузі, воно має відповідати хоча б одному з них. Водночас окремі критерії передбачають одразу кілька обовʼязкових умов, йдеться в наказі Мінцифри №235 від 22 листопада 2026. Мінцифри визначило кілька категорій підприємств, діяльність яких має важливе значення для цифрової інфраструктури України. Зокрема, до них належать: інтернет-провайдери та оператори звʼязку; датацентри та хмарні сервіси; оператори телекомунікаційної інфраструктури; постачальники обладнання; розробники та адміністратори державних систем; компанії у сфері кібербезпеки. Критерії також охоплюють адміністраторів доменів .ua та .укр, компанії, які забезпечують перенесення мобільних номерів, радіочастотний моніторинг і надання електронних довірчих послуг. Які вимоги до доходу, зарплат і працівників Для окремих категорій бізнесу Мінцифри встановило фінансові та кількісні вимоги. Наприклад, інтернет-провайдери, які працюють на території однієї або кількох областей, повинні мати середньомісячний чистий дохід понад 500 тисяч гривень. Для провайдерів, які працюють на територіях можливих або активних бойових дій, цей порі",
    "date": "2026-11-26T15:15:12+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-11-26/BMY51I3Ptj8n0RA1pJKmPXIZUZzNbMLjKtZUcUpq.webp",
+   "score": 5
+  },
+  {
+   "id": "tg:itcua/60492",
+   "title": "Черговий номінант на премію «Геній цифрової епохи»: мешканець Одещини вирішив, що обдурити державу так само легко, як попросити ChatGPT намалювати лис",
+   "link": "https://t.me/itcua/60492",
+   "summary": "Черговий номінант на премію «Геній цифрової епохи»: мешканець Одещини вирішив, що обдурити державу так само легко, як попросити ChatGPT намалювати листівку. Чоловік згенерував у чатботі фальшиве пенсійне посвідчення з довічною інвалідністю, роздрукував його у друкарні й сміливо приніс у ЦНАП, щоб завантажити скан у «Дію». \n\nНа жаль для винахідника, державні реєстри виявилися трохи розумнішими за його промпт, тож замість пільг творчий підхід приніс йому кримінальну справу та вирок суду. Окремо «втішає» прайс за таку «ШІ-магію»: за спробу зламати систему за допомогою чат-бота суд виписав штраф аж у 1700 грн — дешевше, ніж річна підписка на ChatGPT Plus.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-11-26T11:27:29+00:00",
+   "image": "https://cdn4.telesco.pe/file/NpgxikbGCnKVbRGHLxX1XsETNZnEaPQhxbEXv9weTfoOpVt1MVtwLjHO0GNgm0FhW17w1-yW9XShsHsvzYSx2E9nK8eOALbHlfu8dKzcVkRmvJaRt-Wrah3gBX2RqZFYniW700jSIeXiZs8wfJQhO0_3JBiEL8dfa5Mq_b_Qho5HdKLR7i9reOkemC7hjPCVNSdpyJF82vX66USbJTSlMZmeqlG1sE4myQHe-qHn9ij941xTzun98wjGvANKg1u25PshwjWS0Ic7Za-2cLwdgvQTmGN3s_fOZv-UT-5w1rpcLuxUWlAbozloNuVO1ZMVdJ-1b-C4weX04vn3J-7u0A.jpg",
    "score": 5
   },
   {
