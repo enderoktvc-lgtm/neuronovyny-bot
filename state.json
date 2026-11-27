@@ -173,7 +173,15 @@
   "ukrayina-otrimala-450-mln-vid-svitovogo-banku-pid-garantiyi-iaponiyi",
   "https://ain.ua/2026/11/26/ukrayina-otrimala-450-mln-vid-svitovogo-banku-pid-garantiyi-iaponiyi/",
   "https://dev.ua/news/broniuvannia-cherez-diiu-1795767225",
-  "https://dev.ua/news/broniuvannia-cherez-diiu-1795767225"
+  "https://dev.ua/news/broniuvannia-cherez-diiu-1795767225",
+  "https://dev.ua/news/rozrobnyk-zapustyv-50-shi-ahentiv-odnochasno-i-ioho-mac-perestav-spravliatysia-1795768683",
+  "https://dev.ua/news/rozrobnyk-zapustyv-50-shi-ahentiv-odnochasno-i-ioho-mac-perestav-spravliatysia-1795768683",
+  "https://dev.ua/news/ai-atakuie-1795769237",
+  "https://dev.ua/news/ai-atakuie-1795769237",
+  "https://dev.ua/news/yak-ai-act-led-ne-znyshchyv-startap-iurydychnyi-keis-1795768496",
+  "https://dev.ua/news/yak-ai-act-led-ne-znyshchyv-startap-iurydychnyi-keis-1795768496",
+  "spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo",
+  "https://ain.ua/2026/11/26/spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -181,6 +189,15 @@
   "🤖 SAP скоротить тисячі працівників заради ШІ"
  ],
  "queue": [
+  {
+   "id": "spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo",
+   "title": "SpaceX отримала дозвіл на мільйон супутників для датацентрів у космосі: що про них відомо та хто ще розробляє такі датацентри",
+   "link": "https://ain.ua/2026/11/26/spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo/",
+   "summary": "Федеральна комісія зі зв’язку США (FCC) дозволила SpaceX створити Starmind — угруповання до мільйона супутників для обробки даних на орбіті. Про це йдеться в релізі FCC. DATA CENTERS IN SPACE🇺🇸 Today, in a historic first, the FCC approved SpaceX’s request for 1 million satellites (orbital compute modules) to create data centers in space The Starmind &amp; competitor constellations will use solar power to extend America’s lead in Super Intelligence https://t.co/VJinjK5e5E — Brendan Carr (@BrendanCarrFCC) November 25, 2026 Система має забезпечувати обчислення для потреб штучного інтелекту. Перші запуски SpaceX планує розпочати у 2027 році. Як працюватиме Starmind Супутники розміщуватимуть на висотах від 500 до 1 002 км. Основним способом передавання даних між ними мають стати оптичні канали зв’язку. Радіозв’язок використовуватимуть для резервних та аварійних операцій, а також керування апаратами. SpaceX описує супутники з обчислювальним обладнанням середньою потужністю 175 кВт і максимальною — до 250 кВт. Для відведення тепла передбачені розгортні рідинні радіатори, а сонячні батареї базуватимуться на рішеннях, які використовують у Starlink. Як зазначає Via Satellite, орбітальні датацентри відповідають планам SpaceX поєднати обчислення, супутникові операції та запуски. Водночас їхня технічна й економічна життєздатність ще не доведена. SpaceX має запустити щонайменше один супутник Starmind до 25 листопада 2033 року. Після першого запуску почнеться 15-річний строк дії дозволу. Дл",
+   "date": "2026-11-27T10:50:40+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-11-26/iwBdSw4K3i5kFfpiB3J2qgzz57HKRRqkPx1bZJui.webp",
+   "score": 8
+  },
   {
    "id": "tg:aioftheday/5585",
    "title": "Nvidia остановила поставки чипов в Юго-Восточную Азию, потому что там их арендовали китайцы",
@@ -227,22 +244,13 @@
    "score": 8
   },
   {
-   "id": "https://dev.ua/news/ilon-mask-poobitsiav-podaruvaty-kozhnii-dytyni-u-ssha-po-dvi-aktsii-spacex-1795682830",
-   "title": "Ілон Маск пообіцяв подарувати кожній дитині у США по дві акції SpaceX: загальна сума може сягнути майже $18 млрд",
-   "link": "https://dev.ua/news/ilon-mask-poobitsiav-podaruvaty-kozhnii-dytyni-u-ssha-po-dvi-aktsii-spacex-1795682830",
-   "summary": "Найбагатша людина світу Ілон Маск заявив, що передасть кожній дитині у США по дві акції своєї космічної та ШІ-компанії SpaceX. За поточною ринковою вартістю паперів загальний обсяг цієї ініціативи оцінюється майже у $18 млрд.",
-   "date": "2026-11-26T08:57:00+00:00",
-   "image": "https://dev.ua/storage/images/36/29/44/14/derived/9f255addd6d787d19dba1dd07183ae6d.webp",
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/sloty-na-vaibkodi-krutiatsia-hroshi-v-steam-mutiatsia-1795681587",
-   "title": "Соло-розробник без досвіду навайбкодив гру Slotbound, яка за тиждень заробила $1,3 млн",
-   "link": "https://dev.ua/news/sloty-na-vaibkodi-krutiatsia-hroshi-v-steam-mutiatsia-1795681587",
-   "summary": "Інді-розробник Мін Кім з ніком Optima Arch заробив $1 332 409 за перший тиждень продажів дебютної гри Slotbound у Steam. Більшу частину коду та візуальних матеріалів він створив за допомогою інструментів генеративного штучного інтелекту.",
-   "date": "2026-11-26T08:48:00+00:00",
-   "image": "https://dev.ua/storage/images/15/67/12/30/derived/5feb03f226e76137e3ea948a13a90623.webp",
-   "score": 8
+   "id": "https://dev.ua/news/ai-atakuie-1795769237",
+   "title": "«Рої ШІ-агентів уже активно атакують». CEO Cognition попередив про хвилю масштабних витоків даних у найближчі пів року",
+   "link": "https://dev.ua/news/ai-atakuie-1795769237",
+   "summary": "Генеральний директор компанії ШІ-компанії Cognition Скотт Ву спрогнозував суттєве зростання кількості серйозних кібератак і витоків даних протягом наступних 6–12 місяців. За його словами, у зоні підвищеного ризику опиняться державні установи та найбільші корпорації зі списків Fortune 50 та Fortune 100.",
+   "date": "2026-11-27T08:54:00+00:00",
+   "image": "https://dev.ua/storage/images/17/75/36/51/derived/7db106ff5f4d80510c847f950ded0294.webp",
+   "score": 7
   },
   {
    "id": "https://techcrunch.com/?p=3192803",
@@ -324,6 +332,15 @@
    "date": "2026-11-26T11:58:00+00:00",
    "image": "https://dev.ua/storage/images/46/03/74/19/derived/25ecd5b237d63d45be6a2aff3526b9a7.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/rozrobnyk-zapustyv-50-shi-ahentiv-odnochasno-i-ioho-mac-perestav-spravliatysia-1795768683",
+   "title": "Розробник запустив 50 ШІ-агентів одночасно — і його Mac перестав справлятися. Що він придумав, щоб «не розплавити залізо»?",
+   "link": "https://dev.ua/news/rozrobnyk-zapustyv-50-shi-ahentiv-odnochasno-i-ioho-mac-perestav-spravliatysia-1795768683",
+   "summary": "Коли програмісти переходять від роботи з одним ШІ-помічником до керування десятками паралельних сесій, головним обмежувальним фактором стає їхнє власне «залізо». На цю проблему звернув увагу розробник під ніком Pranit у соцмережі X: запуск понад 50 одночасних сесій ШІ-агентів показав, що найвужчим місцем у його робочому процесі виявився власний Mac.",
+   "date": "2026-11-27T08:56:00+00:00",
+   "image": "https://dev.ua/storage/images/41/27/97/59/derived/396b7587a062e42a09ee0a7327a8c312.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
