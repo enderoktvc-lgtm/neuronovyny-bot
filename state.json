@@ -221,7 +221,11 @@
   "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-povnu-ukrainizatsiiu-interfeisu-orca-1795780612",
   "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-povnu-ukrainizatsiiu-interfeisu-orca-1795780612",
   "novi-obmezennia-ssa-mozut-vidklasti-vixid-si-modelei-zai-ta-moonshot-do-2027-roku",
-  "https://ain.ua/2026/11/27/novi-obmezennia-ssa-mozut-vidklasti-vixid-si-modelei-zai-ta-moonshot-do-2027-roku/"
+  "https://ain.ua/2026/11/27/novi-obmezennia-ssa-mozut-vidklasti-vixid-si-modelei-zai-ta-moonshot-do-2027-roku/",
+  "https://dev.ua/news/ceo-linkedin-zumery-1795783214",
+  "https://dev.ua/news/ceo-linkedin-zumery-1795783214",
+  "https://dev.ua/news/my-sami-sformuliuvaly-v-pratsivnykiv-vidchuttia-harantovanoi-zatrebuvanosti-takykh-harantii-bilshe-nemaie-seo-intellias-vitalii-sedler-pro-naim-u-epokhu-shi-1795783450",
+  "https://dev.ua/news/my-sami-sformuliuvaly-v-pratsivnykiv-vidchuttia-harantovanoi-zatrebuvanosti-takykh-harantii-bilshe-nemaie-seo-intellias-vitalii-sedler-pro-naim-u-epokhu-shi-1795783450"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -373,6 +377,24 @@
    "date": "2026-11-27T10:01:00+00:00",
    "image": "https://dev.ua/storage/images/46/93/69/54/derived/632aa3507b8a49d0055e24568e437032.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/ceo-linkedin-zumery-1795783214",
+   "title": "CEO LinkedIn розповів, чому ШІ може допомогти «зумерам» працевлаштуватися та дав пораду щодо пошуку роботи в сучасних умовах",
+   "link": "https://dev.ua/news/ceo-linkedin-zumery-1795783214",
+   "summary": "CEO LinkedIn Деніел Шаперо стверджує, що роботодавці схильні вважати молодих кандидатів більш обізнаними в ШІ, ніж їхніх досвідченіших колег. Це може зіграти на користь «зумерів», навіть якщо насправді вони не так добре уміють користуватися штучним інтелектом.",
+   "date": "2026-11-27T12:57:00+00:00",
+   "image": "https://dev.ua/storage/images/26/29/28/55/derived/745829c24c860818687fe9c372bde12f.webp",
+   "score": 5
+  },
+  {
+   "id": "https://dev.ua/news/my-sami-sformuliuvaly-v-pratsivnykiv-vidchuttia-harantovanoi-zatrebuvanosti-takykh-harantii-bilshe-nemaie-seo-intellias-vitalii-sedler-pro-naim-u-epokhu-shi-1795783450",
+   "title": "«Ми самі сформулювали в працівників відчуття гарантованої затребуваності. Таких гарантій більше немає». СЕО Intellias Віталій Седлер — про найм у епоху ШІ",
+   "link": "https://dev.ua/news/my-sami-sformuliuvaly-v-pratsivnykiv-vidchuttia-harantovanoi-zatrebuvanosti-takykh-harantii-bilshe-nemaie-seo-intellias-vitalii-sedler-pro-naim-u-epokhu-shi-1795783450",
+   "summary": "СЕО компанії Intellias Віталій Седлер закликає всіх працівників технологічної індустрії поставити собі запитання — чи будуть його компетенції потрібні ринку через три роки?",
+   "date": "2026-11-27T12:49:00+00:00",
+   "image": "https://dev.ua/storage/images/45/33/48/86/derived/8e27992395e577bdf090f424c128c505.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
