@@ -181,7 +181,13 @@
   "https://dev.ua/news/yak-ai-act-led-ne-znyshchyv-startap-iurydychnyi-keis-1795768496",
   "https://dev.ua/news/yak-ai-act-led-ne-znyshchyv-startap-iurydychnyi-keis-1795768496",
   "spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo",
-  "https://ain.ua/2026/11/26/spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo/"
+  "https://ain.ua/2026/11/26/spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo/",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
+  "https://dev.ua/news/december1-1795770272",
+  "https://dev.ua/news/december1-1795770272",
+  "xto-kupuje-ovdp-portret-ukrayinskogo-investora-vid-sense-bank",
+  "https://ain.ua/2026/11/26/xto-kupuje-ovdp-portret-ukrayinskogo-investora-vid-sense-bank/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -298,24 +304,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/nimetski-sbs-ozbroiatsia-ukrainskymy-dronamy-1795685461",
-   "title": "Перший в історії дронний полк Німеччини озброїться українськими безпілотниками",
-   "link": "https://dev.ua/news/nimetski-sbs-ozbroiatsia-ukrainskymy-dronamy-1795685461",
-   "summary": "Німеччина формує перший у своїй історії полк безпілотників навколо українських технологій та досвіду. Для нового підрозділу німці планують закупити розвідувальні БпЛА, наземних роботів і далекобійні ракети українського виробництва або випробувані на полі бою в Україні.",
-   "date": "2026-11-26T09:44:00+00:00",
-   "image": "https://dev.ua/storage/images/35/16/05/25/derived/96d0ea2fd6bb7bc8778f06aa6af53855.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/ukrainskyi-dyzainer-stvoryv-shi-redaktor-modulebuild-1795684607",
-   "title": "«Втомився від ШІ-інструментів, які намагаються бути дизайнером замість мене»: український Senior UI/UX Designer запустив власний ШІ-редактор. Чим module.build відрізняється від Figma та Paper?",
-   "link": "https://dev.ua/news/ukrainskyi-dyzainer-stvoryv-shi-redaktor-modulebuild-1795684607",
-   "summary": "Senior UI/UX Designer Богдан Матвіїв втомився від сучасних ШІ-інструментів, які намагаються замінити фахівця, заганяючи роботу в рамки чату та промптів замість повноцінного контролю над елементами. Тож він створив власний редактор module.build, який об'єднує дизайн і розробку в єдиному просторі без перемикання між різними інструментами.",
-   "date": "2026-11-26T09:42:00+00:00",
-   "image": "https://dev.ua/storage/images/12/76/04/30/derived/def65f680780c1ce391508a5362cfd89.webp",
-   "score": 7
-  },
-  {
    "id": "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
    "title": "JetBrains випустила модель для програмування Mellum2.1 Instruct, яка витрачає на 45% менше токенів завдяки відмові від «роздумів»",
    "link": "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
@@ -332,6 +320,15 @@
    "date": "2026-11-26T11:58:00+00:00",
    "image": "https://dev.ua/storage/images/46/03/74/19/derived/25ecd5b237d63d45be6a2aff3526b9a7.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
+   "title": "«Не віддавайте ШІ-агентам всі каптчі підряд»: український розробник уперше натрапив на фейкову каптчу, яка просить відкрити Terminal",
+   "link": "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
+   "summary": "Python-розробник Василь Смуток працює над власним open-source проєктом FuckCaptcha, де збирає різні типи каптч і методи їхнього обходу. Так, під час пошуку нових зразків він натрапив на шахрайську схему, яка маскується під стандартну перевірку безпеки на сайтах і відома як ClickFix або Fake CAPTCHA. На перший погляд усе мало вигляд звичайної каптчі.",
+   "date": "2026-11-27T09:49:00+00:00",
+   "image": "https://dev.ua/storage/images/34/80/33/74/derived/aadb90ecfb1ba3bf0edcfda6fea37d2d.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/rozrobnyk-zapustyv-50-shi-ahentiv-odnochasno-i-ioho-mac-perestav-spravliatysia-1795768683",
