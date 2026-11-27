@@ -439,7 +439,7 @@ def build_post(text, link, urgent=False):
     footer = f"<a href=\"{html.escape(link, quote=True)}\">Джерело</a>"
     if CHANNEL_SIGNATURE:
         footer += f" · {html.escape(CHANNEL_SIGNATURE)}"
-    return post + "\n\n" + footer
+    return post + "\n\n<b>" + footer + "</b>"
 
 
 def tg(method, payload):
