@@ -153,13 +153,31 @@
   "rosiiska-armiia-za-25-dniv-vtratila-55-629-viiskovosluzbovciv-skilki-rf-moze-kostuvati-popovnennia-osobovogo-skladu",
   "https://ain.ua/2026/11/26/rosiiska-armiia-za-25-dniv-vtratila-55-629-viiskovosluzbovciv-skilki-rf-moze-kostuvati-popovnennia-osobovogo-skladu/",
   "uklon-zapuskaje-pidpisku-za-199-grn-na-misiac-navishho-kompaniyi-pidpisna-model",
-  "https://ain.ua/2026/11/26/uklon-zapuskaje-pidpisku-za-199-grn-na-misiac-navishho-kompaniyi-pidpisna-model/"
+  "https://ain.ua/2026/11/26/uklon-zapuskaje-pidpisku-za-199-grn-na-misiac-navishho-kompaniyi-pidpisna-model/",
+  "tg:aioftheday/5585",
+  "https://t.me/aioftheday/5585",
+  "https://dev.ua/news/v-anthropic-rozpovily-iak-shi-zminiuie-kryterii-kariernoho-zrostannia-ta-naimu-prohramistiv-1795762053",
+  "https://dev.ua/news/v-anthropic-rozpovily-iak-shi-zminiuie-kryterii-kariernoho-zrostannia-ta-naimu-prohramistiv-1795762053",
+  "https://dev.ua/news/zelenskyi-zaiavyv-pro-pozytyvni-syhnaly-vid-ssha-shchodo-obmezhen-starshield-1795759844",
+  "https://dev.ua/news/zelenskyi-zaiavyv-pro-pozytyvni-syhnaly-vid-ssha-shchodo-obmezhen-starshield-1795759844",
+  "https://dev.ua/news/skorochennia-u-sap-1795757796",
+  "https://dev.ua/news/skorochennia-u-sap-1795757796"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
-  "🤖 ШІ-агенти змінять роботу до 2027 року"
+  "🤖 ШІ-агенти змінять роботу до 2027 року",
+  "🤖 SAP скоротить тисячі працівників заради ШІ"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5585",
+   "title": "Nvidia остановила поставки чипов в Юго-Восточную Азию, потому что там их арендовали китайцы",
+   "link": "https://t.me/aioftheday/5585",
+   "summary": "Nvidia остановила поставки чипов в Юго-Восточную Азию, потому что там их арендовали китайцы\n\nNvidia поручила Dell, Supermicro и другим партнёрам приостановить поставки серверов с её чипами в Малайзию, Сингапур, Таиланд и Индонезию.\n\nКитайские компании арендовали мощности в зарубежных дата-центрах и пользовались передовыми чипами Nvidia, хотя сами серверы оставались за пределами Китая. В ноябре США запретили такой удалённый доступ. \n\nПо оценке исследователей, на зарубежные дата-центры приходилось 24% вычислительных мощностей, доступных Китаю для работы с AI.\n\nhttps://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "date": "2026-11-27T06:02:01+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/tryzub-1795718041",
    "title": "Українська лазерна зброя «Тризуб» допущена до бойового застосування",
@@ -212,24 +230,6 @@
    "summary": "Інді-розробник Мін Кім з ніком Optima Arch заробив $1 332 409 за перший тиждень продажів дебютної гри Slotbound у Steam. Більшу частину коду та візуальних матеріалів він створив за допомогою інструментів генеративного штучного інтелекту.",
    "date": "2026-11-26T08:48:00+00:00",
    "image": "https://dev.ua/storage/images/15/67/12/30/derived/5feb03f226e76137e3ea948a13a90623.webp",
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/khakery-1795670806",
-   "title": "Хакер зламав внутрішні системи одного з найбільших менеджерів паролів 1Password і викрав дані частини користувачів. Що кажуть у компанії",
-   "link": "https://dev.ua/news/khakery-1795670806",
-   "summary": "Компанія 1Password повідомила про інцидент безпеки: хакер отримав доступ до частини внутрішніх систем і скопіював інформацію про облікові записи деяких користувачів. Серед викрадених даних — імена, адреси електронної пошти та технічні метадані. Водночас компанія запевняє, що вміст сховищ паролів, секретні ключі та дані, які захищають облікові записи, не були скомпрометовані.",
-   "date": "2026-11-26T06:12:00+00:00",
-   "image": "https://dev.ua/storage/images/33/64/79/95/derived/76156704906d22f17e1144dd43964f8a.webp",
-   "score": 8
-  },
-  {
-   "id": "tg:aioftheday/5581",
-   "title": "OpenAI и Anthropic приписывают открытие, из-за которого можно взломать половину интернета",
-   "link": "https://t.me/aioftheday/5581",
-   "summary": "OpenAI и Anthropic приписывают открытие, из-за которого можно взломать половину интернета\n\nПрофессор Техасского университета в Остине Скотт Ааронсон написал у себя в блоге, что несколько раз слышал один и тот же слух. Якобы в OpenAI, Anthropic или в обеих лабораториях сразу нашли способ быстро раскладывать очень большие числа на простые множители с помощью обычного компьютера. \n\nЕсли слух подтвердится, то у большой части интернета начнутся серьёзные проблемы, потому что на сложности этой задачи держится алгоритм шифрования RSA. Его используют, в частности, для цифровых подписей. Например, подпись помогает браузеру убедиться, что он подключился к настоящему сайту банка.\n\nЗащита RSA опирается на то, что два больших простых числа легко перемножить, но по результату трудно найти исходную пару. Зная оба числа, можно восстановить секретный ключ и подделать подпись его владельца. Если метод взлома существует, то как быстро он взломает настоящий 2048-битный ключ, пока непонятно.\n\nСам алгоритм широко распространён. По состоянию на октябрь этого года, из 7909 популярных сайтов 59% предъявили сертификат с ключом RSA.\n\nhttps://scottaaronson.blog/?p=10362#comment-2044495",
-   "date": "2026-11-26T06:02:01+00:00",
-   "image": null,
    "score": 8
   },
   {
@@ -305,33 +305,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/ya-prodakt-i-dyzainer-claude-code-rozrobnyk-16-richnyi-rozrobnyk-iz-poltavshchyny-stvoryv-marketpleis-rybalskykh-tovariv-fishly-na-iakomu-vzhe-ponad-18-000-tovariv-1795668852",
-   "title": "«Я — продакт і дизайнер, Claude Code — розробник». 16-річний розробник із Полтавщини створив маркетплейс рибальських товарів Fishly, на якому вже понад 18 000 товарів",
-   "link": "https://dev.ua/news/ya-prodakt-i-dyzainer-claude-code-rozrobnyk-16-richnyi-rozrobnyk-iz-poltavshchyny-stvoryv-marketpleis-rybalskykh-tovariv-fishly-na-iakomu-vzhe-ponad-18-000-tovariv-1795668852",
-   "summary": "16-річний Андрій Козуб із Гадяча на Полтавщині запустив Fishly — український маркетплейс рибальських товарів. На платформі зібрані пропозиції спеціалізованих магазинів і приватних продавців. За словами засновника, після перших тижнів роботи каталог налічує понад 18 000 активних товарних позицій від п’яти магазинів. Андрій створив Fishly самостійно, без команди та інвестицій. Для розробки використовував Claude Code. До цього він не мав досвіду програмування: почав вивчати UX/UI під час менторства, а ідея зробити власний продукт з’явилася вже в процесі навчання.",
-   "date": "2026-11-26T07:26:00+00:00",
-   "image": "https://dev.ua/storage/images/98/48/21/43/derived/3cdda044624c52ece5733630f7f24970.webp",
-   "score": 7
-  },
-  {
-   "id": "tg:aioftheday/5582",
-   "title": "1Password взломали",
-   "link": "https://t.me/aioftheday/5582",
-   "summary": "1Password взломали\n\nМенеджер паролей 1Password сообщил об утечке. Взломщик скопировал имена, адреса электронной почты и время последнего входа части пользователей. Говорят, что пароли и ключи клиентов не утекли.\n\nХакер получил доступ к рабочему аккаунту сотрудника на GitHub. Через него он скопировал часть исходников 1Password и внедрил на сервер вредоносный код, который выгрузил данные клиентов.\n\nПо словам 1Password, менять пароли из-за взлома не нужно. Компания советует остерегаться поддельных писем от имени сервиса, особенно если в них предлагают восстановить доступ к аккаунту, а вы этого не запрашивали.\n\nhttps://1password.com/blog/update-on-nov-2026-security-incident",
-   "date": "2026-11-26T06:37:01+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/nenka-1795670172",
-   "title": "Український розробник створив ШІ-сервіс, який генерує договори, акти й рахунки для ФОП",
-   "link": "https://dev.ua/news/nenka-1795670172",
-   "summary": "Український розробник Максим Ненька створив «Мою бухгалтерію для ФОП» — онлайн-інструмент, який за допомогою штучного інтелекту готує договори, акти виконаних робіт і рахунки на оплату. Користувач описує умови співпраці звичайними словами, додає реквізити сторін, а сервіс формує документи, які можна завантажити у Word або PDF. Інструмент входить до iCodeLab — набору онлайн-сервісів, який Ненька розробляє самостійно на Laravel.",
-   "date": "2026-11-26T06:23:00+00:00",
-   "image": "https://dev.ua/storage/images/13/87/40/51/derived/c9eb7f9d72362c58ed70e288b7e5a4ef.webp",
-   "score": 7
-  },
-  {
    "id": "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
    "title": "JetBrains випустила модель для програмування Mellum2.1 Instruct, яка витрачає на 45% менше токенів завдяки відмові від «роздумів»",
    "link": "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
@@ -348,6 +321,15 @@
    "date": "2026-11-26T11:58:00+00:00",
    "image": "https://dev.ua/storage/images/46/03/74/19/derived/25ecd5b237d63d45be6a2aff3526b9a7.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/v-anthropic-rozpovily-iak-shi-zminiuie-kryterii-kariernoho-zrostannia-ta-naimu-prohramistiv-1795762053",
+   "title": "В Anthropic розповіли, як ШІ змінює критерії кар’єрного зростання та найму програмістів",
+   "link": "https://dev.ua/news/v-anthropic-rozpovily-iak-shi-zminiuie-kryterii-kariernoho-zrostannia-ta-naimu-prohramistiv-1795762053",
+   "summary": "Штучний інтелект змінює підходи до підвищення розробників усередині самої компанії Anthropic.",
+   "date": "2026-11-27T07:00:00+00:00",
+   "image": "https://dev.ua/storage/images/51/40/09/80/derived/d6fdb5ba2f5f0d75127231f6fa0a63c0.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/ferchuk-prahne-aby-do-2030-roku-ukrainska-it-industriia-heneruvala-20-vvp-ta-stanovyla-50-u-eksporti-posluh-1795707723",
@@ -402,19 +384,10 @@
    "date": "2026-11-26T09:40:00+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-11-25/g7AL13vFULsoSHTWutVhxozOOOOkFGbBjncu7BKU.webp",
    "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/ialynka-1795669681",
-   "title": "Український розробик створив Greet My Tree — сервіс, де близькі можуть прикрашати твою ялинку онлайн",
-   "link": "https://dev.ua/news/ialynka-1795669681",
-   "summary": "Українець Максим Охмак, який живе в Іспанії, запустив Greet My Tree — платформу для спільних онлайн-ялинок. Користувач створює власну ялинку, ділиться посиланням із друзями та рідними, а ті залишають на ній привітання у вигляді святкових прикрас. Прочитати повідомлення власник зможе лише у вибраний день — на Різдво або Новий рік. Ідея сервісу — зібрати на одній віртуальній ялинці людей, які через відстань не можуть зустріти свята разом. Наприклад, родичів у різних містах і країнах, друзів, колег або близьких, які зараз далеко від дому.",
-   "date": "2026-11-26T07:13:00+00:00",
-   "image": "https://dev.ua/storage/images/18/78/58/72/derived/844cbb350af64a2a2867deddc3aa4a7b.webp",
-   "score": 5
   }
  ],
  "urgent_log": [
   "2026-11-26T14:12:55.984188+00:00"
  ],
- "last_regular": "2026-11-26T14:12:55.984188+00:00"
+ "last_regular": "2026-11-27T07:26:31.199008+00:00"
 }
