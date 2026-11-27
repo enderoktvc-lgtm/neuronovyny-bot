@@ -199,7 +199,13 @@
   "https://dev.ua/news/birzha-okx-zapustyla-finalne-treidynhove-zmahannia-roku-z-pryzovym-fondom-3-mln-1795772206",
   "https://dev.ua/news/birzha-okx-zapustyla-finalne-treidynhove-zmahannia-roku-z-pryzovym-fondom-3-mln-1795772206",
   "https://dev.ua/news/zakat-1795772677",
-  "https://dev.ua/news/zakat-1795772677"
+  "https://dev.ua/news/zakat-1795772677",
+  "https://dev.ua/news/djinni-zapustyv-shi-asystenta-1795776019",
+  "https://dev.ua/news/djinni-zapustyv-shi-asystenta-1795776019",
+  "https://dev.ua/news/ferchuk-bachyt-rozvytok-avtomatyzovanoi-lohistyky-odnym-z-priorytetiv-mintsyfry-na-naiblyzhchi-roky-pro-shcho-idetsia-1795775938",
+  "https://dev.ua/news/ferchuk-bachyt-rozvytok-avtomatyzovanoi-lohistyky-odnym-z-priorytetiv-mintsyfry-na-naiblyzhchi-roky-pro-shcho-idetsia-1795775938",
+  "google-zmusit-android-rozrobnikiv-vkazuvati-svoiu-adresu-ta-telefon",
+  "https://ain.ua/2026/11/27/google-zmusit-android-rozrobnikiv-vkazuvati-svoiu-adresu-ta-telefon/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -317,13 +323,13 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/wainhold-1795689414",
-   "title": "«Між повітряними тривогами та відключеннями світла». Київський соло-розробник за допомогою ШІ створює економічну стратегію Wainhold",
-   "link": "https://dev.ua/news/wainhold-1795689414",
-   "summary": "",
-   "date": "2026-11-26T10:47:00+00:00",
-   "image": "https://dev.ua/storage/images/28/17/53/01/derived/22437516d2ffda51616dfc67691c2283.webp",
-   "score": 7
+   "id": "https://dev.ua/news/djinni-zapustyv-shi-asystenta-1795776019",
+   "title": "Djinni запустив ШІ-асистента для пошуку роботи: до профілю тепер можна підключити Claude або ChatGPT через MCP",
+   "link": "https://dev.ua/news/djinni-zapustyv-shi-asystenta-1795776019",
+   "summary": "Сервіс анонімного пошуку роботи Djinni додав підтримку зовнішніх ШІ-асистентів через протокол Model Context Protocol.",
+   "date": "2026-11-27T10:51:00+00:00",
+   "image": "https://dev.ua/storage/images/50/00/54/02/derived/21e0c01e540b1692a143767d50f3e57f.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/zakat-1795772677",
