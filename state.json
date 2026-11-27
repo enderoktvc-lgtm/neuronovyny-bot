@@ -225,13 +225,18 @@
   "https://dev.ua/news/ceo-linkedin-zumery-1795783214",
   "https://dev.ua/news/ceo-linkedin-zumery-1795783214",
   "https://dev.ua/news/my-sami-sformuliuvaly-v-pratsivnykiv-vidchuttia-harantovanoi-zatrebuvanosti-takykh-harantii-bilshe-nemaie-seo-intellias-vitalii-sedler-pro-naim-u-epokhu-shi-1795783450",
-  "https://dev.ua/news/my-sami-sformuliuvaly-v-pratsivnykiv-vidchuttia-harantovanoi-zatrebuvanosti-takykh-harantii-bilshe-nemaie-seo-intellias-vitalii-sedler-pro-naim-u-epokhu-shi-1795783450"
+  "https://dev.ua/news/my-sami-sformuliuvaly-v-pratsivnykiv-vidchuttia-harantovanoi-zatrebuvanosti-takykh-harantii-bilshe-nemaie-seo-intellias-vitalii-sedler-pro-naim-u-epokhu-shi-1795783450",
+  "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
+  "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
+  "https://dev.ua/news/khakery-zlamaly-kliuchovu-khmarnu-platformu-vps-ssha-1795783584",
+  "https://dev.ua/news/khakery-zlamaly-kliuchovu-khmarnu-platformu-vps-ssha-1795783584"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
   "🤖 ШІ-агенти змінять роботу до 2027 року",
   "🤖 SAP скоротить тисячі працівників заради ШІ",
-  "🚀 SpaceX збудує дата-центри в космосі для ШІ"
+  "🚀 SpaceX збудує дата-центри в космосі для ШІ",
+  "🚨 Злам хмари ВПС США"
  ],
  "queue": [
   {
@@ -352,6 +357,15 @@
    "score": 7
   },
   {
+   "id": "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
+   "title": "Активісти третій день голодують під офісом Anthropic у Сан-Франциско через «рекурсивне самовдосконалення» ШІ та погрожують далі взятися за OpenAI",
+   "link": "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
+   "summary": "Біля штаб-квартири ШІ-компанії Anthropic у Сан-Франциско триває голодування проти технології рекурсивного самовдосконалення штучного інтелекту (RSI). Ініціатор акції Елліот Каллендер тримає протест уже третій день поспіль і заявляє про готовність голодувати понад 40 днів, а наступною ціллю називає компанію OpenAI.",
+   "date": "2026-11-27T13:05:00+00:00",
+   "image": "https://dev.ua/storage/images/38/60/04/41/derived/4ad6281ff5ace26b9fa401c7bd03c5bf.webp",
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/v-ubisoft-poskarzhylysia-na-prymusove-vykorystannia-ai-1795780974",
    "title": "«Загнані в кут генеративним ШІ». Співробітники Ubisoft поскаржилися на тиск керівництва щодо впровадження технології в розробку ігор",
    "link": "https://dev.ua/news/v-ubisoft-poskarzhylysia-na-prymusove-vykorystannia-ai-1795780974",
@@ -451,15 +465,6 @@
    "score": 5
   },
   {
-   "id": "mincifri-onovilo-kriteriyi-kriticnosti-dlia-it-kompanii",
-   "title": "Мінцифри оновило критерії критичності для IT-компаній: що зміниться",
-   "link": "https://ain.ua/2026/11/26/mincifri-onovilo-kriteriyi-kriticnosti-dlia-it-kompanii/",
-   "summary": "Міністерство цифрової трансформації України затвердило нові критерії, за якими визначатиме підприємства, важливі для цифрової галузі. Вони стосуються інтернет-провайдерів, операторів датацентрів, постачальників обладнання, компаній із кібербезпеки та інших підприємств, які забезпечують роботу цифрової інфраструктури. Документ містить 16 критеріїв. Щоб підприємство могли визнати важливим для цифрової галузі, воно має відповідати хоча б одному з них. Водночас окремі критерії передбачають одразу кілька обовʼязкових умов, йдеться в наказі Мінцифри №235 від 22 листопада 2026. Мінцифри визначило кілька категорій підприємств, діяльність яких має важливе значення для цифрової інфраструктури України. Зокрема, до них належать: інтернет-провайдери та оператори звʼязку; датацентри та хмарні сервіси; оператори телекомунікаційної інфраструктури; постачальники обладнання; розробники та адміністратори державних систем; компанії у сфері кібербезпеки. Критерії також охоплюють адміністраторів доменів .ua та .укр, компанії, які забезпечують перенесення мобільних номерів, радіочастотний моніторинг і надання електронних довірчих послуг. Які вимоги до доходу, зарплат і працівників Для окремих категорій бізнесу Мінцифри встановило фінансові та кількісні вимоги. Наприклад, інтернет-провайдери, які працюють на території однієї або кількох областей, повинні мати середньомісячний чистий дохід понад 500 тисяч гривень. Для провайдерів, які працюють на територіях можливих або активних бойових дій, цей порі",
-   "date": "2026-11-26T15:15:12+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-11-26/BMY51I3Ptj8n0RA1pJKmPXIZUZzNbMLjKtZUcUpq.webp",
-   "score": 5
-  },
-  {
    "id": "https://dev.ua/news/na-odeshchyni-cholovik-za-dopomohoiu-chatgpt-pidrobyv-pensiine-posvidchennia-z-dovichnoiu-invalidnistiu-1795704422",
    "title": "На Одещині чоловік за допомогою ChatGPT підробив пенсійне посвідчення з «довічною інвалідністю» і подав його через «Дію»",
    "link": "https://dev.ua/news/na-odeshchyni-cholovik-za-dopomohoiu-chatgpt-pidrobyv-pensiine-posvidchennia-z-dovichnoiu-invalidnistiu-1795704422",
@@ -472,5 +477,5 @@
  "urgent_log": [
   "2026-11-26T14:12:55.984188+00:00"
  ],
- "last_regular": "2026-11-27T10:30:35.172494+00:00"
+ "last_regular": "2026-11-27T13:30:36.192242+00:00"
 }
