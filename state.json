@@ -187,23 +187,27 @@
   "https://dev.ua/news/december1-1795770272",
   "https://dev.ua/news/december1-1795770272",
   "xto-kupuje-ovdp-portret-ukrayinskogo-investora-vid-sense-bank",
-  "https://ain.ua/2026/11/26/xto-kupuje-ovdp-portret-ukrayinskogo-investora-vid-sense-bank/"
+  "https://ain.ua/2026/11/26/xto-kupuje-ovdp-portret-ukrayinskogo-investora-vid-sense-bank/",
+  "tg:itcua/60494",
+  "https://t.me/itcua/60494",
+  "tg:itcua/60495",
+  "https://t.me/itcua/60495",
+  "https://dev.ua/news/voroh-pochav-aktyvno-zastosovuvaty-novu-kytaisku-tsyfrovu-systemu-zviazku-ascent-1795774038",
+  "https://dev.ua/news/voroh-pochav-aktyvno-zastosovuvaty-novu-kytaisku-tsyfrovu-systemu-zviazku-ascent-1795774038",
+  "https://dev.ua/news/yakym-bachat-maibutnie-ukrainy-biznes-derzhava-ta-suspilstvo-kliuchovi-temy-xi-forumu-dyryhenty-zmin-vid-deloitte-ukraine-1795773732",
+  "https://dev.ua/news/yakym-bachat-maibutnie-ukrainy-biznes-derzhava-ta-suspilstvo-kliuchovi-temy-xi-forumu-dyryhenty-zmin-vid-deloitte-ukraine-1795773732",
+  "https://dev.ua/news/birzha-okx-zapustyla-finalne-treidynhove-zmahannia-roku-z-pryzovym-fondom-3-mln-1795772206",
+  "https://dev.ua/news/birzha-okx-zapustyla-finalne-treidynhove-zmahannia-roku-z-pryzovym-fondom-3-mln-1795772206",
+  "https://dev.ua/news/zakat-1795772677",
+  "https://dev.ua/news/zakat-1795772677"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
   "🤖 ШІ-агенти змінять роботу до 2027 року",
-  "🤖 SAP скоротить тисячі працівників заради ШІ"
+  "🤖 SAP скоротить тисячі працівників заради ШІ",
+  "🚀 SpaceX збудує дата-центри в космосі для ШІ"
  ],
  "queue": [
-  {
-   "id": "spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo",
-   "title": "SpaceX отримала дозвіл на мільйон супутників для датацентрів у космосі: що про них відомо та хто ще розробляє такі датацентри",
-   "link": "https://ain.ua/2026/11/26/spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo/",
-   "summary": "Федеральна комісія зі зв’язку США (FCC) дозволила SpaceX створити Starmind — угруповання до мільйона супутників для обробки даних на орбіті. Про це йдеться в релізі FCC. DATA CENTERS IN SPACE🇺🇸 Today, in a historic first, the FCC approved SpaceX’s request for 1 million satellites (orbital compute modules) to create data centers in space The Starmind &amp; competitor constellations will use solar power to extend America’s lead in Super Intelligence https://t.co/VJinjK5e5E — Brendan Carr (@BrendanCarrFCC) November 25, 2026 Система має забезпечувати обчислення для потреб штучного інтелекту. Перші запуски SpaceX планує розпочати у 2027 році. Як працюватиме Starmind Супутники розміщуватимуть на висотах від 500 до 1 002 км. Основним способом передавання даних між ними мають стати оптичні канали зв’язку. Радіозв’язок використовуватимуть для резервних та аварійних операцій, а також керування апаратами. SpaceX описує супутники з обчислювальним обладнанням середньою потужністю 175 кВт і максимальною — до 250 кВт. Для відведення тепла передбачені розгортні рідинні радіатори, а сонячні батареї базуватимуться на рішеннях, які використовують у Starlink. Як зазначає Via Satellite, орбітальні датацентри відповідають планам SpaceX поєднати обчислення, супутникові операції та запуски. Водночас їхня технічна й економічна життєздатність ще не доведена. SpaceX має запустити щонайменше один супутник Starmind до 25 листопада 2033 року. Після першого запуску почнеться 15-річний строк дії дозволу. Дл",
-   "date": "2026-11-27T10:50:40+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-11-26/iwBdSw4K3i5kFfpiB3J2qgzz57HKRRqkPx1bZJui.webp",
-   "score": 8
-  },
   {
    "id": "tg:aioftheday/5585",
    "title": "Nvidia остановила поставки чипов в Юго-Восточную Азию, потому что там их арендовали китайцы",
@@ -248,6 +252,24 @@
    "date": "2026-11-26T14:40:00+00:00",
    "image": "https://dev.ua/storage/images/55/50/84/32/derived/ece8dea6d1a449a4d829e741484578f6.webp",
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/voroh-pochav-aktyvno-zastosovuvaty-novu-kytaisku-tsyfrovu-systemu-zviazku-ascent-1795774038",
+   "title": "Ворог почав активно застосовувати нову китайську цифрову систему зв’язку Ascent — Сергій «Флеш»",
+   "link": "https://dev.ua/news/voroh-pochav-aktyvno-zastosovuvaty-novu-kytaisku-tsyfrovu-systemu-zviazku-ascent-1795774038",
+   "summary": "Російські війська почали активно використовувати нову китайську цифрову систему зв’язку для безпілотників під назвою Ascent.",
+   "date": "2026-11-27T10:28:00+00:00",
+   "image": "https://dev.ua/storage/images/17/61/16/36/derived/4ff0f370b878a144e2cb409c560d603f.webp",
+   "score": 7
+  },
+  {
+   "id": "tg:itcua/60495",
+   "title": "ШІ-бум остаточно звів індустрію з розуму: ціни на чипи пам’яті за рік злетіли в 10 разів, а виробники електроніки відкривають «воєнні штаби», залазять",
+   "link": "https://t.me/itcua/60495",
+   "summary": "ШІ-бум остаточно звів індустрію з розуму: ціни на чипи пам’яті за рік злетіли в 10 разів, а виробники електроніки відкривають «воєнні штаби», залазять в кредити та викуповують деталі на eBay по 5–12 штук, ризикуючи нарватися на б/в перемаркування. \n\nСитуація настільки сюрреалістична, що навіть Ілон Маск із пропозицією профінансувати новий завод Samsung отримав ввічливу відмову в дусі «ставайте в загальну чергу». Поки техногіганти спускають усе залізо на ненажерливі ШІ-дата-центри, за цей бенкет заплатимо ми з вами — новими цінниками на смартфони та поверненням 8 ГБ пам’яті в ноутбуки до 2028 року.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-11-27T10:19:58+00:00",
+   "image": "https://cdn4.telesco.pe/file/mqiEIECWJibCTquVPA4_OmiOEqksMNkkTp2oHhdJHIjEcwpeiCMhIPB7XvXTSHEIwa7Cx-4_e8ldkeab6F8Ek_qlpTB8xBbe0sytPdk2_vzsLL46WmWapnLD7TgzyzjSkB4fPZtGLaw_r-ShQV5_-CsdAMZuS2zzAXifYMzgR3e4tbWIJkw9QrLrB9iEiFnvYKR6MRKNUHLlKYEg8Z4qlMUhA9o_9NswPLwEccoskbGABtiqN-z6ImkijAFqAMBjgJXtV6tD7eZuBhIFQDl3x0e7nalHq0--0MNQ9UqzNAuaqjMwfal6eDyYWMR_y8BVMFE9n43AI1vR6QJO2PJF9g.jpg",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/ai-atakuie-1795769237",
@@ -302,6 +324,15 @@
    "date": "2026-11-26T10:47:00+00:00",
    "image": "https://dev.ua/storage/images/28/17/53/01/derived/22437516d2ffda51616dfc67691c2283.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/zakat-1795772677",
+   "title": "На росії створюють аналог Starlink на 1164 супутники. Окрім «Рассвєта» у ГУР повідомили про нову військову мережу супутників «Інносєть»",
+   "link": "https://dev.ua/news/zakat-1795772677",
+   "summary": "В рф працюють над десятирічною програмою розгортання низькоорбітальних супутникових угруповань для потреб своєї армії. Окрім проєкту «Рассвєт», країна-агресор працює над створенням ще однієї системи зв’язку під назвою «Інносєть», сумарна кількість апаратів у яких має перевищити тисячу одиниць.",
+   "date": "2026-11-27T10:01:00+00:00",
+   "image": "https://dev.ua/storage/images/46/93/69/54/derived/632aa3507b8a49d0055e24568e437032.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
@@ -401,19 +432,10 @@
    "date": "2026-11-26T11:27:29+00:00",
    "image": "https://cdn4.telesco.pe/file/NpgxikbGCnKVbRGHLxX1XsETNZnEaPQhxbEXv9weTfoOpVt1MVtwLjHO0GNgm0FhW17w1-yW9XShsHsvzYSx2E9nK8eOALbHlfu8dKzcVkRmvJaRt-Wrah3gBX2RqZFYniW700jSIeXiZs8wfJQhO0_3JBiEL8dfa5Mq_b_Qho5HdKLR7i9reOkemC7hjPCVNSdpyJF82vX66USbJTSlMZmeqlG1sE4myQHe-qHn9ij941xTzun98wjGvANKg1u25PshwjWS0Ic7Za-2cLwdgvQTmGN3s_fOZv-UT-5w1rpcLuxUWlAbozloNuVO1ZMVdJ-1b-C4weX04vn3J-7u0A.jpg",
    "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/khakery-vykraly-vnutrishni-dokumenty-ta-biznes-informatsiiu-fifa-1795687290",
-   "title": "Хакери викрали внутрішні документи та бізнес-інформацію FIFA: федерація підтвердила витік даних",
-   "link": "https://dev.ua/news/khakery-vykraly-vnutrishni-dokumenty-ta-biznes-informatsiiu-fifa-1795687290",
-   "summary": "Міжнародна федерація футболу (FIFA) офіційно підтвердила, що зловмисники викрали внутрішні дані з її систем. Заява з’явилася після того, як хакерське угруповання Handsome Boy Hacking Club (HBHC) оголосило про злив 12,2 ГБ викрадених файлів.",
-   "date": "2026-11-26T10:13:00+00:00",
-   "image": "https://dev.ua/storage/images/15/20/32/26/derived/395c39364521237e28e6634b9ac7b684.webp",
-   "score": 5
   }
  ],
  "urgent_log": [
   "2026-11-26T14:12:55.984188+00:00"
  ],
- "last_regular": "2026-11-27T07:26:31.199008+00:00"
+ "last_regular": "2026-11-27T10:30:35.172494+00:00"
 }
