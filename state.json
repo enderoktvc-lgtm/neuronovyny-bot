@@ -229,7 +229,15 @@
   "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
   "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
   "https://dev.ua/news/khakery-zlamaly-kliuchovu-khmarnu-platformu-vps-ssha-1795783584",
-  "https://dev.ua/news/khakery-zlamaly-kliuchovu-khmarnu-platformu-vps-ssha-1795783584"
+  "https://dev.ua/news/khakery-zlamaly-kliuchovu-khmarnu-platformu-vps-ssha-1795783584",
+  "https://www.theverge.com/?p=1041801",
+  "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+  "https://dev.ua/news/shi-rozhadav-istorychnu-zahadku-1795785533",
+  "https://dev.ua/news/shi-rozhadav-istorychnu-zahadku-1795785533",
+  "https://dev.ua/news/shakhrai-vymaniuiut-kody-z-sms-pid-pryvodom-perekhodu-na-5g-1795785481",
+  "https://dev.ua/news/shakhrai-vymaniuiut-kody-z-sms-pid-pryvodom-perekhodu-na-5g-1795785481",
+  "https://dev.ua/news/kliient-ne-bude-platyty-v-indii-tu-tsinu-iaku-hotovyi-zaplatyty-v-ukraini-u-softserve-poiasnyly-navishcho-kupyly-indiisku-newvision-1795786201",
+  "https://dev.ua/news/kliient-ne-bude-platyty-v-indii-tu-tsinu-iaku-hotovyi-zaplatyty-v-ukraini-u-softserve-poiasnyly-navishcho-kupyly-indiisku-newvision-1795786201"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -348,15 +356,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/prykhovani-video-z-nlo-vytiahly-z-hry-za-dopomohoiu-shi-1795699588",
-   "title": "Користувач Linux за допомогою Claude зламав гру для PlayStation 1 і витягнув приховані відео про НЛО, які нібито походять з NASA",
-   "link": "https://dev.ua/news/prykhovani-video-z-nlo-vytiahly-z-hry-za-dopomohoiu-shi-1795699588",
-   "summary": "Користувач Reddit використав інструменти операційної системи Linux та штучний інтелект Claude від компанії Anthropic для зворотної розробки маловідомої японської гри 1996 року для PlayStation 1. У результаті ентузіасту вдалося витягнути з архівів гри 90 прихованих відеозаписів, які японський монах називає викраденими матеріалами NASA про НЛО.",
-   "date": "2026-11-26T13:46:00+00:00",
-   "image": "https://dev.ua/storage/images/81/09/95/77/derived/41486c28db4ab12b336757ad23698b4c.webp",
-   "score": 7
-  },
-  {
    "id": "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
    "title": "Активісти третій день голодують під офісом Anthropic у Сан-Франциско через «рекурсивне самовдосконалення» ШІ та погрожують далі взятися за OpenAI",
    "link": "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
@@ -391,6 +390,15 @@
    "date": "2026-11-27T10:01:00+00:00",
    "image": "https://dev.ua/storage/images/46/93/69/54/derived/632aa3507b8a49d0055e24568e437032.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/kliient-ne-bude-platyty-v-indii-tu-tsinu-iaku-hotovyi-zaplatyty-v-ukraini-u-softserve-poiasnyly-navishcho-kupyly-indiisku-newvision-1795786201",
+   "title": "«Клієнт не буде платити в Індії ту ціну, яку готовий заплатити в Україні». У SoftServe пояснили, навіщо купили індійську NewVision",
+   "link": "https://dev.ua/news/kliient-ne-bude-platyty-v-indii-tu-tsinu-iaku-hotovyi-zaplatyty-v-ukraini-u-softserve-poiasnyly-navishcho-kupyly-indiisku-newvision-1795786201",
+   "summary": "CEO SoftServe Андрій Стицюк стверджує, що аргументувати купівлю індійської компанії NewVision тільки відносно низькою вартістю робочої сили в цій країні — неправильно, адже за цим кроком стоять також інші фактори.",
+   "date": "2026-11-27T13:35:00+00:00",
+   "image": "https://dev.ua/storage/images/66/34/49/03/derived/3f43d630b26c672a03139f013ab3af53.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/ceo-linkedin-zumery-1795783214",
