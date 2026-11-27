@@ -161,7 +161,17 @@
   "https://dev.ua/news/zelenskyi-zaiavyv-pro-pozytyvni-syhnaly-vid-ssha-shchodo-obmezhen-starshield-1795759844",
   "https://dev.ua/news/zelenskyi-zaiavyv-pro-pozytyvni-syhnaly-vid-ssha-shchodo-obmezhen-starshield-1795759844",
   "https://dev.ua/news/skorochennia-u-sap-1795757796",
-  "https://dev.ua/news/skorochennia-u-sap-1795757796"
+  "https://dev.ua/news/skorochennia-u-sap-1795757796",
+  "https://dev.ua/news/uriad-sprostyv-kodyfikatsiiu-vitchyznianykh-bpla-zasobiv-reb-1795765400",
+  "https://dev.ua/news/uriad-sprostyv-kodyfikatsiiu-vitchyznianykh-bpla-zasobiv-reb-1795765400",
+  "https://dev.ua/news/apple-predstavyv-novyi-macbook-pro-z-dyspleiem-proled-1795609040",
+  "https://dev.ua/news/apple-predstavyv-novyi-macbook-pro-z-dyspleiem-proled-1795609040",
+  "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
+  "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
+  "https://dev.ua/news/rozrobnyky-zastosunkiv-dlia-android-nezabarom-budut-zmusheni-publichno-rozkryvaty-svoiu-adresu-1795764160",
+  "https://dev.ua/news/rozrobnyky-zastosunkiv-dlia-android-nezabarom-budut-zmusheni-publichno-rozkryvaty-svoiu-adresu-1795764160",
+  "ukrayina-otrimala-450-mln-vid-svitovogo-banku-pid-garantiyi-iaponiyi",
+  "https://ain.ua/2026/11/26/ukrayina-otrimala-450-mln-vid-svitovogo-banku-pid-garantiyi-iaponiyi/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -296,15 +306,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/serhii-flesh-poiasnyv-iak-naspravdi-pratsiuiut-lazerni-ustanovky-ppo-1795677456",
-   "title": "Не як у «Зоряних війнах»: Сергій «Флеш» пояснив, як насправді працюють лазерні установки ППО",
-   "link": "https://dev.ua/news/serhii-flesh-poiasnyv-iak-naspravdi-pratsiuiut-lazerni-ustanovky-ppo-1795677456",
-   "summary": "Вчора, 25 листопада, радник президента з питань розвитку технологічних напрямів оборони Сергій «Флеш» Бескрестнов повідомив, що бойовий лазер, залучений до прикриття об’єкта критичної інфраструктури, вперше збив реактивний безпілотник «Герань».",
-   "date": "2026-11-26T07:27:00+00:00",
-   "image": "https://dev.ua/storage/images/35/33/68/63/derived/55664bb83958092ca61f432ecbc636b0.webp",
-   "score": 7
-  },
-  {
    "id": "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
    "title": "JetBrains випустила модель для програмування Mellum2.1 Instruct, яка витрачає на 45% менше токенів завдяки відмові від «роздумів»",
    "link": "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
@@ -321,6 +322,24 @@
    "date": "2026-11-26T11:58:00+00:00",
    "image": "https://dev.ua/storage/images/46/03/74/19/derived/25ecd5b237d63d45be6a2aff3526b9a7.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
+   "title": "«Це не ШІ-слоп». Український розробник покрокової стратегії Agelong випустив тестову збірку й розповів про використання ШІ під час створення гри",
+   "link": "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
+   "summary": "Автор покрокової стратегії в дусі Civilization під назвою Agelong представив першу іграбельну тестову збірку на майданчику itch.io та пояснив, яку роль у розробці відіграв штучний інтелект.",
+   "date": "2026-11-27T07:47:00+00:00",
+   "image": "https://dev.ua/storage/images/29/01/38/62/derived/f08d1318855ba603f1e054ce63c6ede8.webp",
+   "score": 5
+  },
+  {
+   "id": "https://dev.ua/news/rozrobnyky-zastosunkiv-dlia-android-nezabarom-budut-zmusheni-publichno-rozkryvaty-svoiu-adresu-1795764160",
+   "title": "Розробники Android-застосунків будуть змушені публікувати свою фізичну адресу та телефон у відкритому доступі",
+   "link": "https://dev.ua/news/rozrobnyky-zastosunkiv-dlia-android-nezabarom-budut-zmusheni-publichno-rozkryvaty-svoiu-adresu-1795764160",
+   "summary": "Незалежні розробники застосунків для Android занепокоєні питанням власної приватності після оголошення Google про нові правила. Уже з наступного року багато хто з них буде зобов’язаний зробити свій номер телефону та фізичну адресу публічними для користувачів по всьому світу.",
+   "date": "2026-11-27T07:29:00+00:00",
+   "image": "https://dev.ua/storage/images/34/93/91/23/derived/b9e0f8a8d8e739ecc2ea2810f27d161a.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/v-anthropic-rozpovily-iak-shi-zminiuie-kryterii-kariernoho-zrostannia-ta-naimu-prohramistiv-1795762053",
@@ -374,15 +393,6 @@
    "summary": "Міжнародна федерація футболу (FIFA) офіційно підтвердила, що зловмисники викрали внутрішні дані з її систем. Заява з’явилася після того, як хакерське угруповання Handsome Boy Hacking Club (HBHC) оголосило про злив 12,2 ГБ викрадених файлів.",
    "date": "2026-11-26T10:13:00+00:00",
    "image": "https://dev.ua/storage/images/15/20/32/26/derived/395c39364521237e28e6634b9ac7b684.webp",
-   "score": 5
-  },
-  {
-   "id": "spacex-zapustila-cetvertu-za-misiac-zasekrecenu-misiiu-dlia-kosmicnix-sil-ssa",
-   "title": "SpaceX запустила четверту за місяць засекречену місію для Космічних сил США",
-   "link": "https://ain.ua/2026/11/25/spacex-zapustila-cetvertu-za-misiac-zasekrecenu-misiiu-dlia-kosmicnix-sil-ssa/",
-   "summary": "SpaceX 24 листопада запустила ракету Falcon 9 із засекреченим вантажем для Космічних сил США. Місія USSF-266 стартувала з бази Ванденберг у Каліфорнії. Про це повідомляє Space.com. Що саме ракета доставляла на орбіту, не розкривають. Це вже четвертий запуск SpaceX для Космічних сил США цього місяця та пʼятий за останні два тижні запуск на підтримку національної безпеки країни. Приблизно через дві з половиною хвилини після старту перший ступінь Falcon 9 відокремився. Другий ступінь продовжив політ із засекреченим вантажем у напрямку низької навколоземної орбіти. Перший ступінь приземлився на морську платформу Of Course I Still Love You у Тихому океані приблизно через вісім із половиною хвилин після запуску. Для цього прискорювача, B1081, політ став 29. Раніше він, зокрема, запускав пілотовану місію NASA Crew-7 до МКС, наукові супутники PACE та EarthCARE, дві засекречені місії Космічних сил США й 16 місій Starlink. Попередні засекречені запуски для Космічних сил США спричинили припущення про можливе розгортання супутників Starshield. Їх створили на основі апаратів Starlink для завдань національної безпеки, зокрема спостереження за Землею та захищеного звʼязку. Однак SpaceX не підтвердила, що місія USSF-266 перевозила саме Starshield. Раніше AIN пояснював про те, яка різниця між Starlink і Starshield , для кого SpaceX розробляють їх та які можливості вони мають. Читайте також: Обсерваторія NASA Swift зійшла з орбіти після 22 років роботи: що вдалося дослідити",
-   "date": "2026-11-26T09:40:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-11-25/g7AL13vFULsoSHTWutVhxozOOOOkFGbBjncu7BKU.webp",
    "score": 5
   }
  ],
