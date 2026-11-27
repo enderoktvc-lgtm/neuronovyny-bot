@@ -257,25 +257,19 @@
   "https://dev.ua/news/shcho-take-sap-i-navishcho-biznesu-erp-systema-1795794316",
   "https://dev.ua/news/shcho-take-sap-i-navishcho-biznesu-erp-systema-1795794316",
   "https://dev.ua/news/chy-mriiut-ukrainski-shkoliari-pro-harni-otsinky-1795792818",
-  "https://dev.ua/news/chy-mriiut-ukrainski-shkoliari-pro-harni-otsinky-1795792818"
+  "https://dev.ua/news/chy-mriiut-ukrainski-shkoliari-pro-harni-otsinky-1795792818",
+  "https://dev.ua/news/k-pop-humanoidni-roboty-1795791563",
+  "https://dev.ua/news/k-pop-humanoidni-roboty-1795791563"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
   "🤖 ШІ-агенти змінять роботу до 2027 року",
   "🤖 SAP скоротить тисячі працівників заради ШІ",
   "🚀 SpaceX збудує дата-центри в космосі для ШІ",
-  "🚨 Злам хмари ВПС США"
+  "🚨 Злам хмари ВПС США",
+  "🛑 Nvidia перекрила китаю доступ до чіпів"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5585",
-   "title": "Nvidia остановила поставки чипов в Юго-Восточную Азию, потому что там их арендовали китайцы",
-   "link": "https://t.me/aioftheday/5585",
-   "summary": "Nvidia остановила поставки чипов в Юго-Восточную Азию, потому что там их арендовали китайцы\n\nNvidia поручила Dell, Supermicro и другим партнёрам приостановить поставки серверов с её чипами в Малайзию, Сингапур, Таиланд и Индонезию.\n\nКитайские компании арендовали мощности в зарубежных дата-центрах и пользовались передовыми чипами Nvidia, хотя сами серверы оставались за пределами Китая. В ноябре США запретили такой удалённый доступ. \n\nПо оценке исследователей, на зарубежные дата-центры приходилось 24% вычислительных мощностей, доступных Китаю для работы с AI.\n\nhttps://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "date": "2026-11-27T06:02:01+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/tryzub-1795718041",
    "title": "Українська лазерна зброя «Тризуб» допущена до бойового застосування",
@@ -455,17 +449,8 @@
    "date": "2026-11-27T07:00:00+00:00",
    "image": "https://dev.ua/storage/images/51/40/09/80/derived/d6fdb5ba2f5f0d75127231f6fa0a63c0.webp",
    "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/ferchuk-prahne-aby-do-2030-roku-ukrainska-it-industriia-heneruvala-20-vvp-ta-stanovyla-50-u-eksporti-posluh-1795707723",
-   "title": "Ферчук прагне, аби до 2030 року українська ІТ-індустрія генерувала 20% у ВВП та становила 50% у експорті послуг",
-   "link": "https://dev.ua/news/ferchuk-prahne-aby-do-2030-roku-ukrainska-it-industriia-heneruvala-20-vvp-ta-stanovyla-50-u-eksporti-posluh-1795707723",
-   "summary": "Зі слів міністерки цифрової трансформації Оксани Ферчук, українська ІТ-індустрія за кілька найближчих років здатна зробити суттєвий стрибок, ставши головною галуззю економіки.",
-   "date": "2026-11-26T16:30:00+00:00",
-   "image": "https://dev.ua/storage/images/78/81/88/71/derived/6feb4ab933ab550a44d6d99a11553184.webp",
-   "score": 5
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-11-27T13:30:36.192242+00:00"
+ "last_regular": "2026-11-27T16:30:35.429136+00:00"
 }
