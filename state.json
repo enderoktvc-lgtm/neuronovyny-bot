@@ -215,7 +215,13 @@
   "https://dev.ua/news/pereviriat-oblikovi-dani-cholovikiv-1795779875",
   "https://dev.ua/news/pereviriat-oblikovi-dani-cholovikiv-1795779875",
   "https://dev.ua/news/shakhrai-poshyriuiut-virusy-pid-vyhliadom-portiv-gta-vi-dlia-pk-na-github-1795778424",
-  "https://dev.ua/news/shakhrai-poshyriuiut-virusy-pid-vyhliadom-portiv-gta-vi-dlia-pk-na-github-1795778424"
+  "https://dev.ua/news/shakhrai-poshyriuiut-virusy-pid-vyhliadom-portiv-gta-vi-dlia-pk-na-github-1795778424",
+  "https://dev.ua/news/v-ubisoft-poskarzhylysia-na-prymusove-vykorystannia-ai-1795780974",
+  "https://dev.ua/news/v-ubisoft-poskarzhylysia-na-prymusove-vykorystannia-ai-1795780974",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-povnu-ukrainizatsiiu-interfeisu-orca-1795780612",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-povnu-ukrainizatsiiu-interfeisu-orca-1795780612",
+  "novi-obmezennia-ssa-mozut-vidklasti-vixid-si-modelei-zai-ta-moonshot-do-2027-roku",
+  "https://ain.ua/2026/11/27/novi-obmezennia-ssa-mozut-vidklasti-vixid-si-modelei-zai-ta-moonshot-do-2027-roku/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -268,6 +274,15 @@
    "date": "2026-11-26T14:40:00+00:00",
    "image": "https://dev.ua/storage/images/55/50/84/32/derived/ece8dea6d1a449a4d829e741484578f6.webp",
    "score": 8
+  },
+  {
+   "id": "novi-obmezennia-ssa-mozut-vidklasti-vixid-si-modelei-zai-ta-moonshot-do-2027-roku",
+   "title": "Нові обмеження США можуть відкласти вихід ШІ-моделей Z.AI та Moonshot до 2027 року",
+   "link": "https://ain.ua/2026/11/27/novi-obmezennia-ssa-mozut-vidklasti-vixid-si-modelei-zai-ta-moonshot-do-2027-roku/",
+   "summary": "Китайська Z.AI відстає від графіка розробки своєї наступної флагманської ШІ-моделі. Водночас Moonshot AI очікує, що без доступу до закордонних обчислювальних потужностей час між великими релізами може зрости вдвічі — із шести місяців до року або більше. Про це повідомляє Reuters із посиланням на власні джерела За їхніми словами, розробку вже сповільнили заходи OpenAI та Anthropic проти несанкціонованої дистиляції. Це метод навчання, за якого розробники використовують відповіді потужнішої моделі, щоб тренувати власну. Нові американські обмеження на доступ до чипів у закордонних датацентрах можуть спричинити додаткові затримки. Що відбувається з моделями Z.AI та Moonshot Z.AI, також відома як Zhipu AI, планувала випустити GLM-5.5 у листопаді, але поки цього не зробила. За даними джерел Reuters, модель розрахована приблизно на 3 трлн параметрів — показник її розміру. Компанія сподівалася завершити навчання й представити модель до кінця року. Однак нові обмеження США можуть перенести запуск на перший квартал 2027 року або пізніше, розповів один зі співрозмовників агентства. Натомість 23 листопада Z.AI випустила GLM-5.4 на основі наявної моделі із 750 млрд параметрів. Компанія стверджує, що нова архітектура дозволяє їй відповідати за можливостями моделям із 2–3 трлн параметрів. Moonshot орендує потужності для навчання моделей і віддає перевагу закордонним постачальникам, повідомило джерело Reuters. За внутрішньою оцінкою компанії, повне припинення такого доступу може збільшити час",
+   "date": "2026-11-27T14:22:28+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-11-27/2CSw7CWVOwHcVAOG2RB01MU52ANbSBBNRsutyLRN.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/voroh-pochav-aktyvno-zastosovuvaty-novu-kytaisku-tsyfrovu-systemu-zviazku-ascent-1795774038",
@@ -333,6 +348,15 @@
    "score": 7
   },
   {
+   "id": "https://dev.ua/news/v-ubisoft-poskarzhylysia-na-prymusove-vykorystannia-ai-1795780974",
+   "title": "«Загнані в кут генеративним ШІ». Співробітники Ubisoft поскаржилися на тиск керівництва щодо впровадження технології в розробку ігор",
+   "link": "https://dev.ua/news/v-ubisoft-poskarzhylysia-na-prymusove-vykorystannia-ai-1795780974",
+   "summary": "Французька ігрова компанія Ubisoft вимагає від внутрішніх команд при презентації нових проєктів пояснювати, як вони використовуватимуть генеративний штучний інтелект для прискорення виробництва. Працівники компанії називають цю політику «кошмаром, нав’язаним зверху».",
+   "date": "2026-11-27T12:18:00+00:00",
+   "image": "https://dev.ua/storage/images/94/70/82/45/derived/de1ae4abbd94ecd1eb02bd93b093a170.webp",
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/djinni-zapustyv-shi-asystenta-1795776019",
    "title": "Djinni запустив ШІ-асистента для пошуку роботи: до профілю тепер можна підключити Claude або ChatGPT через MCP",
    "link": "https://dev.ua/news/djinni-zapustyv-shi-asystenta-1795776019",
@@ -348,15 +372,6 @@
    "summary": "В рф працюють над десятирічною програмою розгортання низькоорбітальних супутникових угруповань для потреб своєї армії. Окрім проєкту «Рассвєт», країна-агресор працює над створенням ще однієї системи зв’язку під назвою «Інносєть», сумарна кількість апаратів у яких має перевищити тисячу одиниць.",
    "date": "2026-11-27T10:01:00+00:00",
    "image": "https://dev.ua/storage/images/46/93/69/54/derived/632aa3507b8a49d0055e24568e437032.webp",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
-   "title": "JetBrains випустила модель для програмування Mellum2.1 Instruct, яка витрачає на 45% менше токенів завдяки відмові від «роздумів»",
-   "link": "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
-   "summary": "Компанія JetBrains представила нову версію своєї open-source моделі для генерації коду — Mellum2.1 Instruct. Вона розроблена для швидкого редагування коду, виклику інструментів та рутинних завдань, які ШІ-агенти виконують у межах складніших проєктів. Головна особливість новинки — відсутність етапу покрокового міркування (reasoning), завдяки чому модель працює швидше й економічніше за свою «мислячу» версію Mellum2.1 Thinking.",
-   "date": "2026-11-26T12:18:00+00:00",
-   "image": "https://dev.ua/storage/images/14/45/85/02/derived/cd77702b1c932ed25f00e0ce11f86779.webp",
    "score": 6
   },
   {
