@@ -299,7 +299,9 @@
   "https://techcrunch.com/?p=3192854",
   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
   "https://www.theverge.com/?p=1045337",
-  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "https://techcrunch.com/?p=3192857",
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -315,7 +317,17 @@
   "🚨 ШІ-моделі для безпеки Японії",
   "🧵 Маркетолог створив ШІ-застосунок для вишивки"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3192857",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "date": "2026-11-28T20:45:00+00:00",
+   "image": null,
+   "score": 6
+  }
+ ],
  "urgent_log": [],
  "last_regular": "2026-11-28T18:00:43.517067+00:00"
 }
