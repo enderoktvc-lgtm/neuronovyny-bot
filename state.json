@@ -267,7 +267,9 @@
   "ukrayina-zupinila-eksport-elektriki-vnaslidok-rosiiskix-atak",
   "https://ain.ua/2026/11/27/ukrayina-zupinila-eksport-elektriki-vnaslidok-rosiiskix-atak/",
   "tg:aioftheday/5589",
-  "https://t.me/aioftheday/5589"
+  "https://t.me/aioftheday/5589",
+  "https://dev.ua/news/oleh-1795786617",
+  "https://dev.ua/news/oleh-1795786617"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -368,15 +370,6 @@
    "summary": "Коли програмісти переходять від роботи з одним ШІ-помічником до керування десятками паралельних сесій, головним обмежувальним фактором стає їхнє власне «залізо». На цю проблему звернув увагу розробник під ніком Pranit у соцмережі X: запуск понад 50 одночасних сесій ШІ-агентів показав, що найвужчим місцем у його робочому процесі виявився власний Mac.",
    "date": "2026-11-27T08:56:00+00:00",
    "image": "https://dev.ua/storage/images/41/27/97/59/derived/396b7587a062e42a09ee0a7327a8c312.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
-   "title": "«Це не ШІ-слоп». Український розробник покрокової стратегії Agelong випустив тестову збірку й розповів про використання ШІ під час створення гри",
-   "link": "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
-   "summary": "Автор покрокової стратегії в дусі Civilization під назвою Agelong представив першу іграбельну тестову збірку на майданчику itch.io та пояснив, яку роль у розробці відіграв штучний інтелект.",
-   "date": "2026-11-27T07:47:00+00:00",
-   "image": "https://dev.ua/storage/images/29/01/38/62/derived/f08d1318855ba603f1e054ce63c6ede8.webp",
    "score": 5
   }
  ],
