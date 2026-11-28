@@ -265,7 +265,9 @@
   "tg:aioftheday/5588",
   "https://t.me/aioftheday/5588",
   "ukrayina-zupinila-eksport-elektriki-vnaslidok-rosiiskix-atak",
-  "https://ain.ua/2026/11/27/ukrayina-zupinila-eksport-elektriki-vnaslidok-rosiiskix-atak/"
+  "https://ain.ua/2026/11/27/ukrayina-zupinila-eksport-elektriki-vnaslidok-rosiiskix-atak/",
+  "tg:aioftheday/5589",
+  "https://t.me/aioftheday/5589"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -278,6 +280,15 @@
   "🚨 Нова хвиля небезпечних кібератак"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5589",
+   "title": "ChatGPT на Android научат звонить и отправлять SMS",
+   "link": "https://t.me/aioftheday/5589",
+   "summary": "ChatGPT на Android научат звонить и отправлять SMS\n\nВ коде приложения нашли запросы разрешений на доступ к контактам, истории звонков и SMS. Судя по их тексту, ChatGPT сможет по просьбе пользователя найти нужный номер, позвонить или отправить сообщение. Пока неизвестно, выйдут ли эти функции и когда.\n\nhttps://www.androidauthority.com/chatgpt-android-call-text-view-screen-3740765/",
+   "date": "2026-11-28T07:10:24+00:00",
+   "image": null,
+   "score": 6
+  },
   {
    "id": "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
    "title": "Активісти третій день голодують під офісом Anthropic у Сан-Франциско через «рекурсивне самовдосконалення» ШІ та погрожують далі взятися за OpenAI",
@@ -366,15 +377,6 @@
    "summary": "Автор покрокової стратегії в дусі Civilization під назвою Agelong представив першу іграбельну тестову збірку на майданчику itch.io та пояснив, яку роль у розробці відіграв штучний інтелект.",
    "date": "2026-11-27T07:47:00+00:00",
    "image": "https://dev.ua/storage/images/29/01/38/62/derived/f08d1318855ba603f1e054ce63c6ede8.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/rozrobnyky-zastosunkiv-dlia-android-nezabarom-budut-zmusheni-publichno-rozkryvaty-svoiu-adresu-1795764160",
-   "title": "Розробники Android-застосунків будуть змушені публікувати свою фізичну адресу та телефон у відкритому доступі",
-   "link": "https://dev.ua/news/rozrobnyky-zastosunkiv-dlia-android-nezabarom-budut-zmusheni-publichno-rozkryvaty-svoiu-adresu-1795764160",
-   "summary": "Незалежні розробники застосунків для Android занепокоєні питанням власної приватності після оголошення Google про нові правила. Уже з наступного року багато хто з них буде зобов’язаний зробити свій номер телефону та фізичну адресу публічними для користувачів по всьому світу.",
-   "date": "2026-11-27T07:29:00+00:00",
-   "image": "https://dev.ua/storage/images/34/93/91/23/derived/b9e0f8a8d8e739ecc2ea2810f27d161a.webp",
    "score": 5
   }
  ],
