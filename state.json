@@ -357,15 +357,6 @@
    "date": "2026-11-27T12:49:00+00:00",
    "image": "https://dev.ua/storage/images/45/33/48/86/derived/8e27992395e577bdf090f424c128c505.webp",
    "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
-   "title": "«Не віддавайте ШІ-агентам всі каптчі підряд»: український розробник уперше натрапив на фейкову каптчу, яка просить відкрити Terminal",
-   "link": "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
-   "summary": "Python-розробник Василь Смуток працює над власним open-source проєктом FuckCaptcha, де збирає різні типи каптч і методи їхнього обходу. Так, під час пошуку нових зразків він натрапив на шахрайську схему, яка маскується під стандартну перевірку безпеки на сайтах і відома як ClickFix або Fake CAPTCHA. На перший погляд усе мало вигляд звичайної каптчі.",
-   "date": "2026-11-27T09:49:00+00:00",
-   "image": "https://dev.ua/storage/images/34/80/33/74/derived/aadb90ecfb1ba3bf0edcfda6fea37d2d.webp",
-   "score": 5
   }
  ],
  "urgent_log": [],
