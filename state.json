@@ -285,7 +285,11 @@
   "tg:aioftheday/5590",
   "https://t.me/aioftheday/5590",
   "zbig-servis",
-  "https://ain.ua/2026/11/27/zbig-servis/"
+  "https://ain.ua/2026/11/27/zbig-servis/",
+  "https://dev.ua/news/gta-1795873533",
+  "https://dev.ua/news/gta-1795873533",
+  "https://dev.ua/news/bron-1795872700",
+  "https://dev.ua/news/bron-1795872700"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -307,15 +311,6 @@
    "summary": "Маркетолог Максим Кірієнко розробив Eugene Stitch — безкоштовний застосунок, у якому можна відкривати схеми для вишивки, відмічати готові хрестики та стежити за витратами ниток. Першою користувачкою стала його дівчина Євгенія, для якої він і створив продукт. Код пише Claude Code, а сам Максим займається ідеєю, стратегією, постановкою завдань і тестуванням.",
    "date": "2026-11-28T09:04:00+00:00",
    "image": "https://dev.ua/storage/images/17/38/84/38/derived/f31da6014cdb2d11ce59f5ed723228ba.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/kliient-ne-bude-platyty-v-indii-tu-tsinu-iaku-hotovyi-zaplatyty-v-ukraini-u-softserve-poiasnyly-navishcho-kupyly-indiisku-newvision-1795786201",
-   "title": "«Клієнт не буде платити в Індії ту ціну, яку готовий заплатити в Україні». У SoftServe пояснили, навіщо купили індійську NewVision",
-   "link": "https://dev.ua/news/kliient-ne-bude-platyty-v-indii-tu-tsinu-iaku-hotovyi-zaplatyty-v-ukraini-u-softserve-poiasnyly-navishcho-kupyly-indiisku-newvision-1795786201",
-   "summary": "CEO SoftServe Андрій Стицюк стверджує, що аргументувати купівлю індійської компанії NewVision тільки відносно низькою вартістю робочої сили в цій країні — неправильно, адже за цим кроком стоять також інші фактори.",
-   "date": "2026-11-27T13:35:00+00:00",
-   "image": "https://dev.ua/storage/images/66/34/49/03/derived/3f43d630b26c672a03139f013ab3af53.webp",
    "score": 5
   }
  ],
