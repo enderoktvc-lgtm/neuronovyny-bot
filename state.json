@@ -305,18 +305,10 @@
   "📉 ШІ-релізи Китаю гальмують через США",
   "🚨 Нова хвиля небезпечних кібератак",
   "🚨 Голодування через небезпечний ШІ",
-  "🚨 ШІ-тиск у Ubisoft: розробники б'ють на сполох"
+  "🚨 ШІ-тиск у Ubisoft: розробники б'ють на сполох",
+  "🚨 ШІ-моделі для безпеки Японії"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3192694",
-   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-   "date": "2026-11-28T14:00:00+00:00",
-   "image": null,
-   "score": 5
-  },
   {
    "id": "https://dev.ua/news/vyshyvka-1795856347",
    "title": "Маркетолог за п’ять днів створив застосунок для вишивання хрестиком за допомогою Claude Code. За 10 днів він зібрав понад 900 користувачів",
@@ -328,5 +320,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-11-28T12:00:44.982169+00:00"
+ "last_regular": "2026-11-28T15:00:43.688268+00:00"
 }
