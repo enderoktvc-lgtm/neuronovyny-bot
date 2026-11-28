@@ -274,36 +274,10 @@
   "🚀 SpaceX збудує дата-центри в космосі для ШІ",
   "🚨 Злам хмари ВПС США",
   "🛑 Nvidia перекрила китаю доступ до чіпів",
-  "📉 ШІ-релізи Китаю гальмують через США"
+  "📉 ШІ-релізи Китаю гальмують через США",
+  "🚨 Нова хвиля небезпечних кібератак"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/voroh-pochav-aktyvno-zastosovuvaty-novu-kytaisku-tsyfrovu-systemu-zviazku-ascent-1795774038",
-   "title": "Ворог почав активно застосовувати нову китайську цифрову систему зв’язку Ascent — Сергій «Флеш»",
-   "link": "https://dev.ua/news/voroh-pochav-aktyvno-zastosovuvaty-novu-kytaisku-tsyfrovu-systemu-zviazku-ascent-1795774038",
-   "summary": "Російські війська почали активно використовувати нову китайську цифрову систему зв’язку для безпілотників під назвою Ascent.",
-   "date": "2026-11-27T10:28:00+00:00",
-   "image": "https://dev.ua/storage/images/17/61/16/36/derived/4ff0f370b878a144e2cb409c560d603f.webp",
-   "score": 7
-  },
-  {
-   "id": "tg:itcua/60495",
-   "title": "ШІ-бум остаточно звів індустрію з розуму: ціни на чипи пам’яті за рік злетіли в 10 разів, а виробники електроніки відкривають «воєнні штаби», залазять",
-   "link": "https://t.me/itcua/60495",
-   "summary": "ШІ-бум остаточно звів індустрію з розуму: ціни на чипи пам’яті за рік злетіли в 10 разів, а виробники електроніки відкривають «воєнні штаби», залазять в кредити та викуповують деталі на eBay по 5–12 штук, ризикуючи нарватися на б/в перемаркування. \n\nСитуація настільки сюрреалістична, що навіть Ілон Маск із пропозицією профінансувати новий завод Samsung отримав ввічливу відмову в дусі «ставайте в загальну чергу». Поки техногіганти спускають усе залізо на ненажерливі ШІ-дата-центри, за цей бенкет заплатимо ми з вами — новими цінниками на смартфони та поверненням 8 ГБ пам’яті в ноутбуки до 2028 року.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-11-27T10:19:58+00:00",
-   "image": "https://cdn4.telesco.pe/file/mqiEIECWJibCTquVPA4_OmiOEqksMNkkTp2oHhdJHIjEcwpeiCMhIPB7XvXTSHEIwa7Cx-4_e8ldkeab6F8Ek_qlpTB8xBbe0sytPdk2_vzsLL46WmWapnLD7TgzyzjSkB4fPZtGLaw_r-ShQV5_-CsdAMZuS2zzAXifYMzgR3e4tbWIJkw9QrLrB9iEiFnvYKR6MRKNUHLlKYEg8Z4qlMUhA9o_9NswPLwEccoskbGABtiqN-z6ImkijAFqAMBjgJXtV6tD7eZuBhIFQDl3x0e7nalHq0--0MNQ9UqzNAuaqjMwfal6eDyYWMR_y8BVMFE9n43AI1vR6QJO2PJF9g.jpg",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/ai-atakuie-1795769237",
-   "title": "«Рої ШІ-агентів уже активно атакують». CEO Cognition попередив про хвилю масштабних витоків даних у найближчі пів року",
-   "link": "https://dev.ua/news/ai-atakuie-1795769237",
-   "summary": "Генеральний директор компанії ШІ-компанії Cognition Скотт Ву спрогнозував суттєве зростання кількості серйозних кібератак і витоків даних протягом наступних 6–12 місяців. За його словами, у зоні підвищеного ризику опиняться державні установи та найбільші корпорації зі списків Fortune 50 та Fortune 100.",
-   "date": "2026-11-27T08:54:00+00:00",
-   "image": "https://dev.ua/storage/images/17/75/36/51/derived/7db106ff5f4d80510c847f950ded0294.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
    "title": "Активісти третій день голодують під офісом Anthropic у Сан-Франциско через «рекурсивне самовдосконалення» ШІ та погрожують далі взятися за OpenAI",
@@ -414,5 +388,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-11-27T19:30:35.619382+00:00"
+ "last_regular": "2026-11-28T06:00:41.983599+00:00"
 }
