@@ -327,7 +327,11 @@
   "apple-praciuje-nad-skladanim-ipad-vin-moze-kostuvati-3-5-tisiac-i-viide-u-2029-roci",
   "https://ain.ua/2026/11/27/apple-praciuje-nad-skladanim-ipad-vin-moze-kostuvati-3-5-tisiac-i-viide-u-2029-roci/",
   "https://techcrunch.com/?p=3192903",
-  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "https://techcrunch.com/?p=3192900",
+  "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "https://www.theverge.com/?p=1046023",
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -344,7 +348,17 @@
   "🧵 Маркетолог створив ШІ-застосунок для вишивки",
   "🤖 Роботизований комплекс проїхав 90% шляху на ШІ"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://www.theverge.com/?p=1046023",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "summary": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China . On Thursday, Huang will then have to face the Sen … Read the full story at The Verge.",
+   "date": "2026-11-29T16:43:48-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 7
+  }
+ ],
  "urgent_log": [],
  "last_regular": "2026-11-29T10:00:44.874104+00:00"
 }
