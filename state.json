@@ -395,7 +395,11 @@
   "https://dev.ua/news/apdeit-heteashechky-1796036545",
   "https://dev.ua/news/apdeit-heteashechky-1796036545",
   "blagodiini-arxangeli-vid-viiskovosluzbovcia-na-aukcioni-merkurii-prodadut-unikalnu-seriiu-skulptur",
-  "https://ain.ua/2026/11/26/blagodiini-arxangeli-vid-viiskovosluzbovcia-na-aukcioni-merkurii-prodadut-unikalnu-seriiu-skulptur/"
+  "https://ain.ua/2026/11/26/blagodiini-arxangeli-vid-viiskovosluzbovcia-na-aukcioni-merkurii-prodadut-unikalnu-seriiu-skulptur/",
+  "https://dev.ua/news/aitivets-stvoryv-nabir-skiliv-dlia-ukrainizatsii-shi-ahentiv-1796037815",
+  "https://dev.ua/news/aitivets-stvoryv-nabir-skiliv-dlia-ukrainizatsii-shi-ahentiv-1796037815",
+  "https://dev.ua/news/claude-sabotazh-1796038093",
+  "https://dev.ua/news/claude-sabotazh-1796038093"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -432,6 +436,15 @@
    "date": "2026-11-30T09:31:30+00:00",
    "image": "https://cdn4.telesco.pe/file/U7mK9Roo9ca73deMvX0Dv4vkJqNibAyMltu5oNQ8TJKaAMu4dO3Xd2Ya6tP6b5uBwLt1aoiCvJFVXnJOZaDnZycwcKcNNweDqJ-s1BECq-EFRNm6_SUJo96VoGHMIAMmtWsshkFMT2xRNMxGO9eQ2tmYmM83KPjNvfDk_rX7Opvac5JUH39z9NDgqzPI9pEQJfxVIdeOsW1s7gsayzXL-xUivkdbKnASmv7BxLMrRtz39Ec2GVHDipML8e4cYR1j3YPu71ryIFsGsHb2CQ4byADlw5KLJxtfQjHWc4EkCz9xiXrPFmv9tAL90NwcOccmOxyGC2h9mmW2DwLRVIYcvw.jpg",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/claude-sabotazh-1796038093",
+   "title": "Розробники звинуватили Claude в навмисному саботажі їхньої роботи. У Anthropic пояснили це надмірною обережністю ШІ-помічника",
+   "link": "https://dev.ua/news/claude-sabotazh-1796038093",
+   "summary": "Розробники почали скаржитися, що Claude нібито навмисно заважає їм працювати над певними проєктами. ШІ-помічник може змінювати логіку роботи продуктів без відома користувачів, ігнорувати їхні вимоги або навіть вигадувати власні обмеження. У Anthropic заперечують, що їхні моделі спеціально навчали такої поведінки, але визнають, що Claude іноді може сам вигадувати обмеження, яких від нього ніхто не вимагав.",
+   "date": "2026-11-30T11:53:00+00:00",
+   "image": "https://dev.ua/storage/images/12/88/55/11/derived/0ea2eb837384f2243d2dfc6916a6723f.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/andrei-karpaty-zapustyv-claude-code-na-sim-hodyn-i-os-shcho-z-tsoho-vyishlo-1796034519",
