@@ -485,7 +485,13 @@
   "https://www.theverge.com/?p=1046922",
   "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
   "https://openai.com/index/people-must-remain-in-control-of-the-future",
-  "https://openai.com/index/people-must-remain-in-control-of-the-future"
+  "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "https://techcrunch.com/?p=3192448",
+  "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+  "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -561,6 +567,15 @@
    "date": "2026-11-30T09:31:30+00:00",
    "image": "https://cdn4.telesco.pe/file/U7mK9Roo9ca73deMvX0Dv4vkJqNibAyMltu5oNQ8TJKaAMu4dO3Xd2Ya6tP6b5uBwLt1aoiCvJFVXnJOZaDnZycwcKcNNweDqJ-s1BECq-EFRNm6_SUJo96VoGHMIAMmtWsshkFMT2xRNMxGO9eQ2tmYmM83KPjNvfDk_rX7Opvac5JUH39z9NDgqzPI9pEQJfxVIdeOsW1s7gsayzXL-xUivkdbKnASmv7BxLMrRtz39Ec2GVHDipML8e4cYR1j3YPu71ryIFsGsHb2CQ4byADlw5KLJxtfQjHWc4EkCz9xiXrPFmv9tAL90NwcOccmOxyGC2h9mmW2DwLRVIYcvw.jpg",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3192448",
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "date": "2026-11-30T20:09:28+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "tg:aioftheday/5598",
@@ -678,6 +693,15 @@
    "date": "2026-11-30T06:05:24+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "title": "How agents are reshaping software engineering",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "date": "2026-11-30T17:00:00+00:00",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3193146",
