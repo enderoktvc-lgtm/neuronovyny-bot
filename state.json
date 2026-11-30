@@ -467,7 +467,15 @@
   "https://dev.ua/news/thefourthlaw-zapuskaie-oplachuvanu-ml-internaturu-1796057096",
   "https://dev.ua/news/thefourthlaw-zapuskaie-oplachuvanu-ml-internaturu-1796057096",
   "https://dev.ua/news/nabir-dlia-20-ukrainskykh-shkoliariv-na-bezoplatnu-stem-prohramu-z-mentoramy-mit-1796056687",
-  "https://dev.ua/news/nabir-dlia-20-ukrainskykh-shkoliariv-na-bezoplatnu-stem-prohramu-z-mentoramy-mit-1796056687"
+  "https://dev.ua/news/nabir-dlia-20-ukrainskykh-shkoliariv-na-bezoplatnu-stem-prohramu-z-mentoramy-mit-1796056687",
+  "tg:aioftheday/5598",
+  "https://t.me/aioftheday/5598",
+  "https://techcrunch.com/?p=3192989",
+  "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "https://www.technologyreview.com/?p=1150115",
+  "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+  "udari-po-naftoprovodax-i-ximicnix-zavodax-ukrayinski-ataki-po-rf-za-23-29-listopada-analitika-minos",
+  "https://ain.ua/2026/11/30/udari-po-naftoprovodax-i-ximicnix-zavodax-ukrayinski-ataki-po-rf-za-23-29-listopada-analitika-minos/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -499,6 +507,15 @@
    "score": 8
   },
   {
+   "id": "https://techcrunch.com/?p=3192989",
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+   "date": "2026-11-30T17:00:00+00:00",
+   "image": null,
+   "score": 7
+  },
+  {
    "id": "https://www.theverge.com/?p=1046511",
    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
@@ -524,6 +541,15 @@
    "date": "2026-11-30T09:31:30+00:00",
    "image": "https://cdn4.telesco.pe/file/U7mK9Roo9ca73deMvX0Dv4vkJqNibAyMltu5oNQ8TJKaAMu4dO3Xd2Ya6tP6b5uBwLt1aoiCvJFVXnJOZaDnZycwcKcNNweDqJ-s1BECq-EFRNm6_SUJo96VoGHMIAMmtWsshkFMT2xRNMxGO9eQ2tmYmM83KPjNvfDk_rX7Opvac5JUH39z9NDgqzPI9pEQJfxVIdeOsW1s7gsayzXL-xUivkdbKnASmv7BxLMrRtz39Ec2GVHDipML8e4cYR1j3YPu71ryIFsGsHb2CQ4byADlw5KLJxtfQjHWc4EkCz9xiXrPFmv9tAL90NwcOccmOxyGC2h9mmW2DwLRVIYcvw.jpg",
    "score": 7
+  },
+  {
+   "id": "tg:aioftheday/5598",
+   "title": "Разработчики заподозрили Claude в саботаже",
+   "link": "https://t.me/aioftheday/5598",
+   "summary": "Разработчики заподозрили Claude в саботаже\n\nВ интернете жалуются, что Claude специально мешает проводить AI-исследования и разрабатывать определённый функционал. \n\nВ одном из примеров нейросеть постоянно выдавала неизвестную ошибку при проведении исследований нейросетей, а в другом добавила в код приложения для знакомств правило, из-за которого сервис игнорировал пожелания пользователя по тону кожи партнёра.\n\nВ Anthropic ответили, что Claude не учили намеренно портить чужую работу. Компания действительно ограничила некоторые навыки Fable 5.2, которые могли бы ускорить разработку новых моделей. А часть жалоб объясняют тем, что на длинных задачах Claude иногда сам придумывает правило и продолжает ему следовать. Такое замечали и в Opus 5.5, где этих ограничений нет.\n\nhttps://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "date": "2026-11-30T17:02:01+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3193051",
