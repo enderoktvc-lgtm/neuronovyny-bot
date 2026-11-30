@@ -357,7 +357,15 @@
   "autonomous-weapons",
   "https://ain.ua/2026/11/27/autonomous-weapons/",
   "https://dev.ua/news/bloheram-treba-bude-vesty-kontent-ukrainskoiu-1796028101",
-  "https://dev.ua/news/bloheram-treba-bude-vesty-kontent-ukrainskoiu-1796028101"
+  "https://dev.ua/news/bloheram-treba-bude-vesty-kontent-ukrainskoiu-1796028101",
+  "tg:itcua/60497",
+  "https://t.me/itcua/60497",
+  "tg:itcua/60498",
+  "https://t.me/itcua/60498",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-zastosunok-dlia-dohliadu-za-maliukom-dennychok-1796029041",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-zastosunok-dlia-dohliadu-za-maliukom-dennychok-1796029041",
+  "https://dev.ua/news/amazon-quick-1796028852",
+  "https://dev.ua/news/amazon-quick-1796028852"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -373,18 +381,10 @@
   "🚨 ШІ-моделі для безпеки Японії",
   "🧵 Маркетолог створив ШІ-застосунок для вишивки",
   "🤖 Роботизований комплекс проїхав 90% шляху на ШІ",
-  "⚡️ Amazon кидає виклик Nvidia"
+  "⚡️ Amazon кидає виклик Nvidia",
+  "🤖 Amazon випустила свій офісний пакет із ШІ"
  ],
  "queue": [
-  {
-   "id": "autonomous-weapons",
-   "title": "Автономна далекобійна зброя РФ: як створені російськими вченими нові реактивні дрони та крилаті ракети самостійно шукають та обирають цілі",
-   "link": "https://ain.ua/2026/11/27/autonomous-weapons/",
-   "summary": "Російські виробники та дослідницькі групи за допомогою штучного інтелекту автоматизують далекобійні засоби ураження: реактивні дрони та крилаті ракети, які самостійно, без участі людини, шукатимуть та уражатимуть цілі",
-   "date": "2026-11-30T10:25:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-11-27/ZWnUekVD5eNdNoCMRC7cZ6A6P3WtVaC7g4cPyCgO.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/rsa-2048-1796026263",
    "title": "Ілон Маск заявив, що чув про можливий злам RSA-2048 однією з ШІ-лабораторій. Цей алгоритм захищає банківські операції та дані користувачів в інтернеті",
@@ -432,5 +432,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-11-30T06:30:33.900574+00:00"
+ "last_regular": "2026-11-30T09:30:36.536273+00:00"
 }
