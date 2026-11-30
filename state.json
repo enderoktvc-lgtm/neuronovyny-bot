@@ -495,7 +495,9 @@
   "https://techcrunch.com/?p=3193488",
   "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
   "https://www.theverge.com/?p=1047164",
-  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+  "https://www.theverge.com/?p=1047388",
+  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -525,6 +527,15 @@
    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
    "date": "2026-11-30T21:17:40+00:00",
    "image": null,
+   "score": 8
+  },
+  {
+   "id": "https://www.theverge.com/?p=1047388",
+   "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website . The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that hasn't yet been published. Despite how little information it delivered, the post's impact was explosive. All weekend, AI commentators had speculated … Read the full story at The Verge.",
+   "date": "2026-11-30T18:06:28-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 8
   },
   {
