@@ -335,7 +335,13 @@
   "tg:aioftheday/5594",
   "https://t.me/aioftheday/5594",
   "https://dev.ua/news/amazon-vykhodyt-na-rynok-shi-chypiv",
-  "https://dev.ua/news/amazon-vykhodyt-na-rynok-shi-chypiv"
+  "https://dev.ua/news/amazon-vykhodyt-na-rynok-shi-chypiv",
+  "https://dev.ua/news/ai-agents-1795986764",
+  "https://dev.ua/news/ai-agents-1795986764",
+  "https://dev.ua/news/microsoft-prybere-kliient-telnet-iz-maibutnikh-versii-windows-1796019700",
+  "https://dev.ua/news/microsoft-prybere-kliient-telnet-iz-maibutnikh-versii-windows-1796019700",
+  "pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics",
+  "https://ain.ua/2026/11/27/pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -354,6 +360,15 @@
   "⚡️ Amazon кидає виклик Nvidia"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/ai-agents-1795986764",
+   "title": "«Найцінніший асистент — той, що знає, коли мене смикнути». ШІ бронює манікюр, аналізує фінанси й сперечається з керівниками: як українські топи використовують агентів",
+   "link": "https://dev.ua/news/ai-agents-1795986764",
+   "summary": "Штучний інтелект у роботі керівників уже давно не обмежується запитом до чатбота. Одні створюють агентів, які читають пошту, стежать за домовленостями й готують план на тиждень. Інші збирають із кількох моделей цілу раду директорів, щоб перевіряти власні рішення. А хтось доручає ШІ навіть побутові справи — від прогрівання підлоги до моніторингу електрики в будинку. Наприклад, засновник і CEO Kasta Андрій Логвін використовує 11 агентів: трьох особистих і ще вісім для роботи в Kasta. Олександр Ярошенко з Headway Inc залучає агентів до аналізу стратегії та фінансових моделей. А Ольга Гром із Master of Code Global створила LLM Council — віртуальну раду, яка сперечається з нею та шукає слабкі місця в аргументах. dev.ua розпитав керівників SoftServe, Headway, Master of Code Global і Ciklum, як вони організували роботу з ШІ, що йому довіряють і де все ще хочуть залишати останнє слово за собою.",
+   "date": "2026-11-30T07:00:00+00:00",
+   "image": "https://dev.ua/storage/images/90/92/02/40/derived/86ec4e24a7688eea5e54baf3a0398848.webp",
+   "score": 6
+  },
   {
    "id": "tg:aioftheday/5594",
    "title": "The New York Times попросила фотографов не обновлять Photoshop из-за AI",
