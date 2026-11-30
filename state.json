@@ -401,7 +401,11 @@
   "https://dev.ua/news/claude-sabotazh-1796038093",
   "https://dev.ua/news/claude-sabotazh-1796038093",
   "https://dev.ua/news/ukrtelekom-proklav-ponad-13-tys-km-optychnykh-linii-u-chotyrokh-rehionakh-ukrainy-1796040011",
-  "https://dev.ua/news/ukrtelekom-proklav-ponad-13-tys-km-optychnykh-linii-u-chotyrokh-rehionakh-ukrainy-1796040011"
+  "https://dev.ua/news/ukrtelekom-proklav-ponad-13-tys-km-optychnykh-linii-u-chotyrokh-rehionakh-ukrainy-1796040011",
+  "https://dev.ua/news/bezmezhnyi-robochyi-den-z-shi-1796040883",
+  "https://dev.ua/news/bezmezhnyi-robochyi-den-z-shi-1796040883",
+  "up-nv-i-nizna-muzicnix-gurtiv-vtratili-kriticnist-comu",
+  "https://ain.ua/2026/11/30/up-nv-i-nizna-muzicnix-gurtiv-vtratili-kriticnist-comu/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -418,18 +422,10 @@
   "🧵 Маркетолог створив ШІ-застосунок для вишивки",
   "🤖 Роботизований комплекс проїхав 90% шляху на ШІ",
   "⚡️ Amazon кидає виклик Nvidia",
-  "🤖 Amazon випустила свій офісний пакет із ШІ"
+  "🤖 Amazon випустила свій офісний пакет із ШІ",
+  "🤖 Підписки на ШІ ще не гарантують прибуток"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182",
-   "title": "Чому куплені підписки на AI-інструменти ще не означають зростання продуктивності бізнесу",
-   "link": "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182",
-   "summary": "Компанії оплачують працівникам підписки на AI-сервіси. За їхньою допомогою команди швидше пишуть листи, готують презентації та аналізують документи. Але якщо після цього процес погодження все одно займає три дні, а кількість виконаних замовлень не змінюється, бізнес майже не відчуває ефекту від таких інвестицій. Причина в тому, що швидша робота окремого працівника ще не означає, що ефективніше працює вся компанія.",
-   "date": "2026-11-30T10:16:00+00:00",
-   "image": "https://dev.ua/storage/images/60/38/50/35/derived/d8a404378f2ab81e03972aaf1d7dbd14.webp",
-   "score": 7
-  },
   {
    "id": "tg:itcua/60500",
    "title": "Українські військові розробляють ШІ-помічника «Фаланга», який аналізуватиме розвіддані й пропонуватиме командуванню варіанти бойових рішень. Над систе",
@@ -513,5 +509,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-11-30T09:30:36.536273+00:00"
+ "last_regular": "2026-11-30T12:30:39.511838+00:00"
 }
