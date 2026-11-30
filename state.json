@@ -379,7 +379,15 @@
   "https://dev.ua/news/global-optic-backbone-1796029805",
   "https://dev.ua/news/global-optic-backbone-1796029805",
   "rheinmetall-moze-vidmovitisia-vid-zavodu-155-mm-bojepripasiv-v-ukrayini",
-  "https://ain.ua/2026/11/30/rheinmetall-moze-vidmovitisia-vid-zavodu-155-mm-bojepripasiv-v-ukrayini/"
+  "https://ain.ua/2026/11/30/rheinmetall-moze-vidmovitisia-vid-zavodu-155-mm-bojepripasiv-v-ukrayini/",
+  "tg:aioftheday/5595",
+  "https://t.me/aioftheday/5595",
+  "tg:itcua/60502",
+  "https://t.me/itcua/60502",
+  "https://www.technologyreview.com/?p=1149877",
+  "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+  "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182",
+  "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -400,6 +408,15 @@
  ],
  "queue": [
   {
+   "id": "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182",
+   "title": "Чому куплені підписки на AI-інструменти ще не означають зростання продуктивності бізнесу",
+   "link": "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182",
+   "summary": "Компанії оплачують працівникам підписки на AI-сервіси. За їхньою допомогою команди швидше пишуть листи, готують презентації та аналізують документи. Але якщо після цього процес погодження все одно займає три дні, а кількість виконаних замовлень не змінюється, бізнес майже не відчуває ефекту від таких інвестицій. Причина в тому, що швидша робота окремого працівника ще не означає, що ефективніше працює вся компанія.",
+   "date": "2026-11-30T10:16:00+00:00",
+   "image": "https://dev.ua/storage/images/60/38/50/35/derived/d8a404378f2ab81e03972aaf1d7dbd14.webp",
+   "score": 7
+  },
+  {
    "id": "tg:itcua/60500",
    "title": "Українські військові розробляють ШІ-помічника «Фаланга», який аналізуватиме розвіддані й пропонуватиме командуванню варіанти бойових рішень. Над систе",
    "link": "https://t.me/itcua/60500",
@@ -407,6 +424,15 @@
    "date": "2026-11-30T09:31:30+00:00",
    "image": "https://cdn4.telesco.pe/file/U7mK9Roo9ca73deMvX0Dv4vkJqNibAyMltu5oNQ8TJKaAMu4dO3Xd2Ya6tP6b5uBwLt1aoiCvJFVXnJOZaDnZycwcKcNNweDqJ-s1BECq-EFRNm6_SUJo96VoGHMIAMmtWsshkFMT2xRNMxGO9eQ2tmYmM83KPjNvfDk_rX7Opvac5JUH39z9NDgqzPI9pEQJfxVIdeOsW1s7gsayzXL-xUivkdbKnASmv7BxLMrRtz39Ec2GVHDipML8e4cYR1j3YPu71ryIFsGsHb2CQ4byADlw5KLJxtfQjHWc4EkCz9xiXrPFmv9tAL90NwcOccmOxyGC2h9mmW2DwLRVIYcvw.jpg",
    "score": 7
+  },
+  {
+   "id": "https://www.technologyreview.com/?p=1149877",
+   "title": "AI learns from us. How can we learn from AI?",
+   "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks—or if they will remain forever obscure to us. — Mary Beth Griggs, science editor, MIT Technology Review Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. But even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us? Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen. “And the whole goal of physics is to understand everything from first principles. So it’s absolutely unacceptable.” Krenn is no fatalist about this scenario, which he calls the “dystopia of future science.” We’ll be okay, he says, as long as we d",
+   "date": "2026-11-30T10:00:00+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/rsa-2048-1796026263",
