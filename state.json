@@ -431,7 +431,9 @@
   "https://dev.ua/news/shakhraistvo-na-it-spivbesidi-1796046278",
   "https://dev.ua/news/shakhraistvo-na-it-spivbesidi-1796046278",
   "motanka-vc-rozkrila-svoiu-persu-investiciiu-neiu-stala-pai-defence",
-  "https://ain.ua/2026/11/30/motanka-vc-rozkrila-svoiu-persu-investiciiu-neiu-stala-pai-defence/"
+  "https://ain.ua/2026/11/30/motanka-vc-rozkrila-svoiu-persu-investiciiu-neiu-stala-pai-defence/",
+  "https://dev.ua/news/hendyrektor-anthropic-dario-amodei-predstavyv-plan-obmezhennia-shvydkosti-1796049849",
+  "https://dev.ua/news/hendyrektor-anthropic-dario-amodei-predstavyv-plan-obmezhennia-shvydkosti-1796049849"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -452,6 +454,15 @@
   "🤖 Підписки на ШІ ще не гарантують прибуток"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/hendyrektor-anthropic-dario-amodei-predstavyv-plan-obmezhennia-shvydkosti-1796049849",
+   "title": "Гендиректор Anthropic Даріо Амодей представив план «обмеження швидкості» для самовдосконалення ШІ",
+   "link": "https://dev.ua/news/hendyrektor-anthropic-dario-amodei-predstavyv-plan-obmezhennia-shvydkosti-1796049849",
+   "summary": "Компанія Anthropic запроваджує обов’язковий двотижневий період очікування перед тим, як використовувати свої найновіші передові моделі для створення наступних поколінь штучного інтелекту.",
+   "date": "2026-11-30T14:53:00+00:00",
+   "image": "https://dev.ua/storage/images/61/06/25/07/derived/5516351105f36a59dcd6464fc266447e.webp",
+   "score": 8
+  },
   {
    "id": "tg:itcua/60500",
    "title": "Українські військові розробляють ШІ-помічника «Фаланга», який аналізуватиме розвіддані й пропонуватиме командуванню варіанти бойових рішень. Над систе",
