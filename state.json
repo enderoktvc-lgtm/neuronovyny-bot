@@ -347,7 +347,15 @@
   "https://dev.ua/news/google-blokuie-za-gravity-1796023899",
   "https://dev.ua/news/google-blokuie-za-gravity-1796023899",
   "https://dev.ua/news/astrolabe-studio-1796024118",
-  "https://dev.ua/news/astrolabe-studio-1796024118"
+  "https://dev.ua/news/astrolabe-studio-1796024118",
+  "tg:itcua/60496",
+  "https://t.me/itcua/60496",
+  "https://dev.ua/news/rsa-2048-1796026263",
+  "https://dev.ua/news/rsa-2048-1796026263",
+  "https://dev.ua/news/khakery-atakuvaly-ukrainskykh-derzhsluzhbovtsiv-1796026403",
+  "https://dev.ua/news/khakery-atakuvaly-ukrainskykh-derzhsluzhbovtsiv-1796026403",
+  "autonomous-weapons",
+  "https://ain.ua/2026/11/27/autonomous-weapons/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -366,6 +374,24 @@
   "⚡️ Amazon кидає виклик Nvidia"
  ],
  "queue": [
+  {
+   "id": "autonomous-weapons",
+   "title": "Автономна далекобійна зброя РФ: як створені російськими вченими нові реактивні дрони та крилаті ракети самостійно шукають та обирають цілі",
+   "link": "https://ain.ua/2026/11/27/autonomous-weapons/",
+   "summary": "Російські виробники та дослідницькі групи за допомогою штучного інтелекту автоматизують далекобійні засоби ураження: реактивні дрони та крилаті ракети, які самостійно, без участі людини, шукатимуть та уражатимуть цілі",
+   "date": "2026-11-30T10:25:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-11-27/ZWnUekVD5eNdNoCMRC7cZ6A6P3WtVaC7g4cPyCgO.webp",
+   "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/rsa-2048-1796026263",
+   "title": "Ілон Маск заявив, що чув про можливий злам RSA-2048 однією з ШІ-лабораторій. Цей алгоритм захищає банківські операції та дані користувачів в інтернеті",
+   "link": "https://dev.ua/news/rsa-2048-1796026263",
+   "summary": "Ілон Маск повідомив, що від кількох людей чув про можливий злам RSA-2048 — криптографічного алгоритму, який використовують для захисту банківських сервісів, електронної пошти, а також для перевірки справжності програмного забезпечення.",
+   "date": "2026-11-30T08:28:00+00:00",
+   "image": "https://dev.ua/storage/images/44/46/49/36/derived/ca68a30677c0695f6c90c69acaf5ea69.webp",
+   "score": 6
+  },
   {
    "id": "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
    "title": "КНДР створила власний ШІ-чатбот «Джерело мудрості»: політика під забороною, а за наслідки відповідає користувач",
