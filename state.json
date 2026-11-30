@@ -447,7 +447,15 @@
   "https://dev.ua/news/engineer-service-1796049330",
   "https://dev.ua/news/engineer-service-1796049330",
   "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-  "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "tg:aioftheday/5597",
+  "https://t.me/aioftheday/5597",
+  "https://techcrunch.com/?p=3193075",
+  "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  "https://techcrunch.com/?p=3193074",
+  "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+  "https://dev.ua/news/u-zaporizhzhi-perestav-pratsiuvaty-claude",
+  "https://dev.ua/news/u-zaporizhzhi-perestav-pratsiuvaty-claude"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -469,6 +477,15 @@
   "🛑 ШІ гальмує власне створення"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3193075",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+   "date": "2026-11-30T15:59:45+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://www.theverge.com/?p=1046511",
    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
