@@ -387,7 +387,11 @@
   "https://www.technologyreview.com/?p=1149877",
   "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
   "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182",
-  "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182"
+  "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182",
+  "https://dev.ua/news/pawell-battery-napivtverdotilni-akumuliatory-1796033880",
+  "https://dev.ua/news/pawell-battery-napivtverdotilni-akumuliatory-1796033880",
+  "https://dev.ua/news/andrei-karpaty-zapustyv-claude-code-na-sim-hodyn-i-os-shcho-z-tsoho-vyishlo-1796034519",
+  "https://dev.ua/news/andrei-karpaty-zapustyv-claude-code-na-sim-hodyn-i-os-shcho-z-tsoho-vyishlo-1796034519"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -424,6 +428,15 @@
    "date": "2026-11-30T09:31:30+00:00",
    "image": "https://cdn4.telesco.pe/file/U7mK9Roo9ca73deMvX0Dv4vkJqNibAyMltu5oNQ8TJKaAMu4dO3Xd2Ya6tP6b5uBwLt1aoiCvJFVXnJOZaDnZycwcKcNNweDqJ-s1BECq-EFRNm6_SUJo96VoGHMIAMmtWsshkFMT2xRNMxGO9eQ2tmYmM83KPjNvfDk_rX7Opvac5JUH39z9NDgqzPI9pEQJfxVIdeOsW1s7gsayzXL-xUivkdbKnASmv7BxLMrRtz39Ec2GVHDipML8e4cYR1j3YPu71ryIFsGsHb2CQ4byADlw5KLJxtfQjHWc4EkCz9xiXrPFmv9tAL90NwcOccmOxyGC2h9mmW2DwLRVIYcvw.jpg",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/andrei-karpaty-zapustyv-claude-code-na-sim-hodyn-i-os-shcho-z-tsoho-vyishlo-1796034519",
+   "title": "Андрей Карпати запустив Claude Code на сім годин: агент написав 45 000 рядків коду, створивши карту США в стилі Civilization, але забув кілька штатів",
+   "link": "https://dev.ua/news/andrei-karpaty-zapustyv-claude-code-na-sim-hodyn-i-os-shcho-z-tsoho-vyishlo-1796034519",
+   "summary": "Співзасновник OpenAI та дослідник Anthropic Андрей Карпати провів експеримент із автономної розробки, доручивши ШІ-агенту Claude Code створити інтерактивну вебмапу США в стилі стратегії Civilization на основі реальних статистичних даних. За сім годин роботи модель написала близько 45 000 рядків коду та об'єднала 31 публічний набір даних на єдиній гексагональній сітці.",
+   "date": "2026-11-30T10:43:00+00:00",
+   "image": "https://dev.ua/storage/images/37/59/46/21/derived/4e93fcb4179c925692bd869df8f2695f.webp",
+   "score": 6
   },
   {
    "id": "https://www.technologyreview.com/?p=1149877",
