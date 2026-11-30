@@ -341,7 +341,9 @@
   "https://dev.ua/news/microsoft-prybere-kliient-telnet-iz-maibutnikh-versii-windows-1796019700",
   "https://dev.ua/news/microsoft-prybere-kliient-telnet-iz-maibutnikh-versii-windows-1796019700",
   "pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics",
-  "https://ain.ua/2026/11/27/pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics/"
+  "https://ain.ua/2026/11/27/pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics/",
+  "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
+  "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -360,6 +362,15 @@
   "⚡️ Amazon кидає виклик Nvidia"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
+   "title": "КНДР створила власний ШІ-чатбот «Джерело мудрості»: політика під забороною, а за наслідки відповідає користувач",
+   "link": "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
+   "summary": "Північна Корея продемонструвала свою першу генеративну мовну модель — чатбот під назвою «Система ШІ-сервісів 1.0, Джерело мудрості» (AI Service System 1.0, Fountain of Wisdom). Як повідомляє американський аналітичний центр 38 North, систему презентували на щорічній Національній виставці досягнень у сфері ІТ, що проходила у Пхеньяні з 19 по 30 жовтня 2026 року, а згодом показали в ефірі державного телебачення.",
+   "date": "2026-11-30T07:20:00+00:00",
+   "image": "https://dev.ua/storage/images/39/35/80/64/derived/f07496111f704f5ae36464c6e3d9e2ab.webp",
+   "score": 6
+  },
   {
    "id": "https://dev.ua/news/ai-agents-1795986764",
    "title": "«Найцінніший асистент — той, що знає, коли мене смикнути». ШІ бронює манікюр, аналізує фінанси й сперечається з керівниками: як українські топи використовують агентів",
