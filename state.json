@@ -657,7 +657,9 @@
   "https://techcrunch.com/?p=3194106",
   "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
   "https://www.theverge.com/?p=1048416",
-  "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+  "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "https://techcrunch.com/?p=3194181",
+  "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
  ],
  "recent_titles": [
   "🚨 Злам хмари ВПС США",
@@ -843,6 +845,15 @@
    "date": "2026-12-01T07:05:00+00:00",
    "image": "https://dev.ua/storage/images/11/52/44/78/derived/ddf8dfd30834125d567fd80d255a0b5a.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3194181",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "date": "2026-12-01T23:25:16+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3194135",
