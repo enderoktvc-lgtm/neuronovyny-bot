@@ -513,7 +513,15 @@
   "https://dev.ua/news/odyn-z-zastupnykiv-ministra-tsyfrovoi-transformatsii-pishov-z-posady-shcho-pro-tse-vidomo-1796109400",
   "https://dev.ua/news/odyn-z-zastupnykiv-ministra-tsyfrovoi-transformatsii-pishov-z-posady-shcho-pro-tse-vidomo-1796109400",
   "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
-  "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734"
+  "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
+  "tg:itcua/60503",
+  "https://t.me/itcua/60503",
+  "https://techcrunch.com/?p=3193649",
+  "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+  "https://dev.ua/news/eksport-ukrainskykh-it-posluh-troshky-vozrostaie-1796109909",
+  "https://dev.ua/news/eksport-ukrainskykh-it-posluh-troshky-vozrostaie-1796109909",
+  "anthropic-vvodit-obmezuvac-svidkosti-dlia-vlasnogo-si",
+  "https://ain.ua/2026/11/30/anthropic-vvodit-obmezuvac-svidkosti-dlia-vlasnogo-si/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -537,6 +545,15 @@
   "🚨 Таємничий сайт про криптографію шокував ШІ-спільноту"
  ],
  "queue": [
+  {
+   "id": "anthropic-vvodit-obmezuvac-svidkosti-dlia-vlasnogo-si",
+   "title": "Нові моделі Anthropic чекатимуть 14 днів, перш ніж навчати наступні: чому компанія вводить «обмежувач швидкості» для власного ШІ",
+   "link": "https://ain.ua/2026/11/30/anthropic-vvodit-obmezuvac-svidkosti-dlia-vlasnogo-si/",
+   "summary": "Anthropic запроваджує паузу в розробці своїх найпотужніших систем. CEO Даріо Амодей оголосив, що відтепер компанія витримуватиме обовʼязковий 14-денний період очікування, перш ніж використовувати нову флагманську модель для тренування чи покращення її наступниці. Про це повідомляє Reuters. Це рішення має загальмувати процес рекурсивного самовдосконалення штучного інтелекту, який може вийти з-під контролю розробників. Навіщо Anthropic запроваджує паузу Йдеться про процес рекурсивного самовдосконалення (RSI). Це коли компанія використовує можливості однієї моделі ШІ, щоб створити наступну, потужнішу версію. Потім нова модель допомагає розробляти іншу. За словами Амодея, розробники вже використовують ШІ для написання коду, проведення досліджень та вдосконалення інших моделей. Однак сучасні системи поки не здатні повністю самостійно створювати свої наступні покоління без участі та розуміння людей. Водночас він припускає, що така можливість може зʼявитися найближчим часом. Тоді розвиток ШІ може прискоритися настільки, що людям буде складніше контролювати цей процес. Щоб зменшити ризики, Anthropic вирішила експериментально запровадити двотижневе обмеження. Протягом перших 14 днів після завершення навчання нової передової моделі компанія не використовуватиме її для досліджень, спрямованих на підвищення можливостей наступних моделей. Обмеження стосуватиметься саме роботи над потужнішими моделями. Компанія зможе залучати нові системи до перевірки безпеки та інших захисних завдань, якщ",
+   "date": "2026-12-01T09:40:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-11-30/klJ7K9WP2GQ6FTfIDHAxbBqqVGetMhK40lZzY9GT.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060",
    "title": "«Це як дружити зі своїм наркодилером». Залежні від ChatGPT та Claude масово звертаються у групи підтримки, що працюють за принципом «Анонімних алкоголіків»",
@@ -700,6 +717,15 @@
    "score": 6
   },
   {
+   "id": "https://techcrunch.com/?p=3193649",
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+   "date": "2026-12-01T08:00:00+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
    "title": "How agents are reshaping software engineering",
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
@@ -742,15 +768,6 @@
    "summary": "Понад 150 побачень із більш ніж 80 жінками за рік, графіки «хімії» між співрозмовниками, детальні звіти після зустрічей і не тільки — так американець Кайл намагався знайти майбутню партнерку за допомогою штучного інтелекту. Але знайти постійну партнерку йому так і не вдалося.",
    "date": "2026-11-30T13:51:00+00:00",
    "image": "https://dev.ua/storage/images/11/93/69/11/derived/78e6dd08c5256900992e59b9c880a825.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/google-blokuie-za-gravity-1796023899",
-   "title": "Розробники скаржаться, що Google блокує їхні акаунти після використання ШІ-інструмента Antigravity. Що кажуть у Google?",
-   "link": "https://dev.ua/news/google-blokuie-za-gravity-1796023899",
-   "summary": "Користувачі ШІ-інструмента для програмування Google Antigravity скаржаться, що втрачають доступ до всього свого акаунта в Google після користування сервісом.",
-   "date": "2026-11-30T07:55:00+00:00",
-   "image": "https://dev.ua/storage/images/71/13/75/62/derived/00a790d4e4a2e030b9263e02e386cd99.webp",
    "score": 5
   }
  ],
