@@ -561,7 +561,17 @@
   "https://www.theverge.com/?p=1047879",
   "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
   "https://dev.ua/news/treker-chasu-dlia-macos-iz-cherepashkoiu-pomichnykom-1796122422",
-  "https://dev.ua/news/treker-chasu-dlia-macos-iz-cherepashkoiu-pomichnykom-1796122422"
+  "https://dev.ua/news/treker-chasu-dlia-macos-iz-cherepashkoiu-pomichnykom-1796122422",
+  "tg:aioftheday/5602",
+  "https://t.me/aioftheday/5602",
+  "https://www.technologyreview.com/?p=1148091",
+  "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+  "https://dev.ua/news/petryku-aitishechka-1796126193",
+  "https://dev.ua/news/petryku-aitishechka-1796126193",
+  "https://dev.ua/news/spacex-obiednuie-cursor-iz-grok-build-pislia-pohlynannia-za-60-mlrd-1796125552",
+  "https://dev.ua/news/spacex-obiednuie-cursor-iz-grok-build-pislia-pohlynannia-za-60-mlrd-1796125552",
+  "kanada-zaprovadila-novi-sankciyi-proti-virobnikiv-rosiiskix-raket",
+  "https://ain.ua/2026/12/01/kanada-zaprovadila-novi-sankciyi-proti-virobnikiv-rosiiskix-raket/"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти змінять роботу до 2027 року",
@@ -602,6 +612,15 @@
    "summary": "Модель ChatGPT 6.2 Astra допомогла канадському історику Марку Гамфрісу встановити автора альбому із замальовками краєвидів Великих озер 1808 року. За 20 хвилин вона знайшла зачіпку, яка привела до щоденників французького аристократа. Історик перевірив записи й підтвердив, що малюнки належать йому. Про це пише TechCrunch. Гамфріс, професор Університету Вілфріда Лор’є в канадському Ватерлоо, отримав завчасний доступ до моделі. Він перевіряв, чи допоможе вона відповісти на запитання про історичні документи часів торгівлі хутром у Канаді. Як модель знайшла автора замальовок Великих озер у Канаді Astra вказала на маловідомого французького аристократа — віконта де Шабо. Ключовою зачіпкою стала примітка в дисертації 2014 року про біженців часів Французької революції. У ній згадувалися його щоденники, які зберігалися у двох архівах і були маловідомі історикам. Гамфріс перевірив ці записи та знайшов докладний опис того, як де Шабо створював один із малюнків. Саме цей запис підтвердив авторство. За словами дослідника, фахівці з історії Канади чи торгівлі хутром навряд чи натрапили б на таку дисертацію. Її автор використав щоденник у примітці для зовсім іншої теми. Модель змогла пов’язати відомості з різних джерел і вивести історика на потрібний документ. Гамфріс називає встановлення авторства важливою знахідкою, хоча й не такою, що визначає всю карʼєру науковця. Найбільше його здивувала здатність ШІ шукати звʼязки між великими масивами даних, які на перший погляд не пов’язані між собою",
    "date": "2026-12-01T12:57:00+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-01/IRhXz5owAv3BdAySqGzfMQyMFFo0ytvWQcEj79gA.webp",
+   "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/spacex-obiednuie-cursor-iz-grok-build-pislia-pohlynannia-za-60-mlrd-1796125552",
+   "title": "SpaceX об'єднує Cursor із Grok Build після поглинання за $60 млрд",
+   "link": "https://dev.ua/news/spacex-obiednuie-cursor-iz-grok-build-pislia-pohlynannia-za-60-mlrd-1796125552",
+   "summary": "Компанія SpaceX оголосила про об'єднання ШІ-редактора коду Cursor та власних інструментів для програмування під єдиним брендом Grok Build. Ребрендинг став логічним кроком після завершення угоди з придбання стартапу Cursor у серпні цього року.",
+   "date": "2026-12-01T12:03:00+00:00",
+   "image": "https://dev.ua/storage/images/79/66/71/67/derived/e3942cb3ec1ba03a7aeedb02e0c66829.webp",
    "score": 7
   },
   {
@@ -648,6 +667,15 @@
    "date": "2026-11-30T10:03:11-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "tg:aioftheday/5602",
+   "title": "Cursor теперь Grok Build",
+   "link": "https://t.me/aioftheday/5602",
+   "summary": "Cursor теперь Grok Build\n\nПользователи Cursor могут остаться на прежнем тарифе. У Grok Build есть бесплатный план с лимитом запросов. Платная подписка начинается с 8 долларов. Claude и Gemini доступны с тарифа Premium за 30 долларов в месяц, плюс отдельная плата за запросы.\n\nhttps://grok.com/news/cursor-is-now-grok-build",
+   "date": "2026-12-01T12:29:38+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3193407",
