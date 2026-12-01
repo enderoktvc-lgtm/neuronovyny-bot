@@ -625,7 +625,11 @@
   "https://techcrunch.com/?p=3193873",
   "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
   "https://dev.ua/news/bitkoin-vtratyv-ponad-350-miliardiv-za-lystopad-1796141244",
-  "https://dev.ua/news/bitkoin-vtratyv-ponad-350-miliardiv-za-lystopad-1796141244"
+  "https://dev.ua/news/bitkoin-vtratyv-ponad-350-miliardiv-za-lystopad-1796141244",
+  "https://dev.ua/news/z-15-hrudnia-v-ukraini-startuie-prohrama-transportnoi-pidtrymky-hromad-1796142604",
+  "https://dev.ua/news/z-15-hrudnia-v-ukraini-startuie-prohrama-transportnoi-pidtrymky-hromad-1796142604",
+  "https://openai.com/index/openai-aws-reinvent-2026",
+  "https://openai.com/index/openai-aws-reinvent-2026"
  ],
  "recent_titles": [
   "🤖 SAP скоротить тисячі працівників заради ШІ",
@@ -750,15 +754,6 @@
    "score": 7
   },
   {
-   "id": "https://techcrunch.com/?p=3192989",
-   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-   "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-   "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-   "date": "2026-11-30T17:00:00+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
    "id": "tg:aioftheday/5602",
    "title": "Cursor теперь Grok Build",
    "link": "https://t.me/aioftheday/5602",
@@ -813,6 +808,15 @@
    "score": 6
   },
   {
+   "id": "https://openai.com/index/openai-aws-reinvent-2026",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "link": "https://openai.com/index/openai-aws-reinvent-2026",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "date": "2026-12-01T16:30:00+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://techcrunch.com/?p=3193873",
    "title": "Google expands its tools for publishers as search traffic dries up",
    "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
@@ -854,24 +858,6 @@
    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
    "date": "2026-12-01T08:00:00+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "title": "How agents are reshaping software engineering",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-   "date": "2026-11-30T17:00:00+00:00",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3193146",
-   "title": "Google backtracks on controversial AI training policy",
-   "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-   "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-   "date": "2026-11-30T16:44:41+00:00",
    "image": null,
    "score": 5
   }
