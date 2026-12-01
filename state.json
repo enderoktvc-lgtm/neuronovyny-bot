@@ -649,7 +649,11 @@
   "https://www.theverge.com/?p=1048395",
   "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
   "https://techcrunch.com/?p=3194135",
-  "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+  "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+  "https://techcrunch.com/?p=3194140",
+  "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+  "https://www.theverge.com/?p=1048360",
+  "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
  ],
  "recent_titles": [
   "🚨 Злам хмари ВПС США",
@@ -674,6 +678,15 @@
   "🤖 Google перетворить пошук на агента"
  ],
  "queue": [
+  {
+   "id": "https://www.theverge.com/?p=1048360",
+   "title": "Anthropic seemed poised to end privacy — then its research dropped",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+   "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms , financial infrastructure, and cryptocurrency. With the release of new research, however, Anthropic says the standard underpinning the internet as we know it is safe for now. Instead, internal AI models have flagged a gap in the armor of post-quantum computing, a system scientists had thought was ultra-durable. That's not exactly a good result … Read the full story at The Verge.",
+   "date": "2026-12-01T16:07:43-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 7
+  },
   {
    "id": "https://techcrunch.com/?p=3193921",
    "title": "Huang defends China chip strategy, denies national security violations",
@@ -754,6 +767,15 @@
    "date": "2026-12-01T08:48:00+00:00",
    "image": "https://dev.ua/storage/images/19/81/19/66/derived/5df041500eb860b3eb16db69f3373884.webp",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3194140",
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+   "date": "2026-12-01T21:21:29+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3194139",
