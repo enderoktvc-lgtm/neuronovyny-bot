@@ -521,7 +521,13 @@
   "https://dev.ua/news/eksport-ukrainskykh-it-posluh-troshky-vozrostaie-1796109909",
   "https://dev.ua/news/eksport-ukrainskykh-it-posluh-troshky-vozrostaie-1796109909",
   "anthropic-vvodit-obmezuvac-svidkosti-dlia-vlasnogo-si",
-  "https://ain.ua/2026/11/30/anthropic-vvodit-obmezuvac-svidkosti-dlia-vlasnogo-si/"
+  "https://ain.ua/2026/11/30/anthropic-vvodit-obmezuvac-svidkosti-dlia-vlasnogo-si/",
+  "tg:aioftheday/5601",
+  "https://t.me/aioftheday/5601",
+  "https://dev.ua/news/steam-ne-vytrymav-navaly-slopnykh-ihor-1796113353",
+  "https://dev.ua/news/steam-ne-vytrymav-navaly-slopnykh-ihor-1796113353",
+  "https://dev.ua/news/2-4-razy-bilsha-propuskna-zdatnist-ta-maizhe-vpolovynu-mensha-dovzhyna-modulia-yakoiu-bude-ddr6-1796112955",
+  "https://dev.ua/news/2-4-razy-bilsha-propuskna-zdatnist-ta-maizhe-vpolovynu-mensha-dovzhyna-modulia-yakoiu-bude-ddr6-1796112955"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -552,6 +558,15 @@
    "summary": "Anthropic запроваджує паузу в розробці своїх найпотужніших систем. CEO Даріо Амодей оголосив, що відтепер компанія витримуватиме обовʼязковий 14-денний період очікування, перш ніж використовувати нову флагманську модель для тренування чи покращення її наступниці. Про це повідомляє Reuters. Це рішення має загальмувати процес рекурсивного самовдосконалення штучного інтелекту, який може вийти з-під контролю розробників. Навіщо Anthropic запроваджує паузу Йдеться про процес рекурсивного самовдосконалення (RSI). Це коли компанія використовує можливості однієї моделі ШІ, щоб створити наступну, потужнішу версію. Потім нова модель допомагає розробляти іншу. За словами Амодея, розробники вже використовують ШІ для написання коду, проведення досліджень та вдосконалення інших моделей. Однак сучасні системи поки не здатні повністю самостійно створювати свої наступні покоління без участі та розуміння людей. Водночас він припускає, що така можливість може зʼявитися найближчим часом. Тоді розвиток ШІ може прискоритися настільки, що людям буде складніше контролювати цей процес. Щоб зменшити ризики, Anthropic вирішила експериментально запровадити двотижневе обмеження. Протягом перших 14 днів після завершення навчання нової передової моделі компанія не використовуватиме її для досліджень, спрямованих на підвищення можливостей наступних моделей. Обмеження стосуватиметься саме роботи над потужнішими моделями. Компанія зможе залучати нові системи до перевірки безпеки та інших захисних завдань, якщ",
    "date": "2026-12-01T09:40:00+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-11-30/klJ7K9WP2GQ6FTfIDHAxbBqqVGetMhK40lZzY9GT.webp",
+   "score": 8
+  },
+  {
+   "id": "tg:aioftheday/5601",
+   "title": "Anthropic отложил обучение следующей модели как минимум до января",
+   "link": "https://t.me/aioftheday/5601",
+   "summary": "Anthropic отложил обучение следующей модели как минимум до января\n\nОбучение собирались начать в ноябре, но решили перенести. Амодеи заявил, что нужно время, чтобы добиться от модели более безопасного поведения. Если к январю не успеют, обучение отложат ещё раз.\n\nАмодеи также предложил Конгрессу США ввести правило для ведущих AI-лабораторий. Если новая модель заметно превосходит предыдущие, первые 60–90 дней её нельзя будет использовать для разработки ещё более мощной модели. Иначе люди не будут успевать проверять их безопасность.\n\nПока правило не одобрили, Anthropic пообещал ждать две недели после обучения каждой модели, которая поднимает планку возможностей AI, прежде чем подключать её к работе над следующей.\n\nhttps://darioamodei.com/post/we-must-pace-the-frontier-part-2\n\nПозже в тот же день свои предложения по торможению AI опубликовала и команда OpenAI.\nhttps://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "date": "2026-12-01T08:14:01+00:00",
+   "image": null,
    "score": 8
   },
   {
@@ -705,15 +720,6 @@
    "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks—or if they will remain forever obscure to us. — Mary Beth Griggs, science editor, MIT Technology Review Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. But even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us? Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen. “And the whole goal of physics is to understand everything from first principles. So it’s absolutely unacceptable.” Krenn is no fatalist about this scenario, which he calls the “dystopia of future science.” We’ll be okay, he says, as long as we d",
    "date": "2026-11-30T10:00:00+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/rsa-2048-1796026263",
-   "title": "Ілон Маск заявив, що чув про можливий злам RSA-2048 однією з ШІ-лабораторій. Цей алгоритм захищає банківські операції та дані користувачів в інтернеті",
-   "link": "https://dev.ua/news/rsa-2048-1796026263",
-   "summary": "Ілон Маск повідомив, що від кількох людей чув про можливий злам RSA-2048 — криптографічного алгоритму, який використовують для захисту банківських сервісів, електронної пошти, а також для перевірки справжності програмного забезпечення.",
-   "date": "2026-11-30T08:28:00+00:00",
-   "image": "https://dev.ua/storage/images/44/46/49/36/derived/ca68a30677c0695f6c90c69acaf5ea69.webp",
    "score": 6
   },
   {
