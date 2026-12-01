@@ -641,7 +641,11 @@
   "https://techcrunch.com/?p=3194081",
   "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
   "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-  "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+  "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+  "https://techcrunch.com/?p=3194139",
+  "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+  "https://techcrunch.com/?p=3194095",
+  "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
  ],
  "recent_titles": [
   "🚀 SpaceX збудує дата-центри в космосі для ШІ",
@@ -748,6 +752,15 @@
    "score": 7
   },
   {
+   "id": "https://techcrunch.com/?p=3194139",
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+   "date": "2026-12-01T20:16:23+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
    "id": "https://techcrunch.com/?p=3194081",
    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
@@ -790,15 +803,6 @@
    "summary": "30 листопада компанія Google анонсувала налаштування приватності, яке надає користувачам контроль над історією пошуку — відтепер користувачі можуть заборонити, аби їхня історія пошуку використовувалася для навчання ШІ-моделей.",
    "date": "2026-12-01T07:05:00+00:00",
    "image": "https://dev.ua/storage/images/11/52/44/78/derived/ddf8dfd30834125d567fd80d255a0b5a.webp",
-   "score": 6
-  },
-  {
-   "id": "https://techcrunch.com/?p=3192448",
-   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-   "date": "2026-11-30T20:09:28+00:00",
-   "image": null,
    "score": 6
   },
   {
