@@ -585,7 +585,17 @@
   "https://dev.ua/news/103-hryvni-na-temu-i-trokhy-tokeniv-claude-ekspert-brdo-stvoryv-rishennia-iake-pereviriaie-naiavnist-svitla-vdoma-cherez-boiler-yak-tse-pratsiuie-1796130870",
   "https://dev.ua/news/103-hryvni-na-temu-i-trokhy-tokeniv-claude-ekspert-brdo-stvoryv-rishennia-iake-pereviriaie-naiavnist-svitla-vdoma-cherez-boiler-yak-tse-pratsiuie-1796130870",
   "https://dev.ua/news/kyber-galaxy-1796130114",
-  "https://dev.ua/news/kyber-galaxy-1796130114"
+  "https://dev.ua/news/kyber-galaxy-1796130114",
+  "https://techcrunch.com/?p=3193271",
+  "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+  "https://techcrunch.com/?p=3193596",
+  "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+  "https://dev.ua/news/uniia-the-fourth-law-ta-odd-systems-1796132646",
+  "https://dev.ua/news/uniia-the-fourth-law-ta-odd-systems-1796132646",
+  "https://dev.ua/news/entuziast-stvoryv-vidkrytyi-linux-draiver-dlia-videokart-nvidia-za-dopomohoiu-shi-1796131731",
+  "https://dev.ua/news/entuziast-stvoryv-vidkrytyi-linux-draiver-dlia-videokart-nvidia-za-dopomohoiu-shi-1796131731",
+  "apple-zvinuvatila-openai-u-kradizci-481-komerciinoyi-tajemnici",
+  "https://ain.ua/2026/12/01/apple-zvinuvatila-openai-u-kradizci-481-komerciinoyi-tajemnici/"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти змінять роботу до 2027 року",
@@ -611,6 +621,15 @@
  ],
  "queue": [
   {
+   "id": "apple-zvinuvatila-openai-u-kradizci-481-komerciinoyi-tajemnici",
+   "title": "«Це лише верхівка айсберга»: Apple звинуватила OpenAI у крадіжці 481 комерційної таємниці",
+   "link": "https://ain.ua/2026/12/01/apple-zvinuvatila-openai-u-kradizci-481-komerciinoyi-tajemnici/",
+   "summary": "Apple звинуватила OpenAI у незаконному використанні щонайменше 481 комерційної таємниці під час розробки власних пристроїв. Компанія стверджує, що OpenAI отримувала конфіденційну інформацію через колишніх співробітників Apple. Про це пише Business Insider. В Apple кажуть, що виявили нові докази після кількох місяців судового розслідування. За даними компанії Apple, OpenAI, її підрозділ io Products і колишні працівники Apple незаконно отримували й використовували внутрішні документи компанії. Йдеться про дані щодо розробки нових продуктів, виробничих процесів, вартості компонентів, постачальників, технічної документації та зарплат співробітників. Кого Apple звинувачує у викраденні даних Одним із фігурантів справи є Тан Тан, який пропрацював в Apple 24 роки та керував розробкою дизайну iPhone і Apple Watch. За версією Apple, незадовго до звільнення у 2024 році Тан скористався інструментом Migration Assistant, щоб скопіювати дані зі свого робочого MacBook на особистий компʼютер. Серед них нібито були тисячі конфіденційних файлів. Після звільнення Тан став співзасновником стартапу io, який займався розробкою споживчих пристроїв. У 2025 році OpenAI придбала компанію приблизно за $6,5 млрд. Зараз Тан обіймає посаду керівника апаратного напряму OpenAI. Apple також звинувачує колишнього інженера Чан Лю, який перейшов до OpenAI в січні 2026 року. У позові йдеться, що він завантажував внутрішні інженерні файли Apple та продовжував використовувати конфіденційну інформацію після звільнен",
+   "date": "2026-12-01T15:31:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-01/NVT86T8ezr5RlDWrle7YOOxeJck1aeZef9n5dDiO.webp",
+   "score": 8
+  },
+  {
    "id": "https://techcrunch.com/?p=3193075",
    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
@@ -618,6 +637,15 @@
    "date": "2026-11-30T15:59:45+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3193596",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+   "date": "2026-12-01T14:00:00+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/kyber-galaxy-1796130114",
@@ -833,15 +861,6 @@
    "summary": "Стартап Nuvacore з США залучив понад $200 млн інвестицій із оцінкою компанії в $2,2 млрд. Ці кошти підуть на створення нового центрального процесора для датацентрів штучного інтелекту.",
    "date": "2026-11-30T14:07:00+00:00",
    "image": "https://dev.ua/storage/images/29/28/24/29/derived/dbf78859886d07fa2752e7cb2010c167.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/shi-dopomahaie-choloviku-shukaty-paru-1796044162",
-   "title": "Американець делегував пошук кохання ШІ. Claude будував графіки «хімії» на побаченнях, а ChatGPT фліртував із жінками",
-   "link": "https://dev.ua/news/shi-dopomahaie-choloviku-shukaty-paru-1796044162",
-   "summary": "Понад 150 побачень із більш ніж 80 жінками за рік, графіки «хімії» між співрозмовниками, детальні звіти після зустрічей і не тільки — так американець Кайл намагався знайти майбутню партнерку за допомогою штучного інтелекту. Але знайти постійну партнерку йому так і не вдалося.",
-   "date": "2026-11-30T13:51:00+00:00",
-   "image": "https://dev.ua/storage/images/11/93/69/11/derived/78e6dd08c5256900992e59b9c880a825.webp",
    "score": 5
   }
  ],
