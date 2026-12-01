@@ -501,7 +501,15 @@
   "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
   "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
   "tg:aioftheday/5599",
-  "https://t.me/aioftheday/5599"
+  "https://t.me/aioftheday/5599",
+  "tg:aioftheday/5600",
+  "https://t.me/aioftheday/5600",
+  "https://dev.ua/news/gta-vi-pc-master-race",
+  "https://dev.ua/news/gta-vi-pc-master-race",
+  "https://dev.ua/news/ukrainskyi-veteran-vyviv-na-rynok-prystrii-iakyi-heneruie-bud-iaki-radiochastotni-syhnaly-shchob-zaplutaty-voroha-yak-pratsiuie-mockingbird-1796104022",
+  "https://dev.ua/news/ukrainskyi-veteran-vyviv-na-rynok-prystrii-iakyi-heneruie-bud-iaki-radiochastotni-syhnaly-shchob-zaplutaty-voroha-yak-pratsiuie-mockingbird-1796104022",
+  "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060",
+  "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -525,6 +533,15 @@
   "🚨 Таємничий сайт про криптографію шокував ШІ-спільноту"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060",
+   "title": "«Це як дружити зі своїм наркодилером». Залежні від ChatGPT та Claude масово звертаються у групи підтримки, що працюють за принципом «Анонімних алкоголіків»",
+   "link": "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060",
+   "summary": "У світі зростає кількість людей, які звертаються до груп підтримки за програмою «12 кроків», щоб подолати нав’язливу залежність від штучного інтелекту, зокрема ChatGPT та Claude.",
+   "date": "2026-12-01T06:10:00+00:00",
+   "image": "https://dev.ua/storage/images/29/91/93/95/derived/b160641ebe4a537de557cebca4c43ce8.webp",
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3193075",
    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
@@ -676,15 +693,6 @@
    "summary": "Північна Корея продемонструвала свою першу генеративну мовну модель — чатбот під назвою «Система ШІ-сервісів 1.0, Джерело мудрості» (AI Service System 1.0, Fountain of Wisdom). Як повідомляє американський аналітичний центр 38 North, систему презентували на щорічній Національній виставці досягнень у сфері ІТ, що проходила у Пхеньяні з 19 по 30 жовтня 2026 року, а згодом показали в ефірі державного телебачення.",
    "date": "2026-11-30T07:20:00+00:00",
    "image": "https://dev.ua/storage/images/39/35/80/64/derived/f07496111f704f5ae36464c6e3d9e2ab.webp",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/ai-agents-1795986764",
-   "title": "«Найцінніший асистент — той, що знає, коли мене смикнути». ШІ бронює манікюр, аналізує фінанси й сперечається з керівниками: як українські топи використовують агентів",
-   "link": "https://dev.ua/news/ai-agents-1795986764",
-   "summary": "Штучний інтелект у роботі керівників уже давно не обмежується запитом до чатбота. Одні створюють агентів, які читають пошту, стежать за домовленостями й готують план на тиждень. Інші збирають із кількох моделей цілу раду директорів, щоб перевіряти власні рішення. А хтось доручає ШІ навіть побутові справи — від прогрівання підлоги до моніторингу електрики в будинку. Наприклад, засновник і CEO Kasta Андрій Логвін використовує 11 агентів: трьох особистих і ще вісім для роботи в Kasta. Олександр Ярошенко з Headway Inc залучає агентів до аналізу стратегії та фінансових моделей. А Ольга Гром із Master of Code Global створила LLM Council — віртуальну раду, яка сперечається з нею та шукає слабкі місця в аргументах. dev.ua розпитав керівників SoftServe, Headway, Master of Code Global і Ciklum, як вони організували роботу з ШІ, що йому довіряють і де все ще хочуть залишати останнє слово за собою.",
-   "date": "2026-11-30T07:00:00+00:00",
-   "image": "https://dev.ua/storage/images/90/92/02/40/derived/86ec4e24a7688eea5e54baf3a0398848.webp",
    "score": 6
   },
   {
