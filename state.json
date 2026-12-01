@@ -497,7 +497,9 @@
   "https://www.theverge.com/?p=1047164",
   "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
   "https://www.theverge.com/?p=1047388",
-  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -544,15 +546,6 @@
    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
    "date": "2026-11-30T15:59:45+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "title": "People must remain in control of the future",
-   "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-   "date": "2026-11-30T00:00:00+00:00",
    "image": null,
    "score": 8
   },
