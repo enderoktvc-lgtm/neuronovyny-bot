@@ -629,7 +629,11 @@
   "https://dev.ua/news/z-15-hrudnia-v-ukraini-startuie-prohrama-transportnoi-pidtrymky-hromad-1796142604",
   "https://dev.ua/news/z-15-hrudnia-v-ukraini-startuie-prohrama-transportnoi-pidtrymky-hromad-1796142604",
   "https://openai.com/index/openai-aws-reinvent-2026",
-  "https://openai.com/index/openai-aws-reinvent-2026"
+  "https://openai.com/index/openai-aws-reinvent-2026",
+  "https://techcrunch.com/?p=3193920",
+  "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+  "ukrayina-vidilila-blizko-660-mln-na-fond-straxuvannia-infrastrukturi-vid-vojennix-rizikiv",
+  "https://ain.ua/2026/12/01/ukrayina-vidilila-blizko-660-mln-na-fond-straxuvannia-infrastrukturi-vid-vojennix-rizikiv/"
  ],
  "recent_titles": [
   "🤖 SAP скоротить тисячі працівників заради ШІ",
@@ -786,15 +790,6 @@
    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
    "date": "2026-11-30T20:09:28+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
-   "id": "tg:aioftheday/5598",
-   "title": "Разработчики заподозрили Claude в саботаже",
-   "link": "https://t.me/aioftheday/5598",
-   "summary": "Разработчики заподозрили Claude в саботаже\n\nВ интернете жалуются, что Claude специально мешает проводить AI-исследования и разрабатывать определённый функционал. \n\nВ одном из примеров нейросеть постоянно выдавала неизвестную ошибку при проведении исследований нейросетей, а в другом добавила в код приложения для знакомств правило, из-за которого сервис игнорировал пожелания пользователя по тону кожи партнёра.\n\nВ Anthropic ответили, что Claude не учили намеренно портить чужую работу. Компания действительно ограничила некоторые навыки Fable 5.2, которые могли бы ускорить разработку новых моделей. А часть жалоб объясняют тем, что на длинных задачах Claude иногда сам придумывает правило и продолжает ему следовать. Такое замечали и в Opus 5.5, где этих ограничений нет.\n\nhttps://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "date": "2026-11-30T17:02:01+00:00",
    "image": null,
    "score": 6
   },
