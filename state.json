@@ -575,7 +575,17 @@
   "https://dev.ua/news/vrazlyvist-u-docker-sandboxes-1796128303",
   "https://dev.ua/news/vrazlyvist-u-docker-sandboxes-1796128303",
   "https://dev.ua/news/korystuvachi-uklon-zmozhut-vstanovyty-dodatkovu-esim-i-otrymuvaty-hihabaity-trafiku-za-kozhnu-zavershenu-poizdku-shcho-shche-peredbachaie-posluha-uklon-connect-1796129044",
-  "https://dev.ua/news/korystuvachi-uklon-zmozhut-vstanovyty-dodatkovu-esim-i-otrymuvaty-hihabaity-trafiku-za-kozhnu-zavershenu-poizdku-shcho-shche-peredbachaie-posluha-uklon-connect-1796129044"
+  "https://dev.ua/news/korystuvachi-uklon-zmozhut-vstanovyty-dodatkovu-esim-i-otrymuvaty-hihabaity-trafiku-za-kozhnu-zavershenu-poizdku-shcho-shche-peredbachaie-posluha-uklon-connect-1796129044",
+  "tg:itcua/60504",
+  "https://t.me/itcua/60504",
+  "tg:itcua/60505",
+  "https://t.me/itcua/60505",
+  "https://www.technologyreview.com/?p=1149847",
+  "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+  "https://dev.ua/news/103-hryvni-na-temu-i-trokhy-tokeniv-claude-ekspert-brdo-stvoryv-rishennia-iake-pereviriaie-naiavnist-svitla-vdoma-cherez-boiler-yak-tse-pratsiuie-1796130870",
+  "https://dev.ua/news/103-hryvni-na-temu-i-trokhy-tokeniv-claude-ekspert-brdo-stvoryv-rishennia-iake-pereviriaie-naiavnist-svitla-vdoma-cherez-boiler-yak-tse-pratsiuie-1796130870",
+  "https://dev.ua/news/kyber-galaxy-1796130114",
+  "https://dev.ua/news/kyber-galaxy-1796130114"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти змінять роботу до 2027 року",
@@ -608,6 +618,15 @@
    "date": "2026-11-30T15:59:45+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/kyber-galaxy-1796130114",
+   "title": "Nvidia збирається запустити на орбіту суперкомп’ютер Kyber Galaxy для космічних центрів обробки даних",
+   "link": "https://dev.ua/news/kyber-galaxy-1796130114",
+   "summary": "Компанія Nvidia представила спеціалізований компактний суперкомп’ютер Kyber Galaxy, призначений для роботи на орбіті. Розробку створили у партнерстві зі SpaceX, а її запуск у космос запланований на 2027 рік.",
+   "date": "2026-12-01T13:15:00+00:00",
+   "image": "https://dev.ua/storage/images/56/99/51/61/derived/0173bb3ff7d1f9fa31dc782cb1c3c7ee.webp",
+   "score": 7
   },
   {
    "id": "model-openai-za-20-xvilin-dopomogla-vstanoviti-nevidomogo-avtora-zamalyovok-kanadi-1808-roku",
@@ -752,6 +771,15 @@
    "date": "2026-11-30T14:14:07-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://www.technologyreview.com/?p=1149847",
+   "title": "Securing the enterprise with AI detection and response",
+   "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information. DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain. The shift is already taking place. In McKinsey’s August 2026 survey , 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025. “These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.” Key findings from the report include: AI agents introduce a fundamentally different risk model because they can access data, invoke tools, an",
+   "date": "2026-12-01T13:00:00+00:00",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/chomu-u-2026-rotsi-zdatnist-navchatysia-stala-vazhlyvishoiu-za-dosvid-1796120809",
