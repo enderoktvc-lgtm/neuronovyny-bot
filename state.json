@@ -527,7 +527,13 @@
   "https://dev.ua/news/steam-ne-vytrymav-navaly-slopnykh-ihor-1796113353",
   "https://dev.ua/news/steam-ne-vytrymav-navaly-slopnykh-ihor-1796113353",
   "https://dev.ua/news/2-4-razy-bilsha-propuskna-zdatnist-ta-maizhe-vpolovynu-mensha-dovzhyna-modulia-yakoiu-bude-ddr6-1796112955",
-  "https://dev.ua/news/2-4-razy-bilsha-propuskna-zdatnist-ta-maizhe-vpolovynu-mensha-dovzhyna-modulia-yakoiu-bude-ddr6-1796112955"
+  "https://dev.ua/news/2-4-razy-bilsha-propuskna-zdatnist-ta-maizhe-vpolovynu-mensha-dovzhyna-modulia-yakoiu-bude-ddr6-1796112955",
+  "https://techcrunch.com/?p=3193407",
+  "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+  "https://dev.ua/news/nove-vidkryttia-anthropic-stavyt-pid-sumniv-nadiinist-suchasnykh-standartiv-postkvantovoho-shyfruvannia-1796112808",
+  "https://dev.ua/news/nove-vidkryttia-anthropic-stavyt-pid-sumniv-nadiinist-suchasnykh-standartiv-postkvantovoho-shyfruvannia-1796112808",
+  "ukrayina-stala-spivzasnovniceiu-oboronnogo-banku-z-kapitalom-eur100-mlrd",
+  "https://ain.ua/2026/12/01/ukrayina-stala-spivzasnovniceiu-oboronnogo-banku-z-kapitalom-eur100-mlrd/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -548,18 +554,10 @@
   "🤖 Підписки на ШІ ще не гарантують прибуток",
   "🛑 ШІ гальмує власне створення",
   "🤖 ШІ допоміг вирішити головну математичну задачу",
-  "🚨 Таємничий сайт про криптографію шокував ШІ-спільноту"
+  "🚨 Таємничий сайт про криптографію шокував ШІ-спільноту",
+  "🤖 Пауза для безпеки ШІ"
  ],
  "queue": [
-  {
-   "id": "anthropic-vvodit-obmezuvac-svidkosti-dlia-vlasnogo-si",
-   "title": "Нові моделі Anthropic чекатимуть 14 днів, перш ніж навчати наступні: чому компанія вводить «обмежувач швидкості» для власного ШІ",
-   "link": "https://ain.ua/2026/11/30/anthropic-vvodit-obmezuvac-svidkosti-dlia-vlasnogo-si/",
-   "summary": "Anthropic запроваджує паузу в розробці своїх найпотужніших систем. CEO Даріо Амодей оголосив, що відтепер компанія витримуватиме обовʼязковий 14-денний період очікування, перш ніж використовувати нову флагманську модель для тренування чи покращення її наступниці. Про це повідомляє Reuters. Це рішення має загальмувати процес рекурсивного самовдосконалення штучного інтелекту, який може вийти з-під контролю розробників. Навіщо Anthropic запроваджує паузу Йдеться про процес рекурсивного самовдосконалення (RSI). Це коли компанія використовує можливості однієї моделі ШІ, щоб створити наступну, потужнішу версію. Потім нова модель допомагає розробляти іншу. За словами Амодея, розробники вже використовують ШІ для написання коду, проведення досліджень та вдосконалення інших моделей. Однак сучасні системи поки не здатні повністю самостійно створювати свої наступні покоління без участі та розуміння людей. Водночас він припускає, що така можливість може зʼявитися найближчим часом. Тоді розвиток ШІ може прискоритися настільки, що людям буде складніше контролювати цей процес. Щоб зменшити ризики, Anthropic вирішила експериментально запровадити двотижневе обмеження. Протягом перших 14 днів після завершення навчання нової передової моделі компанія не використовуватиме її для досліджень, спрямованих на підвищення можливостей наступних моделей. Обмеження стосуватиметься саме роботи над потужнішими моделями. Компанія зможе залучати нові системи до перевірки безпеки та інших захисних завдань, якщ",
-   "date": "2026-12-01T09:40:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-11-30/klJ7K9WP2GQ6FTfIDHAxbBqqVGetMhK40lZzY9GT.webp",
-   "score": 8
-  },
   {
    "id": "tg:aioftheday/5601",
    "title": "Anthropic отложил обучение следующей модели как минимум до января",
@@ -586,6 +584,15 @@
    "date": "2026-11-30T15:59:45+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/nove-vidkryttia-anthropic-stavyt-pid-sumniv-nadiinist-suchasnykh-standartiv-postkvantovoho-shyfruvannia-1796112808",
+   "title": "Anthropic заявила, що знайшла спосіб зламати потужний метод шифрування, розроблений для захисту від майбутніх квантових комп’ютерів. Чи є загроза зараз?",
+   "link": "https://dev.ua/news/nove-vidkryttia-anthropic-stavyt-pid-sumniv-nadiinist-suchasnykh-standartiv-postkvantovoho-shyfruvannia-1796112808",
+   "summary": "Компанія Anthropic заявила, що розроблений нею алгоритм знизив її «довгострокову впевненість» у двох провідних стандартах постквантового шифрування. Це викликає занепокоєння, що деякі протоколи, створені для захисту даних від майбутніх квантових комп’ютерів, можуть виявитися вразливішими, ніж вважалося раніше.",
+   "date": "2026-12-01T08:48:00+00:00",
+   "image": "https://dev.ua/storage/images/19/81/19/66/derived/5df041500eb860b3eb16db69f3373884.webp",
+   "score": 7
   },
   {
    "id": "https://techcrunch.com/?p=3192989",
@@ -622,6 +629,15 @@
    "date": "2026-11-30T09:31:30+00:00",
    "image": "https://cdn4.telesco.pe/file/U7mK9Roo9ca73deMvX0Dv4vkJqNibAyMltu5oNQ8TJKaAMu4dO3Xd2Ya6tP6b5uBwLt1aoiCvJFVXnJOZaDnZycwcKcNNweDqJ-s1BECq-EFRNm6_SUJo96VoGHMIAMmtWsshkFMT2xRNMxGO9eQ2tmYmM83KPjNvfDk_rX7Opvac5JUH39z9NDgqzPI9pEQJfxVIdeOsW1s7gsayzXL-xUivkdbKnASmv7BxLMrRtz39Ec2GVHDipML8e4cYR1j3YPu71ryIFsGsHb2CQ4byADlw5KLJxtfQjHWc4EkCz9xiXrPFmv9tAL90NwcOccmOxyGC2h9mmW2DwLRVIYcvw.jpg",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3193407",
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+   "date": "2026-12-01T08:30:00+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
@@ -778,5 +794,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-01T06:00:43.592904+00:00"
+ "last_regular": "2026-12-01T09:00:45.401885+00:00"
 }
