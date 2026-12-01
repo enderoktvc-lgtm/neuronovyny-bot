@@ -545,7 +545,15 @@
   "docirni-strukturi-27-jevropeiskix-kompanii-prodovzuiut-praciuvati-z-rosiiskoiu-oboronkoiu-rozsliduvannia",
   "https://ain.ua/2026/11/30/docirni-strukturi-27-jevropeiskix-kompanii-prodovzuiut-praciuvati-z-rosiiskoiu-oboronkoiu-rozsliduvannia/",
   "https://dev.ua/news/apple-zvynuvatyla-openai-u-kradizhtsi-shchonaimenshe-481-komertsiinoi-taiemnyts-1796118517",
-  "https://dev.ua/news/apple-zvynuvatyla-openai-u-kradizhtsi-shchonaimenshe-481-komertsiinoi-taiemnyts-1796118517"
+  "https://dev.ua/news/apple-zvynuvatyla-openai-u-kradizhtsi-shchonaimenshe-481-komertsiinoi-taiemnyts-1796118517",
+  "https://www.technologyreview.com/?p=1150237",
+  "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "https://dev.ua/news/u-app-store-ziavytsia-interaktyvna-mapa-kyieva-na-iakii-mozhna-bude-oznaiomytysia-z-istoriieiu-budynkiv-stolytsi-koly-vona-stane-dostupnoiu-1796121262",
+  "https://dev.ua/news/u-app-store-ziavytsia-interaktyvna-mapa-kyieva-na-iakii-mozhna-bude-oznaiomytysia-z-istoriieiu-budynkiv-stolytsi-koly-vona-stane-dostupnoiu-1796121262",
+  "https://dev.ua/news/chomu-u-2026-rotsi-zdatnist-navchatysia-stala-vazhlyvishoiu-za-dosvid-1796120809",
+  "https://dev.ua/news/chomu-u-2026-rotsi-zdatnist-navchatysia-stala-vazhlyvishoiu-za-dosvid-1796120809",
+  "model-openai-za-20-xvilin-dopomogla-vstanoviti-nevidomogo-avtora-zamalyovok-kanadi-1808-roku",
+  "https://ain.ua/2026/12/01/model-openai-za-20-xvilin-dopomogla-vstanoviti-nevidomogo-avtora-zamalyovok-kanadi-1808-roku/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -605,6 +613,24 @@
    "date": "2026-11-30T15:59:45+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "model-openai-za-20-xvilin-dopomogla-vstanoviti-nevidomogo-avtora-zamalyovok-kanadi-1808-roku",
+   "title": "Модель OpenAI за 20 хвилин допомогла встановити невідомого автора замальовок Канади 1808 року: як ШІ допомагає науковцям",
+   "link": "https://ain.ua/2026/12/01/model-openai-za-20-xvilin-dopomogla-vstanoviti-nevidomogo-avtora-zamalyovok-kanadi-1808-roku/",
+   "summary": "Модель ChatGPT 6.2 Astra допомогла канадському історику Марку Гамфрісу встановити автора альбому із замальовками краєвидів Великих озер 1808 року. За 20 хвилин вона знайшла зачіпку, яка привела до щоденників французького аристократа. Історик перевірив записи й підтвердив, що малюнки належать йому. Про це пише TechCrunch. Гамфріс, професор Університету Вілфріда Лор’є в канадському Ватерлоо, отримав завчасний доступ до моделі. Він перевіряв, чи допоможе вона відповісти на запитання про історичні документи часів торгівлі хутром у Канаді. Як модель знайшла автора замальовок Великих озер у Канаді Astra вказала на маловідомого французького аристократа — віконта де Шабо. Ключовою зачіпкою стала примітка в дисертації 2014 року про біженців часів Французької революції. У ній згадувалися його щоденники, які зберігалися у двох архівах і були маловідомі історикам. Гамфріс перевірив ці записи та знайшов докладний опис того, як де Шабо створював один із малюнків. Саме цей запис підтвердив авторство. За словами дослідника, фахівці з історії Канади чи торгівлі хутром навряд чи натрапили б на таку дисертацію. Її автор використав щоденник у примітці для зовсім іншої теми. Модель змогла пов’язати відомості з різних джерел і вивести історика на потрібний документ. Гамфріс називає встановлення авторства важливою знахідкою, хоча й не такою, що визначає всю карʼєру науковця. Найбільше його здивувала здатність ШІ шукати звʼязки між великими масивами даних, які на перший погляд не пов’язані між собою",
+   "date": "2026-12-01T12:57:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-01/IRhXz5owAv3BdAySqGzfMQyMFFo0ytvWQcEj79gA.webp",
+   "score": 7
+  },
+  {
+   "id": "https://www.technologyreview.com/?p=1150237",
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, healthcare and the global financial industry. The lab’s breakthrough is in lattice cryptography, which hides secrets inside high-dimensional grids that are easy to navigate if you have a secret key, but very hard to solve if you don’t. It has attracted renewed interest in recent years as part of a move cryptography that will be able to withstand attacks from future quantum computers. This has been driven by the concern that these theoretical quantum computers will be able to solve math problems like factoring much more quickly than classical computers, and therefore render useless widely used cryptography systems like RSA, which rely on the difficulty of factoring large numbers. It was rumored that one of the AI labs had found a way to do this without a quantum computer—ironically, Anthropic’s breakthrough actually applies to the technology that’s being brought in to replace RSA. In a statement , Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two “post-quantum” standards (called ML-KEM an",
+   "date": "2026-12-01T10:25:16+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/nove-vidkryttia-anthropic-stavyt-pid-sumniv-nadiinist-suchasnykh-standartiv-postkvantovoho-shyfruvannia-1796112808",
@@ -733,13 +759,13 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/andrei-karpaty-zapustyv-claude-code-na-sim-hodyn-i-os-shcho-z-tsoho-vyishlo-1796034519",
-   "title": "Андрей Карпати запустив Claude Code на сім годин: агент написав 45 000 рядків коду, створивши карту США в стилі Civilization, але забув кілька штатів",
-   "link": "https://dev.ua/news/andrei-karpaty-zapustyv-claude-code-na-sim-hodyn-i-os-shcho-z-tsoho-vyishlo-1796034519",
-   "summary": "Співзасновник OpenAI та дослідник Anthropic Андрей Карпати провів експеримент із автономної розробки, доручивши ШІ-агенту Claude Code створити інтерактивну вебмапу США в стилі стратегії Civilization на основі реальних статистичних даних. За сім годин роботи модель написала близько 45 000 рядків коду та об'єднала 31 публічний набір даних на єдиній гексагональній сітці.",
-   "date": "2026-11-30T10:43:00+00:00",
-   "image": "https://dev.ua/storage/images/37/59/46/21/derived/4e93fcb4179c925692bd869df8f2695f.webp",
-   "score": 6
+   "id": "https://dev.ua/news/chomu-u-2026-rotsi-zdatnist-navchatysia-stala-vazhlyvishoiu-za-dosvid-1796120809",
+   "title": "Епоха AI та швидких змін: чому у 2026 році здатність навчатися стала важливішою за досвід",
+   "link": "https://dev.ua/news/chomu-u-2026-rotsi-zdatnist-navchatysia-stala-vazhlyvishoiu-za-dosvid-1796120809",
+   "summary": "Ще кілька років тому багаторічний досвід роботи, глибока експертиза та знання конкретних технологій були одними з головних показників професійної цінності IT-спеціаліста. Але у 2026 році правила гри поступово змінюються. Штучний інтелект автоматизує звичні процеси, інструменти оновлюються швидше, ніж будь-коли, а навички, які вчора вважалися конкурентною перевагою, сьогодні можуть потребувати переосмислення. Чи означає це, що досвід втрачає значення? Зовсім ні. Проте дедалі важливішою стає здатність людини постійно навчатися, адаптуватися та застосовувати нові знання на практиці. І саме тут роль HR виходить далеко за межі організації корпоративних тренінгів.",
+   "date": "2026-12-01T10:36:00+00:00",
+   "image": "https://dev.ua/storage/images/28/70/55/29/derived/16336869beecf6dfe192e5713a0bd55c.webp",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3193649",
