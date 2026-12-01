@@ -535,7 +535,15 @@
   "ukrayina-stala-spivzasnovniceiu-oboronnogo-banku-z-kapitalom-eur100-mlrd",
   "https://ain.ua/2026/12/01/ukrayina-stala-spivzasnovniceiu-oboronnogo-banku-z-kapitalom-eur100-mlrd/",
   "https://dev.ua/news/rosiisku-sotsmerezhu-vkontakte-zamaskuvaly-u-app-store-pid-dodatok-dlia-sobachnykiv-vkusniashka-1796115152",
-  "https://dev.ua/news/rosiisku-sotsmerezhu-vkontakte-zamaskuvaly-u-app-store-pid-dodatok-dlia-sobachnykiv-vkusniashka-1796115152"
+  "https://dev.ua/news/rosiisku-sotsmerezhu-vkontakte-zamaskuvaly-u-app-store-pid-dodatok-dlia-sobachnykiv-vkusniashka-1796115152",
+  "https://dev.ua/news/ai-ne-u-vsikh-vidbyraie-robotu-1796118517",
+  "https://dev.ua/news/ai-ne-u-vsikh-vidbyraie-robotu-1796118517",
+  "https://dev.ua/news/za-misiats-do-rezhymu-defence-city-pryiednalysia-7-pidpryiemstv-1796117750",
+  "https://dev.ua/news/za-misiats-do-rezhymu-defence-city-pryiednalysia-7-pidpryiemstv-1796117750",
+  "https://dev.ua/news/minfin-proponuie-z-2028-roku-vykliuchyty-it-iz-druhoi-hrupy-fop-i-pidniaty-stavku-do-10-1796116379",
+  "https://dev.ua/news/minfin-proponuie-z-2028-roku-vykliuchyty-it-iz-druhoi-hrupy-fop-i-pidniaty-stavku-do-10-1796116379",
+  "docirni-strukturi-27-jevropeiskix-kompanii-prodovzuiut-praciuvati-z-rosiiskoiu-oboronkoiu-rozsliduvannia",
+  "https://ain.ua/2026/11/30/docirni-strukturi-27-jevropeiskix-kompanii-prodovzuiut-praciuvati-z-rosiiskoiu-oboronkoiu-rozsliduvannia/"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -621,15 +629,6 @@
    "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has questions to answer about everything that's happened so far with his own behavior and the distribution of Nvidia's AI hardware. In the press relea … Read the full story at The Verge.",
    "date": "2026-11-30T10:03:11-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 7
-  },
-  {
-   "id": "tg:itcua/60500",
-   "title": "Українські військові розробляють ШІ-помічника «Фаланга», який аналізуватиме розвіддані й пропонуватиме командуванню варіанти бойових рішень. Над систе",
-   "link": "https://t.me/itcua/60500",
-   "summary": "Українські військові розробляють ШІ-помічника «Фаланга», який аналізуватиме розвіддані й пропонуватиме командуванню варіанти бойових рішень. Над системою працюють у 475-му штурмовому полку CODE 9.2, а випробувати її в тестовому режимі планують уже в грудні. Про це в інтерв’ю BBC News Україна розповів командир полку підполковник Олександр Настенко з позивним «Флінт».\n\nПрограма має самостійно опрацьовувати великі масиви розвідувальної інформації. Як переказують регіональні медіа, ШІ автоматично аналізуватиме дані з кіберпростору, відео з дронів, перехоплення, зведення та погодні умови, а потім даватиме рекомендації командуванню.\n\nГоловна ідея системи — вчитися на власному бойовому досвіді. До ШІ-помічника завантажуватимуть сценарії успішних операцій, щоб він міг їх аналізувати й використовувати напрацювання в майбутньому.\n\nОбладнання для розробки, за словами командира полку, вже закупили. Практичне використання програми в тестовому режимі очікують у грудні.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-11-30T09:31:30+00:00",
-   "image": "https://cdn4.telesco.pe/file/U7mK9Roo9ca73deMvX0Dv4vkJqNibAyMltu5oNQ8TJKaAMu4dO3Xd2Ya6tP6b5uBwLt1aoiCvJFVXnJOZaDnZycwcKcNNweDqJ-s1BECq-EFRNm6_SUJo96VoGHMIAMmtWsshkFMT2xRNMxGO9eQ2tmYmM83KPjNvfDk_rX7Opvac5JUH39z9NDgqzPI9pEQJfxVIdeOsW1s7gsayzXL-xUivkdbKnASmv7BxLMrRtz39Ec2GVHDipML8e4cYR1j3YPu71ryIFsGsHb2CQ4byADlw5KLJxtfQjHWc4EkCz9xiXrPFmv9tAL90NwcOccmOxyGC2h9mmW2DwLRVIYcvw.jpg",
    "score": 7
   },
   {
@@ -729,15 +728,6 @@
    "summary": "Співзасновник OpenAI та дослідник Anthropic Андрей Карпати провів експеримент із автономної розробки, доручивши ШІ-агенту Claude Code створити інтерактивну вебмапу США в стилі стратегії Civilization на основі реальних статистичних даних. За сім годин роботи модель написала близько 45 000 рядків коду та об'єднала 31 публічний набір даних на єдиній гексагональній сітці.",
    "date": "2026-11-30T10:43:00+00:00",
    "image": "https://dev.ua/storage/images/37/59/46/21/derived/4e93fcb4179c925692bd869df8f2695f.webp",
-   "score": 6
-  },
-  {
-   "id": "https://www.technologyreview.com/?p=1149877",
-   "title": "AI learns from us. How can we learn from AI?",
-   "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-   "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks—or if they will remain forever obscure to us. — Mary Beth Griggs, science editor, MIT Technology Review Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. But even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us? Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen. “And the whole goal of physics is to understand everything from first principles. So it’s absolutely unacceptable.” Krenn is no fatalist about this scenario, which he calls the “dystopia of future science.” We’ll be okay, he says, as long as we d",
-   "date": "2026-11-30T10:00:00+00:00",
-   "image": null,
    "score": 6
   },
   {
