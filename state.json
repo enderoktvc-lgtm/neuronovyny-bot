@@ -543,7 +543,9 @@
   "https://dev.ua/news/minfin-proponuie-z-2028-roku-vykliuchyty-it-iz-druhoi-hrupy-fop-i-pidniaty-stavku-do-10-1796116379",
   "https://dev.ua/news/minfin-proponuie-z-2028-roku-vykliuchyty-it-iz-druhoi-hrupy-fop-i-pidniaty-stavku-do-10-1796116379",
   "docirni-strukturi-27-jevropeiskix-kompanii-prodovzuiut-praciuvati-z-rosiiskoiu-oboronkoiu-rozsliduvannia",
-  "https://ain.ua/2026/11/30/docirni-strukturi-27-jevropeiskix-kompanii-prodovzuiut-praciuvati-z-rosiiskoiu-oboronkoiu-rozsliduvannia/"
+  "https://ain.ua/2026/11/30/docirni-strukturi-27-jevropeiskix-kompanii-prodovzuiut-praciuvati-z-rosiiskoiu-oboronkoiu-rozsliduvannia/",
+  "https://dev.ua/news/apple-zvynuvatyla-openai-u-kradizhtsi-shchonaimenshe-481-komertsiinoi-taiemnyts-1796118517",
+  "https://dev.ua/news/apple-zvynuvatyla-openai-u-kradizhtsi-shchonaimenshe-481-komertsiinoi-taiemnyts-1796118517"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -568,6 +570,15 @@
   "🤖 Пауза для безпеки ШІ"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/apple-zvynuvatyla-openai-u-kradizhtsi-shchonaimenshe-481-komertsiinoi-taiemnyts-1796118517",
+   "title": "Apple звинуватила OpenAI у крадіжці 481 комерційної таємниці та назвала це «лише верхівкою айсберга»",
+   "link": "https://dev.ua/news/apple-zvynuvatyla-openai-u-kradizhtsi-shchonaimenshe-481-komertsiinoi-taiemnyts-1796118517",
+   "summary": "Компанія Apple заявила в федеральному суді США, що ідентифікувала щонайменше 481 комерційну таємницю, яку, на її думку, незаконно привласнила OpenAI у межах кампанії з рекрутингу, що переманила сотні інженерів до розробника ChatGPT. У компанії назвали цю цифру лише «верхівкою айсберга».",
+   "date": "2026-12-01T10:14:00+00:00",
+   "image": "https://dev.ua/storage/images/40/13/91/08/derived/d67c0d43b4684deddea215665b06d2c7.webp",
+   "score": 8
+  },
   {
    "id": "tg:aioftheday/5601",
    "title": "Anthropic отложил обучение следующей модели как минимум до января",
