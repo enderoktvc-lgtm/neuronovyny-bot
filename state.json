@@ -645,10 +645,11 @@
   "https://techcrunch.com/?p=3194139",
   "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
   "https://techcrunch.com/?p=3194095",
-  "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+  "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+  "https://www.theverge.com/?p=1048395",
+  "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
  ],
  "recent_titles": [
-  "🚀 SpaceX збудує дата-центри в космосі для ШІ",
   "🚨 Злам хмари ВПС США",
   "🛑 Nvidia перекрила китаю доступ до чіпів",
   "📉 ШІ-релізи Китаю гальмують через США",
@@ -667,7 +668,8 @@
   "🤖 Пауза для безпеки ШІ",
   "🚨 Залежність від ChatGPT: з'явилися групи підтримки",
   "🚨 Apple позивається до OpenAI через таємниці",
-  "🚀 Nvidia та SpaceX створюють космічні ШІ-сервери"
+  "🚀 Nvidia та SpaceX створюють космічні ШІ-сервери",
+  "🤖 Google перетворить пошук на агента"
  ],
  "queue": [
   {
@@ -861,5 +863,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-01T18:00:46.817400+00:00"
+ "last_regular": "2026-12-01T20:49:16.980165+00:00"
 }
