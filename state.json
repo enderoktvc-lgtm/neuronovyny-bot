@@ -509,7 +509,11 @@
   "https://dev.ua/news/ukrainskyi-veteran-vyviv-na-rynok-prystrii-iakyi-heneruie-bud-iaki-radiochastotni-syhnaly-shchob-zaplutaty-voroha-yak-pratsiuie-mockingbird-1796104022",
   "https://dev.ua/news/ukrainskyi-veteran-vyviv-na-rynok-prystrii-iakyi-heneruie-bud-iaki-radiochastotni-syhnaly-shchob-zaplutaty-voroha-yak-pratsiuie-mockingbird-1796104022",
   "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060",
-  "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060"
+  "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060",
+  "https://dev.ua/news/odyn-z-zastupnykiv-ministra-tsyfrovoi-transformatsii-pishov-z-posady-shcho-pro-tse-vidomo-1796109400",
+  "https://dev.ua/news/odyn-z-zastupnykiv-ministra-tsyfrovoi-transformatsii-pishov-z-posady-shcho-pro-tse-vidomo-1796109400",
+  "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
+  "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -586,6 +590,15 @@
    "date": "2026-11-30T09:31:30+00:00",
    "image": "https://cdn4.telesco.pe/file/U7mK9Roo9ca73deMvX0Dv4vkJqNibAyMltu5oNQ8TJKaAMu4dO3Xd2Ya6tP6b5uBwLt1aoiCvJFVXnJOZaDnZycwcKcNNweDqJ-s1BECq-EFRNm6_SUJo96VoGHMIAMmtWsshkFMT2xRNMxGO9eQ2tmYmM83KPjNvfDk_rX7Opvac5JUH39z9NDgqzPI9pEQJfxVIdeOsW1s7gsayzXL-xUivkdbKnASmv7BxLMrRtz39Ec2GVHDipML8e4cYR1j3YPu71ryIFsGsHb2CQ4byADlw5KLJxtfQjHWc4EkCz9xiXrPFmv9tAL90NwcOccmOxyGC2h9mmW2DwLRVIYcvw.jpg",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
+   "title": "Google додав можливість відмовитися від того, аби історія вашого пошуку була використана для навчання ШІ-моделей. Як це зробити",
+   "link": "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
+   "summary": "30 листопада компанія Google анонсувала налаштування приватності, яке надає користувачам контроль над історією пошуку — відтепер користувачі можуть заборонити, аби їхня історія пошуку використовувалася для навчання ШІ-моделей.",
+   "date": "2026-12-01T07:05:00+00:00",
+   "image": "https://dev.ua/storage/images/11/52/44/78/derived/ddf8dfd30834125d567fd80d255a0b5a.webp",
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3192448",
@@ -684,15 +697,6 @@
    "summary": "Ілон Маск повідомив, що від кількох людей чув про можливий злам RSA-2048 — криптографічного алгоритму, який використовують для захисту банківських сервісів, електронної пошти, а також для перевірки справжності програмного забезпечення.",
    "date": "2026-11-30T08:28:00+00:00",
    "image": "https://dev.ua/storage/images/44/46/49/36/derived/ca68a30677c0695f6c90c69acaf5ea69.webp",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
-   "title": "КНДР створила власний ШІ-чатбот «Джерело мудрості»: політика під забороною, а за наслідки відповідає користувач",
-   "link": "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
-   "summary": "Північна Корея продемонструвала свою першу генеративну мовну модель — чатбот під назвою «Система ШІ-сервісів 1.0, Джерело мудрості» (AI Service System 1.0, Fountain of Wisdom). Як повідомляє американський аналітичний центр 38 North, систему презентували на щорічній Національній виставці досягнень у сфері ІТ, що проходила у Пхеньяні з 19 по 30 жовтня 2026 року, а згодом показали в ефірі державного телебачення.",
-   "date": "2026-11-30T07:20:00+00:00",
-   "image": "https://dev.ua/storage/images/39/35/80/64/derived/f07496111f704f5ae36464c6e3d9e2ab.webp",
    "score": 6
   },
   {
