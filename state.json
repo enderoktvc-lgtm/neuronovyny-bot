@@ -499,7 +499,9 @@
   "https://www.theverge.com/?p=1047388",
   "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
   "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+  "tg:aioftheday/5599",
+  "https://t.me/aioftheday/5599"
  ],
  "recent_titles": [
   "🇺🇸 США можуть купити частку в Nvidia: заява Трампа",
@@ -683,15 +685,6 @@
    "summary": "Штучний інтелект у роботі керівників уже давно не обмежується запитом до чатбота. Одні створюють агентів, які читають пошту, стежать за домовленостями й готують план на тиждень. Інші збирають із кількох моделей цілу раду директорів, щоб перевіряти власні рішення. А хтось доручає ШІ навіть побутові справи — від прогрівання підлоги до моніторингу електрики в будинку. Наприклад, засновник і CEO Kasta Андрій Логвін використовує 11 агентів: трьох особистих і ще вісім для роботи в Kasta. Олександр Ярошенко з Headway Inc залучає агентів до аналізу стратегії та фінансових моделей. А Ольга Гром із Master of Code Global створила LLM Council — віртуальну раду, яка сперечається з нею та шукає слабкі місця в аргументах. dev.ua розпитав керівників SoftServe, Headway, Master of Code Global і Ciklum, як вони організували роботу з ШІ, що йому довіряють і де все ще хочуть залишати останнє слово за собою.",
    "date": "2026-11-30T07:00:00+00:00",
    "image": "https://dev.ua/storage/images/90/92/02/40/derived/86ec4e24a7688eea5e54baf3a0398848.webp",
-   "score": 6
-  },
-  {
-   "id": "tg:aioftheday/5594",
-   "title": "The New York Times попросила фотографов не обновлять Photoshop из-за AI",
-   "link": "https://t.me/aioftheday/5594",
-   "summary": "The New York Times попросила фотографов не обновлять Photoshop из-за AI\n\nРедакция предупредила внештатных фотографов, что в новой версии Photoshop некоторые инструменты используют генеративный AI, а фотограф может этого даже не заметить. В итоге в метаданных реального снимка может появиться отметка, что изображение сгенерировано.\n\nПравила газеты разрешают слегка поправить цвет, чтобы точнее передать увиденное. Добавлять, убирать или перемещать людей и предметы в кадре нельзя.\n\nhttps://www.bandt.com.au/new-york-times-tells-photographers-not-to-update-photoshop-over-ai-concerns/",
-   "date": "2026-11-30T06:05:24+00:00",
-   "image": null,
    "score": 6
   },
   {
