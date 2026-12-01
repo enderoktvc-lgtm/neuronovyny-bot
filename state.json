@@ -647,7 +647,9 @@
   "https://techcrunch.com/?p=3194095",
   "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
   "https://www.theverge.com/?p=1048395",
-  "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+  "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+  "https://techcrunch.com/?p=3194135",
+  "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
  ],
  "recent_titles": [
   "🚨 Злам хмари ВПС США",
@@ -806,6 +808,15 @@
    "date": "2026-12-01T07:05:00+00:00",
    "image": "https://dev.ua/storage/images/11/52/44/78/derived/ddf8dfd30834125d567fd80d255a0b5a.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3194135",
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+   "date": "2026-12-01T20:50:04+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://openai.com/index/openai-aws-reinvent-2026",
