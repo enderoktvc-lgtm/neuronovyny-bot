@@ -619,7 +619,13 @@
   "https://dev.ua/news/kod-chervonyi-pro-shcho-hovoryly-na-konferentsii-forbes-tech-vid-forbes-ukraine-1796137827",
   "https://dev.ua/news/kod-chervonyi-pro-shcho-hovoryly-na-konferentsii-forbes-tech-vid-forbes-ukraine-1796137827",
   "https://dev.ua/news/placer-1-1796138459",
-  "https://dev.ua/news/placer-1-1796138459"
+  "https://dev.ua/news/placer-1-1796138459",
+  "tg:aioftheday/5604",
+  "https://t.me/aioftheday/5604",
+  "https://techcrunch.com/?p=3193873",
+  "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+  "https://dev.ua/news/bitkoin-vtratyv-ponad-350-miliardiv-za-lystopad-1796141244",
+  "https://dev.ua/news/bitkoin-vtratyv-ponad-350-miliardiv-za-lystopad-1796141244"
  ],
  "recent_titles": [
   "🤖 SAP скоротить тисячі працівників заради ШІ",
@@ -644,6 +650,15 @@
   "🚨 Apple позивається до OpenAI через таємниці"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5604",
+   "title": "OpenAI пока не может закрыть раунд на 20 миллиардов долларов",
+   "link": "https://t.me/aioftheday/5604",
+   "summary": "OpenAI пока не может закрыть раунд на 20 миллиардов долларов\n\nПо данным Financial Times, в сентябре OpenAI рассчитывала привлечь 30 миллиардов долларов при оценке не ниже 1.4 триллиона. Интерес инвесторов оказался слабее ожиданий, и оценку снизили до 1.25 триллиона, а сумму раунда до 20 миллиардов. \n\nВ начале ноября OpenAI получила первые 11 миллиардов долларов. Чтобы собрать остальное, инвесторам дали больше времени.\n\nСобственное IPO OpenAI перенесла на первую половину 2027 года. К тому времени они рассчитывает показать инвесторам рост продаж. По прогнозу, выручка за весь 2027 год утроится и достигнет 105 миллиардов долларов против ожидаемых 35 миллиардов в 2026-м.\n\nhttps://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+   "date": "2026-12-01T16:22:20+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://www.theverge.com/?p=1047999",
    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
@@ -796,6 +811,15 @@
    "date": "2026-11-30T14:14:07-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3193873",
+   "title": "Google expands its tools for publishers as search traffic dries up",
+   "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+   "date": "2026-12-01T16:01:24+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://www.technologyreview.com/?p=1148615",
