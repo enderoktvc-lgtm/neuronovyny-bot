@@ -790,7 +790,6 @@
   "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
  ],
  "recent_titles": [
-  "🚨 Голодування через небезпечний ШІ",
   "🚨 ШІ-тиск у Ubisoft: розробники б'ють на сполох",
   "🚨 ШІ-моделі для безпеки Японії",
   "🧵 Маркетолог створив ШІ-застосунок для вишивки",
@@ -809,18 +808,10 @@
   "🤖 Claude тепер доступний для локальних дата-центрів",
   "🤖 ШІ розкрив автора таємничих малюнків",
   "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build",
-  "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo"
+  "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo",
+  "🚨 Instagram прибирає з рекомендацій немарковане ШІ-відео"
  ],
  "queue": [
-  {
-   "id": "https://www.theverge.com/?p=1048699",
-   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-   "summary": "Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video or realistic-sounding audio generated using AI tools. This is Meta's latest attempt to tackle rising numbers of AI influencers , copycat content , and deepfaked misinformation, which are get … Read the full story at The Verge.",
-   "date": "2026-12-02T11:00:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 7
-  },
   {
    "id": "https://techcrunch.com/?p=3194388",
    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
@@ -994,5 +985,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-02T15:00:49.277052+00:00"
+ "last_regular": "2026-12-02T18:30:38.962898+00:00"
 }
