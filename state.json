@@ -669,7 +669,11 @@
   "tg:aioftheday/5606",
   "https://t.me/aioftheday/5606",
   "https://dev.ua/news/nerobochyi-skandal-iz-robochymy-naslidkamy-1796190236",
-  "https://dev.ua/news/nerobochyi-skandal-iz-robochymy-naslidkamy-1796190236"
+  "https://dev.ua/news/nerobochyi-skandal-iz-robochymy-naslidkamy-1796190236",
+  "https://dev.ua/news/rosiia-hotuie-masovyi-zapusk-krylatykh-raket-z-optychnoiu-navihatsiieiu-u-2027-rotsi-serhii-flesh-1796195389",
+  "https://dev.ua/news/rosiia-hotuie-masovyi-zapusk-krylatykh-raket-z-optychnoiu-navihatsiieiu-u-2027-rotsi-serhii-flesh-1796195389",
+  "https://dev.ua/news/ptashka-17-starlink-1796195224",
+  "https://dev.ua/news/ptashka-17-starlink-1796195224"
  ],
  "recent_titles": [
   "🛑 Nvidia перекрила китаю доступ до чіпів",
@@ -818,15 +822,6 @@
    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
    "date": "2026-12-01T08:30:00+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
-   "title": "Google додав можливість відмовитися від того, аби історія вашого пошуку була використана для навчання ШІ-моделей. Як це зробити",
-   "link": "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
-   "summary": "30 листопада компанія Google анонсувала налаштування приватності, яке надає користувачам контроль над історією пошуку — відтепер користувачі можуть заборонити, аби їхня історія пошуку використовувалася для навчання ШІ-моделей.",
-   "date": "2026-12-01T07:05:00+00:00",
-   "image": "https://dev.ua/storage/images/11/52/44/78/derived/ddf8dfd30834125d567fd80d255a0b5a.webp",
    "score": 6
   },
   {
