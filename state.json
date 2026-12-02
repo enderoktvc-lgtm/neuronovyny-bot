@@ -763,7 +763,15 @@
   "https://www.theverge.com/?p=1048699",
   "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
   "https://dev.ua/news/minoborony-poiasnylo-iak-podaty-dokumenty-dlia-broniuvannia-pratsivnykiv-instruktsiia-1796223045",
-  "https://dev.ua/news/minoborony-poiasnylo-iak-podaty-dokumenty-dlia-broniuvannia-pratsivnykiv-instruktsiia-1796223045"
+  "https://dev.ua/news/minoborony-poiasnylo-iak-podaty-dokumenty-dlia-broniuvannia-pratsivnykiv-instruktsiia-1796223045",
+  "tg:aioftheday/5610",
+  "https://t.me/aioftheday/5610",
+  "https://techcrunch.com/?p=3193981",
+  "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "https://dev.ua/news/amazon-ergo-1796226598",
+  "https://dev.ua/news/amazon-ergo-1796226598",
+  "britaniia-vvela-sankciyi-proti-rozrobnikiv-rosiiskogo-analoga-starlink",
+  "https://ain.ua/2026/12/02/britaniia-vvela-sankciyi-proti-rozrobnikiv-rosiiskogo-analoga-starlink/"
  ],
  "recent_titles": [
   "🚨 Голодування через небезпечний ШІ",
@@ -823,6 +831,15 @@
    "date": "2026-12-02T11:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3193981",
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+   "date": "2026-12-02T16:00:00+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3194280",
@@ -965,24 +982,6 @@
    "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
    "date": "2026-12-01T20:50:04+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/index/openai-aws-reinvent-2026",
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "link": "https://openai.com/index/openai-aws-reinvent-2026",
-   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "date": "2026-12-01T16:30:00+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3193873",
-   "title": "Google expands its tools for publishers as search traffic dries up",
-   "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-   "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-   "date": "2026-12-01T16:01:24+00:00",
    "image": null,
    "score": 5
   }
