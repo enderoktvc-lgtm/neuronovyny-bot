@@ -795,7 +795,9 @@
   "https://openai.com/index/the-demand-for-frontier-intelligence",
   "https://openai.com/index/the-demand-for-frontier-intelligence",
   "https://techcrunch.com/?p=3194381",
-  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+  "https://openai.com/index/expanding-our-salesforce-partnership",
+  "https://openai.com/index/expanding-our-salesforce-partnership"
  ],
  "recent_titles": [
   "🚨 ШІ-моделі для безпеки Японії",
@@ -889,6 +891,15 @@
    "link": "https://t.me/aioftheday/5608",
    "summary": "Google выпустил CellGemma для прогноза реакции клеток на лекарства\n\nМодель обучили на данных о 564 миллионах состояний клеток. С её помощью можно проверять тысячи препаратов на компьютере и выбирать самые перспективные для опытов в лаборатории. Для запуска нужно около 18 ГБ видеопамяти.\n\nУчёные проверили с CellGemma 15 тысяч препаратов и нашли несколько, которые сделали клетки рака щитовидной железы уязвимыми для иммунотерапии. Результат подтвердили в лаборатории. После обработки препаратом иммунные клетки смогли распознать и уничтожить опухолевые клетки, с которыми раньше не справлялись.\n\nВеса лежат на Hugging Face.\n\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
    "date": "2026-12-02T11:50:06+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "date": "2026-12-02T01:05:00+00:00",
    "image": null,
    "score": 6
   },
