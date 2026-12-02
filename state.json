@@ -723,7 +723,19 @@
   "https://dev.ua/news/fedorov-pryvitav-syly-oborony-z-50-000-vbytykh-okupantiv-1796214914",
   "https://dev.ua/news/fedorov-pryvitav-syly-oborony-z-50-000-vbytykh-okupantiv-1796214914",
   "ponovlenii-gendirektor-nvidia-dzensen-xuang-viznav-shho-cipi-nvidia-kontrabandoiu-potrapliali-do-kitaiu",
-  "https://ain.ua/2026/12/02/ponovlenii-gendirektor-nvidia-dzensen-xuang-viznav-shho-cipi-nvidia-kontrabandoiu-potrapliali-do-kitaiu/"
+  "https://ain.ua/2026/12/02/ponovlenii-gendirektor-nvidia-dzensen-xuang-viznav-shho-cipi-nvidia-kontrabandoiu-potrapliali-do-kitaiu/",
+  "tg:itcua/60507",
+  "https://t.me/itcua/60507",
+  "https://techcrunch.com/?p=3194281",
+  "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+  "https://techcrunch.com/?p=3194090",
+  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+  "https://techcrunch.com/?p=3194268",
+  "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+  "https://dev.ua/news/hrudneve-onovlennia-android-1796214963",
+  "https://dev.ua/news/hrudneve-onovlennia-android-1796214963",
+  "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
+  "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu"
  ],
  "recent_titles": [
   "🚨 Нова хвиля небезпечних кібератак",
@@ -749,6 +761,24 @@
  ],
  "queue": [
   {
+   "id": "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
+   "title": "Гендиректор Nvidia Дженсен Хуанг після 11-годинного допиту в Конгресі визнав, що частина чипів компанії потрапила до Китаю",
+   "link": "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
+   "summary": "Дженсен Хуанг під час закритих слухань у Конгресі США визнав під присягою, що частина напівпровідників компанії була нелегально перенаправлена до Китаю. Ця заява суперечить його попереднім публічним запереченням контрабанди та стала підсумком понад 11-годинного допиту законодавцями.",
+   "date": "2026-12-02T13:03:00+00:00",
+   "image": "https://dev.ua/storage/images/13/89/74/47/derived/64853bad3b54149540cbae0f5ceb7d63.webp",
+   "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3194090",
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+   "date": "2026-12-02T13:00:00+00:00",
+   "image": null,
+   "score": 7
+  },
+  {
    "id": "https://www.theverge.com/?p=1048093",
    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
    "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
@@ -764,6 +794,15 @@
    "summary": "Anthropic випустила окремий застосунок Claude для Apple Watch. Тепер користувачі можуть спілкуватися з ШІ-чатботом голосом безпосередньо через годинник, не відкриваючи застосунок на смартфоні. Користувачі можуть почати нову голосову розмову з Claude або продовжити попередній чат. Під час спілкування екран годинника показує, що саме робить чатбот: слухає запитання, обмірковує відповідь чи говорить, повідомили в компанії. Як працює Claude на Apple Watch Для роботи застосунку потрібен годтнник із watchOS 26 або новішою версією системи, а також iPhone з останньою версією Claude. Спочатку необхідно встановити або оновити Claude на iPhone та увійти до свого облікового запису. Після цього застосунок можна відкрити на Apple Watch. Якщо він не зʼявився автоматично, його можна встановити через застосунок Watch на смартфоні. Після першого налаштування Claude працюватиме навіть без iPhone поруч, якщо годинник підключений до Wi-Fi або мобільної мережі. Однак приблизно раз на два тижні для повторної авторизації знадобиться смартфон. У налаштуваннях можна вибрати модель Claude, змінити голос, мову та швидкість мовлення. Також користувачі можуть регулювати гучність, вимикати мікрофон і завершувати розмову. Claude також може отримувати доступ до геолокації користувача, календаря та нагадувань. Вихід Claude на Apple Watch відбувається на тлі зростання інтересу технологічних компаній до пристроїв зі штучним інтелектом, пише TechCrunch. Зокрема, OpenAI працює над власним ШІ-пристроєм, а Apple та",
    "date": "2026-12-02T13:30:31+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-02/Nziz2OLv28QT8rSzigZlgvI312pktsf6XoZyn0cs.webp",
+   "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3194281",
+   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+   "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+   "date": "2026-12-02T13:01:50+00:00",
+   "image": null,
    "score": 6
   },
   {
