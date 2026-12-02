@@ -759,7 +759,11 @@
   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
   "bezoplatnii-proyizd-dodatkovi-avtobusi-ta-broniuvannia-vodiyiv-shho-uriad-gotuje-dlia-mist",
-  "https://ain.ua/2026/12/02/bezoplatnii-proyizd-dodatkovi-avtobusi-ta-broniuvannia-vodiyiv-shho-uriad-gotuje-dlia-mist/"
+  "https://ain.ua/2026/12/02/bezoplatnii-proyizd-dodatkovi-avtobusi-ta-broniuvannia-vodiyiv-shho-uriad-gotuje-dlia-mist/",
+  "https://www.theverge.com/?p=1048699",
+  "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "https://dev.ua/news/minoborony-poiasnylo-iak-podaty-dokumenty-dlia-broniuvannia-pratsivnykiv-instruktsiia-1796223045",
+  "https://dev.ua/news/minoborony-poiasnylo-iak-podaty-dokumenty-dlia-broniuvannia-pratsivnykiv-instruktsiia-1796223045"
  ],
  "recent_titles": [
   "🚨 Голодування через небезпечний ШІ",
@@ -809,6 +813,15 @@
    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
    "date": "2026-12-02T13:00:00+00:00",
    "image": null,
+   "score": 7
+  },
+  {
+   "id": "https://www.theverge.com/?p=1048699",
+   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+   "summary": "Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video or realistic-sounding audio generated using AI tools. This is Meta's latest attempt to tackle rising numbers of AI influencers , copycat content , and deepfaked misinformation, which are get … Read the full story at The Verge.",
+   "date": "2026-12-02T11:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
   },
   {
