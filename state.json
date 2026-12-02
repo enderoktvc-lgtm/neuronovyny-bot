@@ -773,7 +773,11 @@
   "britaniia-vvela-sankciyi-proti-rozrobnikiv-rosiiskogo-analoga-starlink",
   "https://ain.ua/2026/12/02/britaniia-vvela-sankciyi-proti-rozrobnikiv-rosiiskogo-analoga-starlink/",
   "https://dev.ua/news/superhuman-hoop-1796228415",
-  "https://dev.ua/news/superhuman-hoop-1796228415"
+  "https://dev.ua/news/superhuman-hoop-1796228415",
+  "https://techcrunch.com/?p=3194388",
+  "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+  "https://dev.ua/news/sybiha-rozviddani-starlink-1796229751",
+  "https://dev.ua/news/sybiha-rozviddani-starlink-1796229751"
  ],
  "recent_titles": [
   "🚨 Голодування через небезпечний ШІ",
@@ -833,6 +837,15 @@
    "date": "2026-12-02T11:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3194388",
+   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+   "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+   "date": "2026-12-02T16:55:23+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3193981",
