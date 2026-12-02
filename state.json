@@ -685,7 +685,15 @@
   "https://dev.ua/news/dijini-naidorozhchi-naimy-1796199053",
   "https://dev.ua/news/dijini-naidorozhchi-naimy-1796199053",
   "xakeri-vikrali-ponad-125-tisiac-failiv-iz-sistemi-oboronnogo-eksportu-uriadu-kanadi",
-  "https://ain.ua/2026/12/02/xakeri-vikrali-ponad-125-tisiac-failiv-iz-sistemi-oboronnogo-eksportu-uriadu-kanadi/"
+  "https://ain.ua/2026/12/02/xakeri-vikrali-ponad-125-tisiac-failiv-iz-sistemi-oboronnogo-eksportu-uriadu-kanadi/",
+  "tg:aioftheday/5607",
+  "https://t.me/aioftheday/5607",
+  "https://dev.ua/news/viber-oplata-1796204689",
+  "https://dev.ua/news/viber-oplata-1796204689",
+  "https://dev.ua/news/ruska-matroshka-polamala-sait-dtek-1796204806",
+  "https://dev.ua/news/ruska-matroshka-polamala-sait-dtek-1796204806",
+  "https://dev.ua/news/sanktsii-velykobrytanii-1796203516",
+  "https://dev.ua/news/sanktsii-velykobrytanii-1796203516"
  ],
  "recent_titles": [
   "📉 ШІ-релізи Китаю гальмують через США",
@@ -790,6 +798,15 @@
    "date": "2026-12-01T12:29:38+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "tg:aioftheday/5607",
+   "title": "Модели Google впервые обогнали по тратам модели Anthropic на OpenRouter.",
+   "link": "https://t.me/aioftheday/5607",
+   "summary": "Модели Google впервые обогнали по тратам модели Anthropic на OpenRouter.\n\nhttps://lnkd.in/p/eXBbeXGa",
+   "date": "2026-12-02T09:41:31+00:00",
+   "image": "https://cdn4.telesco.pe/file/vYNUFBi66Q_gKhBMsFvYIVdXQdxTYiwfHjNHyrESgJ_BzcJVPxb_Wa6E-P2695d1maEGE7mxwmuMFsDeNy9LDlX3VHcTMn4yydsJFC4bsSfiVAAoDwyasG5YO1BhuzZ3ma0o61yb1AU0LbnBHeo_ESralCyyDPSfTSkZF4GHQbGV8u-Xgy4Skk_4Rpr3OIPtfla37XTkYDmy6h2dqN3-US8BVkpuVlS8VhgQofCt1M5UPBCcE6n2PaiR8_BBj1eAZIZiRR-VpPipo0Khz60HfdqhDoiz7wmX3KdDB0adXLbkAn0eX5XhlEOfWc1j_jg6QxxDkhSozevFDHBdImafbA.jpg",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/claude-pid-rukoiu-1796201368",
