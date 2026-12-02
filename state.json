@@ -747,10 +747,19 @@
   "https://www.theverge.com/?p=1048500",
   "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
   "https://dev.ua/news/telegram-dlia-biznes-avtomatyzatsii-bot-api-chy-akaunt-korystuvacha-i-de-zakinchuiutsia-pravyla-1796219973",
-  "https://dev.ua/news/telegram-dlia-biznes-avtomatyzatsii-bot-api-chy-akaunt-korystuvacha-i-de-zakinchuiutsia-pravyla-1796219973"
+  "https://dev.ua/news/telegram-dlia-biznes-avtomatyzatsii-bot-api-chy-akaunt-korystuvacha-i-de-zakinchuiutsia-pravyla-1796219973",
+  "https://techcrunch.com/?p=3194280",
+  "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+  "https://dev.ua/news/macpaw-vytik-danykh-1796222104",
+  "https://dev.ua/news/macpaw-vytik-danykh-1796222104",
+  "https://dev.ua/news/xerox-qr-porn-1796221789",
+  "https://dev.ua/news/xerox-qr-porn-1796221789",
+  "https://dev.ua/news/v-novomu-onovlenni-discord-ziavytsia-spilne-keruvannia-hroiu-pid-chas-strimu-1796221731",
+  "https://dev.ua/news/v-novomu-onovlenni-discord-ziavytsia-spilne-keruvannia-hroiu-pid-chas-strimu-1796221731",
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
  ],
  "recent_titles": [
-  "🚨 Нова хвиля небезпечних кібератак",
   "🚨 Голодування через небезпечний ШІ",
   "🚨 ШІ-тиск у Ubisoft: розробники б'ють на сполох",
   "🚨 ШІ-моделі для безпеки Японії",
@@ -769,18 +778,10 @@
   "🤖 Google перетворить пошук на агента",
   "🤖 Claude тепер доступний для локальних дата-центрів",
   "🤖 ШІ розкрив автора таємничих малюнків",
-  "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build"
+  "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build",
+  "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo"
  ],
  "queue": [
-  {
-   "id": "amazon-vipustila-vidkritu-si-model-ergo",
-   "title": "Amazon випустила відкриту ШІ-модель Ergo: що вона вміє",
-   "link": "https://ain.ua/2026/12/02/amazon-vipustila-vidkritu-si-model-ergo/",
-   "summary": "Amazon представила нову ШІ-модель Ergo, призначену для програмування та роботи автономних ШІ-агентів. Модель має 1,1 трлн параметрів і відкриті ваги (open weights), тому розробники можуть запускати її на власному обладнанні або налаштовувати під свої завдання, повідомили в компанії. Ergo може самостійно виконувати складні завдання з кількох етапів: аналізувати проблему, писати код, перевіряти результат і виправляти помилки. Наприклад, розробник може передати моделі технічне завдання, а вона створить на його основі робочу функцію для застосунку. Модель також можна використовувати для аналізу документів, перевірки даних та автоматизації роботи з електронною поштою. Що відомо про Amazon Ergo Ergo працює на архітектурі Mixture of Experts (MoE). Вона має 1,1 трлн параметрів, але для обробки кожного токена використовує лише 55 млрд із них. Це дозволяє зменшити обчислювальні витрати. Основні характеристики моделі: 1,1 трлн параметрів, із яких 55 млрд активні під час обробки кожного токена; 1 млн токенів контексту — обсяг тексту, який модель може враховувати під час роботи; 128 тисяч токенів — максимальна довжина відповіді; понад 400 токенів за секунду — швидкість генерації тексту на Amazon Bedrock із використанням чипів AWS Trainium3; до 2200 токенів за секунду — швидкість у режимі Turbo на Trainium3SR, який поки доступний лише для обмеженого тестування. За результатами внутрішніх тестів Amazon, Ergo посіла перше місце серед американських моделей із відкритими вагами в усіх семи пре",
-   "date": "2026-12-02T16:00:26+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-02/jcO3pidZCPYgL3uEZl54RHcPK7QYEHW5qZyFmhLM.webp",
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
    "title": "Гендиректор Nvidia Дженсен Хуанг після 11-годинного допиту в Конгресі визнав, що частина чипів компанії потрапила до Китаю",
@@ -818,6 +819,15 @@
    "score": 7
   },
   {
+   "id": "https://techcrunch.com/?p=3194280",
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+   "date": "2026-12-02T14:35:00+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
    "title": "Nvidia прогнулася під «суперінтелект» Трампа",
    "link": "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
@@ -850,6 +860,15 @@
    "link": "https://t.me/aioftheday/5608",
    "summary": "Google выпустил CellGemma для прогноза реакции клеток на лекарства\n\nМодель обучили на данных о 564 миллионах состояний клеток. С её помощью можно проверять тысячи препаратов на компьютере и выбирать самые перспективные для опытов в лаборатории. Для запуска нужно около 18 ГБ видеопамяти.\n\nУчёные проверили с CellGemma 15 тысяч препаратов и нашли несколько, которые сделали клетки рака щитовидной железы уязвимыми для иммунотерапии. Результат подтвердили в лаборатории. После обработки препаратом иммунные клетки смогли распознать и уничтожить опухолевые клетки, с которыми раньше не справлялись.\n\nВеса лежат на Hugging Face.\n\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
    "date": "2026-12-02T11:50:06+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "title": "Bringing dots to more people in ChatGPT",
+   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "date": "2026-12-02T00:00:00+00:00",
    "image": null,
    "score": 6
   },
@@ -960,17 +979,8 @@
    "date": "2026-12-01T16:01:24+00:00",
    "image": null,
    "score": 5
-  },
-  {
-   "id": "https://www.technologyreview.com/?p=1148615",
-   "title": "Building the next cognitive network",
-   "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate. “The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and general manager at Outshift, Cisco’s incubation engine. “There’s never a binary answer with 100% certainty. Whether it’s drug discovery, logistics planning, financial modelling… there’s a massive state space and you’re doing a search for an optimal answer within some constraints, such as time, cost, and deliverability.” To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon. Some of these workloads will remain on classical silicon; others will not. For decades, the network’s main function was to simply move bits from point A to point B as quickly, affordably, and reliably as possible. But as workloads and compute become probabilistic, the network too must evolve. In part, ",
-   "date": "2026-12-01T15:00:00+00:00",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
-   "score": 5
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-02T12:00:51.244346+00:00"
+ "last_regular": "2026-12-02T15:00:49.277052+00:00"
 }
