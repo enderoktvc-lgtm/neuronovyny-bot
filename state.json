@@ -735,7 +735,15 @@
   "https://dev.ua/news/hrudneve-onovlennia-android-1796214963",
   "https://dev.ua/news/hrudneve-onovlennia-android-1796214963",
   "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
-  "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu"
+  "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
+  "https://dev.ua/news/v-ukraini-zapratsiuvala-iecherha-dlia-lehkovykh-avto-na-kordoni-z-moldovoiu-1796217498",
+  "https://dev.ua/news/v-ukraini-zapratsiuvala-iecherha-dlia-lehkovykh-avto-na-kordoni-z-moldovoiu-1796217498",
+  "https://dev.ua/news/telegram-strichka-1796218201",
+  "https://dev.ua/news/telegram-strichka-1796218201",
+  "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
+  "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
+  "amazon-vipustila-vidkritu-si-model-ergo",
+  "https://ain.ua/2026/12/02/amazon-vipustila-vidkritu-si-model-ergo/"
  ],
  "recent_titles": [
   "🚨 Нова хвиля небезпечних кібератак",
@@ -760,6 +768,15 @@
   "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build"
  ],
  "queue": [
+  {
+   "id": "amazon-vipustila-vidkritu-si-model-ergo",
+   "title": "Amazon випустила відкриту ШІ-модель Ergo: що вона вміє",
+   "link": "https://ain.ua/2026/12/02/amazon-vipustila-vidkritu-si-model-ergo/",
+   "summary": "Amazon представила нову ШІ-модель Ergo, призначену для програмування та роботи автономних ШІ-агентів. Модель має 1,1 трлн параметрів і відкриті ваги (open weights), тому розробники можуть запускати її на власному обладнанні або налаштовувати під свої завдання, повідомили в компанії. Ergo може самостійно виконувати складні завдання з кількох етапів: аналізувати проблему, писати код, перевіряти результат і виправляти помилки. Наприклад, розробник може передати моделі технічне завдання, а вона створить на його основі робочу функцію для застосунку. Модель також можна використовувати для аналізу документів, перевірки даних та автоматизації роботи з електронною поштою. Що відомо про Amazon Ergo Ergo працює на архітектурі Mixture of Experts (MoE). Вона має 1,1 трлн параметрів, але для обробки кожного токена використовує лише 55 млрд із них. Це дозволяє зменшити обчислювальні витрати. Основні характеристики моделі: 1,1 трлн параметрів, із яких 55 млрд активні під час обробки кожного токена; 1 млн токенів контексту — обсяг тексту, який модель може враховувати під час роботи; 128 тисяч токенів — максимальна довжина відповіді; понад 400 токенів за секунду — швидкість генерації тексту на Amazon Bedrock із використанням чипів AWS Trainium3; до 2200 токенів за секунду — швидкість у режимі Turbo на Trainium3SR, який поки доступний лише для обмеженого тестування. За результатами внутрішніх тестів Amazon, Ergo посіла перше місце серед американських моделей із відкритими вагами в усіх семи пре",
+   "date": "2026-12-02T16:00:26+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-02/jcO3pidZCPYgL3uEZl54RHcPK7QYEHW5qZyFmhLM.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
    "title": "Гендиректор Nvidia Дженсен Хуанг після 11-годинного допиту в Конгресі визнав, що частина чипів компанії потрапила до Китаю",
@@ -786,6 +803,15 @@
    "date": "2026-12-01T10:21:28-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
+   "title": "Nvidia прогнулася під «суперінтелект» Трампа",
+   "link": "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
+   "summary": "На конференції розробників GTC у Вашингтоні керівництво компанії Nvidia почало активно вживати термін «суперінтелект» замість звичного «штучного інтелекту». Таким чином чипмейкер адаптується до нової офіційної термінології адміністрації президента США Дональда Трампа.",
+   "date": "2026-12-02T13:40:00+00:00",
+   "image": "https://dev.ua/storage/images/15/29/94/74/derived/df30abf756128aec080795727c7b34a0.webp",
+   "score": 6
   },
   {
    "id": "anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje",
