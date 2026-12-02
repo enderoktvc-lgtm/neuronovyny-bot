@@ -791,7 +791,9 @@
   "https://techcrunch.com/?p=3194462",
   "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
   "https://www.theverge.com/?p=1048977",
-  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "https://openai.com/index/the-demand-for-frontier-intelligence"
  ],
  "recent_titles": [
   "🚨 ШІ-моделі для безпеки Японії",
@@ -898,15 +900,6 @@
    "score": 6
   },
   {
-   "id": "https://techcrunch.com/?p=3194139",
-   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-   "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-   "date": "2026-12-01T20:16:23+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1048416",
    "title": "Google will allow you to opt out of AI training without losing your search history",
    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
@@ -914,6 +907,15 @@
    "date": "2026-12-01T17:15:33-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "title": "The demand for frontier intelligence",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "date": "2026-12-02T20:00:00+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3194377",
