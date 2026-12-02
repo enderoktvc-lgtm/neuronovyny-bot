@@ -699,7 +699,13 @@
   "https://dev.ua/news/hydra-zmiyar-1796207702",
   "https://dev.ua/news/hydra-zmiyar-1796207702",
   "https://dev.ua/news/reliz-walk-hero-1796207176",
-  "https://dev.ua/news/reliz-walk-hero-1796207176"
+  "https://dev.ua/news/reliz-walk-hero-1796207176",
+  "https://dev.ua/news/vyiavlennia-droniv-u-mori-1796209391",
+  "https://dev.ua/news/vyiavlennia-droniv-u-mori-1796209391",
+  "https://dev.ua/news/apple-prybrala-vsi-produkty-z-holovnoi-storinky-saitu-shchob-vshanuvaty-pamiat-vorrena-baffeta-1796210050",
+  "https://dev.ua/news/apple-prybrala-vsi-produkty-z-holovnoi-storinky-saitu-shchob-vshanuvaty-pamiat-vorrena-baffeta-1796210050",
+  "anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje",
+  "https://ain.ua/2026/12/02/anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje/"
  ],
  "recent_titles": [
   "📉 ШІ-релізи Китаю гальмують через США",
@@ -741,6 +747,15 @@
    "date": "2026-12-01T10:21:28-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje",
+   "title": "Anthropic випустила застосунок Claude для Apple Watch із підтримкою голосового спілкування: як він працює",
+   "link": "https://ain.ua/2026/12/02/anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje/",
+   "summary": "Anthropic випустила окремий застосунок Claude для Apple Watch. Тепер користувачі можуть спілкуватися з ШІ-чатботом голосом безпосередньо через годинник, не відкриваючи застосунок на смартфоні. Користувачі можуть почати нову голосову розмову з Claude або продовжити попередній чат. Під час спілкування екран годинника показує, що саме робить чатбот: слухає запитання, обмірковує відповідь чи говорить, повідомили в компанії. Як працює Claude на Apple Watch Для роботи застосунку потрібен годтнник із watchOS 26 або новішою версією системи, а також iPhone з останньою версією Claude. Спочатку необхідно встановити або оновити Claude на iPhone та увійти до свого облікового запису. Після цього застосунок можна відкрити на Apple Watch. Якщо він не зʼявився автоматично, його можна встановити через застосунок Watch на смартфоні. Після першого налаштування Claude працюватиме навіть без iPhone поруч, якщо годинник підключений до Wi-Fi або мобільної мережі. Однак приблизно раз на два тижні для повторної авторизації знадобиться смартфон. У налаштуваннях можна вибрати модель Claude, змінити голос, мову та швидкість мовлення. Також користувачі можуть регулювати гучність, вимикати мікрофон і завершувати розмову. Claude також може отримувати доступ до геолокації користувача, календаря та нагадувань. Вихід Claude на Apple Watch відбувається на тлі зростання інтересу технологічних компаній до пристроїв зі штучним інтелектом, пише TechCrunch. Зокрема, OpenAI працює над власним ШІ-пристроєм, а Apple та",
+   "date": "2026-12-02T13:30:31+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-02/Nziz2OLv28QT8rSzigZlgvI312pktsf6XoZyn0cs.webp",
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3194140",
