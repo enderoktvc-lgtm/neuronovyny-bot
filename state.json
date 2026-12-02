@@ -679,10 +679,15 @@
   "https://dev.ua/news/u-vitsi-96-rokiv-pomer-lehendarnyi-investor-vorren-baffet-1796197104",
   "https://dev.ua/news/u-vitsi-96-rokiv-pomer-lehendarnyi-investor-vorren-baffet-1796197104",
   "u-rosiyi-gotuiutsia-avtomatizuvati-obslugovuvannia-droniv-cim-ce-zagrozuje-ukrayini",
-  "https://ain.ua/2026/12/01/u-rosiyi-gotuiutsia-avtomatizuvati-obslugovuvannia-droniv-cim-ce-zagrozuje-ukrayini/"
+  "https://ain.ua/2026/12/01/u-rosiyi-gotuiutsia-avtomatizuvati-obslugovuvannia-droniv-cim-ce-zagrozuje-ukrayini/",
+  "https://dev.ua/news/claude-pid-rukoiu-1796201368",
+  "https://dev.ua/news/claude-pid-rukoiu-1796201368",
+  "https://dev.ua/news/dijini-naidorozhchi-naimy-1796199053",
+  "https://dev.ua/news/dijini-naidorozhchi-naimy-1796199053",
+  "xakeri-vikrali-ponad-125-tisiac-failiv-iz-sistemi-oboronnogo-eksportu-uriadu-kanadi",
+  "https://ain.ua/2026/12/02/xakeri-vikrali-ponad-125-tisiac-failiv-iz-sistemi-oboronnogo-eksportu-uriadu-kanadi/"
  ],
  "recent_titles": [
-  "🛑 Nvidia перекрила китаю доступ до чіпів",
   "📉 ШІ-релізи Китаю гальмують через США",
   "🚨 Нова хвиля небезпечних кібератак",
   "🚨 Голодування через небезпечний ШІ",
@@ -701,36 +706,10 @@
   "🚨 Apple позивається до OpenAI через таємниці",
   "🚀 Nvidia та SpaceX створюють космічні ШІ-сервери",
   "🤖 Google перетворить пошук на агента",
-  "🤖 Claude тепер доступний для локальних дата-центрів"
+  "🤖 Claude тепер доступний для локальних дата-центрів",
+  "🤖 ШІ розкрив автора таємничих малюнків"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5606",
-   "title": "Amazon выпустил открытую модель Ergo на 1 триллион параметров ",
-   "link": "https://t.me/aioftheday/5606",
-   "summary": "Amazon выпустил открытую модель Ergo на 1 триллион параметров \n\nЗаявлена как модель для разработки и многоходового решения рабочих задач.\n\nMoE-архитектура на 55 миллиардов активных параметров.\n\nВ облаке Amazon миллион входных токенов стоит 1 доллар, выходных — 3 доллара. По внутренним замерам, выдаёт больше 400 токенов в секунду, а в турборежиме до 2200. Турборежим пока доступен только в ограниченном тесте. \n\nВеса лежат на Hugging Face.\n\nhttps://www.aboutamazon.com/amazon-ergo",
-   "date": "2026-12-02T06:35:22+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/kyber-galaxy-1796130114",
-   "title": "Nvidia збирається запустити на орбіту суперкомп’ютер Kyber Galaxy для космічних центрів обробки даних",
-   "link": "https://dev.ua/news/kyber-galaxy-1796130114",
-   "summary": "Компанія Nvidia представила спеціалізований компактний суперкомп’ютер Kyber Galaxy, призначений для роботи на орбіті. Розробку створили у партнерстві зі SpaceX, а її запуск у космос запланований на 2027 рік.",
-   "date": "2026-12-01T13:15:00+00:00",
-   "image": "https://dev.ua/storage/images/56/99/51/61/derived/0173bb3ff7d1f9fa31dc782cb1c3c7ee.webp",
-   "score": 7
-  },
-  {
-   "id": "model-openai-za-20-xvilin-dopomogla-vstanoviti-nevidomogo-avtora-zamalyovok-kanadi-1808-roku",
-   "title": "Модель OpenAI за 20 хвилин допомогла встановити невідомого автора замальовок Канади 1808 року: як ШІ допомагає науковцям",
-   "link": "https://ain.ua/2026/12/01/model-openai-za-20-xvilin-dopomogla-vstanoviti-nevidomogo-avtora-zamalyovok-kanadi-1808-roku/",
-   "summary": "Модель ChatGPT 6.2 Astra допомогла канадському історику Марку Гамфрісу встановити автора альбому із замальовками краєвидів Великих озер 1808 року. За 20 хвилин вона знайшла зачіпку, яка привела до щоденників французького аристократа. Історик перевірив записи й підтвердив, що малюнки належать йому. Про це пише TechCrunch. Гамфріс, професор Університету Вілфріда Лор’є в канадському Ватерлоо, отримав завчасний доступ до моделі. Він перевіряв, чи допоможе вона відповісти на запитання про історичні документи часів торгівлі хутром у Канаді. Як модель знайшла автора замальовок Великих озер у Канаді Astra вказала на маловідомого французького аристократа — віконта де Шабо. Ключовою зачіпкою стала примітка в дисертації 2014 року про біженців часів Французької революції. У ній згадувалися його щоденники, які зберігалися у двох архівах і були маловідомі історикам. Гамфріс перевірив ці записи та знайшов докладний опис того, як де Шабо створював один із малюнків. Саме цей запис підтвердив авторство. За словами дослідника, фахівці з історії Канади чи торгівлі хутром навряд чи натрапили б на таку дисертацію. Її автор використав щоденник у примітці для зовсім іншої теми. Модель змогла пов’язати відомості з різних джерел і вивести історика на потрібний документ. Гамфріс називає встановлення авторства важливою знахідкою, хоча й не такою, що визначає всю карʼєру науковця. Найбільше його здивувала здатність ШІ шукати звʼязки між великими масивами даних, які на перший погляд не пов’язані між собою",
-   "date": "2026-12-01T12:57:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-01/IRhXz5owAv3BdAySqGzfMQyMFFo0ytvWQcEj79gA.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/spacex-obiednuie-cursor-iz-grok-build-pislia-pohlynannia-za-60-mlrd-1796125552",
    "title": "SpaceX об'єднує Cursor із Grok Build після поглинання за $60 млрд",
@@ -756,15 +735,6 @@
    "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed executive. His statement says that he \"never received\" a \"defensive intelligence briefing\" about Alice Huang from the US government. Last month, Huang stepped down as CEO of Nvidia after reports suggested he had an extramarital affair with Alice Huang - an alleged Chinese spy - and two Nvidia employees, includin … Read the full story at The Verge.",
    "date": "2026-12-01T10:21:28-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/nove-vidkryttia-anthropic-stavyt-pid-sumniv-nadiinist-suchasnykh-standartiv-postkvantovoho-shyfruvannia-1796112808",
-   "title": "Anthropic заявила, що знайшла спосіб зламати потужний метод шифрування, розроблений для захисту від майбутніх квантових комп’ютерів. Чи є загроза зараз?",
-   "link": "https://dev.ua/news/nove-vidkryttia-anthropic-stavyt-pid-sumniv-nadiinist-suchasnykh-standartiv-postkvantovoho-shyfruvannia-1796112808",
-   "summary": "Компанія Anthropic заявила, що розроблений нею алгоритм знизив її «довгострокову впевненість» у двох провідних стандартах постквантового шифрування. Це викликає занепокоєння, що деякі протоколи, створені для захисту даних від майбутніх квантових комп’ютерів, можуть виявитися вразливішими, ніж вважалося раніше.",
-   "date": "2026-12-01T08:48:00+00:00",
-   "image": "https://dev.ua/storage/images/19/81/19/66/derived/5df041500eb860b3eb16db69f3373884.webp",
    "score": 7
   },
   {
@@ -820,6 +790,15 @@
    "date": "2026-12-01T12:29:38+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/claude-pid-rukoiu-1796201368",
+   "title": "З Claude тепер можна поговорити через Apple Watch навіть без iPhone поруч",
+   "link": "https://dev.ua/news/claude-pid-rukoiu-1796201368",
+   "summary": "Компанія Anthropic випустила спеціалізований додаток Claude для Apple Watch, який дає змогу спілкуватися з чат-ботом, просто розмовляючи з пристроєм, і доступний на всіх тарифних планах, зокрема й на безкоштовному.",
+   "date": "2026-12-02T08:59:00+00:00",
+   "image": "https://dev.ua/storage/images/43/43/56/26/derived/9b1ddec6f434d913c421cd8d121c3047.webp",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3194181",
@@ -886,5 +865,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-02T06:00:48.531000+00:00"
+ "last_regular": "2026-12-02T09:00:47.390046+00:00"
 }
