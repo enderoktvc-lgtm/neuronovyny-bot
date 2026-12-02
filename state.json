@@ -777,7 +777,15 @@
   "https://techcrunch.com/?p=3194388",
   "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
   "https://dev.ua/news/sybiha-rozviddani-starlink-1796229751",
-  "https://dev.ua/news/sybiha-rozviddani-starlink-1796229751"
+  "https://dev.ua/news/sybiha-rozviddani-starlink-1796229751",
+  "tg:aioftheday/5611",
+  "https://t.me/aioftheday/5611",
+  "tg:aioftheday/5612",
+  "https://t.me/aioftheday/5612",
+  "https://dev.ua/news/flesh-khaotychni-udary-1796230600",
+  "https://dev.ua/news/flesh-khaotychni-udary-1796230600",
+  "za-novim-rosiiskim-analogom-starlink-vid-kompaniyi-geoskan-stoyit-donka-putina",
+  "https://ain.ua/2026/12/02/za-novim-rosiiskim-analogom-starlink-vid-kompaniyi-geoskan-stoyit-donka-putina/"
  ],
  "recent_titles": [
   "🚨 Голодування через небезпечний ШІ",
@@ -819,6 +827,15 @@
    "date": "2026-12-02T09:30:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 8
+  },
+  {
+   "id": "tg:aioftheday/5612",
+   "title": "ChatGPT получил агента, который бронирует столики и следит за ценами",
+   "link": "https://t.me/aioftheday/5612",
+   "summary": "ChatGPT получил агента, который бронирует столики и следит за ценами\n\nDots вышел за пределы тарифа Pro: теперь агент OpenAI доступен подписчикам ChatGPT Plus, в том числе в Европе и Великобритании. Он работает через виртуальный компьютер и подключается к тысячам сервисов.\n\nАгент бронирует столики, заказывает продукты, пишет письма и следит за ценами. Текущие задачи можно контролировать и останавливать, а в США Dots разрешили оплачивать покупки через ChatGPT Wallet.\n\n🔗 Читать: https://shareai.space/blog/2026/chatgpt-poluchil-agenta-kotoryy-broniruet-stoliki-i-sledit-z",
+   "date": "2026-12-02T17:20:44+00:00",
+   "image": "https://cdn4.telesco.pe/file/clG3AudL2Z8_Qy2RIgNfx40Vb3ZfdXSxV4T7gFA6YXGT6uudHLyGSEY2gFAtB18uyskAj4FLGtx0ATPc8v3qET3MF7iYauskS3JhAfnbk6Hp7qBxdNEFRxhxTs-z5iD9meT2Im1mBI7bwbaY2xEPGsl-jZAiKfR1MVralIAgNyTRq2Iblwloqs85vvaqfOhRRzgZXlGuShtjWiGHDizSMpl1AJRRYyTQlp56uSImNgzYzVTzWOXQV-H7lOrFBdwvl_Tg9hgG-8dgdKNb-PAYx-OCTY0-7nqrMWamL1b_bp01DDTnl2HQhrMGiczMWThVesNA6q0A8YZlu2FrXNytHQ.jpg",
+   "score": 7
   },
   {
    "id": "https://techcrunch.com/?p=3194090",
