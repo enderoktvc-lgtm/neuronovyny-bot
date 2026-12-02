@@ -705,10 +705,13 @@
   "https://dev.ua/news/apple-prybrala-vsi-produkty-z-holovnoi-storinky-saitu-shchob-vshanuvaty-pamiat-vorrena-baffeta-1796210050",
   "https://dev.ua/news/apple-prybrala-vsi-produkty-z-holovnoi-storinky-saitu-shchob-vshanuvaty-pamiat-vorrena-baffeta-1796210050",
   "anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje",
-  "https://ain.ua/2026/12/02/anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje/"
+  "https://ain.ua/2026/12/02/anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje/",
+  "tg:aioftheday/5608",
+  "https://t.me/aioftheday/5608",
+  "https://dev.ua/news/nova-poshta-pershoiu-v-ukraini-zareiestruvala-svii-firmovyi-chervonyi-kolir-iak-torhovelnu-marku-1796211388",
+  "https://dev.ua/news/nova-poshta-pershoiu-v-ukraini-zareiestruvala-svii-firmovyi-chervonyi-kolir-iak-torhovelnu-marku-1796211388"
  ],
  "recent_titles": [
-  "📉 ШІ-релізи Китаю гальмують через США",
   "🚨 Нова хвиля небезпечних кібератак",
   "🚨 Голодування через небезпечний ШІ",
   "🚨 ШІ-тиск у Ubisoft: розробники б'ють на сполох",
@@ -727,18 +730,10 @@
   "🚀 Nvidia та SpaceX створюють космічні ШІ-сервери",
   "🤖 Google перетворить пошук на агента",
   "🤖 Claude тепер доступний для локальних дата-центрів",
-  "🤖 ШІ розкрив автора таємничих малюнків"
+  "🤖 ШІ розкрив автора таємничих малюнків",
+  "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/spacex-obiednuie-cursor-iz-grok-build-pislia-pohlynannia-za-60-mlrd-1796125552",
-   "title": "SpaceX об'єднує Cursor із Grok Build після поглинання за $60 млрд",
-   "link": "https://dev.ua/news/spacex-obiednuie-cursor-iz-grok-build-pislia-pohlynannia-za-60-mlrd-1796125552",
-   "summary": "Компанія SpaceX оголосила про об'єднання ШІ-редактора коду Cursor та власних інструментів для програмування під єдиним брендом Grok Build. Ребрендинг став логічним кроком після завершення угоди з придбання стартапу Cursor у серпні цього року.",
-   "date": "2026-12-01T12:03:00+00:00",
-   "image": "https://dev.ua/storage/images/79/66/71/67/derived/e3942cb3ec1ba03a7aeedb02e0c66829.webp",
-   "score": 7
-  },
   {
    "id": "https://www.theverge.com/?p=1048093",
    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
@@ -755,6 +750,15 @@
    "summary": "Anthropic випустила окремий застосунок Claude для Apple Watch. Тепер користувачі можуть спілкуватися з ШІ-чатботом голосом безпосередньо через годинник, не відкриваючи застосунок на смартфоні. Користувачі можуть почати нову голосову розмову з Claude або продовжити попередній чат. Під час спілкування екран годинника показує, що саме робить чатбот: слухає запитання, обмірковує відповідь чи говорить, повідомили в компанії. Як працює Claude на Apple Watch Для роботи застосунку потрібен годтнник із watchOS 26 або новішою версією системи, а також iPhone з останньою версією Claude. Спочатку необхідно встановити або оновити Claude на iPhone та увійти до свого облікового запису. Після цього застосунок можна відкрити на Apple Watch. Якщо він не зʼявився автоматично, його можна встановити через застосунок Watch на смартфоні. Після першого налаштування Claude працюватиме навіть без iPhone поруч, якщо годинник підключений до Wi-Fi або мобільної мережі. Однак приблизно раз на два тижні для повторної авторизації знадобиться смартфон. У налаштуваннях можна вибрати модель Claude, змінити голос, мову та швидкість мовлення. Також користувачі можуть регулювати гучність, вимикати мікрофон і завершувати розмову. Claude також може отримувати доступ до геолокації користувача, календаря та нагадувань. Вихід Claude на Apple Watch відбувається на тлі зростання інтересу технологічних компаній до пристроїв зі штучним інтелектом, пише TechCrunch. Зокрема, OpenAI працює над власним ШІ-пристроєм, а Apple та",
    "date": "2026-12-02T13:30:31+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-02/Nziz2OLv28QT8rSzigZlgvI312pktsf6XoZyn0cs.webp",
+   "score": 6
+  },
+  {
+   "id": "tg:aioftheday/5608",
+   "title": "Google выпустил CellGemma для прогноза реакции клеток на лекарства",
+   "link": "https://t.me/aioftheday/5608",
+   "summary": "Google выпустил CellGemma для прогноза реакции клеток на лекарства\n\nМодель обучили на данных о 564 миллионах состояний клеток. С её помощью можно проверять тысячи препаратов на компьютере и выбирать самые перспективные для опытов в лаборатории. Для запуска нужно около 18 ГБ видеопамяти.\n\nУчёные проверили с CellGemma 15 тысяч препаратов и нашли несколько, которые сделали клетки рака щитовидной железы уязвимыми для иммунотерапии. Результат подтвердили в лаборатории. После обработки препаратом иммунные клетки смогли распознать и уничтожить опухолевые клетки, с которыми раньше не справлялись.\n\nВеса лежат на Hugging Face.\n\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "date": "2026-12-02T11:50:06+00:00",
+   "image": null,
    "score": 6
   },
   {
@@ -885,5 +889,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-02T09:00:47.390046+00:00"
+ "last_regular": "2026-12-02T12:00:51.244346+00:00"
 }
