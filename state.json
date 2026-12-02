@@ -785,7 +785,9 @@
   "https://dev.ua/news/flesh-khaotychni-udary-1796230600",
   "https://dev.ua/news/flesh-khaotychni-udary-1796230600",
   "za-novim-rosiiskim-analogom-starlink-vid-kompaniyi-geoskan-stoyit-donka-putina",
-  "https://ain.ua/2026/12/02/za-novim-rosiiskim-analogom-starlink-vid-kompaniyi-geoskan-stoyit-donka-putina/"
+  "https://ain.ua/2026/12/02/za-novim-rosiiskim-analogom-starlink-vid-kompaniyi-geoskan-stoyit-donka-putina/",
+  "https://techcrunch.com/?p=3194377",
+  "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
  ],
  "recent_titles": [
   "🚨 Голодування через небезпечний ШІ",
@@ -810,42 +812,6 @@
   "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
-   "title": "Гендиректор Nvidia Дженсен Хуанг після 11-годинного допиту в Конгресі визнав, що частина чипів компанії потрапила до Китаю",
-   "link": "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
-   "summary": "Дженсен Хуанг під час закритих слухань у Конгресі США визнав під присягою, що частина напівпровідників компанії була нелегально перенаправлена до Китаю. Ця заява суперечить його попереднім публічним запереченням контрабанди та стала підсумком понад 11-годинного допиту законодавцями.",
-   "date": "2026-12-02T13:03:00+00:00",
-   "image": "https://dev.ua/storage/images/13/89/74/47/derived/64853bad3b54149540cbae0f5ceb7d63.webp",
-   "score": 8
-  },
-  {
-   "id": "https://www.theverge.com/?p=1048500",
-   "title": "OpenAI just dropped the cost of Dots by $80 a month",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-   "summary": "Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced . OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the UK, and Switzerland, and the ChatGPT mobile app is getting a redesign to help you access Dots more easily. Dots are personal AI assistants that are designed to be always-on agents that you can hand tasks over to. My colleague Allison Johnson, who tested Dots shortly after they were released, said … Read the full story at The Verge.",
-   "date": "2026-12-02T09:30:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 8
-  },
-  {
-   "id": "tg:aioftheday/5612",
-   "title": "ChatGPT получил агента, который бронирует столики и следит за ценами",
-   "link": "https://t.me/aioftheday/5612",
-   "summary": "ChatGPT получил агента, который бронирует столики и следит за ценами\n\nDots вышел за пределы тарифа Pro: теперь агент OpenAI доступен подписчикам ChatGPT Plus, в том числе в Европе и Великобритании. Он работает через виртуальный компьютер и подключается к тысячам сервисов.\n\nАгент бронирует столики, заказывает продукты, пишет письма и следит за ценами. Текущие задачи можно контролировать и останавливать, а в США Dots разрешили оплачивать покупки через ChatGPT Wallet.\n\n🔗 Читать: https://shareai.space/blog/2026/chatgpt-poluchil-agenta-kotoryy-broniruet-stoliki-i-sledit-z",
-   "date": "2026-12-02T17:20:44+00:00",
-   "image": "https://cdn4.telesco.pe/file/clG3AudL2Z8_Qy2RIgNfx40Vb3ZfdXSxV4T7gFA6YXGT6uudHLyGSEY2gFAtB18uyskAj4FLGtx0ATPc8v3qET3MF7iYauskS3JhAfnbk6Hp7qBxdNEFRxhxTs-z5iD9meT2Im1mBI7bwbaY2xEPGsl-jZAiKfR1MVralIAgNyTRq2Iblwloqs85vvaqfOhRRzgZXlGuShtjWiGHDizSMpl1AJRRYyTQlp56uSImNgzYzVTzWOXQV-H7lOrFBdwvl_Tg9hgG-8dgdKNb-PAYx-OCTY0-7nqrMWamL1b_bp01DDTnl2HQhrMGiczMWThVesNA6q0A8YZlu2FrXNytHQ.jpg",
-   "score": 7
-  },
-  {
-   "id": "https://techcrunch.com/?p=3194090",
-   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-   "date": "2026-12-02T13:00:00+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://www.theverge.com/?p=1048699",
    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
@@ -955,15 +921,6 @@
    "score": 6
   },
   {
-   "id": "https://techcrunch.com/?p=3193377",
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-   "date": "2026-12-01T17:45:00+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1048416",
    "title": "Google will allow you to opt out of AI training without losing your search history",
    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
@@ -971,6 +928,15 @@
    "date": "2026-12-01T17:15:33-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3194377",
+   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+   "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+   "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+   "date": "2026-12-02T17:02:00+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/superhuman-hoop-1796228415",
