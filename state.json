@@ -693,7 +693,9 @@
   "https://dev.ua/news/ruska-matroshka-polamala-sait-dtek-1796204806",
   "https://dev.ua/news/ruska-matroshka-polamala-sait-dtek-1796204806",
   "https://dev.ua/news/sanktsii-velykobrytanii-1796203516",
-  "https://dev.ua/news/sanktsii-velykobrytanii-1796203516"
+  "https://dev.ua/news/sanktsii-velykobrytanii-1796203516",
+  "ceo-palantir-zaiaviv-shho-yizdit-iz-18-oxoronciami-cerez-zagrozi-z-boku-rosiyi",
+  "https://ain.ua/2026/12/02/ceo-palantir-zaiaviv-shho-yizdit-iz-18-oxoronciami-cerez-zagrozi-z-boku-rosiyi/"
  ],
  "recent_titles": [
   "📉 ШІ-релізи Китаю гальмують через США",
@@ -725,15 +727,6 @@
    "summary": "Компанія SpaceX оголосила про об'єднання ШІ-редактора коду Cursor та власних інструментів для програмування під єдиним брендом Grok Build. Ребрендинг став логічним кроком після завершення угоди з придбання стартапу Cursor у серпні цього року.",
    "date": "2026-12-01T12:03:00+00:00",
    "image": "https://dev.ua/storage/images/79/66/71/67/derived/e3942cb3ec1ba03a7aeedb02e0c66829.webp",
-   "score": 7
-  },
-  {
-   "id": "https://www.technologyreview.com/?p=1150237",
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, healthcare and the global financial industry. The lab’s breakthrough is in lattice cryptography, which hides secrets inside high-dimensional grids that are easy to navigate if you have a secret key, but very hard to solve if you don’t. It has attracted renewed interest in recent years as part of a move cryptography that will be able to withstand attacks from future quantum computers. This has been driven by the concern that these theoretical quantum computers will be able to solve math problems like factoring much more quickly than classical computers, and therefore render useless widely used cryptography systems like RSA, which rely on the difficulty of factoring large numbers. It was rumored that one of the AI labs had found a way to do this without a quantum computer—ironically, Anthropic’s breakthrough actually applies to the technology that’s being brought in to replace RSA. In a statement , Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two “post-quantum” standards (called ML-KEM an",
-   "date": "2026-12-01T10:25:16+00:00",
-   "image": null,
    "score": 7
   },
   {
