@@ -793,7 +793,9 @@
   "https://www.theverge.com/?p=1048977",
   "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
   "https://openai.com/index/the-demand-for-frontier-intelligence",
-  "https://openai.com/index/the-demand-for-frontier-intelligence"
+  "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "https://techcrunch.com/?p=3194381",
+  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
  ],
  "recent_titles": [
   "🚨 ШІ-моделі для безпеки Японії",
@@ -818,6 +820,15 @@
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3194381",
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "date": "2026-12-02T20:46:53+00:00",
+   "image": null,
+   "score": 7
+  },
   {
    "id": "https://techcrunch.com/?p=3194388",
    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
@@ -968,15 +979,6 @@
    "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
    "date": "2026-12-01T23:25:16+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3194135",
-   "title": "There’s a lot of open-source robotics data all of a sudden",
-   "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-   "date": "2026-12-01T20:50:04+00:00",
    "image": null,
    "score": 5
   }
