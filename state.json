@@ -709,7 +709,13 @@
   "tg:aioftheday/5608",
   "https://t.me/aioftheday/5608",
   "https://dev.ua/news/nova-poshta-pershoiu-v-ukraini-zareiestruvala-svii-firmovyi-chervonyi-kolir-iak-torhovelnu-marku-1796211388",
-  "https://dev.ua/news/nova-poshta-pershoiu-v-ukraini-zareiestruvala-svii-firmovyi-chervonyi-kolir-iak-torhovelnu-marku-1796211388"
+  "https://dev.ua/news/nova-poshta-pershoiu-v-ukraini-zareiestruvala-svii-firmovyi-chervonyi-kolir-iak-torhovelnu-marku-1796211388",
+  "https://www.theverge.com/?p=1048580",
+  "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+  "https://www.theverge.com/?p=1048495",
+  "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+  "https://dev.ua/news/bezkoshtovnyi-proizd-1796212034",
+  "https://dev.ua/news/bezkoshtovnyi-proizd-1796212034"
  ],
  "recent_titles": [
   "🚨 Нова хвиля небезпечних кібератак",
@@ -804,15 +810,6 @@
    "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch . It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI training across Google's services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate. Here's how Google explained the change: We're introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future … Read the full story at The Verge.",
    "date": "2026-12-01T17:15:33-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
-   "id": "tg:aioftheday/5602",
-   "title": "Cursor теперь Grok Build",
-   "link": "https://t.me/aioftheday/5602",
-   "summary": "Cursor теперь Grok Build\n\nПользователи Cursor могут остаться на прежнем тарифе. У Grok Build есть бесплатный план с лимитом запросов. Платная подписка начинается с 8 долларов. Claude и Gemini доступны с тарифа Premium за 30 долларов в месяц, плюс отдельная плата за запросы.\n\nhttps://grok.com/news/cursor-is-now-grok-build",
-   "date": "2026-12-01T12:29:38+00:00",
-   "image": null,
    "score": 6
   },
   {
