@@ -787,10 +787,13 @@
   "za-novim-rosiiskim-analogom-starlink-vid-kompaniyi-geoskan-stoyit-donka-putina",
   "https://ain.ua/2026/12/02/za-novim-rosiiskim-analogom-starlink-vid-kompaniyi-geoskan-stoyit-donka-putina/",
   "https://techcrunch.com/?p=3194377",
-  "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+  "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+  "https://techcrunch.com/?p=3194462",
+  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "https://www.theverge.com/?p=1048977",
+  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
  ],
  "recent_titles": [
-  "🚨 ШІ-тиск у Ubisoft: розробники б'ють на сполох",
   "🚨 ШІ-моделі для безпеки Японії",
   "🧵 Маркетолог створив ШІ-застосунок для вишивки",
   "🤖 Роботизований комплекс проїхав 90% шляху на ШІ",
@@ -809,7 +812,8 @@
   "🤖 ШІ розкрив автора таємничих малюнків",
   "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build",
   "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo",
-  "🚨 Instagram прибирає з рекомендацій немарковане ШІ-відео"
+  "🚨 Instagram прибирає з рекомендацій немарковане ШІ-відео",
+  "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину"
  ],
  "queue": [
   {
@@ -975,6 +979,8 @@
    "score": 5
   }
  ],
- "urgent_log": [],
+ "urgent_log": [
+  "2026-12-02T19:30:37.588913+00:00"
+ ],
  "last_regular": "2026-12-02T18:30:38.962898+00:00"
 }
