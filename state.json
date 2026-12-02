@@ -695,7 +695,11 @@
   "https://dev.ua/news/sanktsii-velykobrytanii-1796203516",
   "https://dev.ua/news/sanktsii-velykobrytanii-1796203516",
   "ceo-palantir-zaiaviv-shho-yizdit-iz-18-oxoronciami-cerez-zagrozi-z-boku-rosiyi",
-  "https://ain.ua/2026/12/02/ceo-palantir-zaiaviv-shho-yizdit-iz-18-oxoronciami-cerez-zagrozi-z-boku-rosiyi/"
+  "https://ain.ua/2026/12/02/ceo-palantir-zaiaviv-shho-yizdit-iz-18-oxoronciami-cerez-zagrozi-z-boku-rosiyi/",
+  "https://dev.ua/news/hydra-zmiyar-1796207702",
+  "https://dev.ua/news/hydra-zmiyar-1796207702",
+  "https://dev.ua/news/reliz-walk-hero-1796207176",
+  "https://dev.ua/news/reliz-walk-hero-1796207176"
  ],
  "recent_titles": [
   "📉 ШІ-релізи Китаю гальмують через США",
@@ -862,15 +866,6 @@
    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information. DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain. The shift is already taking place. In McKinsey’s August 2026 survey , 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025. “These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.” Key findings from the report include: AI agents introduce a fundamentally different risk model because they can access data, invoke tools, an",
    "date": "2026-12-01T13:00:00+00:00",
    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/chomu-u-2026-rotsi-zdatnist-navchatysia-stala-vazhlyvishoiu-za-dosvid-1796120809",
-   "title": "Епоха AI та швидких змін: чому у 2026 році здатність навчатися стала важливішою за досвід",
-   "link": "https://dev.ua/news/chomu-u-2026-rotsi-zdatnist-navchatysia-stala-vazhlyvishoiu-za-dosvid-1796120809",
-   "summary": "Ще кілька років тому багаторічний досвід роботи, глибока експертиза та знання конкретних технологій були одними з головних показників професійної цінності IT-спеціаліста. Але у 2026 році правила гри поступово змінюються. Штучний інтелект автоматизує звичні процеси, інструменти оновлюються швидше, ніж будь-коли, а навички, які вчора вважалися конкурентною перевагою, сьогодні можуть потребувати переосмислення. Чи означає це, що досвід втрачає значення? Зовсім ні. Проте дедалі важливішою стає здатність людини постійно навчатися, адаптуватися та застосовувати нові знання на практиці. І саме тут роль HR виходить далеко за межі організації корпоративних тренінгів.",
-   "date": "2026-12-01T10:36:00+00:00",
-   "image": "https://dev.ua/storage/images/28/70/55/29/derived/16336869beecf6dfe192e5713a0bd55c.webp",
    "score": 5
   }
  ],
