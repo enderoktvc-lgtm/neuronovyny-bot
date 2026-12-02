@@ -664,7 +664,6 @@
   "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
  ],
  "recent_titles": [
-  "🚨 Злам хмари ВПС США",
   "🛑 Nvidia перекрила китаю доступ до чіпів",
   "📉 ШІ-релізи Китаю гальмують через США",
   "🚨 Нова хвиля небезпечних кібератак",
@@ -683,45 +682,10 @@
   "🚨 Залежність від ChatGPT: з'явилися групи підтримки",
   "🚨 Apple позивається до OpenAI через таємниці",
   "🚀 Nvidia та SpaceX створюють космічні ШІ-сервери",
-  "🤖 Google перетворить пошук на агента"
+  "🤖 Google перетворить пошук на агента",
+  "🤖 Claude тепер доступний для локальних дата-центрів"
  ],
  "queue": [
-  {
-   "id": "https://www.theverge.com/?p=1048360",
-   "title": "Anthropic seemed poised to end privacy — then its research dropped",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-   "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms , financial infrastructure, and cryptocurrency. With the release of new research, however, Anthropic says the standard underpinning the internet as we know it is safe for now. Instead, internal AI models have flagged a gap in the armor of post-quantum computing, a system scientists had thought was ultra-durable. That's not exactly a good result … Read the full story at The Verge.",
-   "date": "2026-12-01T16:07:43-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 7
-  },
-  {
-   "id": "https://techcrunch.com/?p=3193921",
-   "title": "Huang defends China chip strategy, denies national security violations",
-   "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-   "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-   "date": "2026-12-01T15:10:22+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/oksfordskyi-slovnyk-obrav-slopaganda-slovom-2026-roku-1796134494",
-   "title": "Оксфордський словник обрав «slopaganda» словом 2026 року",
-   "link": "https://dev.ua/news/oksfordskyi-slovnyk-obrav-slopaganda-slovom-2026-roku-1796134494",
-   "summary": "Оксфордський словник назвав словом 2026 року термін «slopaganda», який позначає низькоякісну пропаганду, згенеровану штучним інтелектом. За даними укладачів, відносна частота вживання цього слова зросла на 1300% порівняно з 2025 роком.",
-   "date": "2026-12-01T14:23:00+00:00",
-   "image": "https://dev.ua/storage/images/77/36/78/97/derived/81725690a7a7a2a19b26713714ba5081.webp",
-   "score": 7
-  },
-  {
-   "id": "https://techcrunch.com/?p=3193596",
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-   "date": "2026-12-01T14:00:00+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/kyber-galaxy-1796130114",
    "title": "Nvidia збирається запустити на орбіту суперкомп’ютер Kyber Galaxy для космічних центрів обробки даних",
@@ -922,5 +886,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-01T20:49:16.980165+00:00"
+ "last_regular": "2026-12-02T06:00:48.531000+00:00"
 }
