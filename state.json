@@ -665,7 +665,11 @@
   "https://dev.ua/news/koly-zapustytsia-novabank-1796192189",
   "https://dev.ua/news/koly-zapustytsia-novabank-1796192189",
   "https://dev.ua/news/vaibkod-gta-ne-deshevyi-1796190407",
-  "https://dev.ua/news/vaibkod-gta-ne-deshevyi-1796190407"
+  "https://dev.ua/news/vaibkod-gta-ne-deshevyi-1796190407",
+  "tg:aioftheday/5606",
+  "https://t.me/aioftheday/5606",
+  "https://dev.ua/news/nerobochyi-skandal-iz-robochymy-naslidkamy-1796190236",
+  "https://dev.ua/news/nerobochyi-skandal-iz-robochymy-naslidkamy-1796190236"
  ],
  "recent_titles": [
   "🛑 Nvidia перекрила китаю доступ до чіпів",
@@ -690,6 +694,15 @@
   "🤖 Claude тепер доступний для локальних дата-центрів"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5606",
+   "title": "Amazon выпустил открытую модель Ergo на 1 триллион параметров ",
+   "link": "https://t.me/aioftheday/5606",
+   "summary": "Amazon выпустил открытую модель Ergo на 1 триллион параметров \n\nЗаявлена как модель для разработки и многоходового решения рабочих задач.\n\nMoE-архитектура на 55 миллиардов активных параметров.\n\nВ облаке Amazon миллион входных токенов стоит 1 доллар, выходных — 3 доллара. По внутренним замерам, выдаёт больше 400 токенов в секунду, а в турборежиме до 2200. Турборежим пока доступен только в ограниченном тесте. \n\nВеса лежат на Hugging Face.\n\nhttps://www.aboutamazon.com/amazon-ergo",
+   "date": "2026-12-02T06:35:22+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/kyber-galaxy-1796130114",
    "title": "Nvidia збирається запустити на орбіту суперкомп’ютер Kyber Galaxy для космічних центрів обробки даних",
