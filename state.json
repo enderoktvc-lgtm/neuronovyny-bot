@@ -806,7 +806,6 @@
   "https://openai.com/index/joint-statement-post-quantum-cryptography"
  ],
  "recent_titles": [
-  "🚨 ШІ-моделі для безпеки Японії",
   "🧵 Маркетолог створив ШІ-застосунок для вишивки",
   "🤖 Роботизований комплекс проїхав 90% шляху на ШІ",
   "⚡️ Amazon кидає виклик Nvidia",
@@ -825,18 +824,10 @@
   "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build",
   "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo",
   "🚨 Instagram прибирає з рекомендацій немарковане ШІ-відео",
-  "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину"
+  "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
+  "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3194381",
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "date": "2026-12-02T20:46:53+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://techcrunch.com/?p=3194388",
    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
@@ -958,5 +949,5 @@
  "urgent_log": [
   "2026-12-02T19:30:37.588913+00:00"
  ],
- "last_regular": "2026-12-02T18:30:38.962898+00:00"
+ "last_regular": "2026-12-03T06:00:47.080051+00:00"
 }
