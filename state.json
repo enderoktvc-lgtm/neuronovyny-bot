@@ -837,7 +837,13 @@
   "ukrayinski-tenderi-z-prozorro-publikuvatimut-na-portali-jes",
   "https://ain.ua/2026/12/03/ukrayinski-tenderi-z-prozorro-publikuvatimut-na-portali-jes/",
   "https://dev.ua/news/zvychainu-konsol-xbox-teper-mozhna-vykorystovuvaty-dlia-rozrobky-ihor-1796288753",
-  "https://dev.ua/news/zvychainu-konsol-xbox-teper-mozhna-vykorystovuvaty-dlia-rozrobky-ihor-1796288753"
+  "https://dev.ua/news/zvychainu-konsol-xbox-teper-mozhna-vykorystovuvaty-dlia-rozrobky-ihor-1796288753",
+  "tg:aioftheday/5615",
+  "https://t.me/aioftheday/5615",
+  "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
+  "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
+  "tramplin-dlia-zrostannia-cogo-investiciyi-v-sport-navcili-mene-pro-it-biznes",
+  "https://ain.ua/2026/12/02/tramplin-dlia-zrostannia-cogo-investiciyi-v-sport-navcili-mene-pro-it-biznes/"
  ],
  "recent_titles": [
   "🤖 Роботизований комплекс проїхав 90% шляху на ШІ",
@@ -935,6 +941,15 @@
    "score": 6
   },
   {
+   "id": "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
+   "title": "Головний юрист Nvidia дав свідчення в Конгресі США, які поставили під сумнів слова Дженсена Хуанга",
+   "link": "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
+   "summary": "Під час розмови з американськими конгресменами CEO Nvidia Дженсен Хуанг часто відповідав, що не знає або не пам’ятає подробиць, і переадресовував запитання головному юристу компанії Тіму Тетеру. Але коли законодавці поспілкувалися із самим Тетером, у них виникло ще більше запитань до гендиректора Nvidia.",
+   "date": "2026-12-03T09:52:00+00:00",
+   "image": "https://dev.ua/storage/images/20/32/60/14/derived/f21e9985c686cbd081b26213cecebb65.webp",
+   "score": 5
+  },
+  {
    "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
    "title": "The demand for frontier intelligence",
    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -968,15 +983,6 @@
    "summary": "Генеральний директор NVIDIA Дженсен Хуанг під час закритих слухань у Конгресі США вперше визнав, що чипи компанії контрабандою потрапляли до Китаю. Раніше він відкидав повідомлення про нелегальні постачання. Про це пише Financial Times із посиланням на конгресменів, які брали участь у слуханнях. Засідання тривало 11 годин. Після нього представники Республіканської та Демократичної партій розкритикували відповіді Хуанга й сказали, що він недостатньо серйозно ставиться до ризиків для національної безпеки США. За словами голови комітету Палати представників із питань Китаю Джона Муленара, Хуанг відмовився від своєї попередньої позиції, що повідомлення про контрабанду чипів — це «фейкові новини». Він також помʼякшив заперечення проти законодавства, спрямованого на припинення таких постачань. Водночас визнання контрабанди не означало підтвердження причетності конкретного покупця NVIDIA — сінгапурської Megaspeed. США розслідують підозри, що ця компанія переправляла чипи до Китаю після закупівель у NVIDIA на мільярди доларів. Megaspeed заперечує ці звинувачення. На початку слухань Хуанг заявив, що, наскільки йому відомо, Megaspeed не перенаправляла чипи до Китаю. За словами Муленара, чіткого пояснення щодо ролі цієї компанії конгресмени так і не отримали. Чому Конгрес перевіряє звʼязки Хуанга Однією з тем слухань були стосунки Хуанга з Еліс Хуан (Хуан Ле), яка працювала в Megaspeed і яку підозрюють у звʼязках із китайською розвідкою. Керівник NVIDIA сказав, що не вважає її китайсько",
    "date": "2026-12-02T14:46:16+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-02/QfhF17OX6FdMZqDHNO7IwhhcQDcwKsClAxdrVpiy.webp",
-   "score": 5
-  },
-  {
-   "id": "tg:aioftheday/5607",
-   "title": "Модели Google впервые обогнали по тратам модели Anthropic на OpenRouter.",
-   "link": "https://t.me/aioftheday/5607",
-   "summary": "Модели Google впервые обогнали по тратам модели Anthropic на OpenRouter.\n\nhttps://lnkd.in/p/eXBbeXGa",
-   "date": "2026-12-02T09:41:31+00:00",
-   "image": "https://cdn4.telesco.pe/file/vYNUFBi66Q_gKhBMsFvYIVdXQdxTYiwfHjNHyrESgJ_BzcJVPxb_Wa6E-P2695d1maEGE7mxwmuMFsDeNy9LDlX3VHcTMn4yydsJFC4bsSfiVAAoDwyasG5YO1BhuzZ3ma0o61yb1AU0LbnBHeo_ESralCyyDPSfTSkZF4GHQbGV8u-Xgy4Skk_4Rpr3OIPtfla37XTkYDmy6h2dqN3-US8BVkpuVlS8VhgQofCt1M5UPBCcE6n2PaiR8_BBj1eAZIZiRR-VpPipo0Khz60HfdqhDoiz7wmX3KdDB0adXLbkAn0eX5XhlEOfWc1j_jg6QxxDkhSozevFDHBdImafbA.jpg",
    "score": 5
   }
  ],
