@@ -967,7 +967,9 @@
   "https://www.theverge.com/?p=1049817",
   "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "https://techcrunch.com/?p=3194990",
+  "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
  ],
  "recent_titles": [
   "🤖 Підписки на ШІ ще не гарантують прибуток",
@@ -1063,6 +1065,15 @@
    "date": "2026-12-03T06:14:00+00:00",
    "image": "https://dev.ua/storage/images/23/66/92/65/derived/a804c8091821852bacc921f77a002ade.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3194990",
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+   "date": "2026-12-03T22:22:38+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
