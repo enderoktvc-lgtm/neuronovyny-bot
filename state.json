@@ -863,7 +863,11 @@
   "https://dev.ua/news/ponad-try-misiatsi-bez-zarplaty-zvilneni-aitivtsi-unicorn-nest-denysa-dovhopoloho-publichno-vymahaiut-vyplatyty-zarplaty-shcho-vidbuvaietsia-zi-startapom-i-shcho-kazhe-zasnovnyk-1796298081",
   "https://dev.ua/news/ponad-try-misiatsi-bez-zarplaty-zvilneni-aitivtsi-unicorn-nest-denysa-dovhopoloho-publichno-vymahaiut-vyplatyty-zarplaty-shcho-vidbuvaietsia-zi-startapom-i-shcho-kazhe-zasnovnyk-1796298081",
   "xbox-dozvolila-rozrobliati-igri-na-zvicainix-konsoliax",
-  "https://ain.ua/2026/12/03/xbox-dozvolila-rozrobliati-igri-na-zvicainix-konsoliax/"
+  "https://ain.ua/2026/12/03/xbox-dozvolila-rozrobliati-igri-na-zvicainix-konsoliax/",
+  "https://dev.ua/news/novyi-antyfrod-freimvork-ukrainskoho-fintekh-eksperta-maksyma-trubiia-poklykanyi-usunuty-prohalyny-v-systemakh-bezpeky-tysiach-finansovykh-ustanov-ssha-1796299406",
+  "https://dev.ua/news/novyi-antyfrod-freimvork-ukrainskoho-fintekh-eksperta-maksyma-trubiia-poklykanyi-usunuty-prohalyny-v-systemakh-bezpeky-tysiach-finansovykh-ustanov-ssha-1796299406",
+  "https://dev.ua/news/deephoard-1796298564",
+  "https://dev.ua/news/deephoard-1796298564"
  ],
  "recent_titles": [
   "⚡️ Amazon кидає виклик Nvidia",
@@ -941,6 +945,15 @@
    "date": "2026-12-02T13:01:50+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/deephoard-1796298564",
+   "title": "Українець створив нейромережу DeepHoard для пошуку прізвищ у старих архівах і знайшов понад 2200 родичів за пів року",
+   "link": "https://dev.ua/news/deephoard-1796298564",
+   "summary": "Студент та розробник Денис Градов створив і виклав у відкритий доступ на GitHub інструмент DeepHoard — нейромережу, яка шукає потрібні прізвища на відсканованих сторінках рукописних метричних книг 1780–1920-х років. За допомогою власного ШІ-рішення автор проаналізував понад 2,5 млн архівних сканів і за пів року розширив своє родинне дерево із 70 до 2288 кровних родичів.",
+   "date": "2026-12-03T12:15:00+00:00",
+   "image": "https://dev.ua/storage/images/22/97/71/96/derived/b8ddaca1907be71ec8b55cdcac732644.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
