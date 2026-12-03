@@ -933,7 +933,11 @@
   "https://dev.ua/news/pivnichnokoreiska-ferma-noutbukiv-1796314080",
   "https://dev.ua/news/pivnichnokoreiska-ferma-noutbukiv-1796314080",
   "cipi-nvidia-vikoristali-dlia-navcannia-si-kitaiskogo-suputnika-iakii-iran-zaluciv-do-atak-na-bazi-ssa",
-  "https://ain.ua/2026/12/03/cipi-nvidia-vikoristali-dlia-navcannia-si-kitaiskogo-suputnika-iakii-iran-zaluciv-do-atak-na-bazi-ssa/"
+  "https://ain.ua/2026/12/03/cipi-nvidia-vikoristali-dlia-navcannia-si-kitaiskogo-suputnika-iakii-iran-zaluciv-do-atak-na-bazi-ssa/",
+  "https://techcrunch.com/?p=3194880",
+  "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+  "https://www.theverge.com/?p=1049434",
+  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
  ],
  "recent_titles": [
   "🤖 Amazon випустила свій офісний пакет із ШІ",
@@ -977,6 +981,15 @@
    "score": 6
   },
   {
+   "id": "https://techcrunch.com/?p=3194880",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+   "date": "2026-12-03T16:40:08+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
    "title": "Китайська компанія, яка допомагала рф у війні, використала чипи Nvidia для навчання ШІ супутникової системи, яку Іран згодом використав проти США",
    "link": "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
@@ -986,21 +999,21 @@
    "score": 6
   },
   {
+   "id": "https://www.theverge.com/?p=1049434",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is \"far along in the process of removing\" most unapproved chatbot toys that are targeted at children from its website. The US PIRG Education Fund is a nonprofit consumer research organization that tested several AI-enabled toys last year that are designed to have conversations with children, with simila … Read the full story at The Verge.",
+   "date": "2026-12-03T11:24:27-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/bulbashka-shi-1796278241",
    "title": "Одна з моделей оцінила ймовірність бульбашки на ринку ШІ у 97%. Дослідники проаналізували майже 800 000 статей The Economist",
    "link": "https://dev.ua/news/bulbashka-shi-1796278241",
    "summary": "Дослідники з University of Cambridge та London Business School виявили ознаки фінансової бульбашки на ринку акцій компаній, пов’язаних зі штучним інтелектом. Одна з моделей оцінила ймовірність її наявності у вересні 2026 року в 97%. Два альтернативні методи дали значно нижчий результат — близько 40%.",
    "date": "2026-12-03T06:14:00+00:00",
    "image": "https://dev.ua/storage/images/23/66/92/65/derived/a804c8091821852bacc921f77a002ade.webp",
-   "score": 6
-  },
-  {
-   "id": "https://techcrunch.com/?p=3194388",
-   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-   "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-   "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-   "date": "2026-12-02T16:55:23+00:00",
-   "image": null,
    "score": 6
   },
   {
@@ -1073,15 +1086,6 @@
    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
    "date": "2026-12-02T17:02:00+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/superhuman-hoop-1796228415",
-   "title": "Superhuman придбала Hoop і розробляє сервіс, який збиратиме робочі завдання та дозволить доручати їх ШІ",
-   "link": "https://dev.ua/news/superhuman-hoop-1796228415",
-   "summary": "Superhuman (раніше Grammarly) придбала ШІ-таск-менеджер Hoop, який створили колишні топменеджери Trello. Компанія розробляє на його основі власний сервіс Superhuman Tasks, який збиратиме робочі завдання користувача в одному місці та дозволить делегувати їх виконання штучному інтелекту.",
-   "date": "2026-12-02T16:37:00+00:00",
-   "image": "https://dev.ua/storage/images/47/77/09/47/derived/679d0328b417fbf21a4d61f318934d81.webp",
    "score": 5
   }
  ],
