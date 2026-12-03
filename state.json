@@ -885,7 +885,17 @@
   "tg:itcua/60511",
   "https://t.me/itcua/60511",
   "https://dev.ua/news/bitkoin-vpav-1796302961",
-  "https://dev.ua/news/bitkoin-vpav-1796302961"
+  "https://dev.ua/news/bitkoin-vpav-1796302961",
+  "https://dev.ua/news/luxaid-challenge-fund-1796305429",
+  "https://dev.ua/news/luxaid-challenge-fund-1796305429",
+  "https://dev.ua/news/headway-kse",
+  "https://dev.ua/news/headway-kse",
+  "https://dev.ua/news/amazon-i-blue-origin-uklaly-rekordnyi-v-istorii-kontrakt-1796303970",
+  "https://dev.ua/news/amazon-i-blue-origin-uklaly-rekordnyi-v-istorii-kontrakt-1796303970",
+  "https://dev.ua/news/linkedin-1796304805",
+  "https://dev.ua/news/linkedin-1796304805",
+  "rosiia-atakuvala-kiyiv-dronami-z-avtonomnim-navedenniam-xto-stoyit-za-cimi-rozrobkami-doslidzennia-ain-i-molfar",
+  "https://ain.ua/2026/12/03/rosiia-atakuvala-kiyiv-dronami-z-avtonomnim-navedenniam-xto-stoyit-za-cimi-rozrobkami-doslidzennia-ain-i-molfar/"
  ],
  "recent_titles": [
   "⚡️ Amazon кидає виклик Nvidia",
@@ -910,6 +920,15 @@
   "🤖 ШІ-агенти від OpenAI тепер доступні у фоні"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/linkedin-1796304805",
+   "title": "Майже 40% дописів у LinkedIn написані ШІ. Дослідники проаналізували понад 10 млн публікацій",
+   "link": "https://dev.ua/news/linkedin-1796304805",
+   "summary": "Близько 40% дописів у LinkedIn, опублікованих із травня до жовтня 2026 року, були повністю створені штучним інтелектом. Ще приблизно 5% могли поєднувати текст людини та ШІ. Про це свідчить дослідження компанії GPTZero, яка розробляє інструменти для виявлення ШІ-контенту.",
+   "date": "2026-12-03T13:37:00+00:00",
+   "image": "https://dev.ua/storage/images/35/92/89/13/derived/759af28948597f25fca60276a17cd869.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/bulbashka-shi-1796278241",
    "title": "Одна з моделей оцінила ймовірність бульбашки на ринку ШІ у 97%. Дослідники проаналізували майже 800 000 статей The Economist",
@@ -944,15 +963,6 @@
    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
    "date": "2026-12-02T14:35:00+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
-   "title": "Nvidia прогнулася під «суперінтелект» Трампа",
-   "link": "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
-   "summary": "На конференції розробників GTC у Вашингтоні керівництво компанії Nvidia почало активно вживати термін «суперінтелект» замість звичного «штучного інтелекту». Таким чином чипмейкер адаптується до нової офіційної термінології адміністрації президента США Дональда Трампа.",
-   "date": "2026-12-02T13:40:00+00:00",
-   "image": "https://dev.ua/storage/images/15/29/94/74/derived/df30abf756128aec080795727c7b34a0.webp",
    "score": 6
   },
   {
