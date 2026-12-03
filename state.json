@@ -817,7 +817,13 @@
   "https://dev.ua/news/quant-1796282131",
   "https://dev.ua/news/quant-1796282131",
   "https://dev.ua/news/easy-recipes-1796281705",
-  "https://dev.ua/news/easy-recipes-1796281705"
+  "https://dev.ua/news/easy-recipes-1796281705",
+  "tg:aioftheday/5614",
+  "https://t.me/aioftheday/5614",
+  "https://dev.ua/news/openai-peredumala-vidkliuchaty-svoi-modeli-v-grok-build-vid-spacex-1796282472",
+  "https://dev.ua/news/openai-peredumala-vidkliuchaty-svoi-modeli-v-grok-build-vid-spacex-1796282472",
+  "green-flag-ventures-zaluciv-eur201-mln-dlia-novogo-fondu-z-fokusom-na-ukrayinskii-defense-tech",
+  "https://ain.ua/2026/12/02/green-flag-ventures-zaluciv-eur201-mln-dlia-novogo-fondu-z-fokusom-na-ukrayinskii-defense-tech/"
  ],
  "recent_titles": [
   "🧵 Маркетолог створив ШІ-застосунок для вишивки",
@@ -842,6 +848,15 @@
   "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/openai-peredumala-vidkliuchaty-svoi-modeli-v-grok-build-vid-spacex-1796282472",
+   "title": "OpenAI передумала відключати свої моделі в Grok Build від SpaceX: на платформі з’являться моделі серії GPT-6",
+   "link": "https://dev.ua/news/openai-peredumala-vidkliuchaty-svoi-modeli-v-grok-build-vid-spacex-1796282472",
+   "summary": "OpenAI оголосила про нову угоду зі SpaceX: її моделі залишаться доступними в сервісі Grok Build (раніше відомим як Cursor), а доступ до моделей лінійки Astra розширять для більшої кількості розробників і бізнесів. Це рішення скасовує попередні плани OpenAI припинити надання моделей інструменту для програмування, який тепер належить SpaceX Ілона Маска.",
+   "date": "2026-12-03T07:42:00+00:00",
+   "image": "https://dev.ua/storage/images/45/87/06/85/derived/5fe3eb960f48e7e00490cef209bb56cd.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/bulbashka-shi-1796278241",
    "title": "Одна з моделей оцінила ймовірність бульбашки на ринку ШІ у 97%. Дослідники проаналізували майже 800 000 статей The Economist",
