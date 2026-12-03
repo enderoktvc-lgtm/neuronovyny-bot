@@ -907,10 +907,17 @@
   "apple-brakuje-ekraniv-dlia-remontu-skladanogo-iphone-duo-castina-pokupciv-uze-cekaje-na-zaminu",
   "https://ain.ua/2026/12/03/apple-brakuje-ekraniv-dlia-remontu-skladanogo-iphone-duo-castina-pokupciv-uze-cekaje-na-zaminu/",
   "https://openai.com/business/customer-stories/intuit",
-  "https://openai.com/business/customer-stories/intuit"
+  "https://openai.com/business/customer-stories/intuit",
+  "https://www.theverge.com/?p=1047236",
+  "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+  "https://dev.ua/news/ukrainets-stvoryv-bezplatnu-utylitu-dlia-macos-iaka-pokazuie-zariad-stantsii-bluetti-v-riadku-meniu-1796309198",
+  "https://dev.ua/news/ukrainets-stvoryv-bezplatnu-utylitu-dlia-macos-iaka-pokazuie-zariad-stantsii-bluetti-v-riadku-meniu-1796309198",
+  "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
+  "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
+  "https://dev.ua/news/crm-1796305893",
+  "https://dev.ua/news/crm-1796305893"
  ],
  "recent_titles": [
-  "⚡️ Amazon кидає виклик Nvidia",
   "🤖 Amazon випустила свій офісний пакет із ШІ",
   "🤖 Підписки на ШІ ще не гарантують прибуток",
   "🛑 ШІ гальмує власне створення",
@@ -929,18 +936,10 @@
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
   "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією",
   "🔐 ШІ загрожує сучасному шифруванню",
-  "🤖 ШІ-агенти від OpenAI тепер доступні у фоні"
+  "🤖 ШІ-агенти від OpenAI тепер доступні у фоні",
+  "🦅 Новий ШІ-захист для бізнесу від OpenAI"
  ],
  "queue": [
-  {
-   "id": "https://openai.com/business/customer-stories/intuit",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "link": "https://openai.com/business/customer-stories/intuit",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "date": "2026-12-03T14:00:00+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/linkedin-1796304805",
    "title": "Майже 40% дописів у LinkedIn написані ШІ. Дослідники проаналізували понад 10 млн публікацій",
@@ -949,6 +948,15 @@
    "date": "2026-12-03T13:37:00+00:00",
    "image": "https://dev.ua/storage/images/35/92/89/13/derived/759af28948597f25fca60276a17cd869.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
+   "title": "Китайська компанія, яка допомагала рф у війні, використала чипи Nvidia для навчання ШІ супутникової системи, яку Іран згодом використав проти США",
+   "link": "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
+   "summary": "Американські чипи Nvidia допомогли китайським розробникам навчити штучний інтелект розпізнавати військові об’єкти на супутникових знімках. Згодом один із супутників китайської компанії придбав Іран, який використав його для підготовки ударів по військових базах США. До того ж, ця китайська компанія допомагала рф у війні проти України.",
+   "date": "2026-12-03T14:48:00+00:00",
+   "image": "https://dev.ua/storage/images/46/20/29/05/derived/29c88ac7db64ebaac719a965aba9f70e.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/bulbashka-shi-1796278241",
@@ -978,13 +986,13 @@
    "score": 6
   },
   {
-   "id": "https://techcrunch.com/?p=3194280",
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-   "date": "2026-12-02T14:35:00+00:00",
-   "image": null,
-   "score": 6
+   "id": "https://dev.ua/news/crm-1796305893",
+   "title": "Веброзробникам і тестувальникам прогнозують скорочення, а попит на AI-фахівців зростатиме. П'ять висновків зі звіту WEF для айтівців",
+   "link": "https://dev.ua/news/crm-1796305893",
+   "summary": "Всесвітній економічний форум опублікував новий звіт Future of Jobs Report 2027. У ньому зібрали очікування понад 1500 роботодавців із 55 економік і 28 галузей щодо того, як зміниться ринок праці до 2032 року. Для IT-сфери прогнози неоднозначні. Попит на фахівців зі штучного інтелекту, машинного навчання, кібербезпеки та автоматизації зростатиме. Водночас веброзробники й тестувальники програмного забезпечення потрапили до переліку професій, для яких очікують скорочення зайнятості. dev.ua зібрав п’ять висновків зі звіту, які стосуються айтівців.",
+   "date": "2026-12-03T14:34:00+00:00",
+   "image": "https://dev.ua/storage/images/52/23/30/08/derived/363ef73fc11889c8d5adb94dc36a075b.webp",
+   "score": 5
   },
   {
    "id": "https://www.technologyreview.com/?p=1148908",
@@ -1062,5 +1070,5 @@
  "urgent_log": [
   "2026-12-02T19:30:37.588913+00:00"
  ],
- "last_regular": "2026-12-03T12:00:50.344170+00:00"
+ "last_regular": "2026-12-03T15:00:49.535713+00:00"
 }
