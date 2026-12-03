@@ -867,7 +867,13 @@
   "https://dev.ua/news/novyi-antyfrod-freimvork-ukrainskoho-fintekh-eksperta-maksyma-trubiia-poklykanyi-usunuty-prohalyny-v-systemakh-bezpeky-tysiach-finansovykh-ustanov-ssha-1796299406",
   "https://dev.ua/news/novyi-antyfrod-freimvork-ukrainskoho-fintekh-eksperta-maksyma-trubiia-poklykanyi-usunuty-prohalyny-v-systemakh-bezpeky-tysiach-finansovykh-ustanov-ssha-1796299406",
   "https://dev.ua/news/deephoard-1796298564",
-  "https://dev.ua/news/deephoard-1796298564"
+  "https://dev.ua/news/deephoard-1796298564",
+  "https://dev.ua/news/avtonomnyi-shi-ahent-atakuvav-perplexity-1796301934",
+  "https://dev.ua/news/avtonomnyi-shi-ahent-atakuvav-perplexity-1796301934",
+  "https://dev.ua/news/frylans-shi-1796301028",
+  "https://dev.ua/news/frylans-shi-1796301028",
+  "alians-droniv-jevrokomisiia-sukaje-novix-ucasnikiv-objednanoyi-ekosistemi-sered-virobnikiv-bpla",
+  "https://ain.ua/2026/12/03/alians-droniv-jevrokomisiia-sukaje-novix-ucasnikiv-objednanoyi-ekosistemi-sered-virobnikiv-bpla/"
  ],
  "recent_titles": [
   "⚡️ Amazon кидає виклик Nvidia",
@@ -947,6 +953,15 @@
    "score": 6
   },
   {
+   "id": "https://dev.ua/news/frylans-shi-1796301028",
+   "title": "ШІ прискорив роботу 77% опитаних фрилансерів, але лише 22% повідомили про зростання заробітку — дослідження Freelancehunt",
+   "link": "https://dev.ua/news/frylans-shi-1796301028",
+   "summary": "77% українських фрилансерів, які користуються штучним інтелектом, відзначають, що він допомагає їм швидше виконувати завдання. Але лише 22% повідомили про зростання заробітку. До того ж, майже половина опитаних помічає, що замовники хочуть платити менше.",
+   "date": "2026-12-03T12:51:00+00:00",
+   "image": "https://dev.ua/storage/images/37/89/67/58/derived/741eda0ab4277e0889f0edad1ad61224.webp",
+   "score": 5
+  },
+  {
    "id": "https://dev.ua/news/deephoard-1796298564",
    "title": "Українець створив нейромережу DeepHoard для пошуку прізвищ у старих архівах і знайшов понад 2200 родичів за пів року",
    "link": "https://dev.ua/news/deephoard-1796298564",
@@ -989,15 +1004,6 @@
    "summary": "Superhuman (раніше Grammarly) придбала ШІ-таск-менеджер Hoop, який створили колишні топменеджери Trello. Компанія розробляє на його основі власний сервіс Superhuman Tasks, який збиратиме робочі завдання користувача в одному місці та дозволить делегувати їх виконання штучному інтелекту.",
    "date": "2026-12-02T16:37:00+00:00",
    "image": "https://dev.ua/storage/images/47/77/09/47/derived/679d0328b417fbf21a4d61f318934d81.webp",
-   "score": 5
-  },
-  {
-   "id": "ponovlenii-gendirektor-nvidia-dzensen-xuang-viznav-shho-cipi-nvidia-kontrabandoiu-potrapliali-do-kitaiu",
-   "title": "Поновлений гендиректор NVIDIA Дженсен Хуанг визнав, що чипи компанії контрабандою потрапляли до Китаю: що відомо",
-   "link": "https://ain.ua/2026/12/02/ponovlenii-gendirektor-nvidia-dzensen-xuang-viznav-shho-cipi-nvidia-kontrabandoiu-potrapliali-do-kitaiu/",
-   "summary": "Генеральний директор NVIDIA Дженсен Хуанг під час закритих слухань у Конгресі США вперше визнав, що чипи компанії контрабандою потрапляли до Китаю. Раніше він відкидав повідомлення про нелегальні постачання. Про це пише Financial Times із посиланням на конгресменів, які брали участь у слуханнях. Засідання тривало 11 годин. Після нього представники Республіканської та Демократичної партій розкритикували відповіді Хуанга й сказали, що він недостатньо серйозно ставиться до ризиків для національної безпеки США. За словами голови комітету Палати представників із питань Китаю Джона Муленара, Хуанг відмовився від своєї попередньої позиції, що повідомлення про контрабанду чипів — це «фейкові новини». Він також помʼякшив заперечення проти законодавства, спрямованого на припинення таких постачань. Водночас визнання контрабанди не означало підтвердження причетності конкретного покупця NVIDIA — сінгапурської Megaspeed. США розслідують підозри, що ця компанія переправляла чипи до Китаю після закупівель у NVIDIA на мільярди доларів. Megaspeed заперечує ці звинувачення. На початку слухань Хуанг заявив, що, наскільки йому відомо, Megaspeed не перенаправляла чипи до Китаю. За словами Муленара, чіткого пояснення щодо ролі цієї компанії конгресмени так і не отримали. Чому Конгрес перевіряє звʼязки Хуанга Однією з тем слухань були стосунки Хуанга з Еліс Хуан (Хуан Ле), яка працювала в Megaspeed і яку підозрюють у звʼязках із китайською розвідкою. Керівник NVIDIA сказав, що не вважає її китайсько",
-   "date": "2026-12-02T14:46:16+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-02/QfhF17OX6FdMZqDHNO7IwhhcQDcwKsClAxdrVpiy.webp",
    "score": 5
   }
  ],
