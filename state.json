@@ -803,7 +803,13 @@
   "https://techcrunch.com/?p=3194696",
   "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
   "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "https://openai.com/index/joint-statement-post-quantum-cryptography"
+  "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "tg:aioftheday/5613",
+  "https://t.me/aioftheday/5613",
+  "https://dev.ua/news/bulbashka-shi-1796278241",
+  "https://dev.ua/news/bulbashka-shi-1796278241",
+  "https://dev.ua/news/relokeit-u-kyiv-tse-iak-motyvatsiia-ity-na-zabii-aitivtsi-sperechaiutsia-pro-vymohu-pratsiuvaty-z-ofisu-pislia-masovanoho-obstrilu-stolytsi-reaktyvnymy-dronamy-1796276983",
+  "https://dev.ua/news/relokeit-u-kyiv-tse-iak-motyvatsiia-ity-na-zabii-aitivtsi-sperechaiutsia-pro-vymohu-pratsiuvaty-z-ofisu-pislia-masovanoho-obstrilu-stolytsi-reaktyvnymy-dronamy-1796276983"
  ],
  "recent_titles": [
   "🧵 Маркетолог створив ШІ-застосунок для вишивки",
@@ -828,6 +834,15 @@
   "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/bulbashka-shi-1796278241",
+   "title": "Одна з моделей оцінила ймовірність бульбашки на ринку ШІ у 97%. Дослідники проаналізували майже 800 000 статей The Economist",
+   "link": "https://dev.ua/news/bulbashka-shi-1796278241",
+   "summary": "Дослідники з University of Cambridge та London Business School виявили ознаки фінансової бульбашки на ринку акцій компаній, пов’язаних зі штучним інтелектом. Одна з моделей оцінила ймовірність її наявності у вересні 2026 року в 97%. Два альтернативні методи дали значно нижчий результат — близько 40%.",
+   "date": "2026-12-03T06:14:00+00:00",
+   "image": "https://dev.ua/storage/images/23/66/92/65/derived/a804c8091821852bacc921f77a002ade.webp",
+   "score": 6
+  },
   {
    "id": "https://techcrunch.com/?p=3194388",
    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
