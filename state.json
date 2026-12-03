@@ -843,7 +843,11 @@
   "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
   "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
   "tramplin-dlia-zrostannia-cogo-investiciyi-v-sport-navcili-mene-pro-it-biznes",
-  "https://ain.ua/2026/12/02/tramplin-dlia-zrostannia-cogo-investiciyi-v-sport-navcili-mene-pro-it-biznes/"
+  "https://ain.ua/2026/12/02/tramplin-dlia-zrostannia-cogo-investiciyi-v-sport-navcili-mene-pro-it-biznes/",
+  "https://dev.ua/news/dots-u-chatgpt-plus-1796292412",
+  "https://dev.ua/news/dots-u-chatgpt-plus-1796292412",
+  "https://dev.ua/news/simmery-1796291789",
+  "https://dev.ua/news/simmery-1796291789"
  ],
  "recent_titles": [
   "🤖 Роботизований комплекс проїхав 90% шляху на ШІ",
@@ -868,6 +872,15 @@
   "🔐 ШІ загрожує сучасному шифруванню"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/dots-u-chatgpt-plus-1796292412",
+   "title": "OpenAI відкрила користувачам ChatGPT Plus доступ до ШІ-агентів Dots, які працюють у фоновому режимі",
+   "link": "https://dev.ua/news/dots-u-chatgpt-plus-1796292412",
+   "summary": "Компанія OpenAI розширила доступ до персональних ШІ-агентів Dots, які можуть виконувати завдання у фоновому режимі та проявляти ініціативу без запиту користувача. Тепер ними можуть скористатися підписники ChatGPT Plus за $20 на місяць.",
+   "date": "2026-12-03T10:17:00+00:00",
+   "image": "https://dev.ua/storage/images/21/85/50/38/derived/63efcf81f2736788218257db413972cb.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/bulbashka-shi-1796278241",
    "title": "Одна з моделей оцінила ймовірність бульбашки на ринку ШІ у 97%. Дослідники проаналізували майже 800 000 статей The Economist",
