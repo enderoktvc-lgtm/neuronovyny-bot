@@ -825,10 +825,19 @@
   "green-flag-ventures-zaluciv-eur201-mln-dlia-novogo-fondu-z-fokusom-na-ukrayinskii-defense-tech",
   "https://ain.ua/2026/12/02/green-flag-ventures-zaluciv-eur201-mln-dlia-novogo-fondu-z-fokusom-na-ukrayinskii-defense-tech/",
   "https://dev.ua/news/dictator-shcho-mozhe-novyi-shi-ahent-u-telegram-i-chy-zdaten-vin-zaminyty-zvychni-instrumenty-1796286171",
-  "https://dev.ua/news/dictator-shcho-mozhe-novyi-shi-ahent-u-telegram-i-chy-zdaten-vin-zaminyty-zvychni-instrumenty-1796286171"
+  "https://dev.ua/news/dictator-shcho-mozhe-novyi-shi-ahent-u-telegram-i-chy-zdaten-vin-zaminyty-zvychni-instrumenty-1796286171",
+  "https://dev.ua/news/u-google-meet-ziavyvsia-novyi-indykator-capturing-1796287720",
+  "https://dev.ua/news/u-google-meet-ziavyvsia-novyi-indykator-capturing-1796287720",
+  "https://dev.ua/news/spotify-wrapped-blyzniuk-1796286988",
+  "https://dev.ua/news/spotify-wrapped-blyzniuk-1796286988",
+  "https://dev.ua/news/shyfruvannia-1796286700",
+  "https://dev.ua/news/shyfruvannia-1796286700",
+  "https://dev.ua/news/sapsan-1796286136",
+  "https://dev.ua/news/sapsan-1796286136",
+  "ukrayinski-tenderi-z-prozorro-publikuvatimut-na-portali-jes",
+  "https://ain.ua/2026/12/03/ukrayinski-tenderi-z-prozorro-publikuvatimut-na-portali-jes/"
  ],
  "recent_titles": [
-  "🧵 Маркетолог створив ШІ-застосунок для вишивки",
   "🤖 Роботизований комплекс проїхав 90% шляху на ШІ",
   "⚡️ Amazon кидає виклик Nvidia",
   "🤖 Amazon випустила свій офісний пакет із ШІ",
@@ -847,18 +856,10 @@
   "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo",
   "🚨 Instagram прибирає з рекомендацій немарковане ШІ-відео",
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
-  "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією"
+  "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією",
+  "🔐 ШІ загрожує сучасному шифруванню"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/openai-peredumala-vidkliuchaty-svoi-modeli-v-grok-build-vid-spacex-1796282472",
-   "title": "OpenAI передумала відключати свої моделі в Grok Build від SpaceX: на платформі з’являться моделі серії GPT-6",
-   "link": "https://dev.ua/news/openai-peredumala-vidkliuchaty-svoi-modeli-v-grok-build-vid-spacex-1796282472",
-   "summary": "OpenAI оголосила про нову угоду зі SpaceX: її моделі залишаться доступними в сервісі Grok Build (раніше відомим як Cursor), а доступ до моделей лінійки Astra розширять для більшої кількості розробників і бізнесів. Це рішення скасовує попередні плани OpenAI припинити надання моделей інструменту для програмування, який тепер належить SpaceX Ілона Маска.",
-   "date": "2026-12-03T07:42:00+00:00",
-   "image": "https://dev.ua/storage/images/45/87/06/85/derived/5fe3eb960f48e7e00490cef209bb56cd.webp",
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/bulbashka-shi-1796278241",
    "title": "Одна з моделей оцінила ймовірність бульбашки на ринку ШІ у 97%. Дослідники проаналізували майже 800 000 статей The Economist",
@@ -975,19 +976,10 @@
    "date": "2026-12-02T09:41:31+00:00",
    "image": "https://cdn4.telesco.pe/file/vYNUFBi66Q_gKhBMsFvYIVdXQdxTYiwfHjNHyrESgJ_BzcJVPxb_Wa6E-P2695d1maEGE7mxwmuMFsDeNy9LDlX3VHcTMn4yydsJFC4bsSfiVAAoDwyasG5YO1BhuzZ3ma0o61yb1AU0LbnBHeo_ESralCyyDPSfTSkZF4GHQbGV8u-Xgy4Skk_4Rpr3OIPtfla37XTkYDmy6h2dqN3-US8BVkpuVlS8VhgQofCt1M5UPBCcE6n2PaiR8_BBj1eAZIZiRR-VpPipo0Khz60HfdqhDoiz7wmX3KdDB0adXLbkAn0eX5XhlEOfWc1j_jg6QxxDkhSozevFDHBdImafbA.jpg",
    "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/claude-pid-rukoiu-1796201368",
-   "title": "З Claude тепер можна поговорити через Apple Watch навіть без iPhone поруч",
-   "link": "https://dev.ua/news/claude-pid-rukoiu-1796201368",
-   "summary": "Компанія Anthropic випустила спеціалізований додаток Claude для Apple Watch, який дає змогу спілкуватися з чат-ботом, просто розмовляючи з пристроєм, і доступний на всіх тарифних планах, зокрема й на безкоштовному.",
-   "date": "2026-12-02T08:59:00+00:00",
-   "image": "https://dev.ua/storage/images/43/43/56/26/derived/9b1ddec6f434d913c421cd8d121c3047.webp",
-   "score": 5
   }
  ],
  "urgent_log": [
   "2026-12-02T19:30:37.588913+00:00"
  ],
- "last_regular": "2026-12-03T06:00:47.080051+00:00"
+ "last_regular": "2026-12-03T09:00:47.329642+00:00"
 }
