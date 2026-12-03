@@ -957,7 +957,13 @@
   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
   "https://openai.com/business/customer-stories/pillsbury",
-  "https://openai.com/business/customer-stories/pillsbury"
+  "https://openai.com/business/customer-stories/pillsbury",
+  "https://techcrunch.com/?p=3194410",
+  "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+  "https://techcrunch.com/?p=3194858",
+  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+  "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
  ],
  "recent_titles": [
   "🤖 Підписки на ШІ ще не гарантують прибуток",
@@ -982,6 +988,15 @@
   "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3194410",
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+   "date": "2026-12-03T19:59:55+00:00",
+   "image": null,
+   "score": 6
+  },
   {
    "id": "cipi-nvidia-vikoristali-dlia-navcannia-si-kitaiskogo-suputnika-iakii-iran-zaluciv-do-atak-na-bazi-ssa",
    "title": "Чипи NVIDIA використали для навчання ШІ китайського супутника, який Іран залучив до атак на бази США",
@@ -1105,15 +1120,6 @@
    "link": "https://openai.com/business/customer-stories/pillsbury",
    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
    "date": "2026-12-03T08:00:00+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "title": "The demand for frontier intelligence",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "date": "2026-12-02T20:00:00+00:00",
    "image": null,
    "score": 5
   }
