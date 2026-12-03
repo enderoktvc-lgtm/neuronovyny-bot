@@ -855,10 +855,17 @@
   "openai-google-ta-insi-texnokompaniyi-zaklikali-onoviti-sifruvannia-cerez-rozvitok-si-shho-ce-oznacaje",
   "https://ain.ua/2026/12/03/openai-google-ta-insi-texnokompaniyi-zaklikali-onoviti-sifruvannia-cerez-rozvitok-si-shho-ce-oznacaje/",
   "https://dev.ua/news/zlam-nvidia-1796295790",
-  "https://dev.ua/news/zlam-nvidia-1796295790"
+  "https://dev.ua/news/zlam-nvidia-1796295790",
+  "tg:aioftheday/5616",
+  "https://t.me/aioftheday/5616",
+  "https://dev.ua/news/cody-solutions-1796298527",
+  "https://dev.ua/news/cody-solutions-1796298527",
+  "https://dev.ua/news/ponad-try-misiatsi-bez-zarplaty-zvilneni-aitivtsi-unicorn-nest-denysa-dovhopoloho-publichno-vymahaiut-vyplatyty-zarplaty-shcho-vidbuvaietsia-zi-startapom-i-shcho-kazhe-zasnovnyk-1796298081",
+  "https://dev.ua/news/ponad-try-misiatsi-bez-zarplaty-zvilneni-aitivtsi-unicorn-nest-denysa-dovhopoloho-publichno-vymahaiut-vyplatyty-zarplaty-shcho-vidbuvaietsia-zi-startapom-i-shcho-kazhe-zasnovnyk-1796298081",
+  "xbox-dozvolila-rozrobliati-igri-na-zvicainix-konsoliax",
+  "https://ain.ua/2026/12/03/xbox-dozvolila-rozrobliati-igri-na-zvicainix-konsoliax/"
  ],
  "recent_titles": [
-  "🤖 Роботизований комплекс проїхав 90% шляху на ШІ",
   "⚡️ Amazon кидає виклик Nvidia",
   "🤖 Amazon випустила свій офісний пакет із ШІ",
   "🤖 Підписки на ШІ ще не гарантують прибуток",
@@ -877,18 +884,10 @@
   "🚨 Instagram прибирає з рекомендацій немарковане ШІ-відео",
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
   "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією",
-  "🔐 ШІ загрожує сучасному шифруванню"
+  "🔐 ШІ загрожує сучасному шифруванню",
+  "🤖 ШІ-агенти від OpenAI тепер доступні у фоні"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/dots-u-chatgpt-plus-1796292412",
-   "title": "OpenAI відкрила користувачам ChatGPT Plus доступ до ШІ-агентів Dots, які працюють у фоновому режимі",
-   "link": "https://dev.ua/news/dots-u-chatgpt-plus-1796292412",
-   "summary": "Компанія OpenAI розширила доступ до персональних ШІ-агентів Dots, які можуть виконувати завдання у фоновому режимі та проявляти ініціативу без запиту користувача. Тепер ними можуть скористатися підписники ChatGPT Plus за $20 на місяць.",
-   "date": "2026-12-03T10:17:00+00:00",
-   "image": "https://dev.ua/storage/images/21/85/50/38/derived/63efcf81f2736788218257db413972cb.webp",
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/bulbashka-shi-1796278241",
    "title": "Одна з моделей оцінила ймовірність бульбашки на ринку ШІ у 97%. Дослідники проаналізували майже 800 000 статей The Economist",
@@ -944,15 +943,6 @@
    "score": 6
   },
   {
-   "id": "tg:aioftheday/5608",
-   "title": "Google выпустил CellGemma для прогноза реакции клеток на лекарства",
-   "link": "https://t.me/aioftheday/5608",
-   "summary": "Google выпустил CellGemma для прогноза реакции клеток на лекарства\n\nМодель обучили на данных о 564 миллионах состояний клеток. С её помощью можно проверять тысячи препаратов на компьютере и выбирать самые перспективные для опытов в лаборатории. Для запуска нужно около 18 ГБ видеопамяти.\n\nУчёные проверили с CellGemma 15 тысяч препаратов и нашли несколько, которые сделали клетки рака щитовидной железы уязвимыми для иммунотерапии. Результат подтвердили в лаборатории. После обработки препаратом иммунные клетки смогли распознать и уничтожить опухолевые клетки, с которыми раньше не справлялись.\n\nВеса лежат на Hugging Face.\n\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "date": "2026-12-02T11:50:06+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
    "title": "Головний юрист Nvidia дав свідчення в Конгресі США, які поставили під сумнів слова Дженсена Хуанга",
    "link": "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
@@ -1001,5 +991,5 @@
  "urgent_log": [
   "2026-12-02T19:30:37.588913+00:00"
  ],
- "last_regular": "2026-12-03T09:00:47.329642+00:00"
+ "last_regular": "2026-12-03T12:00:50.344170+00:00"
 }
