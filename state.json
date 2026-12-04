@@ -1037,7 +1037,9 @@
   "https://www.theverge.com/?p=1050110",
   "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
   "nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm",
-  "https://ain.ua/2026/12/04/nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm/"
+  "https://ain.ua/2026/12/04/nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm/",
+  "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv",
+  "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv"
  ],
  "recent_titles": [
   "🚨 Таємничий сайт про криптографію шокував ШІ-спільноту",
@@ -1258,15 +1260,6 @@
    "summary": "77% українських фрилансерів, які користуються штучним інтелектом, відзначають, що він допомагає їм швидше виконувати завдання. Але лише 22% повідомили про зростання заробітку. До того ж, майже половина опитаних помічає, що замовники хочуть платити менше.",
    "date": "2026-12-03T12:51:00+00:00",
    "image": "https://dev.ua/storage/images/37/89/67/58/derived/741eda0ab4277e0889f0edad1ad61224.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/deephoard-1796298564",
-   "title": "Українець створив нейромережу DeepHoard для пошуку прізвищ у старих архівах і знайшов понад 2200 родичів за пів року",
-   "link": "https://dev.ua/news/deephoard-1796298564",
-   "summary": "Студент та розробник Денис Градов створив і виклав у відкритий доступ на GitHub інструмент DeepHoard — нейромережу, яка шукає потрібні прізвища на відсканованих сторінках рукописних метричних книг 1780–1920-х років. За допомогою власного ШІ-рішення автор проаналізував понад 2,5 млн архівних сканів і за пів року розширив своє родинне дерево із 70 до 2288 кровних родичів.",
-   "date": "2026-12-03T12:15:00+00:00",
-   "image": "https://dev.ua/storage/images/22/97/71/96/derived/b8ddaca1907be71ec8b55cdcac732644.webp",
    "score": 5
   }
  ],
