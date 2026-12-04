@@ -985,7 +985,9 @@
   "tg:aioftheday/5621",
   "https://t.me/aioftheday/5621",
   "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
-  "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331"
+  "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
+  "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
+  "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528"
  ],
  "recent_titles": [
   "🛑 ШІ гальмує власне створення",
@@ -1010,6 +1012,15 @@
   "🛰 ШІ для супутників за допомогою чипів NVIDIA"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
+   "title": "Amazon зафіксувала, як ШІ-агент здійснив спробу зламу з 94 дій за 12,7 хвилини",
+   "link": "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
+   "summary": "Дослідники безпеки Amazon Web Services (AWS) зафіксували, як автономний ШІ-агент провів повноцінну спробу зламу майже без участі людини, виконавши 94 окремі дії за 12,7 хвилини. Ціллю став не реальний корпоративний ресурс, а сенсор-приманка AWS MadPot, замаскований під MCP-сервер із підробленими інструментами для крадіжки облікових даних і запуску команд.",
+   "date": "2026-12-04T07:15:00+00:00",
+   "image": "https://dev.ua/storage/images/41/46/29/51/derived/978922c208078a92d66b43b3407e410b.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
    "title": "Anthropic увійде до індексу Nasdaq 100 після нестабільного старту на біржі",
