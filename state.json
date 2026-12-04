@@ -981,7 +981,11 @@
   "tg:aioftheday/5620",
   "https://t.me/aioftheday/5620",
   "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
-  "https://dev.ua/news/pillowfort-vid-google-labs-1796363401"
+  "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
+  "tg:aioftheday/5621",
+  "https://t.me/aioftheday/5621",
+  "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
+  "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331"
  ],
  "recent_titles": [
   "🛑 ШІ гальмує власне створення",
@@ -1006,6 +1010,24 @@
   "🛰 ШІ для супутників за допомогою чипів NVIDIA"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
+   "title": "Anthropic увійде до індексу Nasdaq 100 після нестабільного старту на біржі",
+   "link": "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
+   "summary": "Компанія Anthropic приєднається до фондового індексу Nasdaq 100, зміцнивши позиції штучного інтелекту на світових ринках акцій і відкривши шлях для мільярдних інвестицій з боку фондів, що відстежують один із найвпливовіших біржових бенчмарків світу. Розробника чат-бота Claude включать до індексу перед відкриттям торгів 21 грудня. За оцінкою аналітиків, це забезпечить попит на акції компанії обсягом понад $12 млрд і може підтримати ралі, яке вже підняло котирування більш ніж на 45% із моменту виходу на біржу минулого місяця.",
+   "date": "2026-12-04T06:35:00+00:00",
+   "image": "https://dev.ua/storage/images/83/44/10/73/derived/4c68b128bdebb06971733b8c47d5eaea.webp",
+   "score": 8
+  },
+  {
+   "id": "tg:aioftheday/5621",
+   "title": "Alibaba открыла веса Qwen4-35B-A3B",
+   "link": "https://t.me/aioftheday/5621",
+   "summary": "Alibaba открыла веса Qwen4-35B-A3B\n\nМодель на 35 миллиардов параметров, из которых 3 миллиарда активны при генерации. Работает с текстом и изображениями.\n\nПостроена на той же архитектуре, что и флагманская Qwen4-Max. Alibaba предлагает её для работы с кодом, создания интерфейсов, 3D-моделей и игр.\n\nВ API миллион входных токенов стоит 6 центов, выходных – 36 центов. Веса уже на Hugging Face.\n\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "date": "2026-12-04T06:34:10+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "tg:aioftheday/5620",
    "title": "DeepSeek не будет публиковать веса слишком мощных моделей",
