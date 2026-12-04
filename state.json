@@ -1067,10 +1067,13 @@
   "https://dev.ua/news/vyprobuvannia-reaktyvnoho-perekhopliuvacha-sting-s-1796392529",
   "https://dev.ua/news/vyprobuvannia-reaktyvnoho-perekhopliuvacha-sting-s-1796392529",
   "u-rosiiskomu-centri-rozrobki-iadernoyi-zbroyi-zaginuli-piatero-pracivnikiv-shho-vidomo-pro-incident-u-sarovi",
-  "https://ain.ua/2026/12/04/u-rosiiskomu-centri-rozrobki-iadernoyi-zbroyi-zaginuli-piatero-pracivnikiv-shho-vidomo-pro-incident-u-sarovi/"
+  "https://ain.ua/2026/12/04/u-rosiiskomu-centri-rozrobki-iadernoyi-zbroyi-zaginuli-piatero-pracivnikiv-shho-vidomo-pro-incident-u-sarovi/",
+  "https://dev.ua/news/operatsiia-kyt-1796394618",
+  "https://dev.ua/news/operatsiia-kyt-1796394618",
+  "https://dev.ua/news/skilky-stalkeriv-vypyly-enerhetyky-1796395242",
+  "https://dev.ua/news/skilky-stalkeriv-vypyly-enerhetyky-1796395242"
  ],
  "recent_titles": [
-  "🚨 Таємничий сайт про криптографію шокував ШІ-спільноту",
   "🤖 Пауза для безпеки ШІ",
   "🚨 Залежність від ChatGPT: з'явилися групи підтримки",
   "🚨 Apple позивається до OpenAI через таємниці",
@@ -1089,18 +1092,10 @@
   "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn",
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
   "🚨 ШІ-агент намагався зламати систему за хвилини",
-  "🧠 ШІ читає думки: Qwen розшифрував мозок"
+  "🧠 ШІ читає думки: Qwen розшифрував мозок",
+  "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
-   "title": "Китайська компанія MiniMax представила нову модель M4 на 2,74 трлн параметрів, оптимізовану для чипів без участі Nvidia",
-   "link": "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
-   "summary": "Шанхайська компанія у сфері штучного інтелекту MiniMax офіційно презентувала велику мовну модель MiniMax M4, пообіцявши згодом відкрити її ваги. На старті модель доступна через платний API, агентський простір MiniMax Code та щомісячні тарифні плани для розробників.",
-   "date": "2026-12-04T10:04:00+00:00",
-   "image": "https://dev.ua/storage/images/89/48/77/86/derived/65396c918536418b4cfc0a1e6cff26a1.webp",
-   "score": 8
-  },
   {
    "id": "tg:aioftheday/5623",
    "title": "Cognition (делает агента для программирования Devin) привлёк 3 миллиарда долларов",
@@ -1228,15 +1223,6 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
-   "title": "Китайська компанія, яка допомагала рф у війні, використала чипи Nvidia для навчання ШІ супутникової системи, яку Іран згодом використав проти США",
-   "link": "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
-   "summary": "Американські чипи Nvidia допомогли китайським розробникам навчити штучний інтелект розпізнавати військові об’єкти на супутникових знімках. Згодом один із супутників китайської компанії придбав Іран, який використав його для підготовки ударів по військових базах США. До того ж, ця китайська компанія допомагала рф у війні проти України.",
-   "date": "2026-12-03T14:48:00+00:00",
-   "image": "https://dev.ua/storage/images/46/20/29/05/derived/29c88ac7db64ebaac719a965aba9f70e.webp",
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1049434",
    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
    "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
@@ -1307,17 +1293,8 @@
    "date": "2026-12-03T18:00:00+00:00",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
    "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/crm-1796305893",
-   "title": "Веброзробникам і тестувальникам прогнозують скорочення, а попит на AI-фахівців зростатиме. П'ять висновків зі звіту WEF для айтівців",
-   "link": "https://dev.ua/news/crm-1796305893",
-   "summary": "Всесвітній економічний форум опублікував новий звіт Future of Jobs Report 2027. У ньому зібрали очікування понад 1500 роботодавців із 55 економік і 28 галузей щодо того, як зміниться ринок праці до 2032 року. Для IT-сфери прогнози неоднозначні. Попит на фахівців зі штучного інтелекту, машинного навчання, кібербезпеки та автоматизації зростатиме. Водночас веброзробники й тестувальники програмного забезпечення потрапили до переліку професій, для яких очікують скорочення зайнятості. dev.ua зібрав п’ять висновків зі звіту, які стосуються айтівців.",
-   "date": "2026-12-03T14:34:00+00:00",
-   "image": "https://dev.ua/storage/images/52/23/30/08/derived/363ef73fc11889c8d5adb94dc36a075b.webp",
-   "score": 5
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-04T12:00:47.886402+00:00"
+ "last_regular": "2026-12-04T15:00:52.677084+00:00"
 }
