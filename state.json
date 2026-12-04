@@ -977,7 +977,11 @@
   "https://techcrunch.com/?p=3195185",
   "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
   "https://techcrunch.com/?p=3195196",
-  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+  "tg:aioftheday/5620",
+  "https://t.me/aioftheday/5620",
+  "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
+  "https://dev.ua/news/pillowfort-vid-google-labs-1796363401"
  ],
  "recent_titles": [
   "🛑 ШІ гальмує власне створення",
@@ -1002,6 +1006,15 @@
   "🛰 ШІ для супутників за допомогою чипів NVIDIA"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5620",
+   "title": "DeepSeek не будет публиковать веса слишком мощных моделей",
+   "link": "https://t.me/aioftheday/5620",
+   "summary": "DeepSeek не будет публиковать веса слишком мощных моделей\n\nСогласно новым правилам, перед публикацией модели в опенсорс, DeepSeek проверит, на что она способна без защитных фильтров. \n\nЕсли хотя бы в одной из рисковых областей, например в кибератаках, модель сравняется с ведущими закрытыми моделями, то доступ к ней дадут только по API и в чате. Веса могут открыть, когда разработчики убедятся в безопасности модели.\n\nhttps://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf",
+   "date": "2026-12-04T06:02:01+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "tg:aioftheday/5619",
    "title": "Вышел MiniMax M4",
@@ -1048,13 +1061,13 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/bulbashka-shi-1796278241",
-   "title": "Одна з моделей оцінила ймовірність бульбашки на ринку ШІ у 97%. Дослідники проаналізували майже 800 000 статей The Economist",
-   "link": "https://dev.ua/news/bulbashka-shi-1796278241",
-   "summary": "Дослідники з University of Cambridge та London Business School виявили ознаки фінансової бульбашки на ринку акцій компаній, пов’язаних зі штучним інтелектом. Одна з моделей оцінила ймовірність її наявності у вересні 2026 року в 97%. Два альтернативні методи дали значно нижчий результат — близько 40%.",
-   "date": "2026-12-03T06:14:00+00:00",
-   "image": "https://dev.ua/storage/images/23/66/92/65/derived/a804c8091821852bacc921f77a002ade.webp",
-   "score": 6
+   "id": "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
+   "title": "Google Labs запустила Pillowfort — веб-інструмент на базі Gemini 4 для спільної розробки 2D- та 3D-ігор",
+   "link": "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
+   "summary": "Google Labs представила експериментальний веб-застосунок Pillowfort, створений спільно зі студією ustwo studios, командою pl.ai та низкою інді-розробників. На відміну від попередніх інструментів вайб-кодингу від Google, цей проєкт зосереджений саме на створенні двовимірних і тривимірних ігор із можливістю спільної роботи над полотном у моделях сімейства Gemini 4.",
+   "date": "2026-12-04T06:15:00+00:00",
+   "image": "https://dev.ua/storage/images/28/81/47/72/derived/67ac9f1a1882c29660530615b34ad09d.webp",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3194990",
