@@ -987,7 +987,17 @@
   "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
   "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
   "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
-  "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528"
+  "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
+  "tg:aioftheday/5622",
+  "https://t.me/aioftheday/5622",
+  "https://dev.ua/news/kytaiski-modeli-z-vidkrytymy-vahamy-teper-vidstaiut-vid-lideriv-rynku-1796370365",
+  "https://dev.ua/news/kytaiski-modeli-z-vidkrytymy-vahamy-teper-vidstaiut-vid-lideriv-rynku-1796370365",
+  "https://dev.ua/news/12-i-ievropeiskyi-khakaton-cassini-hackathon-1796369650",
+  "https://dev.ua/news/12-i-ievropeiskyi-khakaton-cassini-hackathon-1796369650",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-shi-skil-ukrainian-type-1796368655",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-shi-skil-ukrainian-type-1796368655",
+  "google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor",
+  "https://ain.ua/2026/12/04/google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor/"
  ],
  "recent_titles": [
   "🛑 ШІ гальмує власне створення",
@@ -1047,6 +1057,24 @@
    "date": "2026-12-04T06:02:01+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor",
+   "title": "Google запустила ШІ-інструмент Pillowfort для створення 2D- та 3D-ігор: як він працює",
+   "link": "https://ain.ua/2026/12/04/google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor/",
+   "summary": "Google представила Pillowfort — експериментальний інструмент для створення 2D та 3D-ігор за допомогою штучного інтелекту. Користувачі можуть почати розробку з текстової ідеї, власного малюнка або вже готової гри, а ШІ допоможе написати код, створити графіку та налаштувати основні елементи. Про це повідомили в компанії. Pillowfort працює в браузері та використовує моделі сімейства Gemini 4. Як працює Pillowfort На початку роботи Pillowfort пропонує відповісти на кілька запитань про ідею гри, її механіку, персонажів і візуальний стиль. Також можна завантажити власні ескізи, зображення та інші матеріали. Одна з особливостей Pillowfort — можливість редагувати гру безпосередньо під час тестування. Наприклад, користувач може зупинити гру, обвести певний обʼєкт на екрані та написати, що саме потрібно змінити. Також можна намалювати бажаний елемент або залишити коментар у конкретному місці. ШІ використає ці вказівки для внесення змін. Серед інших можливостей: можна завантажувати намальовані від руки ескізи та готові графічні елементи; готову гру можна поширити за посиланням, щоб інші люди могли запустити її у браузері; інші користувачі можуть скопіювати доступну для створення власних версій гру та змінити її на свій розсуд; гру можна завантажити у форматі ZIP для подальшої роботи поза Pillowfort. Google також планує додати можливість публікувати створені ігри безпосередньо на платформі Playground протягом наступних місяців. Кому доступний Pillowfort Google розробляла Pillowfort разом",
+   "date": "2026-12-04T09:42:17+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-04/xHJBnDYnR7Thh6BaDjpibWNnAnqdCoDtQMxDVNYW.webp",
+   "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/kytaiski-modeli-z-vidkrytymy-vahamy-teper-vidstaiut-vid-lideriv-rynku-1796370365",
+   "title": "Китайські моделі з відкритими вагами тепер відстають від лідерів ринку приблизно на шість місяців",
+   "link": "https://dev.ua/news/kytaiski-modeli-z-vidkrytymy-vahamy-teper-vidstaiut-vid-lideriv-rynku-1796370365",
+   "summary": "Розроблені в Китаї моделі штучного інтелекту з відкритими вагами (open-weight) протягом останніх трьох років скорочують розрив із пропрієтарними американськими системами, тоді як відкриті моделі зі США тривалий час не встигали за цим темпом. Дослідник машинного навчання Себастьян Рашка звернув увагу, що модель Kimi K3.1 Pro від китайської компанії Moonshot AI зрівнялася за показниками в рейтингу Artificial Analysis Progress Index v1 з Anthropic Fable 5.1 лише через 93 дні після виходу американської розробки.",
+   "date": "2026-12-04T08:00:00+00:00",
+   "image": "https://dev.ua/storage/images/15/81/55/33/derived/88154ab701c8536eed408da14a476925.webp",
+   "score": 6
   },
   {
    "id": "tg:aioftheday/5619",
@@ -1172,15 +1200,6 @@
    "summary": "Під час розмови з американськими конгресменами CEO Nvidia Дженсен Хуанг часто відповідав, що не знає або не пам’ятає подробиць, і переадресовував запитання головному юристу компанії Тіму Тетеру. Але коли законодавці поспілкувалися із самим Тетером, у них виникло ще більше запитань до гендиректора Nvidia.",
    "date": "2026-12-03T09:52:00+00:00",
    "image": "https://dev.ua/storage/images/20/32/60/14/derived/f21e9985c686cbd081b26213cecebb65.webp",
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/pillsbury",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "link": "https://openai.com/business/customer-stories/pillsbury",
-   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-   "date": "2026-12-03T08:00:00+00:00",
-   "image": null,
    "score": 5
   }
  ],
