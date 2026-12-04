@@ -1033,10 +1033,13 @@
   "https://dev.ua/news/nova-model-microsoft-mai-transcribe-25-1796380033",
   "https://dev.ua/news/nova-model-microsoft-mai-transcribe-25-1796380033",
   "https://dev.ua/news/ekrany-triskaiutsia-a-remontuvaty-nichym-1796382871",
-  "https://dev.ua/news/ekrany-triskaiutsia-a-remontuvaty-nichym-1796382871"
+  "https://dev.ua/news/ekrany-triskaiutsia-a-remontuvaty-nichym-1796382871",
+  "https://www.theverge.com/?p=1050110",
+  "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm",
+  "https://ain.ua/2026/12/04/nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm/"
  ],
  "recent_titles": [
-  "🤖 ШІ допоміг вирішити головну математичну задачу",
   "🚨 Таємничий сайт про криптографію шокував ШІ-спільноту",
   "🤖 Пауза для безпеки ШІ",
   "🚨 Залежність від ChatGPT: з'явилися групи підтримки",
@@ -1055,18 +1058,10 @@
   "🦅 Новий ШІ-захист для бізнесу від OpenAI",
   "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn",
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
-  "🚨 ШІ-агент намагався зламати систему за хвилини"
+  "🚨 ШІ-агент намагався зламати систему за хвилини",
+  "🧠 ШІ читає думки: Qwen розшифрував мозок"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
-   "title": "ШІ-модель Qwen змогла відтворити речення, які людина промовляла лише подумки. Як це працює?",
-   "link": "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
-   "summary": "Модель Qwen2.5-7B перетворила активність мозку на текст. У 44% випадків вона відтворила сказане подумки — дослівно або з помилкою в одному слові.",
-   "date": "2026-12-04T10:54:00+00:00",
-   "image": "https://dev.ua/storage/images/13/47/12/12/derived/dbc8fa5d27f2bd12d23fbf35b84a1798.webp",
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
    "title": "Китайська компанія MiniMax представила нову модель M4 на 2,74 трлн параметрів, оптимізовану для чипів без участі Nvidia",
@@ -1276,5 +1271,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-04T09:00:45.613144+00:00"
+ "last_regular": "2026-12-04T12:00:47.886402+00:00"
 }
