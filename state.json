@@ -1095,7 +1095,9 @@
   "https://techcrunch.com/?p=3195389",
   "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
   "https://techcrunch.com/?p=3195408",
-  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "https://techcrunch.com/?p=3195549",
+  "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
  ],
  "recent_titles": [
   "🚨 Залежність від ChatGPT: з'явилися групи підтримки",
@@ -1244,15 +1246,6 @@
    "summary": "Google Labs представила експериментальний веб-застосунок Pillowfort, створений спільно зі студією ustwo studios, командою pl.ai та низкою інді-розробників. На відміну від попередніх інструментів вайб-кодингу від Google, цей проєкт зосереджений саме на створенні двовимірних і тривимірних ігор із можливістю спільної роботи над полотном у моделях сімейства Gemini 4.",
    "date": "2026-12-04T06:15:00+00:00",
    "image": "https://dev.ua/storage/images/28/81/47/72/derived/67ac9f1a1882c29660530615b34ad09d.webp",
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3194990",
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-   "date": "2026-12-03T22:22:38+00:00",
-   "image": null,
    "score": 5
   }
  ],
