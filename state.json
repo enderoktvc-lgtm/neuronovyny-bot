@@ -1027,7 +1027,11 @@
   "triika-buduje-droneck-perse-virtualne-misto-iake-roste-zavdiaki-donatam",
   "https://ain.ua/2026/12/03/triika-buduje-droneck-perse-virtualne-misto-iake-roste-zavdiaki-donatam/",
   "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
-  "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960"
+  "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
+  "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
+  "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
+  "https://dev.ua/news/nova-model-microsoft-mai-transcribe-25-1796380033",
+  "https://dev.ua/news/nova-model-microsoft-mai-transcribe-25-1796380033"
  ],
  "recent_titles": [
   "🤖 ШІ допоміг вирішити головну математичну задачу",
@@ -1052,6 +1056,15 @@
   "🚨 ШІ-агент намагався зламати систему за хвилини"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
+   "title": "ШІ-модель Qwen змогла відтворити речення, які людина промовляла лише подумки. Як це працює?",
+   "link": "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
+   "summary": "Модель Qwen2.5-7B перетворила активність мозку на текст. У 44% випадків вона відтворила сказане подумки — дослівно або з помилкою в одному слові.",
+   "date": "2026-12-04T10:54:00+00:00",
+   "image": "https://dev.ua/storage/images/13/47/12/12/derived/dbc8fa5d27f2bd12d23fbf35b84a1798.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
    "title": "Китайська компанія MiniMax представила нову модель M4 на 2,74 трлн параметрів, оптимізовану для чипів без участі Nvidia",
@@ -1096,6 +1109,15 @@
    "date": "2026-12-04T06:02:01+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/nova-model-microsoft-mai-transcribe-25-1796380033",
+   "title": "Нова модель Microsoft MAI-Transcribe-2.5 здатна розшифровувати годину аудіо менш ніж за 6 секунд",
+   "link": "https://dev.ua/news/nova-model-microsoft-mai-transcribe-25-1796380033",
+   "summary": "Компанія Microsoft представила оновлену модель розпізнавання мовлення MAI-Transcribe-2.5, яка значно перевершує конкурентів за швидкістю роботи та точністю, зберігаючи при цьому попередню ціну. За даними розробників, новинка здатна транскрибувати одну годину аудіозапису менш ніж за шість секунд.",
+   "date": "2026-12-04T10:52:00+00:00",
+   "image": "https://dev.ua/storage/images/16/14/85/00/derived/33881807011810b4dba1086475636052.webp",
+   "score": 6
   },
   {
    "id": "google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor",
