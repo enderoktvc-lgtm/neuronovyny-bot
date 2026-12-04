@@ -1090,7 +1090,6 @@
   "https://ain.ua/2026/12/04/26-mlrd-jevro-na-zbroiu-ukrayina-otrimala-za-danskoiu-modelliu-naibilse-kostiv-vitratili-na-bezpilotniki/"
  ],
  "recent_titles": [
-  "🤖 Пауза для безпеки ШІ",
   "🚨 Залежність від ChatGPT: з'явилися групи підтримки",
   "🚨 Apple позивається до OpenAI через таємниці",
   "🚀 Nvidia та SpaceX створюють космічні ШІ-сервери",
@@ -1109,36 +1108,10 @@
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
   "🚨 ШІ-агент намагався зламати систему за хвилини",
   "🧠 ШІ читає думки: Qwen розшифрував мозок",
-  "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів"
+  "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
+  "🤖 Alibaba випустила нову модель Qwen4"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5623",
-   "title": "Cognition (делает агента для программирования Devin) привлёк 3 миллиарда долларов",
-   "link": "https://t.me/aioftheday/5623",
-   "summary": "Cognition (делает агента для программирования Devin) привлёк 3 миллиарда долларов\n\nВ мае инвесторы оценивали Cognition в 26 миллиардов долларов, в сентябре в 48 миллиардов, а в последнем раунде уже в 78 миллиардов долларов.\n\nС сентября по ноябрь ARR вырос с 900 миллионов до 1.4 миллиарда долларов.\n\nhttps://cognition.com/blog/cognition-at-78b",
-   "date": "2026-12-04T09:00:38+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
-   "title": "Anthropic увійде до індексу Nasdaq 100 після нестабільного старту на біржі",
-   "link": "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
-   "summary": "Компанія Anthropic приєднається до фондового індексу Nasdaq 100, зміцнивши позиції штучного інтелекту на світових ринках акцій і відкривши шлях для мільярдних інвестицій з боку фондів, що відстежують один із найвпливовіших біржових бенчмарків світу. Розробника чат-бота Claude включать до індексу перед відкриттям торгів 21 грудня. За оцінкою аналітиків, це забезпечить попит на акції компанії обсягом понад $12 млрд і може підтримати ралі, яке вже підняло котирування більш ніж на 45% із моменту виходу на біржу минулого місяця.",
-   "date": "2026-12-04T06:35:00+00:00",
-   "image": "https://dev.ua/storage/images/83/44/10/73/derived/4c68b128bdebb06971733b8c47d5eaea.webp",
-   "score": 8
-  },
-  {
-   "id": "tg:aioftheday/5621",
-   "title": "Alibaba открыла веса Qwen4-35B-A3B",
-   "link": "https://t.me/aioftheday/5621",
-   "summary": "Alibaba открыла веса Qwen4-35B-A3B\n\nМодель на 35 миллиардов параметров, из которых 3 миллиарда активны при генерации. Работает с текстом и изображениями.\n\nПостроена на той же архитектуре, что и флагманская Qwen4-Max. Alibaba предлагает её для работы с кодом, создания интерфейсов, 3D-моделей и игр.\n\nВ API миллион входных токенов стоит 6 центов, выходных – 36 центов. Веса уже на Hugging Face.\n\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "date": "2026-12-04T06:34:10+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "tg:aioftheday/5620",
    "title": "DeepSeek не будет публиковать веса слишком мощных моделей",
@@ -1212,15 +1185,6 @@
    "score": 6
   },
   {
-   "id": "tg:aioftheday/5619",
-   "title": "Вышел MiniMax M4",
-   "link": "https://t.me/aioftheday/5619",
-   "summary": "Вышел MiniMax M4\n\n2.74 триллиона параметров, из них при генерации задействуется 66 миллиардов.\n\nПо словам MiniMax, новая архитектура меньше зависит от высокоскоростной памяти, поэтому модель проще запускать на чипах разных производителей.\n\nСреди задач называют разработку, проектирование чипов, управление компьютером и 3D-моделирование.\n\nМиллион входных токенов стоит 80 центов, миллион выходных — 3.10 доллара. Веса обещают опубликовать позже.\n\nhttps://x.com/MiniMax_AI/status/2128508504067436763",
-   "date": "2026-12-03T17:53:30+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1049817",
    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
@@ -1282,17 +1246,8 @@
    "date": "2026-12-03T22:22:38+00:00",
    "image": null,
    "score": 5
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "summary": "Mid-conversation instruction and tool changes preview",
-   "date": "2026-12-03T18:00:00+00:00",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
-   "score": 5
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-04T15:00:52.677084+00:00"
+ "last_regular": "2026-12-04T18:00:48.137887+00:00"
 }
