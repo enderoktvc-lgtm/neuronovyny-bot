@@ -1093,7 +1093,9 @@
   "https://www.theverge.com/?p=1050553",
   "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
   "https://techcrunch.com/?p=3195389",
-  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+  "https://techcrunch.com/?p=3195408",
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
  ],
  "recent_titles": [
   "🚨 Залежність від ChatGPT: з'явилися групи підтримки",
@@ -1126,6 +1128,15 @@
    "date": "2026-12-04T06:02:01+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3195408",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "date": "2026-12-04T21:02:42+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "v-avstraliyi-stvorili-srift-iakii-zaxishhaje-teksti-vid-zcituvannia-si",
