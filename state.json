@@ -1001,10 +1001,15 @@
   "https://dev.ua/news/cloudflare-pryskoriuie-povnyi-perekhid-na-postkvantove-shyfruvannia-1796372446",
   "https://dev.ua/news/cloudflare-pryskoriuie-povnyi-perekhid-na-postkvantove-shyfruvannia-1796372446",
   "https://dev.ua/news/visim-rokiv-bybit-vid-kryptobirzhi-do-novoi-finansovoi-platformy-1796371068",
-  "https://dev.ua/news/visim-rokiv-bybit-vid-kryptobirzhi-do-novoi-finansovoi-platformy-1796371068"
+  "https://dev.ua/news/visim-rokiv-bybit-vid-kryptobirzhi-do-novoi-finansovoi-platformy-1796371068",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-telegram-bota-dlia-zavantazhennia-video-z-sotsmerezh-1796373390",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-telegram-bota-dlia-zavantazhennia-video-z-sotsmerezh-1796373390",
+  "https://dev.ua/news/korystuvachi-spotify-wrapped-2026-khvyliuiutsia-za-svoikh-audio-dviinykiv-z-ukrainy-1796372907",
+  "https://dev.ua/news/korystuvachi-spotify-wrapped-2026-khvyliuiutsia-za-svoikh-audio-dviinykiv-z-ukrainy-1796372907",
+  "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259",
+  "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259"
  ],
  "recent_titles": [
-  "🛑 ШІ гальмує власне створення",
   "🤖 ШІ допоміг вирішити головну математичну задачу",
   "🚨 Таємничий сайт про криптографію шокував ШІ-спільноту",
   "🤖 Пауза для безпеки ШІ",
@@ -1023,18 +1028,10 @@
   "🤖 ШІ-агенти від OpenAI тепер доступні у фоні",
   "🦅 Новий ШІ-захист для бізнесу від OpenAI",
   "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn",
-  "🛰 ШІ для супутників за допомогою чипів NVIDIA"
+  "🛰 ШІ для супутників за допомогою чипів NVIDIA",
+  "🚨 ШІ-агент намагався зламати систему за хвилини"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
-   "title": "Amazon зафіксувала, як ШІ-агент здійснив спробу зламу з 94 дій за 12,7 хвилини",
-   "link": "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
-   "summary": "Дослідники безпеки Amazon Web Services (AWS) зафіксували, як автономний ШІ-агент провів повноцінну спробу зламу майже без участі людини, виконавши 94 окремі дії за 12,7 хвилини. Ціллю став не реальний корпоративний ресурс, а сенсор-приманка AWS MadPot, замаскований під MCP-сервер із підробленими інструментами для крадіжки облікових даних і запуску команд.",
-   "date": "2026-12-04T07:15:00+00:00",
-   "image": "https://dev.ua/storage/images/41/46/29/51/derived/978922c208078a92d66b43b3407e410b.webp",
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
    "title": "Anthropic увійде до індексу Nasdaq 100 після нестабільного старту на біржі",
@@ -1069,6 +1066,15 @@
    "summary": "Google представила Pillowfort — експериментальний інструмент для створення 2D та 3D-ігор за допомогою штучного інтелекту. Користувачі можуть почати розробку з текстової ідеї, власного малюнка або вже готової гри, а ШІ допоможе написати код, створити графіку та налаштувати основні елементи. Про це повідомили в компанії. Pillowfort працює в браузері та використовує моделі сімейства Gemini 4. Як працює Pillowfort На початку роботи Pillowfort пропонує відповісти на кілька запитань про ідею гри, її механіку, персонажів і візуальний стиль. Також можна завантажити власні ескізи, зображення та інші матеріали. Одна з особливостей Pillowfort — можливість редагувати гру безпосередньо під час тестування. Наприклад, користувач може зупинити гру, обвести певний обʼєкт на екрані та написати, що саме потрібно змінити. Також можна намалювати бажаний елемент або залишити коментар у конкретному місці. ШІ використає ці вказівки для внесення змін. Серед інших можливостей: можна завантажувати намальовані від руки ескізи та готові графічні елементи; готову гру можна поширити за посиланням, щоб інші люди могли запустити її у браузері; інші користувачі можуть скопіювати доступну для створення власних версій гру та змінити її на свій розсуд; гру можна завантажити у форматі ZIP для подальшої роботи поза Pillowfort. Google також планує додати можливість публікувати створені ігри безпосередньо на платформі Playground протягом наступних місяців. Кому доступний Pillowfort Google розробляла Pillowfort разом",
    "date": "2026-12-04T09:42:17+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-04/xHJBnDYnR7Thh6BaDjpibWNnAnqdCoDtQMxDVNYW.webp",
+   "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259",
+   "title": "«Ви хочете, щоб ми повірили, що ви настільки наївні?». Сенатори США допитали CEO Nvidia щодо його зв’язків із Китаєм",
+   "link": "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259",
+   "summary": "Чи вірить Дженсен Хуанг, що Елвіс Преслі досі живий і що на Сонце можна приземлитися, якщо полетіти туди вночі? Такі запитання лунали під час відкритих слухань у Сенаті США. Американські законодавці понад три години допитували гендиректора Nvidia, намагаючись зрозуміти, як керівник однієї з найдорожчих компаній світу міг не помічати загроз із боку китайської розвідки.",
+   "date": "2026-12-04T08:41:00+00:00",
+   "image": "https://dev.ua/storage/images/16/13/19/30/derived/44723b9ea451f63e6825ccded51de950.webp",
    "score": 6
   },
   {
@@ -1208,5 +1214,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-04T06:00:45.927646+00:00"
+ "last_regular": "2026-12-04T09:00:45.613144+00:00"
 }
