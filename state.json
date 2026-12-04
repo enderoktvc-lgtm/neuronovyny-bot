@@ -1039,7 +1039,13 @@
   "nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm",
   "https://ain.ua/2026/12/04/nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm/",
   "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv",
-  "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv"
+  "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv",
+  "https://dev.ua/news/v-ukraini-zapustyly-e-corporation-systemu-otsiniuvannia-enerhoefektyvnosti-biznesu-1796388520",
+  "https://dev.ua/news/v-ukraini-zapustyly-e-corporation-systemu-otsiniuvannia-enerhoefektyvnosti-biznesu-1796388520",
+  "https://dev.ua/news/nastroi-pratsivnykiv-nvidia-1796386284",
+  "https://dev.ua/news/nastroi-pratsivnykiv-nvidia-1796386284",
+  "andrii-brodeckii-zalisaje-horizon-capital-i-perexodit-u-defense-tech",
+  "https://ain.ua/2026/12/04/andrii-brodeckii-zalisaje-horizon-capital-i-perexodit-u-defense-tech/"
  ],
  "recent_titles": [
   "🚨 Таємничий сайт про криптографію шокував ШІ-спільноту",
@@ -1200,6 +1206,15 @@
    "score": 6
   },
   {
+   "id": "https://dev.ua/news/nastroi-pratsivnykiv-nvidia-1796386284",
+   "title": "«Важкі часи в Nvidia, так?». Як змінилися настрої працівників Nvidiaна тлі скандалу з Хуангом?",
+   "link": "https://dev.ua/news/nastroi-pratsivnykiv-nvidia-1796386284",
+   "summary": "Ще кілька тижнів тому працівники Nvidia зустрічали Дженсена Хуанга оплесками, вигукували його ім’я, а одна зі співробітниць навіть кинулася його обіймати. Тепер вони потай від керівників стежать за новинами про свідчення CEO в Конгресі США, підраховують власні фінансові втрати та навіть отримують пропозиції від конкурентів.",
+   "date": "2026-12-04T12:44:00+00:00",
+   "image": "https://dev.ua/storage/images/16/93/45/48/derived/70c491150a95df0428e7db5543048cc8.webp",
+   "score": 5
+  },
+  {
    "id": "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
    "title": "Google Labs запустила Pillowfort — веб-інструмент на базі Gemini 4 для спільної розробки 2D- та 3D-ігор",
    "link": "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
@@ -1251,15 +1266,6 @@
    "summary": "Українська компанія Rovertech розробила нове покоління пожежного наземного роботизованого комплексу — «ZMIY Пожежний 2.0». Робот не лише гасить вогонь струменем на відстань до 50 метрів, а й може самостійно вивезти постраждалу людину із зони, куди рятувальникам заходити надто небезпечно. Технічне завдання для нього погоджували з Державною службою з надзвичайних ситуацій.\n\nЕвакуаційна функція тут з’явилася не випадково. Платформи «Змій» уже не раз вивозили поранених військових з передової: наприклад, у 2025 році такий НРК бригади «Хартія» доставив пораненого бійця до медиків, подолавши 34 км. Тепер цей досвід перенесли на машину для цивільних рятувальників.\n\nДля перевезення постраждалих комплекс отримав кузов із дверцятами та відкидним лежаком. Номінальна вантажопідйомність становить 500 кг, але на випробуваннях платформа, за словами розробників, витримувала до 1,5 тонни. Власне тягове зусилля робота — 1000 кгс, а лебідка на зафіксованій платформі тягне з силою 1500–2000 кгс.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
    "date": "2026-12-03T13:27:34+00:00",
    "image": "https://cdn4.telesco.pe/file/JsN-eOEcMrLDeW1pJa2fmsWC2NIOBq5QZfb1kD8fMLBX0QNYv1mBj988WJ8wqNltnYelaLupEBlRhI-rM96J7uxv_7iTkJ4mkya3WEiHqjCAGFO0INFI8W3G7a8cc1T2oxkjNPgf0LOOiii4H7yHFc5-gKwh3P6iY4T6t5a4h6yV-fsgYzGAk9m_Df1HYyuzQ2j58jdsU4xS8QOZ7K-fbYulbhD_5UkVgaUrErifQoozLOEnYVB8mrPyEvR9s55tTaBEUSvzFUhcp0tcBLshysh3fb2Ki_IDxX9X-7p_GNkmafCPWrepLduSX8ptYX-lyHluSj_zaSAdV2qQojUGPA.jpg",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/frylans-shi-1796301028",
-   "title": "ШІ прискорив роботу 77% опитаних фрилансерів, але лише 22% повідомили про зростання заробітку — дослідження Freelancehunt",
-   "link": "https://dev.ua/news/frylans-shi-1796301028",
-   "summary": "77% українських фрилансерів, які користуються штучним інтелектом, відзначають, що він допомагає їм швидше виконувати завдання. Але лише 22% повідомили про зростання заробітку. До того ж, майже половина опитаних помічає, що замовники хочуть платити менше.",
-   "date": "2026-12-03T12:51:00+00:00",
-   "image": "https://dev.ua/storage/images/37/89/67/58/derived/741eda0ab4277e0889f0edad1ad61224.webp",
    "score": 5
   }
  ],
