@@ -1023,7 +1023,11 @@
   "https://dev.ua/news/prompt-injection-za-mezhamy-chatu-iak-ai-pentest-vyiavliaie-prykhovani-ataky-1796377461",
   "https://dev.ua/news/prompt-injection-za-mezhamy-chatu-iak-ai-pentest-vyiavliaie-prykhovani-ataky-1796377461",
   "https://dev.ua/news/alterway-1796376029",
-  "https://dev.ua/news/alterway-1796376029"
+  "https://dev.ua/news/alterway-1796376029",
+  "triika-buduje-droneck-perse-virtualne-misto-iake-roste-zavdiaki-donatam",
+  "https://ain.ua/2026/12/03/triika-buduje-droneck-perse-virtualne-misto-iake-roste-zavdiaki-donatam/",
+  "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
+  "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960"
  ],
  "recent_titles": [
   "🤖 ШІ допоміг вирішити головну математичну задачу",
@@ -1048,6 +1052,15 @@
   "🚨 ШІ-агент намагався зламати систему за хвилини"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
+   "title": "Китайська компанія MiniMax представила нову модель M4 на 2,74 трлн параметрів, оптимізовану для чипів без участі Nvidia",
+   "link": "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
+   "summary": "Шанхайська компанія у сфері штучного інтелекту MiniMax офіційно презентувала велику мовну модель MiniMax M4, пообіцявши згодом відкрити її ваги. На старті модель доступна через платний API, агентський простір MiniMax Code та щомісячні тарифні плани для розробників.",
+   "date": "2026-12-04T10:04:00+00:00",
+   "image": "https://dev.ua/storage/images/89/48/77/86/derived/65396c918536418b4cfc0a1e6cff26a1.webp",
+   "score": 8
+  },
   {
    "id": "tg:aioftheday/5623",
    "title": "Cognition (делает агента для программирования Devin) привлёк 3 миллиарда долларов",
