@@ -1017,7 +1017,11 @@
   "https://dev.ua/news/linkedin-1796375065",
   "https://dev.ua/news/linkedin-1796375065",
   "tesla-ta-spacex-poki-ne-domovilisia-pro-zlittia-kompaniyi-ne-garantuiut-ugodi",
-  "https://ain.ua/2026/12/04/tesla-ta-spacex-poki-ne-domovilisia-pro-zlittia-kompaniyi-ne-garantuiut-ugodi/"
+  "https://ain.ua/2026/12/04/tesla-ta-spacex-poki-ne-domovilisia-pro-zlittia-kompaniyi-ne-garantuiut-ugodi/",
+  "tg:aioftheday/5624",
+  "https://t.me/aioftheday/5624",
+  "https://dev.ua/news/prompt-injection-za-mezhamy-chatu-iak-ai-pentest-vyiavliaie-prykhovani-ataky-1796377461",
+  "https://dev.ua/news/prompt-injection-za-mezhamy-chatu-iak-ai-pentest-vyiavliaie-prykhovani-ataky-1796377461"
  ],
  "recent_titles": [
   "🤖 ШІ допоміг вирішити головну математичну задачу",
@@ -1229,15 +1233,6 @@
    "summary": "Студент та розробник Денис Градов створив і виклав у відкритий доступ на GitHub інструмент DeepHoard — нейромережу, яка шукає потрібні прізвища на відсканованих сторінках рукописних метричних книг 1780–1920-х років. За допомогою власного ШІ-рішення автор проаналізував понад 2,5 млн архівних сканів і за пів року розширив своє родинне дерево із 70 до 2288 кровних родичів.",
    "date": "2026-12-03T12:15:00+00:00",
    "image": "https://dev.ua/storage/images/22/97/71/96/derived/b8ddaca1907be71ec8b55cdcac732644.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
-   "title": "Головний юрист Nvidia дав свідчення в Конгресі США, які поставили під сумнів слова Дженсена Хуанга",
-   "link": "https://dev.ua/news/shcho-kazhe-holovnyi-iuryst-nvidia-1796290519",
-   "summary": "Під час розмови з американськими конгресменами CEO Nvidia Дженсен Хуанг часто відповідав, що не знає або не пам’ятає подробиць, і переадресовував запитання головному юристу компанії Тіму Тетеру. Але коли законодавці поспілкувалися із самим Тетером, у них виникло ще більше запитань до гендиректора Nvidia.",
-   "date": "2026-12-03T09:52:00+00:00",
-   "image": "https://dev.ua/storage/images/20/32/60/14/derived/f21e9985c686cbd081b26213cecebb65.webp",
    "score": 5
   }
  ],
