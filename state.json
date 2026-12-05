@@ -1109,10 +1109,11 @@
   "tg:aioftheday/5627",
   "https://t.me/aioftheday/5627",
   "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895",
-  "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895"
+  "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895",
+  "tg:aioftheday/5628",
+  "https://t.me/aioftheday/5628"
  ],
  "recent_titles": [
-  "🚀 Nvidia та SpaceX створюють космічні ШІ-сервери",
   "🤖 Google перетворить пошук на агента",
   "🤖 Claude тепер доступний для локальних дата-центрів",
   "🤖 ШІ розкрив автора таємничих малюнків",
@@ -1131,7 +1132,8 @@
   "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
   "🤖 Alibaba випустила нову модель Qwen4",
   "🤖 DeepSeek приховуватиме ваги потужних ШІ",
-  "📈 Річний дохід OpenAI тримається біля $50 млрд"
+  "📈 Річний дохід OpenAI тримається біля $50 млрд",
+  "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре"
  ],
  "queue": [
   {
@@ -1171,15 +1173,6 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/shryft-proty-shi-1796369194",
-   "title": "В Австралії створили шрифт, який показує людям звичайний текст, а ШІ — набір випадкових символів",
-   "link": "https://dev.ua/news/shryft-proty-shi-1796369194",
-   "summary": "Австралійський університет RMIT розробив шрифт, покликаний захистити тексти авторів від масового збору даних для навчання штучного інтелекту. Секрет шрифту полягає в тому, що за кожною літерою ховається випадковий код. Людина бачить на екрані звичний текст, а бот, який намагається його зібрати, — набір незрозумілих символів.",
-   "date": "2026-12-04T09:29:00+00:00",
-   "image": "https://dev.ua/storage/images/19/89/90/32/derived/cfeb2921df9bc55bea7e5c0ec49a6cfd.webp",
-   "score": 6
-  },
-  {
    "id": "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
    "title": "Японський розробник створив навмисно вразливий сайт із 600 млн фейкових записів від ШІ, щоб «отруїти» ринок крадених даних",
    "link": "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
@@ -1216,6 +1209,8 @@
    "score": 5
   }
  ],
- "urgent_log": [],
+ "urgent_log": [
+  "2026-12-05T09:30:35.277860+00:00"
+ ],
  "last_regular": "2026-12-05T09:00:42.920295+00:00"
 }
