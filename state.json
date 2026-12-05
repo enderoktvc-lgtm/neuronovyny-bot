@@ -1244,15 +1244,6 @@
    "date": "2026-12-04T12:44:00+00:00",
    "image": "https://dev.ua/storage/images/16/93/45/48/derived/70c491150a95df0428e7db5543048cc8.webp",
    "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
-   "title": "Google Labs запустила Pillowfort — веб-інструмент на базі Gemini 4 для спільної розробки 2D- та 3D-ігор",
-   "link": "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
-   "summary": "Google Labs представила експериментальний веб-застосунок Pillowfort, створений спільно зі студією ustwo studios, командою pl.ai та низкою інді-розробників. На відміну від попередніх інструментів вайб-кодингу від Google, цей проєкт зосереджений саме на створенні двовимірних і тривимірних ігор із можливістю спільної роботи над полотном у моделях сімейства Gemini 4.",
-   "date": "2026-12-04T06:15:00+00:00",
-   "image": "https://dev.ua/storage/images/28/81/47/72/derived/67ac9f1a1882c29660530615b34ad09d.webp",
-   "score": 5
   }
  ],
  "urgent_log": [],
