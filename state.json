@@ -1099,7 +1099,9 @@
   "https://techcrunch.com/?p=3195549",
   "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
   "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-  "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+  "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "https://techcrunch.com/?p=3195443",
+  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
  ],
  "recent_titles": [
   "🚨 Залежність від ChatGPT: з'явилися групи підтримки",
@@ -1132,6 +1134,15 @@
    "date": "2026-12-04T06:02:01+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3195443",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "date": "2026-12-05T00:14:47+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3195408",
