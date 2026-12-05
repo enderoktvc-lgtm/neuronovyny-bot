@@ -1123,7 +1123,9 @@
   "https://dev.ua/news/vid-raku-pomer-fotohraf-iakyi-stvoryv-lehendarne-zobrazhennia-dlia-zastavky-windows-xp-1796472191",
   "https://dev.ua/news/vid-raku-pomer-fotohraf-iakyi-stvoryv-lehendarne-zobrazhennia-dlia-zastavky-windows-xp-1796472191",
   "https://dev.ua/news/spivvlasnyky-novoi-poshty-vyishly-z-biznesu-kurierskoi-dostavky-ipost-u-chomu-prychyna-1796476207",
-  "https://dev.ua/news/spivvlasnyky-novoi-poshty-vyishly-z-biznesu-kurierskoi-dostavky-ipost-u-chomu-prychyna-1796476207"
+  "https://dev.ua/news/spivvlasnyky-novoi-poshty-vyishly-z-biznesu-kurierskoi-dostavky-ipost-u-chomu-prychyna-1796476207",
+  "u-litvi-vidkrili-texnokampus-na-misci-tekstilnoyi-fabriki-iogo-planuiut-zrobiti-naibilsim-u-jevropi",
+  "https://ain.ua/2026/12/04/u-litvi-vidkrili-texnokampus-na-misci-tekstilnoyi-fabriki-iogo-planuiut-zrobiti-naibilsim-u-jevropi/"
  ],
  "recent_titles": [
   "🤖 Claude тепер доступний для локальних дата-центрів",
@@ -1147,17 +1149,7 @@
   "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре",
   "⚡️ FLUX 3.1 створює зображення лише за 3 секунди"
  ],
- "queue": [
-  {
-   "id": "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
-   "title": "Японський розробник створив навмисно вразливий сайт із 600 млн фейкових записів від ШІ, щоб «отруїти» ринок крадених даних",
-   "link": "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
-   "summary": "Японський веброзробник і митець Соген Ханда запустив навмисно вразливий вебсайт, наповнений 600 млн згенерованих штучним інтелектом персональних записів, щоб знецінити реальні бази даних на чорному ринку. Головна ідея проєкту полягає в тому, щоб наповнити тіньовий ринок величезною кількістю переконливих фальшивок — змішавшись зі справжніми витоками, вони змусять покупців сумніватися в достовірності будь-яких злитих баз.",
-   "date": "2026-12-04T14:30:00+00:00",
-   "image": "https://dev.ua/storage/images/26/45/90/09/derived/6ad6821fe6ff98551e14b28b48ceec73.webp",
-   "score": 5
-  }
- ],
+ "queue": [],
  "urgent_log": [
   "2026-12-05T09:30:35.277860+00:00"
  ],
