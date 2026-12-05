@@ -1112,7 +1112,6 @@
   "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895"
  ],
  "recent_titles": [
-  "🚨 Apple позивається до OpenAI через таємниці",
   "🚀 Nvidia та SpaceX створюють космічні ШІ-сервери",
   "🤖 Google перетворить пошук на агента",
   "🤖 Claude тепер доступний для локальних дата-центрів",
@@ -1131,18 +1130,10 @@
   "🧠 ШІ читає думки: Qwen розшифрував мозок",
   "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
   "🤖 Alibaba випустила нову модель Qwen4",
-  "🤖 DeepSeek приховуватиме ваги потужних ШІ"
+  "🤖 DeepSeek приховуватиме ваги потужних ШІ",
+  "📈 Річний дохід OpenAI тримається біля $50 млрд"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3195443",
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-   "date": "2026-12-05T00:14:47+00:00",
-   "image": null,
-   "score": 6
-  },
   {
    "id": "https://techcrunch.com/?p=3195408",
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -1189,15 +1180,6 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259",
-   "title": "«Ви хочете, щоб ми повірили, що ви настільки наївні?». Сенатори США допитали CEO Nvidia щодо його зв’язків із Китаєм",
-   "link": "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259",
-   "summary": "Чи вірить Дженсен Хуанг, що Елвіс Преслі досі живий і що на Сонце можна приземлитися, якщо полетіти туди вночі? Такі запитання лунали під час відкритих слухань у Сенаті США. Американські законодавці понад три години допитували гендиректора Nvidia, намагаючись зрозуміти, як керівник однієї з найдорожчих компаній світу міг не помічати загроз із боку китайської розвідки.",
-   "date": "2026-12-04T08:41:00+00:00",
-   "image": "https://dev.ua/storage/images/16/13/19/30/derived/44723b9ea451f63e6825ccded51de950.webp",
-   "score": 6
-  },
-  {
    "id": "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
    "title": "Японський розробник створив навмисно вразливий сайт із 600 млн фейкових записів від ШІ, щоб «отруїти» ринок крадених даних",
    "link": "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
@@ -1235,5 +1217,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-05T06:00:42.935938+00:00"
+ "last_regular": "2026-12-05T09:00:42.920295+00:00"
 }
