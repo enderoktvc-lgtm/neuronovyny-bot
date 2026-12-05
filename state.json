@@ -1115,7 +1115,9 @@
   "https://dev.ua/news/bitkoin-prodovzhuie-letity-v-prirvu-shcho-vidbuvaietsia-z-naividomishoiu-kryptovaliutoiu-1796463266",
   "https://dev.ua/news/bitkoin-prodovzhuie-letity-v-prirvu-shcho-vidbuvaietsia-z-naividomishoiu-kryptovaliutoiu-1796463266",
   "ukrayina-dosi-maje-nizku-obiznanist-pro-letalnu-zbroiu-1-na-fronti-interviu-z-pai-defence-shho-zalucila-5-mln-na-svoyi-radiosistemi-viiavlennia-droniv",
-  "https://ain.ua/2026/12/04/ukrayina-dosi-maje-nizku-obiznanist-pro-letalnu-zbroiu-1-na-fronti-interviu-z-pai-defence-shho-zalucila-5-mln-na-svoyi-radiosistemi-viiavlennia-droniv/"
+  "https://ain.ua/2026/12/04/ukrayina-dosi-maje-nizku-obiznanist-pro-letalnu-zbroiu-1-na-fronti-interviu-z-pai-defence-shho-zalucila-5-mln-na-svoyi-radiosistemi-viiavlennia-droniv/",
+  "tg:aioftheday/5629",
+  "https://t.me/aioftheday/5629"
  ],
  "recent_titles": [
   "🤖 Google перетворить пошук на агента",
@@ -1140,6 +1142,15 @@
   "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5629",
+   "title": "Допрос Хуанга в Сенате США. ",
+   "link": "https://t.me/aioftheday/5629",
+   "summary": "Допрос Хуанга в Сенате США. \n\nПолная версия (но без русских субтитров 😊) ): https://www.senate.gov/isvp/?comm=banking&type=arch&filename=banking120326\n\nЭтот эпизод — в районе 1:35:00",
+   "date": "2026-12-05T10:15:34+00:00",
+   "image": null,
+   "score": 6
+  },
   {
    "id": "https://techcrunch.com/?p=3195408",
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
