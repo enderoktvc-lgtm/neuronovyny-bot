@@ -1105,7 +1105,11 @@
   "https://techcrunch.com/?p=3195652",
   "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
   "https://dev.ua/news/kitsoft-zavershyv-rozrobku-druhoi-cherhy-dsom-dlia-playcity-shcho-bude-dali-1796454327",
-  "https://dev.ua/news/kitsoft-zavershyv-rozrobku-druhoi-cherhy-dsom-dlia-playcity-shcho-bude-dali-1796454327"
+  "https://dev.ua/news/kitsoft-zavershyv-rozrobku-druhoi-cherhy-dsom-dlia-playcity-shcho-bude-dali-1796454327",
+  "tg:aioftheday/5627",
+  "https://t.me/aioftheday/5627",
+  "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895",
+  "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895"
  ],
  "recent_titles": [
   "🚨 Apple позивається до OpenAI через таємниці",
@@ -1176,15 +1180,6 @@
    "score": 6
   },
   {
-   "id": "google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor",
-   "title": "Google запустила ШІ-інструмент Pillowfort для створення 2D- та 3D-ігор: як він працює",
-   "link": "https://ain.ua/2026/12/04/google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor/",
-   "summary": "Google представила Pillowfort — експериментальний інструмент для створення 2D та 3D-ігор за допомогою штучного інтелекту. Користувачі можуть почати розробку з текстової ідеї, власного малюнка або вже готової гри, а ШІ допоможе написати код, створити графіку та налаштувати основні елементи. Про це повідомили в компанії. Pillowfort працює в браузері та використовує моделі сімейства Gemini 4. Як працює Pillowfort На початку роботи Pillowfort пропонує відповісти на кілька запитань про ідею гри, її механіку, персонажів і візуальний стиль. Також можна завантажити власні ескізи, зображення та інші матеріали. Одна з особливостей Pillowfort — можливість редагувати гру безпосередньо під час тестування. Наприклад, користувач може зупинити гру, обвести певний обʼєкт на екрані та написати, що саме потрібно змінити. Також можна намалювати бажаний елемент або залишити коментар у конкретному місці. ШІ використає ці вказівки для внесення змін. Серед інших можливостей: можна завантажувати намальовані від руки ескізи та готові графічні елементи; готову гру можна поширити за посиланням, щоб інші люди могли запустити її у браузері; інші користувачі можуть скопіювати доступну для створення власних версій гру та змінити її на свій розсуд; гру можна завантажити у форматі ZIP для подальшої роботи поза Pillowfort. Google також планує додати можливість публікувати створені ігри безпосередньо на платформі Playground протягом наступних місяців. Кому доступний Pillowfort Google розробляла Pillowfort разом",
-   "date": "2026-12-04T09:42:17+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-04/xHJBnDYnR7Thh6BaDjpibWNnAnqdCoDtQMxDVNYW.webp",
-   "score": 6
-  },
-  {
    "id": "https://dev.ua/news/shryft-proty-shi-1796369194",
    "title": "В Австралії створили шрифт, який показує людям звичайний текст, а ШІ — набір випадкових символів",
    "link": "https://dev.ua/news/shryft-proty-shi-1796369194",
@@ -1200,15 +1195,6 @@
    "summary": "Чи вірить Дженсен Хуанг, що Елвіс Преслі досі живий і що на Сонце можна приземлитися, якщо полетіти туди вночі? Такі запитання лунали під час відкритих слухань у Сенаті США. Американські законодавці понад три години допитували гендиректора Nvidia, намагаючись зрозуміти, як керівник однієї з найдорожчих компаній світу міг не помічати загроз із боку китайської розвідки.",
    "date": "2026-12-04T08:41:00+00:00",
    "image": "https://dev.ua/storage/images/16/13/19/30/derived/44723b9ea451f63e6825ccded51de950.webp",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/kytaiski-modeli-z-vidkrytymy-vahamy-teper-vidstaiut-vid-lideriv-rynku-1796370365",
-   "title": "Китайські моделі з відкритими вагами тепер відстають від лідерів ринку приблизно на шість місяців",
-   "link": "https://dev.ua/news/kytaiski-modeli-z-vidkrytymy-vahamy-teper-vidstaiut-vid-lideriv-rynku-1796370365",
-   "summary": "Розроблені в Китаї моделі штучного інтелекту з відкритими вагами (open-weight) протягом останніх трьох років скорочують розрив із пропрієтарними американськими системами, тоді як відкриті моделі зі США тривалий час не встигали за цим темпом. Дослідник машинного навчання Себастьян Рашка звернув увагу, що модель Kimi K3.1 Pro від китайської компанії Moonshot AI зрівнялася за показниками в рейтингу Artificial Analysis Progress Index v1 з Anthropic Fable 5.1 лише через 93 дні після виходу американської розробки.",
-   "date": "2026-12-04T08:00:00+00:00",
-   "image": "https://dev.ua/storage/images/15/81/55/33/derived/88154ab701c8536eed408da14a476925.webp",
    "score": 6
   },
   {
