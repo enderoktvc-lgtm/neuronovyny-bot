@@ -1119,10 +1119,11 @@
   "tg:aioftheday/5629",
   "https://t.me/aioftheday/5629",
   "https://dev.ua/news/ya-ne-pamiataiu-i-ia-ne-znaiu-buly-naipopuliarnishymy-frazamy-khuanha-u-konhresi-zhurnalisty-porakhuvaly-shcho-vin-skazav-tse-ponad-250-raziv-1796468473",
-  "https://dev.ua/news/ya-ne-pamiataiu-i-ia-ne-znaiu-buly-naipopuliarnishymy-frazamy-khuanha-u-konhresi-zhurnalisty-porakhuvaly-shcho-vin-skazav-tse-ponad-250-raziv-1796468473"
+  "https://dev.ua/news/ya-ne-pamiataiu-i-ia-ne-znaiu-buly-naipopuliarnishymy-frazamy-khuanha-u-konhresi-zhurnalisty-porakhuvaly-shcho-vin-skazav-tse-ponad-250-raziv-1796468473",
+  "https://dev.ua/news/vid-raku-pomer-fotohraf-iakyi-stvoryv-lehendarne-zobrazhennia-dlia-zastavky-windows-xp-1796472191",
+  "https://dev.ua/news/vid-raku-pomer-fotohraf-iakyi-stvoryv-lehendarne-zobrazhennia-dlia-zastavky-windows-xp-1796472191"
  ],
  "recent_titles": [
-  "🤖 Google перетворить пошук на агента",
   "🤖 Claude тепер доступний для локальних дата-центрів",
   "🤖 ШІ розкрив автора таємничих малюнків",
   "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build",
@@ -1141,18 +1142,10 @@
   "🤖 Alibaba випустила нову модель Qwen4",
   "🤖 DeepSeek приховуватиме ваги потужних ШІ",
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
-  "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре"
+  "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре",
+  "⚡️ FLUX 3.1 створює зображення лише за 3 секунди"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5625",
-   "title": "FLUX 3.1 генерирует картинку за три секунды",
-   "link": "https://t.me/aioftheday/5625",
-   "summary": "FLUX 3.1 генерирует картинку за три секунды\n\nBlack Forest Labs выпустила FLUX 3.1 Image. По замерам компании, модель генерирует изображение на 1 мегапиксель примерно за 3 секунды, а на 16 мегапикселей быстрее 15 секунд. Качество при этом обещают лучше, чем у Nano Banana 2.1.\n\nВ редакторе можно кистью выделить одно кресло в зрительном зале и попросить модель перекрасить его. Ещё FLUX умеет собирать сцену из нескольких фотографий. В одном из примеров модель взяла четырёх птиц с разных снимков и посадила их на один провод.\n\nВ API картинка на 1 мегапиксель стоит 1.5 цента в быстром режиме и 3 цента в режиме повышенного качества. Исходные изображения входят в цену.\n\nhttps://bfl.ai/blog/flux-3-1",
-   "date": "2026-12-04T14:05:43+00:00",
-   "image": "https://cdn4.telesco.pe/file/VBXWfzHsaxLvAbIOaQwLKCv8n8VbmCmN6zCY7od97tZBI0Mu2cOFEhuA5KdSW20zhcBXbHAS_ESyvHXZ1cC4wdqXw4r71jLaE-NJtHd_IBYZXgZ52p8vRW1QdzZjx0dWHriIdgnmXHirw2JCQnJCKxb4AOKHKfZ5AD4YgiTk67OWwQqq04hbBhI1RIdbm9s_08GQlBu1luZECaoiQ8DfOXYE3uh4OCA80j1YSXrXsHtzzcvO6MRPFvtOx61GbFz0pGE9_nMANN8uc8Zmjn1X-THLOyQw2XqqGw8doIF89lNSK_fZ6Oqe7fCD-eDVUyPlsIAYV82eOPQV7VbBlpx6cQ.jpg",
-   "score": 6
-  },
   {
    "id": "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
    "title": "Японський розробник створив навмисно вразливий сайт із 600 млн фейкових записів від ШІ, щоб «отруїти» ринок крадених даних",
@@ -1193,5 +1186,5 @@
  "urgent_log": [
   "2026-12-05T09:30:35.277860+00:00"
  ],
- "last_regular": "2026-12-05T09:00:42.920295+00:00"
+ "last_regular": "2026-12-05T12:30:34.785402+00:00"
 }
