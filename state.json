@@ -1147,7 +1147,9 @@
   "https://dev.ua/news/povynen-buty-miakyi-prymus-koretskyi-anonsuvav-posylennia-borotby-z-ukhyliantamy-i-rozbroniuvannia-soten-tysiach-liudei-1796546011",
   "https://dev.ua/news/povynen-buty-miakyi-prymus-koretskyi-anonsuvav-posylennia-borotby-z-ukhyliantamy-i-rozbroniuvannia-soten-tysiach-liudei-1796546011",
   "iakix-texnologii-brakuje-ukrayinskomu-viisku-interviu-z-oficerom-azovu",
-  "https://ain.ua/2026/12/04/iakix-texnologii-brakuje-ukrayinskomu-viisku-interviu-z-oficerom-azovu/"
+  "https://ain.ua/2026/12/04/iakix-texnologii-brakuje-ukrayinskomu-viisku-interviu-z-oficerom-azovu/",
+  "tg:aioftheday/5631",
+  "https://t.me/aioftheday/5631"
  ],
  "recent_titles": [
   "🤖 Claude тепер доступний для локальних дата-центрів",
@@ -1172,8 +1174,6 @@
   "⚡️ FLUX 3.1 створює зображення лише за 3 секунди"
  ],
  "queue": [],
- "urgent_log": [
-  "2026-12-05T09:30:35.277860+00:00"
- ],
+ "urgent_log": [],
  "last_regular": "2026-12-05T12:30:34.785402+00:00"
 }
