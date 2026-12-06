@@ -1167,7 +1167,9 @@
   "https://techcrunch.com/?p=3195780",
   "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
   "https://techcrunch.com/?p=3195784",
-  "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+  "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "https://techcrunch.com/?p=3195787",
+  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
  ],
  "recent_titles": [
   "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build",
@@ -1191,7 +1193,17 @@
   "🎵 YouTube скасовує монетизацію музики від ШІ",
   "🤖 Apple готує окремий магазин для ШІ-агентів"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3195787",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "date": "2026-12-06T21:42:49+00:00",
+   "image": null,
+   "score": 6
+  }
+ ],
  "urgent_log": [],
  "last_regular": "2026-12-06T19:30:33.661486+00:00"
 }
