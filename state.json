@@ -1247,10 +1247,17 @@
   "https://www.theverge.com/?p=1049105",
   "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
   "https://dev.ua/news/samsung-electronics-pryznachyla-novoho-prezydenta-ukrainskoho-ofisu-1796648325",
-  "https://dev.ua/news/samsung-electronics-pryznachyla-novoho-prezydenta-ukrainskoho-ofisu-1796648325"
+  "https://dev.ua/news/samsung-electronics-pryznachyla-novoho-prezydenta-ukrainskoho-ofisu-1796648325",
+  "https://dev.ua/news/uklon-zapustyv-servis-vyklyku-avto-v-albanii-1796651316",
+  "https://dev.ua/news/uklon-zapustyv-servis-vyklyku-avto-v-albanii-1796651316",
+  "https://dev.ua/news/web-summit-2026-ochyma-servisnoi-it-kompanii-1796650219",
+  "https://dev.ua/news/web-summit-2026-ochyma-servisnoi-it-kompanii-1796650219",
+  "https://dev.ua/news/dominor-1796649983",
+  "https://dev.ua/news/dominor-1796649983",
+  "https://dev.ua/news/krypta-the-economist-1796647885",
+  "https://dev.ua/news/krypta-the-economist-1796647885"
  ],
  "recent_titles": [
-  "🚨 Instagram прибирає з рекомендацій немарковане ШІ-відео",
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
   "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією",
   "🔐 ШІ загрожує сучасному шифруванню",
@@ -1269,18 +1276,10 @@
   "🎵 YouTube скасовує монетизацію музики від ШІ",
   "🤖 Apple готує окремий магазин для ШІ-агентів",
   "🤖 Команди з кількох ШІ-агентів поступаються одному",
-  "🤖 Anthropic відмовилася від Git через ШІ"
+  "🤖 Anthropic відмовилася від Git через ШІ",
+  "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ"
  ],
  "queue": [
-  {
-   "id": "https://www.technologyreview.com/?p=1151253",
-   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns. Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks. Pachocki thinks this year’s huge leaps forward in math are a sign of what’s to co",
-   "date": "2026-12-07T11:21:08+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/microsoft-pochala-testuvaty-copilot-code-u-windows-11-1796646833",
    "title": "Microsoft почала тестувати Copilot Code у Windows 11 для створення застосунків за текстовими запитами",
@@ -1310,5 +1309,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-07T11:00:49.803353+00:00"
+ "last_regular": "2026-12-07T14:00:47.769891+00:00"
 }
