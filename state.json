@@ -1305,7 +1305,9 @@
   "https://techcrunch.com/?p=3196015",
   "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
   "https://techcrunch.com/?p=3196131",
-  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+  "https://techcrunch.com/?p=3196240",
+  "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
  ],
  "recent_titles": [
   "🔐 ШІ загрожує сучасному шифруванню",
@@ -1374,6 +1376,15 @@
    "date": "2026-12-07T08:26:00+00:00",
    "image": "https://dev.ua/storage/images/18/15/04/38/derived/432b265532d1fbec58c80a9042c30316.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3196240",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "date": "2026-12-07T23:21:34+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3195839",
