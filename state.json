@@ -1283,7 +1283,9 @@
   "https://dev.ua/news/farsight-vision-kod-polia-boiu-1796656221",
   "https://dev.ua/news/farsight-vision-kod-polia-boiu-1796656221",
   "ukrayinsko-amerikanskii-startap-sky-spy-zaluciv-67-mln",
-  "https://ain.ua/2026/12/07/ukrayinsko-amerikanskii-startap-sky-spy-zaluciv-67-mln/"
+  "https://ain.ua/2026/12/07/ukrayinsko-amerikanskii-startap-sky-spy-zaluciv-67-mln/",
+  "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345",
+  "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345"
  ],
  "recent_titles": [
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
@@ -1316,6 +1318,15 @@
    "date": "2026-12-07T14:28:00+00:00",
    "image": "https://dev.ua/storage/images/44/80/91/49/derived/6d37e0475efb5a192dbd9a368e0debad.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345",
+   "title": "Сем Альтман: стартапи з «трьох засновників і флоту ШІ-агентів» дають уявлення про економіку майбутнього",
+   "link": "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345",
+   "summary": "Генеральний директор OpenAI Сем Альтман заявив, що невеликі команди, які масштабно використовують штучний інтелект, уже змінюють уявлення про те, як будуються компанії, і демонструють контури майбутньої економіки.",
+   "date": "2026-12-07T16:24:00+00:00",
+   "image": "https://dev.ua/storage/images/48/68/31/21/derived/dd6a6f1817e7fb00b0bd5c86db120e5e.webp",
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3195793",
