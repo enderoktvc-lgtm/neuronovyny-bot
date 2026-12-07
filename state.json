@@ -1255,7 +1255,17 @@
   "https://dev.ua/news/dominor-1796649983",
   "https://dev.ua/news/dominor-1796649983",
   "https://dev.ua/news/krypta-the-economist-1796647885",
-  "https://dev.ua/news/krypta-the-economist-1796647885"
+  "https://dev.ua/news/krypta-the-economist-1796647885",
+  "tg:aioftheday/5635",
+  "https://t.me/aioftheday/5635",
+  "https://techcrunch.com/?p=3195834",
+  "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+  "https://dev.ua/news/shi-trenazher-anhliiskoi-enpractice-1796652749",
+  "https://dev.ua/news/shi-trenazher-anhliiskoi-enpractice-1796652749",
+  "https://dev.ua/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652189",
+  "https://dev.ua/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652189",
+  "pidzemellia-kijeva-ta-ucast-u-metro-2039-iak-kolis-nisevii-super-sus-zibrav-milionnu-auditoriiu-na-youtube-ta-na-comu-zarobliaje",
+  "https://ain.ua/2026/12/07/pidzemellia-kijeva-ta-ucast-u-metro-2039-iak-kolis-nisevii-super-sus-zibrav-milionnu-auditoriiu-na-youtube-ta-na-comu-zarobliaje/"
  ],
  "recent_titles": [
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
@@ -1280,6 +1290,15 @@
   "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/shi-trenazher-anhliiskoi-enpractice-1796652749",
+   "title": "Українець створив ШІ-тренажер розмовної англійської EnPractice. З ним можна обговорювати відео з YouTube та одразу отримувати фідбек про помилки у вимові",
+   "link": "https://dev.ua/news/shi-trenazher-anhliiskoi-enpractice-1796652749",
+   "summary": "Український розробник Микита Мірошниченко представив вебзастосунок EnPractice — ШІ-тренажер для практики розмовної англійської мови, орієнтований на користувачів із базовими знаннями, яким бракує впевненості у живому спілкуванні.",
+   "date": "2026-12-07T14:28:00+00:00",
+   "image": "https://dev.ua/storage/images/44/80/91/49/derived/6d37e0475efb5a192dbd9a368e0debad.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/microsoft-pochala-testuvaty-copilot-code-u-windows-11-1796646833",
    "title": "Microsoft почала тестувати Copilot Code у Windows 11 для створення застосунків за текстовими запитами",
