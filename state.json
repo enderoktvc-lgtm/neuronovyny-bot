@@ -1275,7 +1275,15 @@
   "https://dev.ua/news/78-pratsevlashtovanykh-aitivtsiv-zaiavyly-pro-pohirshennia-umov-pratsi-cherez-shi-1796655961",
   "https://dev.ua/news/78-pratsevlashtovanykh-aitivtsiv-zaiavyly-pro-pohirshennia-umov-pratsi-cherez-shi-1796655961",
   "ponad-200-propozicii-dlia-odnogo-klijenta-iak-sense-bank-obiraje-tu-samu",
-  "https://ain.ua/2026/12/03/ponad-200-propozicii-dlia-odnogo-klijenta-iak-sense-bank-obiraje-tu-samu/"
+  "https://ain.ua/2026/12/03/ponad-200-propozicii-dlia-odnogo-klijenta-iak-sense-bank-obiraje-tu-samu/",
+  "https://techcrunch.com/?p=3195793",
+  "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+  "https://dev.ua/news/kyivstar-rozshyriuie-pilotuvannia-5g-na-vsi-raiony-stolytsi-ta-prodovzhyt-naroshchuvaty-pokryttia-1796636676",
+  "https://dev.ua/news/kyivstar-rozshyriuie-pilotuvannia-5g-na-vsi-raiony-stolytsi-ta-prodovzhyt-naroshchuvaty-pokryttia-1796636676",
+  "https://dev.ua/news/farsight-vision-kod-polia-boiu-1796656221",
+  "https://dev.ua/news/farsight-vision-kod-polia-boiu-1796656221",
+  "ukrayinsko-amerikanskii-startap-sky-spy-zaluciv-67-mln",
+  "https://ain.ua/2026/12/07/ukrayinsko-amerikanskii-startap-sky-spy-zaluciv-67-mln/"
  ],
  "recent_titles": [
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
@@ -1308,6 +1316,15 @@
    "date": "2026-12-07T14:28:00+00:00",
    "image": "https://dev.ua/storage/images/44/80/91/49/derived/6d37e0475efb5a192dbd9a368e0debad.webp",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3195793",
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "date": "2026-12-07T15:47:33+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/78-pratsevlashtovanykh-aitivtsiv-zaiavyly-pro-pohirshennia-umov-pratsi-cherez-shi-1796655961",
