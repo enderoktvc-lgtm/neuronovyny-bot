@@ -1177,7 +1177,11 @@
   "https://dev.ua/news/bahatyi-tato-zliakavsia-shcho-stane-bidnym-bo-ai-vkrade-kryptu",
   "https://dev.ua/news/bahatyi-tato-zliakavsia-shcho-stane-bidnym-bo-ai-vkrade-kryptu",
   "https://dev.ua/news/yak-ne-zablukaty-v-limi-koly-pratsiuiut-reby-ukraintsi-stvoryly-shchonaimenshe-5-navihatoriv-iaki-pratsiuiut-bez-gps-chym-vony-vidrizniaiutsia-i-iakyi-ikh-funktsional-1796554322",
-  "https://dev.ua/news/yak-ne-zablukaty-v-limi-koly-pratsiuiut-reby-ukraintsi-stvoryly-shchonaimenshe-5-navihatoriv-iaki-pratsiuiut-bez-gps-chym-vony-vidrizniaiutsia-i-iakyi-ikh-funktsional-1796554322"
+  "https://dev.ua/news/yak-ne-zablukaty-v-limi-koly-pratsiuiut-reby-ukraintsi-stvoryly-shchonaimenshe-5-navihatoriv-iaki-pratsiuiut-bez-gps-chym-vony-vidrizniaiutsia-i-iakyi-ikh-funktsional-1796554322",
+  "tg:aioftheday/5633",
+  "https://t.me/aioftheday/5633",
+  "https://dev.ua/news/gamedev-toolkit-1796627477",
+  "https://dev.ua/news/gamedev-toolkit-1796627477"
  ],
  "recent_titles": [
   "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build",
@@ -1201,7 +1205,17 @@
   "🎵 YouTube скасовує монетизацію музики від ШІ",
   "🤖 Apple готує окремий магазин для ШІ-агентів"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "tg:aioftheday/5633",
+   "title": "Восемь AI-агентов работают в шесть раз быстрее одного, но пока справляются с задачами хуже",
+   "link": "https://t.me/aioftheday/5633",
+   "summary": "Восемь AI-агентов работают в шесть раз быстрее одного, но пока справляются с задачами хуже\n\nИсследователи провели больше тысячи экспериментов, сравнивая одного AI-агента с командами из двух, четырёх и восьми агентов на моделях GPT и Claude. Бюджет на токены у всех был одинаковый. Команды из восьми агентов в среднем набирали на 7% меньше баллов, чем один агент.\n\nВ одном эксперименте агентов попросили переписать Git на языке программирования Zig. Код команды из восьми GPT-6.1 Sol прошёл 93.2% тестов, одиночки всего 83.7%.\n\nТогда исследователи разбили работу одиночки на восемь последовательных сессий. Каждый раз он начинал с чистого контекста, сохраняя доступ к файлам предыдущей сессии. В итоге его код прошёл 97% тестов.\n\nhttps://www.paradigm3.org/research/swarms",
+   "date": "2026-12-07T07:14:01+00:00",
+   "image": null,
+   "score": 6
+  }
+ ],
  "urgent_log": [],
  "last_regular": "2026-12-06T19:30:33.661486+00:00"
 }
