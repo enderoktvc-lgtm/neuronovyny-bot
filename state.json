@@ -1181,10 +1181,13 @@
   "tg:aioftheday/5633",
   "https://t.me/aioftheday/5633",
   "https://dev.ua/news/gamedev-toolkit-1796627477",
-  "https://dev.ua/news/gamedev-toolkit-1796627477"
+  "https://dev.ua/news/gamedev-toolkit-1796627477",
+  "https://dev.ua/news/app-store-dlia-shi-ahentiv-1796628498",
+  "https://dev.ua/news/app-store-dlia-shi-ahentiv-1796628498",
+  "eksoperaciinii-direktor-iandeksa-imovirno-investuje-v-ukrayinskii-defense-tech-cerez-britanskii-grenadyr-diznavsia-ain",
+  "https://ain.ua/2026/12/02/eksoperaciinii-direktor-iandeksa-imovirno-investuje-v-ukrayinskii-defense-tech-cerez-britanskii-grenadyr-diznavsia-ain/"
  ],
  "recent_titles": [
-  "🚀 SpaceX інтегрує ШІ-редактор Cursor у Grok Build",
   "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo",
   "🚨 Instagram прибирає з рекомендацій немарковане ШІ-відео",
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
@@ -1203,19 +1206,10 @@
   "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре",
   "⚡️ FLUX 3.1 створює зображення лише за 3 секунди",
   "🎵 YouTube скасовує монетизацію музики від ШІ",
-  "🤖 Apple готує окремий магазин для ШІ-агентів"
+  "🤖 Apple готує окремий магазин для ШІ-агентів",
+  "🤖 Команди з кількох ШІ-агентів поступаються одному"
  ],
- "queue": [
-  {
-   "id": "tg:aioftheday/5633",
-   "title": "Восемь AI-агентов работают в шесть раз быстрее одного, но пока справляются с задачами хуже",
-   "link": "https://t.me/aioftheday/5633",
-   "summary": "Восемь AI-агентов работают в шесть раз быстрее одного, но пока справляются с задачами хуже\n\nИсследователи провели больше тысячи экспериментов, сравнивая одного AI-агента с командами из двух, четырёх и восьми агентов на моделях GPT и Claude. Бюджет на токены у всех был одинаковый. Команды из восьми агентов в среднем набирали на 7% меньше баллов, чем один агент.\n\nВ одном эксперименте агентов попросили переписать Git на языке программирования Zig. Код команды из восьми GPT-6.1 Sol прошёл 93.2% тестов, одиночки всего 83.7%.\n\nТогда исследователи разбили работу одиночки на восемь последовательных сессий. Каждый раз он начинал с чистого контекста, сохраняя доступ к файлам предыдущей сессии. В итоге его код прошёл 97% тестов.\n\nhttps://www.paradigm3.org/research/swarms",
-   "date": "2026-12-07T07:14:01+00:00",
-   "image": null,
-   "score": 6
-  }
- ],
+ "queue": [],
  "urgent_log": [],
- "last_regular": "2026-12-06T19:30:33.661486+00:00"
+ "last_regular": "2026-12-07T07:50:18.543969+00:00"
 }
