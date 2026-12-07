@@ -1213,7 +1213,19 @@
   "https://dev.ua/news/alternatyva-starlink-1796637514",
   "https://dev.ua/news/alternatyva-starlink-1796637514",
   "https://dev.ua/news/ukrainskyi-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlia-zniattia-stresu-1796639644",
-  "https://dev.ua/news/ukrainskyi-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlia-zniattia-stresu-1796639644"
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlia-zniattia-stresu-1796639644",
+  "tg:aioftheday/5634",
+  "https://t.me/aioftheday/5634",
+  "tg:itcua/60515",
+  "https://t.me/itcua/60515",
+  "tg:itcua/60516",
+  "https://t.me/itcua/60516",
+  "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
+  "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
+  "https://dev.ua/news/zaboronyty-shi-pisni-petytsiia-1796640556",
+  "https://dev.ua/news/zaboronyty-shi-pisni-petytsiia-1796640556",
+  "pumb-proponuje-vigidni-depoziti-z-pidvishhenimi-stavkami",
+  "https://ain.ua/2026/12/01/pumb-proponuje-vigidni-depoziti-z-pidvishhenimi-stavkami/"
  ],
  "recent_titles": [
   "🚨 Instagram прибирає з рекомендацій немарковане ШІ-відео",
@@ -1246,6 +1258,15 @@
    "date": "2026-12-07T08:26:00+00:00",
    "image": "https://dev.ua/storage/images/18/15/04/38/derived/432b265532d1fbec58c80a9042c30316.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
+   "title": "70 європейських організацій об’єдналися для створення відкритої альтернативи Google Workspace",
+   "link": "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
+   "summary": "Коаліція SuperStack, до якої увійшли 70 учасників зі спільноти розробників відкритого програмного забезпечення, розпочала роботу над суверенною європейською альтернативою екосистемі Google Workspace. Проєкт фінансово підтримує Європейська комісія — ініціатива вже залучила 32 млн євро грантового фінансування.",
+   "date": "2026-12-07T11:23:00+00:00",
+   "image": "https://dev.ua/storage/images/85/36/40/32/derived/b81a1dc2f994aa1b2aedc945d4f1ce43.webp",
+   "score": 5
   }
  ],
  "urgent_log": [],
