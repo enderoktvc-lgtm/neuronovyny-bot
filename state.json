@@ -1291,7 +1291,11 @@
   "anthropic-vidmovilasia-vid-git-cerez-zrostannia-obsiagiv-si-kodu",
   "https://ain.ua/2026/12/07/anthropic-vidmovilasia-vid-git-cerez-zrostannia-obsiagiv-si-kodu/",
   "zavodi-z-virobnictva-vibuxivki-aerodromi-ta-porti-iak-ukrayina-atakuvala-rf-za-30-listopada-6-grudnia-dani-minos",
-  "https://ain.ua/2026/12/07/zavodi-z-virobnictva-vibuxivki-aerodromi-ta-porti-iak-ukrayina-atakuvala-rf-za-30-listopada-6-grudnia-dani-minos/"
+  "https://ain.ua/2026/12/07/zavodi-z-virobnictva-vibuxivki-aerodromi-ta-porti-iak-ukrayina-atakuvala-rf-za-30-listopada-6-grudnia-dani-minos/",
+  "https://www.theverge.com/?p=1051371",
+  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "raketi-shho-sami-obiraiut-cil-i-reb-iakim-keruje-kod-shho-pokazali-na-zakritii-konferenciyi-kite-2026",
+  "https://ain.ua/2026/12/04/raketi-shho-sami-obiraiut-cil-i-reb-iakim-keruje-kod-shho-pokazali-na-zakritii-konferenciyi-kite-2026/"
  ],
  "recent_titles": [
   "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією",
@@ -1316,6 +1320,15 @@
   "🤖 ШІ створює новий тип компаній"
  ],
  "queue": [
+  {
+   "id": "https://www.theverge.com/?p=1051371",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg . In an announcement on Monday , the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves. The group argue … Read the full story at The Verge.",
+   "date": "2026-12-07T13:26:12-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3195793",
    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
