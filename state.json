@@ -1185,7 +1185,11 @@
   "https://dev.ua/news/app-store-dlia-shi-ahentiv-1796628498",
   "https://dev.ua/news/app-store-dlia-shi-ahentiv-1796628498",
   "eksoperaciinii-direktor-iandeksa-imovirno-investuje-v-ukrayinskii-defense-tech-cerez-britanskii-grenadyr-diznavsia-ain",
-  "https://ain.ua/2026/12/02/eksoperaciinii-direktor-iandeksa-imovirno-investuje-v-ukrayinskii-defense-tech-cerez-britanskii-grenadyr-diznavsia-ain/"
+  "https://ain.ua/2026/12/02/eksoperaciinii-direktor-iandeksa-imovirno-investuje-v-ukrayinskii-defense-tech-cerez-britanskii-grenadyr-diznavsia-ain/",
+  "https://dev.ua/news/claude-diahnostuvav-mashynku-1796630776",
+  "https://dev.ua/news/claude-diahnostuvav-mashynku-1796630776",
+  "https://dev.ua/news/5g-u-vsi-raiony-kyieva-1796630279",
+  "https://dev.ua/news/5g-u-vsi-raiony-kyieva-1796630279"
  ],
  "recent_titles": [
   "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo",
@@ -1209,7 +1213,17 @@
   "🤖 Apple готує окремий магазин для ШІ-агентів",
   "🤖 Команди з кількох ШІ-агентів поступаються одному"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://dev.ua/news/claude-diahnostuvav-mashynku-1796630776",
+   "title": "Claude за двохвилинним аудіозаписом визначив, що зламалося в автомобілі. Автомеханік підтвердив висновок ШІ",
+   "link": "https://dev.ua/news/claude-diahnostuvav-mashynku-1796630776",
+   "summary": "Користувач Reddit почув незвичний гул у своєму автомобілі та вирішив з’ясувати, що з машиною не так, за допомогою Claude. Для діагностики ШІ-помічнику вистачило лише двохвилинного аудіозапису. Згодом діагноз Claude підтвердив і автомеханік.",
+   "date": "2026-12-07T08:26:00+00:00",
+   "image": "https://dev.ua/storage/images/18/15/04/38/derived/432b265532d1fbec58c80a9042c30316.webp",
+   "score": 6
+  }
+ ],
  "urgent_log": [],
  "last_regular": "2026-12-07T07:50:18.543969+00:00"
 }
