@@ -1205,7 +1205,13 @@
   "https://dev.ua/news/yak-obraty-kursy-zi-shtuchnoho-intelektu-i-ne-kupyty-kvytok-u-nikudy-1796635864",
   "https://dev.ua/news/yak-obraty-kursy-zi-shtuchnoho-intelektu-i-ne-kupyty-kvytok-u-nikudy-1796635864",
   "spacex-planuje-zvesti-z-orbiti-blizko-1000-suputnikiv-starlink-cerez-novi-vimogi-bezpeki-shho-ce-oznacaje",
-  "https://ain.ua/2026/12/07/spacex-planuje-zvesti-z-orbiti-blizko-1000-suputnikiv-starlink-cerez-novi-vimogi-bezpeki-shho-ce-oznacaje/"
+  "https://ain.ua/2026/12/07/spacex-planuje-zvesti-z-orbiti-blizko-1000-suputnikiv-starlink-cerez-novi-vimogi-bezpeki-shho-ce-oznacaje/",
+  "https://dev.ua/news/strimke-zrostannia-shi-prohramuvannia-zmusylo-anthropic-vidmovytysia-vid-git-1796637690",
+  "https://dev.ua/news/strimke-zrostannia-shi-prohramuvannia-zmusylo-anthropic-vidmovytysia-vid-git-1796637690",
+  "https://dev.ua/news/vakansii-forward-deployed-engineers-v-epam-1796637843",
+  "https://dev.ua/news/vakansii-forward-deployed-engineers-v-epam-1796637843",
+  "https://dev.ua/news/alternatyva-starlink-1796637514",
+  "https://dev.ua/news/alternatyva-starlink-1796637514"
  ],
  "recent_titles": [
   "🤖 Amazon випустила потужну відкриту ШІ-модель Ergo",
@@ -1230,6 +1236,15 @@
   "🤖 Команди з кількох ШІ-агентів поступаються одному"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/strimke-zrostannia-shi-prohramuvannia-zmusylo-anthropic-vidmovytysia-vid-git-1796637690",
+   "title": "Стрімке зростання ШІ-програмування змусило Anthropic відмовитися від Git",
+   "link": "https://dev.ua/news/strimke-zrostannia-shi-prohramuvannia-zmusylo-anthropic-vidmovytysia-vid-git-1796637690",
+   "summary": "Компанія Anthropic припинила використовувати Git для свого основного репозиторію коду та замінила його власною системою контролю версій під назвою Scion. Причиною стало стрімке зростання обсягу змін у коді, яке перевищило можливості традиційної інфраструктури Git. За словами інженерів компанії, здатності ШІ-моделі Claude до написання коду «одночасно і створили цю проблему, і допомогли команді її вирішити».",
+   "date": "2026-12-07T10:20:00+00:00",
+   "image": "https://dev.ua/storage/images/15/77/61/06/derived/4f1770c244dea88ca63a2cc5caaf6704.webp",
+   "score": 6
+  },
   {
    "id": "https://dev.ua/news/claude-diahnostuvav-mashynku-1796630776",
    "title": "Claude за двохвилинним аудіозаписом визначив, що зламалося в автомобілі. Автомеханік підтвердив висновок ШІ",
