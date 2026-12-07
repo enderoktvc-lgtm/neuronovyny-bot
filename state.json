@@ -1285,10 +1285,13 @@
   "ukrayinsko-amerikanskii-startap-sky-spy-zaluciv-67-mln",
   "https://ain.ua/2026/12/07/ukrayinsko-amerikanskii-startap-sky-spy-zaluciv-67-mln/",
   "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345",
-  "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345"
+  "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345",
+  "https://dev.ua/news/derzhavni-reiestry-pochnut-avtomatychno-onovliuvaty-dani-pro-ukraintsiv-pry-zmini-imeni-chy-pasporta-1796661390",
+  "https://dev.ua/news/derzhavni-reiestry-pochnut-avtomatychno-onovliuvaty-dani-pro-ukraintsiv-pry-zmini-imeni-chy-pasporta-1796661390",
+  "anthropic-vidmovilasia-vid-git-cerez-zrostannia-obsiagiv-si-kodu",
+  "https://ain.ua/2026/12/07/anthropic-vidmovilasia-vid-git-cerez-zrostannia-obsiagiv-si-kodu/"
  ],
  "recent_titles": [
-  "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
   "🚨 Берні Сандерс назвав ШІ національною надзвичайною ситуацією",
   "🔐 ШІ загрожує сучасному шифруванню",
   "🤖 ШІ-агенти від OpenAI тепер доступні у фоні",
@@ -1307,27 +1310,10 @@
   "🤖 Apple готує окремий магазин для ШІ-агентів",
   "🤖 Команди з кількох ШІ-агентів поступаються одному",
   "🤖 Anthropic відмовилася від Git через ШІ",
-  "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ"
+  "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ",
+  "🤖 ШІ створює новий тип компаній"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/shi-trenazher-anhliiskoi-enpractice-1796652749",
-   "title": "Українець створив ШІ-тренажер розмовної англійської EnPractice. З ним можна обговорювати відео з YouTube та одразу отримувати фідбек про помилки у вимові",
-   "link": "https://dev.ua/news/shi-trenazher-anhliiskoi-enpractice-1796652749",
-   "summary": "Український розробник Микита Мірошниченко представив вебзастосунок EnPractice — ШІ-тренажер для практики розмовної англійської мови, орієнтований на користувачів із базовими знаннями, яким бракує впевненості у живому спілкуванні.",
-   "date": "2026-12-07T14:28:00+00:00",
-   "image": "https://dev.ua/storage/images/44/80/91/49/derived/6d37e0475efb5a192dbd9a368e0debad.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345",
-   "title": "Сем Альтман: стартапи з «трьох засновників і флоту ШІ-агентів» дають уявлення про економіку майбутнього",
-   "link": "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345",
-   "summary": "Генеральний директор OpenAI Сем Альтман заявив, що невеликі команди, які масштабно використовують штучний інтелект, уже змінюють уявлення про те, як будуються компанії, і демонструють контури майбутньої економіки.",
-   "date": "2026-12-07T16:24:00+00:00",
-   "image": "https://dev.ua/storage/images/48/68/31/21/derived/dd6a6f1817e7fb00b0bd5c86db120e5e.webp",
-   "score": 6
-  },
   {
    "id": "https://techcrunch.com/?p=3195793",
    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
@@ -1384,5 +1370,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-07T14:00:47.769891+00:00"
+ "last_regular": "2026-12-07T17:00:46.965619+00:00"
 }
