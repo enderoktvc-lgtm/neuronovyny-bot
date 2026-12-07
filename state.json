@@ -1265,7 +1265,13 @@
   "https://dev.ua/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652189",
   "https://dev.ua/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652189",
   "pidzemellia-kijeva-ta-ucast-u-metro-2039-iak-kolis-nisevii-super-sus-zibrav-milionnu-auditoriiu-na-youtube-ta-na-comu-zarobliaje",
-  "https://ain.ua/2026/12/07/pidzemellia-kijeva-ta-ucast-u-metro-2039-iak-kolis-nisevii-super-sus-zibrav-milionnu-auditoriiu-na-youtube-ta-na-comu-zarobliaje/"
+  "https://ain.ua/2026/12/07/pidzemellia-kijeva-ta-ucast-u-metro-2039-iak-kolis-nisevii-super-sus-zibrav-milionnu-auditoriiu-na-youtube-ta-na-comu-zarobliaje/",
+  "https://techcrunch.com/?p=3195839",
+  "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  "https://dev.ua/news/kiberpolitsiia-vykryla-hrupu-zlovmysnykiv-iz-polshchi-1796654518",
+  "https://dev.ua/news/kiberpolitsiia-vykryla-hrupu-zlovmysnykiv-iz-polshchi-1796654518",
+  "https://dev.ua/news/taf-industries-reb-1796653555",
+  "https://dev.ua/news/taf-industries-reb-1796653555"
  ],
  "recent_titles": [
   "🤖 Нова ШІ-модель Gemini 4 говорить швидше за людину",
@@ -1316,6 +1322,15 @@
    "date": "2026-12-07T08:26:00+00:00",
    "image": "https://dev.ua/storage/images/18/15/04/38/derived/432b265532d1fbec58c80a9042c30316.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3195839",
+   "title": "Cohere updates its open-source transcription model, launches a nano version",
+   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+   "date": "2026-12-07T14:00:00+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
