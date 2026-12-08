@@ -1453,7 +1453,13 @@
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "https://techcrunch.com/?p=3195843",
+  "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "https://www.theverge.com/?p=1052003",
+  "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo",
+  "https://ain.ua/2026/12/08/nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo/"
  ],
  "recent_titles": [
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
@@ -1495,6 +1501,15 @@
    "date": "2026-12-08T14:30:53+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo",
+   "title": "Непублічна угода NVIDIA з Китаєм привернула увагу через технології, які допомогли навчити DeepSeek V3: що про неї відомо",
+   "link": "https://ain.ua/2026/12/08/nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo/",
+   "summary": "Непублічні умови придбання NVIDIA ізраїльської Mellanox мали зберегти китайським компаніям доступ до її мережевих технологій. Згодом DeepSeek використала таке обладнання, щоб компенсувати обмеження чипів NVIDIA H800 під час навчання своєї моделі V3. Про це пише TechCrunch. Під час слухань у Конгресі минулого тижня генеральний директор NVIDIA Дженсен Хуанг назвав домовленість із китайською владою «не секретною, а непублічною». Тепер вона привертає увагу через можливий зв’язок із порушеннями американських експортних обмежень. Які умови висунув Китай в угоді з NVIDIA У 2019 році NVIDIA вирішила придбати Mellanox за $6,9 млрд. Ізраїльська компанія розробляла високошвидкісне мережеве обладнання для з’єднання серверів із графічними процесорами за стандартом InfiniBand. Китайські антимонопольні регулятори погоджувалися схвалити угоду лише за умови, що NVIDIA прийме низку непублічних положень для збереження доступу китайських компаній до цих технологій. Одне з них передбачало, що ключові технології Mellanox не переноситимуть до США, де американські регулятори могли б обмежити їхній експорт. Як обладнання Mellanox використала DeepSeek Для навчання V3 китайська DeepSeek використовувала чипи NVIDIA H800 — версію H100, яку спочатку дозволяли експортувати до Китаю. Вона мала повільніші канали обміну даними між графічними процесорами. У 2023 році США обмежили експорт і цих чипів. У технічному звіті DeepSeek пояснила, як компенсувала нестачу пропускної здатності: кожен обчислювальний вузол ",
+   "date": "2026-12-08T20:00:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-08/adeL4ESyXLZtLpaU6DHcuWVORHagWa2QK3ZpehYD.webp",
+   "score": 7
   },
   {
    "id": "https://www.technologyreview.com/?p=1151617",
@@ -1629,6 +1644,15 @@
    "summary": "Інженер-програміст Квентін Сантос перетворив свій старий недорогий телевізор без смарт-функцій на зручний медіацентр, витративши на це близько 10 годин, мікроконтролер ESP32-C3 та допомогу ШІ-моделі Claude. Замість купівлі стандартної Smart TV-приставки він створив кастомний приймач, який дозволяє керувати підключеним до телевізора комп’ютером за допомогою звичайного універсального пульта.",
    "date": "2026-12-08T13:35:00+00:00",
    "image": "https://dev.ua/storage/images/45/63/72/38/derived/8811d200d33baf4b9eea08549f46ce83.webp",
+   "score": 5
+  },
+  {
+   "id": "https://www.theverge.com/?p=1052003",
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or by taking it into Canva's editor yourself. Cora is a replacement for Canva's AI assistant, which the company launched in April as part of its big AI 2.0 update . It paused the rollout of its update shortly afterward, citing concerns about cost and server load . Months after reworki … Read the full story at The Verge.",
+   "date": "2026-12-08T13:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   },
   {
