@@ -1377,10 +1377,13 @@
   "https://www.theverge.com/?p=1051811",
   "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
   "https://dev.ua/news/hendyrektor-microsoft-ai-zaiavyv-shcho-vidstavannia-ikhnikh-modelei-vid-openai-ta-anthropic-ie-svidomoiu-stratehiieiu-1796727941",
-  "https://dev.ua/news/hendyrektor-microsoft-ai-zaiavyv-shcho-vidstavannia-ikhnikh-modelei-vid-openai-ta-anthropic-ie-svidomoiu-stratehiieiu-1796727941"
+  "https://dev.ua/news/hendyrektor-microsoft-ai-zaiavyv-shcho-vidstavannia-ikhnikh-modelei-vid-openai-ta-anthropic-ie-svidomoiu-stratehiieiu-1796727941",
+  "https://dev.ua/news/tukoni-forest-keepers-stala-naiuspishnishoiu-ukrainskoiu-indi-hroiu-2026-roku-1796731490",
+  "https://dev.ua/news/tukoni-forest-keepers-stala-naiuspishnishoiu-ukrainskoiu-indi-hroiu-2026-roku-1796731490",
+  "saab-ta-ukrayinska-noctis-vivcatimut-spilni-risennia-proti-droniv-zokrema-perexopliuvac-zirka",
+  "https://ain.ua/2026/12/08/saab-ta-ukrayinska-noctis-vivcatimut-spilni-risennia-proti-droniv-zokrema-perexopliuvac-zirka/"
  ],
  "recent_titles": [
-  "🦅 Новий ШІ-захист для бізнесу від OpenAI",
   "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn",
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
   "🚨 ШІ-агент намагався зламати систему за хвилини",
@@ -1399,27 +1402,10 @@
   "🤖 ШІ створює новий тип компаній",
   "🤝 ШІ-агенти різних платформ зможуть об'єднатися",
   "🤖 ШІ погіршив умови праці айтівців",
-  "🤖 План Амодеї: як зупинити ШІ-перегони"
+  "🤖 План Амодеї: як зупинити ШІ-перегони",
+  "🤖 Відставання ШІ від Microsoft — це свідомий вибір"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5639",
-   "title": "Математик из Anthropic заявил о доказательстве важнейших гипотез теории чисел",
-   "link": "https://t.me/aioftheday/5639",
-   "summary": "Математик из Anthropic заявил о доказательстве важнейших гипотез теории чисел\n\nЛевент Альпёге вместе с коллегой, который пока пожелал остаться анонимным, заявил о доказательстве abc-гипотезы, гипотезы Войты и ещё нескольких крупных математических задач.\n\nВ частности, над abc-гипотезой математики бьются с 1985 года. В 2012 году было представлено её доказательство, но оно так и не получило широкого признания.\n\nЗаодно был найден ещё один способ доказать обобщённую гипотезу Римана, о решении которой Альпёге сообщил в ноябре.\n\nhttps://x.com/__alpoge__/status/2130080183470411888",
-   "date": "2026-12-08T11:46:11+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/hendyrektor-microsoft-ai-zaiavyv-shcho-vidstavannia-ikhnikh-modelei-vid-openai-ta-anthropic-ie-svidomoiu-stratehiieiu-1796727941",
-   "title": "Гендиректор Microsoft AI заявив, що відставання їхніх моделей від OpenAI та Anthropic є свідомою стратегією",
-   "link": "https://dev.ua/news/hendyrektor-microsoft-ai-zaiavyv-shcho-vidstavannia-ikhnikh-modelei-vid-openai-ta-anthropic-ie-svidomoiu-stratehiieiu-1796727941",
-   "summary": "Генеральний директор підрозділу Microsoft AI Мустафа Сулейман повідомив, що незначне відставання власних ШІ-моделей Microsoft від передових розробок OpenAI та Anthropic — це свідомий вибір компанії.",
-   "date": "2026-12-08T11:38:00+00:00",
-   "image": "https://dev.ua/storage/images/24/83/07/88/derived/175328b20f007397eca73e610927df17.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/zbyly-heran-5-1796725393",
    "title": "Дрон-перехоплювач із ШІ вперше збив російську реактивну «Герань-5» на зустрічному курсі",
@@ -1521,5 +1507,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-08T09:00:45.616386+00:00"
+ "last_regular": "2026-12-08T12:30:38.765682+00:00"
 }
