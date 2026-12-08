@@ -1411,10 +1411,15 @@
   "tg:itcua/60520",
   "https://t.me/itcua/60520",
   "https://dev.ua/news/grok-ta-gemini-hotovi-do-dzhykhadu-1796739681",
-  "https://dev.ua/news/grok-ta-gemini-hotovi-do-dzhykhadu-1796739681"
+  "https://dev.ua/news/grok-ta-gemini-hotovi-do-dzhykhadu-1796739681",
+  "https://techcrunch.com/?p=3196352",
+  "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+  "https://dev.ua/news/softserve-stala-priorytetnym-partnerom-anthropic-1796742054",
+  "https://dev.ua/news/softserve-stala-priorytetnym-partnerom-anthropic-1796742054",
+  "pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu",
+  "https://ain.ua/2026/12/08/pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu/"
  ],
  "recent_titles": [
-  "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn",
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
   "🚨 ШІ-агент намагався зламати систему за хвилини",
   "🧠 ШІ читає думки: Qwen розшифрував мозок",
@@ -1433,18 +1438,10 @@
   "🤝 ШІ-агенти різних платформ зможуть об'єднатися",
   "🤖 ШІ погіршив умови праці айтівців",
   "🤖 План Амодеї: як зупинити ШІ-перегони",
-  "🤖 Відставання ШІ від Microsoft — це свідомий вибір"
+  "🤖 Відставання ШІ від Microsoft — це свідомий вибір",
+  "⚖️ New York Times позивається до ШІ-підрозділу Маска"
  ],
  "queue": [
-  {
-   "id": "new-york-times-podala-pozov-proti-spacex-cerez-grok",
-   "title": "New York Times подала позов проти SpaceXSI через Grok: яка причина",
-   "link": "https://ain.ua/2026/12/08/new-york-times-podala-pozov-proti-spacex-cerez-grok/",
-   "summary": "Американське видання New York Times подало позов проти SpaceX Super Intelligence — ШІ-підрозділу компанії Ілона Маска, який розробляє чатбот Grok. Газета звинувачує компанію у використанні мільйонів своїх статей без дозволу для навчання штучного інтелекту та вимагає мільярдів доларів компенсації, повідомили в NYT. У виданні стверджують, що SpaceXSI систематично порушувала авторські права, використовуючи захищені матеріали видання без ліцензії та оплати. У позові навели приклади, коли Grok відтворював уривки статей NYT дослівно або переказував їх зі збереженням значної частини оригінального тексту. На думку видавця, це свідчить про використання його матеріалів під час розробки та роботи чатбота. Видання також звинувачує SpaceXSI в тому, що компанія просуває Grok як альтернативне джерело новин. Через це користувачі можуть отримувати інформацію безпосередньо від чатбота, не переходячи на сайт газети та не оформлюючи передплати. У NYT вважають, що така практика загрожує доходам медіа від передплат, реклами та ліцензування контенту. «Якщо ШІ-компанії зможуть безкоштовно копіювати цю роботу, позбавляючи видавців необхідних доходів, новинні організації не матимуть змоги вкладати значні кошти у створення нових оригінальних матеріалів», — йдеться в позові. Представник New York Times Грем Джеймс заявив, що видання підтримує відповідальне використання штучного інтелекту, але виступає проти використання своїх матеріалів без дозволу. З ким ще судиться New York Times Це не перший позов вид",
-   "date": "2026-12-08T15:16:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-08/gnzaaAldSW3EgZXHeX8RfEmtfEVM3NZKKd9GRexd.webp",
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/grok-ta-gemini-hotovi-do-dzhykhadu-1796739681",
    "title": "Журналісти BBC вмовили Grok і Gemini надати інструкції з виготовлення вибухівки. Зібраний за рекомендаціями ШІ пристрій справді вибухнув на полігоні",
@@ -1462,6 +1459,15 @@
    "date": "2026-12-08T14:30:53+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3196352",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "date": "2026-12-08T15:01:22+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/gemini-76-000-kanadskykh-dolariv-1796735773",
@@ -1498,6 +1504,15 @@
    "date": "2026-12-08T06:04:01+00:00",
    "image": null,
    "score": 7
+  },
+  {
+   "id": "pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu",
+   "title": "Pai Defence планує до 2027 року розгорнути мережу сенсорів для виявлення дронів майже вздовж усього фронту",
+   "link": "https://ain.ua/2026/12/08/pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu/",
+   "summary": "Pai Defence, що нещодавно залучила €5 млн, робить ставку на єдину розподілену мережу пасивних радіочастотних сенсорів і ШІ-платформу, яка розшифровує сигнали, формує карту, відстежує польоти та виявляє закономірності активності дронів. Зараз їхня технологія відтестована в межах, що контролюються одним піхотним батальйоном. Протягом 2027 року компанія має амбіції покрити майже всю ділянку фронту. Про це СЕО та співзасновниця Pai Defence Тоня Закорчемна розповіла в інтервʼю AIN. «Ми досить ранні. Зараз ми тестуємо продукт у межах одного підрозділу. 100 тисяч дронів, що ми відстежили за три місяці роботи, — це буквально межа одного батальйону», — сказала Закорчемна. На те, щоб змогти покрити увесь фронт, впливають два моменти, пояснює СЕО, — спроможність Pai Defence виробляти і постачати потрібну кількість сенсорів і спроможність підрозділів або держави купувати модулі. Зараз компанія нарощує виробничі потужності, проходить кодифікацію та розвиває продажі, вже маючи чергу підрозділів, які очікують на тестування та потенційну купівлю. Компанія шукатиме керівників на виробничі процеси, а також не зупинятиметься на R&D. «Війна еволюціонує. Якщо ми хочемо бути конкурентними й актуальними через пів року і рік, вже сьогодні потрібно починати робити ці розробки», — додає Тоня Закорчемна. Pai Defence завжди шукає інженерів — embedded, machine learning, конструкторів, які працюють «над на голову вищими інноваціями». Читайте повністю інтервʼю: «Україна досі має низьку обізнаність про лета",
+   "date": "2026-12-08T17:00:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-08/EKUhY4lLWBdnC3j85KuOB2bPEJIWFsfP8nNLABPY.webp",
+   "score": 6
   },
   {
    "id": "tg:itcua/60519",
@@ -1600,5 +1615,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-08T12:30:38.765682+00:00"
+ "last_regular": "2026-12-08T15:30:38.762052+00:00"
 }
