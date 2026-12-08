@@ -1347,7 +1347,13 @@
   "https://dev.ua/news/mcp-novoi-poshty-1796719901",
   "https://dev.ua/news/mcp-novoi-poshty-1796719901",
   "https://dev.ua/news/bip-pdr-1796720798",
-  "https://dev.ua/news/bip-pdr-1796720798"
+  "https://dev.ua/news/bip-pdr-1796720798",
+  "https://dev.ua/news/mintsyfry-zapustylo-pilot-derzhavnoho-portalu-yak-vdoma-1796721367",
+  "https://dev.ua/news/mintsyfry-zapustylo-pilot-derzhavnoho-portalu-yak-vdoma-1796721367",
+  "https://dev.ua/news/internet-i-telefon-za-rakhunok-derzhavy-1796721030",
+  "https://dev.ua/news/internet-i-telefon-za-rakhunok-derzhavy-1796721030",
+  "nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv",
+  "https://ain.ua/2026/12/08/nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv/"
  ],
  "recent_titles": [
   "🦅 Новий ШІ-захист для бізнесу від OpenAI",
@@ -1372,6 +1378,15 @@
   "🤖 План Амодеї: як зупинити ШІ-перегони"
  ],
  "queue": [
+  {
+   "id": "nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv",
+   "title": "NVIDIA, OpenAI, Microsoft та Notion обʼєднаються для розвитку ШІ-агентів",
+   "link": "https://ain.ua/2026/12/08/nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv/",
+   "summary": "NVIDIA, Microsoft, OpenAI та Notion створюють консорціум для розробки спільних стандартів обміну даними між ШІ-агентами. Компанії хочуть, щоб користувачі могли переходити між різними ШІ-сервісами без потреби щоразу заново завантажувати документи, налаштовувати інструкції та пояснювати контекст своєї роботи. Про це повідомляє Bloomberg. ШІ-агенти можуть самостійно виконувати складні завдання з кількох етапів, наприклад аналізувати документи, працювати з програмним кодом або керувати робочими процесами. Під час такої роботи агенти накопичують інформацію про завдання користувача, його налаштування та документи. Однак ці дані часто залишаються всередині одного сервісу, тому під час переходу до іншого ШІ-інструмента користувачеві доводиться повторно передавати необхідну інформацію. Як працюватиме обмін даними між ШІ-агентами Ініціатива отримала назву Interoperable Context. Її учасники домовилися підтримувати наявні та розробляти нові стандарти, які дозволять різним ШІ-агентам використовувати спільні дані. Наприклад, компанія зможе використовувати одну базу знань для кількох ШІ-агентів, а розробники — переносити інструкції та налаштування між різними інструментами для програмування. Йдеться, зокрема, про можливість обмінюватися: правилами й процедурами, за якими ШІ-агенти виконують завдання; додатковими функціями, які агенти використовують для роботи; файлами, які створює один агент і може використовувати інший; інформацією, до якої матимуть доступ різні ШІ-сервіси. Водночас це не ",
+   "date": "2026-12-08T11:58:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-08/WvYlgb2WJhsRWJUolUjjDE57rXtfto6bogOYpO42.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
    "title": "Microsoft випустила локальну ШІ-модель Sico-GUI, яка може керувати Android-смартфоном",
