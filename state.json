@@ -1327,7 +1327,11 @@
   "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
   "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
   "iak-azov-rozvivaje-mobilnii-zastosunok-dlia-viiskovix-i-ci-mozna-na-nyomu-zarobliati",
-  "https://ain.ua/2026/12/07/iak-azov-rozvivaje-mobilnii-zastosunok-dlia-viiskovix-i-ci-mozna-na-nyomu-zarobliati/"
+  "https://ain.ua/2026/12/07/iak-azov-rozvivaje-mobilnii-zastosunok-dlia-viiskovix-i-ci-mozna-na-nyomu-zarobliati/",
+  "tg:aioftheday/5637",
+  "https://t.me/aioftheday/5637",
+  "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
+  "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти від OpenAI тепер доступні у фоні",
@@ -1353,6 +1357,15 @@
  ],
  "queue": [
   {
+   "id": "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
+   "title": "Microsoft випустила локальну ШІ-модель Sico-GUI, яка може керувати Android-смартфоном",
+   "link": "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
+   "summary": "Компанія Microsoft представила нове сімейство безплатних локальних ШІ-моделей Sico-GUI, здатних самостійно взаємодіяти із застосунками на Android. Моделі вміють натискати на елементи інтерфейсу, прокручувати сторінки та вводити текст безпосередньо на пристрої без надсилання даних у хмару.",
+   "date": "2026-12-08T08:15:00+00:00",
+   "image": "https://dev.ua/storage/images/40/23/75/83/derived/252e0605861a8c7b6335b4593af5c478.webp",
+   "score": 7
+  },
+  {
    "id": "tg:aioftheday/5636",
    "title": "Alibaba выпустила HappyWan для генерации видео длиной до 45 секунд",
    "link": "https://t.me/aioftheday/5636",
@@ -1368,15 +1381,6 @@
    "summary": "Компанія Microsoft розпочала тестування функції Copilot Code у Windows 11, яка дозволяє учасникам програми Windows Insider створювати застосунки, дашборди та автоматизації за допомогою запитів природною мовою.",
    "date": "2026-12-07T12:46:00+00:00",
    "image": "https://dev.ua/storage/images/15/20/12/46/derived/98c59780bf2cfb1b65136fba334158a7.webp",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/claude-diahnostuvav-mashynku-1796630776",
-   "title": "Claude за двохвилинним аудіозаписом визначив, що зламалося в автомобілі. Автомеханік підтвердив висновок ШІ",
-   "link": "https://dev.ua/news/claude-diahnostuvav-mashynku-1796630776",
-   "summary": "Користувач Reddit почув незвичний гул у своєму автомобілі та вирішив з’ясувати, що з машиною не так, за допомогою Claude. Для діагностики ШІ-помічнику вистачило лише двохвилинного аудіозапису. Згодом діагноз Claude підтвердив і автомеханік.",
-   "date": "2026-12-07T08:26:00+00:00",
-   "image": "https://dev.ua/storage/images/18/15/04/38/derived/432b265532d1fbec58c80a9042c30316.webp",
    "score": 6
   },
   {
