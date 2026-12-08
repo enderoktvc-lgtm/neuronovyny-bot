@@ -1310,7 +1310,6 @@
   "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
  ],
  "recent_titles": [
-  "🔐 ШІ загрожує сучасному шифруванню",
   "🤖 ШІ-агенти від OpenAI тепер доступні у фоні",
   "🦅 Новий ШІ-захист для бізнесу від OpenAI",
   "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn",
@@ -1329,36 +1328,10 @@
   "🤖 Anthropic відмовилася від Git через ШІ",
   "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ",
   "🤖 ШІ створює новий тип компаній",
-  "🤝 ШІ-агенти різних платформ зможуть об'єднатися"
+  "🤝 ШІ-агенти різних платформ зможуть об'єднатися",
+  "🤖 ШІ погіршив умови праці айтівців"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3196131",
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-   "date": "2026-12-07T21:23:35+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://techcrunch.com/?p=3195793",
-   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-   "date": "2026-12-07T15:47:33+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/78-pratsevlashtovanykh-aitivtsiv-zaiavyly-pro-pohirshennia-umov-pratsi-cherez-shi-1796655961",
-   "title": "Більше роботи та стресу: 78% працевлаштованих айтівців заявили про погіршення умов праці через ШІ",
-   "link": "https://dev.ua/news/78-pratsevlashtovanykh-aitivtsiv-zaiavyly-pro-pohirshennia-umov-pratsi-cherez-shi-1796655961",
-   "summary": "Майже вісім із десяти працевлаштованих працівників технологічного сектору в США заявляють, що впровадження штучного інтелекту посилило стрес на роботі, а більшість скаржиться на зростання навантаження без обіцяного приросту ефективності.",
-   "date": "2026-12-07T15:24:00+00:00",
-   "image": "https://dev.ua/storage/images/12/43/41/05/derived/3dbb2aa48f27b9777f02fe91afe8ccbb.webp",
-   "score": 6
-  },
   {
    "id": "https://dev.ua/news/microsoft-pochala-testuvaty-copilot-code-u-windows-11-1796646833",
    "title": "Microsoft почала тестувати Copilot Code у Windows 11 для створення застосунків за текстовими запитами",
@@ -1406,5 +1379,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-07T20:00:43.750482+00:00"
+ "last_regular": "2026-12-08T06:00:45.397842+00:00"
 }
