@@ -1385,7 +1385,19 @@
   "https://dev.ua/news/grok-university-1796732016",
   "https://dev.ua/news/grok-university-1796732016",
   "https://dev.ua/news/divchyna-stvoryla-zastosunok-u-styli-gta-6-shchob-vidpravliaty-khloptsia-na-pobutovi-misii-1796731996",
-  "https://dev.ua/news/divchyna-stvoryla-zastosunok-u-styli-gta-6-shchob-vidpravliaty-khloptsia-na-pobutovi-misii-1796731996"
+  "https://dev.ua/news/divchyna-stvoryla-zastosunok-u-styli-gta-6-shchob-vidpravliaty-khloptsia-na-pobutovi-misii-1796731996",
+  "https://www.theverge.com/?post_type=vm_package&p=1051634",
+  "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+  "https://dev.ua/news/code-nodes-1796735921",
+  "https://dev.ua/news/code-nodes-1796735921",
+  "https://dev.ua/news/gemini-76-000-kanadskykh-dolariv-1796735773",
+  "https://dev.ua/news/gemini-76-000-kanadskykh-dolariv-1796735773",
+  "https://dev.ua/news/staryi-televizor-stav-dostatno-rozumnym-zavdiaky-shi-1796735517",
+  "https://dev.ua/news/staryi-televizor-stav-dostatno-rozumnym-zavdiaky-shi-1796735517",
+  "new-york-times-podala-pozov-proti-spacex-cerez-grok",
+  "https://ain.ua/2026/12/08/new-york-times-podala-pozov-proti-spacex-cerez-grok/",
+  "https://openai.com/index/millennium-expands-openai-access",
+  "https://openai.com/index/millennium-expands-openai-access"
  ],
  "recent_titles": [
   "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn",
@@ -1410,6 +1422,24 @@
   "🤖 Відставання ШІ від Microsoft — це свідомий вибір"
  ],
  "queue": [
+  {
+   "id": "new-york-times-podala-pozov-proti-spacex-cerez-grok",
+   "title": "New York Times подала позов проти SpaceXSI через Grok: яка причина",
+   "link": "https://ain.ua/2026/12/08/new-york-times-podala-pozov-proti-spacex-cerez-grok/",
+   "summary": "Американське видання New York Times подало позов проти SpaceX Super Intelligence — ШІ-підрозділу компанії Ілона Маска, який розробляє чатбот Grok. Газета звинувачує компанію у використанні мільйонів своїх статей без дозволу для навчання штучного інтелекту та вимагає мільярдів доларів компенсації, повідомили в NYT. У виданні стверджують, що SpaceXSI систематично порушувала авторські права, використовуючи захищені матеріали видання без ліцензії та оплати. У позові навели приклади, коли Grok відтворював уривки статей NYT дослівно або переказував їх зі збереженням значної частини оригінального тексту. На думку видавця, це свідчить про використання його матеріалів під час розробки та роботи чатбота. Видання також звинувачує SpaceXSI в тому, що компанія просуває Grok як альтернативне джерело новин. Через це користувачі можуть отримувати інформацію безпосередньо від чатбота, не переходячи на сайт газети та не оформлюючи передплати. У NYT вважають, що така практика загрожує доходам медіа від передплат, реклами та ліцензування контенту. «Якщо ШІ-компанії зможуть безкоштовно копіювати цю роботу, позбавляючи видавців необхідних доходів, новинні організації не матимуть змоги вкладати значні кошти у створення нових оригінальних матеріалів», — йдеться в позові. Представник New York Times Грем Джеймс заявив, що видання підтримує відповідальне використання штучного інтелекту, але виступає проти використання своїх матеріалів без дозволу. З ким ще судиться New York Times Це не перший позов вид",
+   "date": "2026-12-08T15:16:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-08/gnzaaAldSW3EgZXHeX8RfEmtfEVM3NZKKd9GRexd.webp",
+   "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/gemini-76-000-kanadskykh-dolariv-1796735773",
+   "title": "Користувач Gemini стверджує, що Google виставила йому рахунок на 76 000 канадських доларів за одну ніч роботи ШІ",
+   "link": "https://dev.ua/news/gemini-76-000-kanadskykh-dolariv-1796735773",
+   "summary": "Користувач Google Cloud розповів, що запустив нічне завдання для ШІ-моделі Gemini 2.5 Flash, розраховуючи вкластися в місячний бюджет у 286 канадських доларів. Але однієї ночі роботи ШІ-моделі вистачило, щоб отримати рахунок на 76 000 канадських доларів. Спроби оскаржити цю суму виявилися марними. За словами користувача, Google вже передала борг колекторам.",
+   "date": "2026-12-08T13:45:00+00:00",
+   "image": "https://dev.ua/storage/images/38/90/99/19/derived/9a6a3f6bce3d165318950cd467e63269.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/zbyly-heran-5-1796725393",
    "title": "Дрон-перехоплювач із ШІ вперше збив російську реактивну «Герань-5» на зустрічному курсі",
@@ -1436,6 +1466,24 @@
    "date": "2026-12-08T06:04:01+00:00",
    "image": null,
    "score": 7
+  },
+  {
+   "id": "https://openai.com/index/millennium-expands-openai-access",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "date": "2026-12-08T05:00:00+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/staryi-televizor-stav-dostatno-rozumnym-zavdiaky-shi-1796735517",
+   "title": "Інженер за 10 годин зробив старий телевізор «достатньо розумним» за допомогою мікроконтролера та Claude",
+   "link": "https://dev.ua/news/staryi-televizor-stav-dostatno-rozumnym-zavdiaky-shi-1796735517",
+   "summary": "Інженер-програміст Квентін Сантос перетворив свій старий недорогий телевізор без смарт-функцій на зручний медіацентр, витративши на це близько 10 годин, мікроконтролер ESP32-C3 та допомогу ШІ-моделі Claude. Замість купівлі стандартної Smart TV-приставки він створив кастомний приймач, який дозволяє керувати підключеним до телевізора комп’ютером за допомогою звичайного універсального пульта.",
+   "date": "2026-12-08T13:35:00+00:00",
+   "image": "https://dev.ua/storage/images/45/63/72/38/derived/8811d200d33baf4b9eea08549f46ce83.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/grok-university-1796732016",
@@ -1497,15 +1545,6 @@
    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
    "date": "2026-12-07T23:21:34+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3195839",
-   "title": "Cohere updates its open-source transcription model, launches a nano version",
-   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
-   "date": "2026-12-07T14:00:00+00:00",
    "image": null,
    "score": 5
   }
