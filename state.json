@@ -1469,7 +1469,9 @@
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
   "kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex",
-  "https://ain.ua/2026/12/08/kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex/"
+  "https://ain.ua/2026/12/08/kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex/",
+  "https://www.theverge.com/?p=1052234",
+  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
  ],
  "recent_titles": [
   "🚨 ШІ-агент намагався зламати систему за хвилини",
@@ -1645,6 +1647,15 @@
    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
    "date": "2026-12-08T18:04:02+00:00",
    "image": null,
+   "score": 5
+  },
+  {
+   "id": "https://www.theverge.com/?p=1052234",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times . The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs, while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Hua … Read the full story at The Verge.",
+   "date": "2026-12-08T14:40:46-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   },
   {
