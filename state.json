@@ -1317,7 +1317,17 @@
   "https://dev.ua/news/whatsapp-zapuskaie-funktsiiu-scam-alert-dlia-vyiavlennia-shakhraiskykh-povidomlen-1796707344",
   "https://dev.ua/news/whatsapp-zapuskaie-funktsiiu-scam-alert-dlia-vyiavlennia-shakhraiskykh-povidomlen-1796707344",
   "https://dev.ua/news/v-xbox-ziavylasia-mozhlyvist-vkhodu-cherez-akaunty-google-ta-apple-1796708267",
-  "https://dev.ua/news/v-xbox-ziavylasia-mozhlyvist-vkhodu-cherez-akaunty-google-ta-apple-1796708267"
+  "https://dev.ua/news/v-xbox-ziavylasia-mozhlyvist-vkhodu-cherez-akaunty-google-ta-apple-1796708267",
+  "https://dev.ua/news/meta-rozrobliaie-zastosunok-irl-1796712882",
+  "https://dev.ua/news/meta-rozrobliaie-zastosunok-irl-1796712882",
+  "https://dev.ua/news/zupynyty-ne-mozhna-zalyshyty-iak-provesty-audyt-marketynhovykh-kanaliv-i-ne-zlyty-biudzhet-u-2027-rotsi-1796715861",
+  "https://dev.ua/news/zupynyty-ne-mozhna-zalyshyty-iak-provesty-audyt-marketynhovykh-kanaliv-i-ne-zlyty-biudzhet-u-2027-rotsi-1796715861",
+  "https://dev.ua/news/suno-khoche-poseivyty-svoikh-korystuvachiv-1796715121",
+  "https://dev.ua/news/suno-khoche-poseivyty-svoikh-korystuvachiv-1796715121",
+  "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
+  "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
+  "iak-azov-rozvivaje-mobilnii-zastosunok-dlia-viiskovix-i-ci-mozna-na-nyomu-zarobliati",
+  "https://ain.ua/2026/12/07/iak-azov-rozvivaje-mobilnii-zastosunok-dlia-viiskovix-i-ci-mozna-na-nyomu-zarobliati/"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти від OpenAI тепер доступні у фоні",
@@ -1368,6 +1378,24 @@
    "date": "2026-12-07T08:26:00+00:00",
    "image": "https://dev.ua/storage/images/18/15/04/38/derived/432b265532d1fbec58c80a9042c30316.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/suno-khoche-poseivyty-svoikh-korystuvachiv-1796715121",
+   "title": "Suno прагне захистити своїх користувачів від блокувань на стримінгах і вводить різне маркування для повністю згенерованої ШІ-музики та часткової",
+   "link": "https://dev.ua/news/suno-khoche-poseivyty-svoikh-korystuvachiv-1796715121",
+   "summary": "Платформа для генерації музики Suno запроваджує спеціальну позначку, яка вказуватиме на ступінь залучення людини до створення пісні. Таким чином стартап намагається адаптуватися до жорстких правил стрімінгових сервісів щодо ШІ-контенту.",
+   "date": "2026-12-08T07:44:00+00:00",
+   "image": "https://dev.ua/storage/images/25/80/80/59/derived/29a711eb1c32ded2e8fdeba31ab30040.webp",
+   "score": 5
+  },
+  {
+   "id": "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
+   "title": "Функція Composer predictions від OpenAI може передбачати наступний запит у Codex та ChatGPT Work",
+   "link": "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
+   "summary": "Компанія OpenAI спрощує продовження діалогів у сервісах ChatGPT Work та Codex завдяки новій функції Composer predictions. Замість того щоб чекати, доки користувач набере наступний запит вручну, система пропонує готове продовження одразу після завершення відповіді ШІ. Підказку можна прийняти, відредагувати або проігнорувати та написати власний текст.",
+   "date": "2026-12-08T07:35:00+00:00",
+   "image": "https://dev.ua/storage/images/32/35/03/43/derived/03ec745127e048701ab3f7bf3bf4d8ea.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419",
