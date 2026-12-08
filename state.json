@@ -1445,7 +1445,15 @@
   "https://www.theverge.com/?p=1051620",
   "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
   "buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain",
-  "https://ain.ua/2026/12/08/buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain/"
+  "https://ain.ua/2026/12/08/buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain/",
+  "tg:aioftheday/5642",
+  "https://t.me/aioftheday/5642",
+  "https://www.technologyreview.com/?p=1151617",
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
  ],
  "recent_titles": [
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
@@ -1487,6 +1495,15 @@
    "date": "2026-12-08T14:30:53+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://www.technologyreview.com/?p=1151617",
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "summary": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be. That’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.” With Vega, Niantic Sp",
+   "date": "2026-12-08T17:00:00+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/talk-to-the-hand-1796743948",
