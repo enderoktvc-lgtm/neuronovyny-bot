@@ -1397,7 +1397,13 @@
   "new-york-times-podala-pozov-proti-spacex-cerez-grok",
   "https://ain.ua/2026/12/08/new-york-times-podala-pozov-proti-spacex-cerez-grok/",
   "https://openai.com/index/millennium-expands-openai-access",
-  "https://openai.com/index/millennium-expands-openai-access"
+  "https://openai.com/index/millennium-expands-openai-access",
+  "tg:aioftheday/5640",
+  "https://t.me/aioftheday/5640",
+  "https://techcrunch.com/?p=3196135",
+  "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+  "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540",
+  "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540"
  ],
  "recent_titles": [
   "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn",
@@ -1475,6 +1481,15 @@
    "date": "2026-12-08T05:00:00+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540",
+   "title": "Студент Львівської політехніки створив голосовий ШІ-пристрій для людей із порушеннями зору",
+   "link": "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540",
+   "summary": "Другокурсник Інституту економіки і менеджменту Львівської політехніки Євгеній Федоров (спеціальність «Маркетинг») самостійно розробив портативний голосовий пристрій зі штучним інтелектом для незрячих людей, яким складно освоїти сучасні смартфони та комп’ютери. Наразі розробник удосконалює пілотну модель, шукає партнерів і планує передати перші п’ять пристроїв у реабілітаційні центри.",
+   "date": "2026-12-08T14:08:00+00:00",
+   "image": "https://dev.ua/storage/images/29/10/07/34/derived/a6e26f81f252fbe6b95dd2af8d39cec0.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/staryi-televizor-stav-dostatno-rozumnym-zavdiaky-shi-1796735517",
