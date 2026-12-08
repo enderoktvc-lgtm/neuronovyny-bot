@@ -1361,7 +1361,15 @@
   "https://dev.ua/news/zbyly-heran-5-1796725393",
   "https://dev.ua/news/zbyly-heran-5-1796725393",
   "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849",
-  "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849"
+  "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849",
+  "https://techcrunch.com/?p=3195971",
+  "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+  "https://dev.ua/news/binance-perekynuv-15-mlrd-bitkiv-1796727807",
+  "https://dev.ua/news/binance-perekynuv-15-mlrd-bitkiv-1796727807",
+  "https://dev.ua/news/rezerv-nova-vidmitka-1796727710",
+  "https://dev.ua/news/rezerv-nova-vidmitka-1796727710",
+  "vid-data-centru-do-xmarnix-risen-dlia-biznesu-i-derzavi-datacentr-parkovii-staje-datapark",
+  "https://ain.ua/2026/11/25/vid-data-centru-do-xmarnix-risen-dlia-biznesu-i-derzavi-datacentr-parkovii-staje-datapark/"
  ],
  "recent_titles": [
   "🦅 Новий ШІ-захист для бізнесу від OpenAI",
@@ -1432,6 +1440,15 @@
    "score": 6
   },
   {
+   "id": "https://techcrunch.com/?p=3195971",
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+   "date": "2026-12-08T11:00:00+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://dev.ua/news/mcp-novoi-poshty-1796719901",
    "title": "«Нова пошта» запустила офіційний MCP-сервер для керування доставками через ШІ",
    "link": "https://dev.ua/news/mcp-novoi-poshty-1796719901",
@@ -1483,15 +1500,6 @@
    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
    "date": "2026-12-07T14:00:00+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
-   "title": "70 європейських організацій об’єдналися для створення відкритої альтернативи Google Workspace",
-   "link": "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
-   "summary": "Коаліція SuperStack, до якої увійшли 70 учасників зі спільноти розробників відкритого програмного забезпечення, розпочала роботу над суверенною європейською альтернативою екосистемі Google Workspace. Проєкт фінансово підтримує Європейська комісія — ініціатива вже залучила 32 млн євро грантового фінансування.",
-   "date": "2026-12-07T11:23:00+00:00",
-   "image": "https://dev.ua/storage/images/85/36/40/32/derived/b81a1dc2f994aa1b2aedc945d4f1ce43.webp",
    "score": 5
   }
  ],
