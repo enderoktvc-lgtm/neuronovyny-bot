@@ -1471,7 +1471,13 @@
   "kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex",
   "https://ain.ua/2026/12/08/kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex/",
   "https://www.theverge.com/?p=1052234",
-  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "https://techcrunch.com/?p=3196540",
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi",
+  "https://ain.ua/2026/12/08/dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi/"
  ],
  "recent_titles": [
   "🚨 ШІ-агент намагався зламати систему за хвилини",
@@ -1497,6 +1503,24 @@
  ],
  "queue": [
   {
+   "id": "dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi",
+   "title": "«Герань-5» уперше збили на зустрічному курсі дроном зі ШІ",
+   "link": "https://ain.ua/2026/12/08/dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi/",
+   "summary": "Американсько-український дрон Perennial Autonomy Еріка Шмідта вперше збив російський реактивний дрон «Герань-5» на зустрічному курсі. Для ураження швидкісної цілі використали ШІ. Про це повідомляє Міноборони. Перехоплення виконав новий продукт компанії. Назву і характеристики дрона, а також де і коли його застосували, у Міноборони не розкривають. Як працює зустрічне перехоплення БпЛА Як пояснили у Міноборони, збиття на зустрічному курсі не потребує бути швидшим за повітряну ціль. Водночас через високу швидкість оператор має мало часу на реакцію. Впровадження ШІ забезпечує автоматизацію на всіх етапах: виявлення й відстежування цілі; прогнозування та формування траєкторії зближення; наведення на ціль перед зіткненням. Це полегшує роботу операторів і дозволяє дронам перехоплювати більше цілей. Хто така Perennial Autonomy? Perennial Autonomy заснована колишнім CEO Google Еріком Шмідтом. Компанія виробляє ударні безпілотники Hornet, дрони-перехоплювачі Merops та FPV-дрони Bumblebee. В Україні Merops застосовується з 2024 року й допоміг перехопити понад 4 000 російських дронів. Розвиває швидкість до 280 км/год, має дальність польоту приблизно 5–20 км і використовує ШІ. У 2026 році компанія розширила співпрацю зі США й отримала контракт на суму до $500 млн на постачання своїх дронів американській армії. Читайте також: Хто в рф розробив автономні системи наведення «Шахедів» та «Гераней»",
+   "date": "2026-12-08T22:00:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-08/Rt4qfcTwKd3BB7R1JNMB0qMg9O80jFaD4hoeYbeC.webp",
+   "score": 8
+  },
+  {
+   "id": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "summary": "Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight, and discover vulnerabilities at unprecedented speed rack up. “This race has no clear finish line and is being run without rules,” Smith wrote Tuesday . “It may be tempting to downplay the risks, but as unintended consequences multiply exponentially, leaders in Silicon Valley and world capitals will soon be outrun by an intelligence no one fully understands.” Smith, who oversees Microsoft’s work on AI, cybersecurity, privacy, and policy, said the signs of a future of increasingly dangerous and unmanageable AI are everywhere. He said they include: Read full article Comments",
+   "date": "2026-12-08T19:44:47+00:00",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+   "score": 8
+  },
+  {
    "id": "tg:aioftheday/5641",
    "title": "Microsoft хочет, чтобы власти США могли запрещать выпуск опасных AI-моделей",
    "link": "https://t.me/aioftheday/5641",
@@ -1521,6 +1545,15 @@
    "summary": "Непублічні умови придбання NVIDIA ізраїльської Mellanox мали зберегти китайським компаніям доступ до її мережевих технологій. Згодом DeepSeek використала таке обладнання, щоб компенсувати обмеження чипів NVIDIA H800 під час навчання своєї моделі V3. Про це пише TechCrunch. Під час слухань у Конгресі минулого тижня генеральний директор NVIDIA Дженсен Хуанг назвав домовленість із китайською владою «не секретною, а непублічною». Тепер вона привертає увагу через можливий зв’язок із порушеннями американських експортних обмежень. Які умови висунув Китай в угоді з NVIDIA У 2019 році NVIDIA вирішила придбати Mellanox за $6,9 млрд. Ізраїльська компанія розробляла високошвидкісне мережеве обладнання для з’єднання серверів із графічними процесорами за стандартом InfiniBand. Китайські антимонопольні регулятори погоджувалися схвалити угоду лише за умови, що NVIDIA прийме низку непублічних положень для збереження доступу китайських компаній до цих технологій. Одне з них передбачало, що ключові технології Mellanox не переноситимуть до США, де американські регулятори могли б обмежити їхній експорт. Як обладнання Mellanox використала DeepSeek Для навчання V3 китайська DeepSeek використовувала чипи NVIDIA H800 — версію H100, яку спочатку дозволяли експортувати до Китаю. Вона мала повільніші канали обміну даними між графічними процесорами. У 2023 році США обмежили експорт і цих чипів. У технічному звіті DeepSeek пояснила, як компенсувала нестачу пропускної здатності: кожен обчислювальний вузол ",
    "date": "2026-12-08T20:00:00+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-08/adeL4ESyXLZtLpaU6DHcuWVORHagWa2QK3ZpehYD.webp",
+   "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3196540",
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "date": "2026-12-08T19:45:07+00:00",
+   "image": null,
    "score": 7
   },
   {
