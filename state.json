@@ -1357,7 +1357,11 @@
   "https://dev.ua/news/spivpratsia-saab-ta-noctis-1796724679",
   "https://dev.ua/news/spivpratsia-saab-ta-noctis-1796724679",
   "https://dev.ua/news/kvantovyi-almaznyi-mikroskop-1796722857",
-  "https://dev.ua/news/kvantovyi-almaznyi-mikroskop-1796722857"
+  "https://dev.ua/news/kvantovyi-almaznyi-mikroskop-1796722857",
+  "https://dev.ua/news/zbyly-heran-5-1796725393",
+  "https://dev.ua/news/zbyly-heran-5-1796725393",
+  "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849",
+  "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849"
  ],
  "recent_titles": [
   "🦅 Новий ШІ-захист для бізнесу від OpenAI",
@@ -1390,6 +1394,15 @@
    "date": "2026-12-08T11:58:00+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-08/WvYlgb2WJhsRWJUolUjjDE57rXtfto6bogOYpO42.webp",
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/zbyly-heran-5-1796725393",
+   "title": "Дрон-перехоплювач із ШІ вперше збив російську реактивну «Герань-5» на зустрічному курсі",
+   "link": "https://dev.ua/news/zbyly-heran-5-1796725393",
+   "summary": "В Україні вперше вдалося збити російський реактивний «Шахед» («Герань-5») дроном-перехоплювачем на зустрічному курсі. Уразити швидкісну ціль допоміг штучний інтелект.",
+   "date": "2026-12-08T10:45:00+00:00",
+   "image": "https://dev.ua/storage/images/70/27/13/33/derived/a5a48fa184d24871accb9e64fae153c1.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
