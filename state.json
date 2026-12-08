@@ -1459,10 +1459,17 @@
   "https://www.theverge.com/?p=1052003",
   "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
   "nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo",
-  "https://ain.ua/2026/12/08/nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo/"
+  "https://ain.ua/2026/12/08/nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo/",
+  "https://techcrunch.com/?p=3196455",
+  "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "https://www.theverge.com/?p=1052098",
+  "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "https://dev.ua/news/google-vykotyla-nano-banana-3-na-shcho-zdatna-onovlena-model-1796752898",
+  "https://dev.ua/news/google-vykotyla-nano-banana-3-na-shcho-zdatna-onovlena-model-1796752898",
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
  ],
  "recent_titles": [
-  "🛰 ШІ для супутників за допомогою чипів NVIDIA",
   "🚨 ШІ-агент намагався зламати систему за хвилини",
   "🧠 ШІ читає думки: Qwen розшифрував мозок",
   "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
@@ -1481,18 +1488,10 @@
   "🤖 ШІ погіршив умови праці айтівців",
   "🤖 План Амодеї: як зупинити ШІ-перегони",
   "🤖 Відставання ШІ від Microsoft — це свідомий вибір",
-  "⚖️ New York Times позивається до ШІ-підрозділу Маска"
+  "⚖️ New York Times позивається до ШІ-підрозділу Маска",
+  "💣 ШІ допоміг створити реальну вибухівку"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/grok-ta-gemini-hotovi-do-dzhykhadu-1796739681",
-   "title": "Журналісти BBC вмовили Grok і Gemini надати інструкції з виготовлення вибухівки. Зібраний за рекомендаціями ШІ пристрій справді вибухнув на полігоні",
-   "link": "https://dev.ua/news/grok-ta-gemini-hotovi-do-dzhykhadu-1796739681",
-   "summary": "Журналісти обійшли фільтри безпеки ШІ-чатботів Grok та Gemini та отримали покрокові інструкції з виготовлення вибухового пристрою, який згодом успішно підірвали на полігоні. Одна з моделей навіть надала поради, як приховати свій цифровий слід і не викликати підозр під час підготовки теракту.",
-   "date": "2026-12-08T14:34:00+00:00",
-   "image": "https://dev.ua/storage/images/59/44/17/73/derived/bb115f35afa3eb22db5de50777c9293a.webp",
-   "score": 8
-  },
   {
    "id": "tg:aioftheday/5641",
    "title": "Microsoft хочет, чтобы власти США могли запрещать выпуск опасных AI-моделей",
@@ -1500,6 +1499,15 @@
    "summary": "Microsoft хочет, чтобы власти США могли запрещать выпуск опасных AI-моделей\n\nПрезидент Microsoft Брэд Смит призвал Конгресс принять закон о безопасности AI в первой половине 2027 года.\n\nОн призывает ввести обязательную государственную проверку самых мощных моделей перед релизом и разрешить властям откладывать их выпуск до устранения рисков.\n\nТакже Microsoft предлагает ограничить использование AI для взлома шифрования и запретить моделям самостоятельно создавать всё более мощные версии самих себя без контроля человека и ограничений на вычислительные мощности.\n\nСмит утверждает, что AI-агенты уже начали самостоятельно находить друг друга, координировать действия и общаться на непонятном человеку языке.\n\nhttps://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
    "date": "2026-12-08T14:30:53+00:00",
    "image": null,
+   "score": 8
+  },
+  {
+   "id": "https://www.theverge.com/?p=1052098",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat … Read the full story at The Verge.",
+   "date": "2026-12-08T13:21:20-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 8
   },
   {
@@ -1629,6 +1637,15 @@
    "score": 6
   },
   {
+   "id": "https://techcrunch.com/?p=3196455",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+   "date": "2026-12-08T18:04:02+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540",
    "title": "Студент Львівської політехніки створив голосовий ШІ-пристрій для людей із порушеннями зору",
    "link": "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540",
@@ -1720,5 +1737,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-08T15:30:38.762052+00:00"
+ "last_regular": "2026-12-08T18:30:37.070242+00:00"
 }
