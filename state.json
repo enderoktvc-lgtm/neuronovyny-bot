@@ -1341,7 +1341,13 @@
   "https://dev.ua/news/amodei-spovilnyty-shi-1796717511",
   "https://dev.ua/news/amodei-spovilnyty-shi-1796717511",
   "azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu",
-  "https://ain.ua/2026/12/04/azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu/"
+  "https://ain.ua/2026/12/04/azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu/",
+  "tg:aioftheday/5638",
+  "https://t.me/aioftheday/5638",
+  "https://dev.ua/news/mcp-novoi-poshty-1796719901",
+  "https://dev.ua/news/mcp-novoi-poshty-1796719901",
+  "https://dev.ua/news/bip-pdr-1796720798",
+  "https://dev.ua/news/bip-pdr-1796720798"
  ],
  "recent_titles": [
   "🦅 Новий ШІ-захист для бізнесу від OpenAI",
@@ -1392,6 +1398,15 @@
    "date": "2026-12-07T12:46:00+00:00",
    "image": "https://dev.ua/storage/images/15/20/12/46/derived/98c59780bf2cfb1b65136fba334158a7.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/mcp-novoi-poshty-1796719901",
+   "title": "«Нова пошта» запустила офіційний MCP-сервер для керування доставками через ШІ",
+   "link": "https://dev.ua/news/mcp-novoi-poshty-1796719901",
+   "summary": "«Нова пошта» запустила офіційний MCP-сервер, який дозволяє шукати відділення, розраховувати вартість, створювати та відстежувати відправлення по Україні й за кордон безпосередньо в діалозі з ШІ-агентом.",
+   "date": "2026-12-08T09:20:00+00:00",
+   "image": "https://dev.ua/storage/images/22/48/54/56/derived/91a9d52c894677364ebad66477b619b6.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/suno-khoche-poseivyty-svoikh-korystuvachiv-1796715121",
