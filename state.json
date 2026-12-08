@@ -1485,7 +1485,9 @@
   "https://openai.com/index/vulnerability-response-with-ai",
   "https://openai.com/index/vulnerability-response-with-ai",
   "https://www.theverge.com/?p=1052360",
-  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "https://techcrunch.com/?p=3196616",
+  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
  ],
  "recent_titles": [
   "🚨 ШІ-агент намагався зламати систему за хвилини",
@@ -1510,6 +1512,15 @@
   "💣 ШІ допоміг створити реальну вибухівку"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3196616",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+   "date": "2026-12-08T23:06:51+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi",
    "title": "«Герань-5» уперше збили на зустрічному курсі дроном зі ШІ",
@@ -1805,15 +1816,6 @@
    "summary": "Компанія Google вдвічі підвищила вартість використання API для моделей Gemini 4 Carbon та Argon через завершення дії стартових знижок. Аналогічне здорожчання очікує на користувачів Gemini 3.8 Flash у січні 2027 року, що посилює занепокоєння розробників щодо зростання витрат на написання коду за допомогою ШІ.",
    "date": "2026-12-08T06:15:00+00:00",
    "image": "https://dev.ua/storage/images/12/72/32/79/derived/3ece8c37e22f4302da8484517c27ce9a.webp",
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3196240",
-   "title": "Instinct and DoorDash team up for agent-led deliveries",
-   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-   "date": "2026-12-07T23:21:34+00:00",
-   "image": null,
    "score": 5
   }
  ],
