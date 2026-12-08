@@ -1437,7 +1437,15 @@
   "https://dev.ua/news/teamviewer-krytychna-vrazlyvist-1796746168",
   "https://dev.ua/news/teamviewer-krytychna-vrazlyvist-1796746168",
   "https://dev.ua/news/podviina-peremoha-vlasnyk-navi-maksym-krippa-pryvitav-komandu-z-vykhodom-do-plei-of-prestyzhnoho-turniru-1796723755",
-  "https://dev.ua/news/podviina-peremoha-vlasnyk-navi-maksym-krippa-pryvitav-komandu-z-vykhodom-do-plei-of-prestyzhnoho-turniru-1796723755"
+  "https://dev.ua/news/podviina-peremoha-vlasnyk-navi-maksym-krippa-pryvitav-komandu-z-vykhodom-do-plei-of-prestyzhnoho-turniru-1796723755",
+  "https://techcrunch.com/?p=3196454",
+  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+  "https://techcrunch.com/?p=3196306",
+  "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "https://www.theverge.com/?p=1051620",
+  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain",
+  "https://ain.ua/2026/12/08/buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain/"
  ],
  "recent_titles": [
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
@@ -1553,12 +1561,30 @@
    "score": 6
   },
   {
+   "id": "https://techcrunch.com/?p=3196306",
+   "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+   "date": "2026-12-08T17:00:00+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
    "id": "tg:itcua/60519",
    "title": "Австралійський Університет RMIT представив Sans AI — шрифт, який люди читають як звичайний текст, а для ботів, що збирають дані для навчання ШІ, він п",
    "link": "https://t.me/itcua/60519",
    "summary": "Австралійський Університет RMIT представив Sans AI — шрифт, який люди читають як звичайний текст, а для ботів, що збирають дані для навчання ШІ, він перетворюється на нісенітницю. Розробники називають його «машиностійким»: на екрані слова виглядають звично, але якщо текст скопіювати чи зібрати парсером, замість нього вийде безглуздий набір символів.\n\nІнструмент розробили в Школі медіа та комунікацій RMIT разом з Гільдією письменників Австралії та креативною агенцією TBWA\\Australia. Літери намалювали Ейно Коркала і Деніел Кулл із гельсінкської студії Public Letters, а принцип роботи RMIT показав в окремому відео.\n\nЯк працює шрифт Sans AI? Кожен символ тексту замінюється випадковим прихованим кодом. Перетворити цей код назад на правильну літеру може лише унікальна копія шрифту, вбудована саме в цей документ. До того ж код змінюється щоразу, коли текст обробляють наново, пояснюють в університеті. Тож шрифт не приховує видимі літери, а «ламає» машиночитаний шар під ними. Мета Sans AI — завадити масовому збору текстів для навчання ШІ без згоди авторів.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
    "date": "2026-12-08T14:37:11+00:00",
    "image": "https://cdn4.telesco.pe/file/i6FI_Mkrmm4jFiQJBhb9dLr8RyvQOIZQV57vrduHF24VNT2xIUDDIssmMtP8FID4X5we7oPc4n_AiYutqoH9eyApVI-GGf0w4MBd360CRB2YhJdRbl6VzetlKve_gRA2hsIMnUAYqhTH4OVy0Adm3DAy1qz2oaOE0zv_0tXplt5vmW1qSw_40oEYR8Knw3d9oENYXGjTUHAfgD3Ku4uZFrR_tJxClp_PL9pn_GDY0TKshIvLIsUbMwqE6iBIey5UnDwufhFUD_UEMO_Grc8yYYq3swti7SFVQM6tj2gHbAtmoVQf8MeMe4_Ny1sMm8pIcGImZVPXsXOQlw30Ok29Pg.jpg",
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1051620",
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app . As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object's color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistenc … Read the full story at The Verge.",
+   "date": "2026-12-08T12:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
