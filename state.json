@@ -1307,7 +1307,11 @@
   "https://techcrunch.com/?p=3196131",
   "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
   "https://techcrunch.com/?p=3196240",
-  "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+  "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+  "tg:aioftheday/5636",
+  "https://t.me/aioftheday/5636",
+  "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419",
+  "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти від OpenAI тепер доступні у фоні",
@@ -1333,6 +1337,15 @@
  ],
  "queue": [
   {
+   "id": "tg:aioftheday/5636",
+   "title": "Alibaba выпустила HappyWan для генерации видео длиной до 45 секунд",
+   "link": "https://t.me/aioftheday/5636",
+   "summary": "Alibaba выпустила HappyWan для генерации видео длиной до 45 секунд\n\nМодель генерирует видео со звуком в разрешении до 1080p. В качестве референсов принимает картинки, видео и аудио.\n\nУмеет редактировать и продлевать готовые ролики, а также генерировать видео по заданным первому и последнему кадрам.\n\nПопробовать можно тут: https://www.happywan.com/new",
+   "date": "2026-12-08T06:04:01+00:00",
+   "image": null,
+   "score": 7
+  },
+  {
    "id": "https://dev.ua/news/microsoft-pochala-testuvaty-copilot-code-u-windows-11-1796646833",
    "title": "Microsoft почала тестувати Copilot Code у Windows 11 для створення застосунків за текстовими запитами",
    "link": "https://dev.ua/news/microsoft-pochala-testuvaty-copilot-code-u-windows-11-1796646833",
@@ -1349,6 +1362,15 @@
    "date": "2026-12-07T08:26:00+00:00",
    "image": "https://dev.ua/storage/images/18/15/04/38/derived/432b265532d1fbec58c80a9042c30316.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419",
+   "title": "Google подвоїла ціни на API для моделей програмування Gemini",
+   "link": "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419",
+   "summary": "Компанія Google вдвічі підвищила вартість використання API для моделей Gemini 4 Carbon та Argon через завершення дії стартових знижок. Аналогічне здорожчання очікує на користувачів Gemini 3.8 Flash у січні 2027 року, що посилює занепокоєння розробників щодо зростання витрат на написання коду за допомогою ШІ.",
+   "date": "2026-12-08T06:15:00+00:00",
+   "image": "https://dev.ua/storage/images/12/72/32/79/derived/3ece8c37e22f4302da8484517c27ce9a.webp",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3196240",
