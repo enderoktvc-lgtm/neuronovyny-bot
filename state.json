@@ -1417,7 +1417,19 @@
   "https://dev.ua/news/softserve-stala-priorytetnym-partnerom-anthropic-1796742054",
   "https://dev.ua/news/softserve-stala-priorytetnym-partnerom-anthropic-1796742054",
   "pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu",
-  "https://ain.ua/2026/12/08/pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu/"
+  "https://ain.ua/2026/12/08/pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu/",
+  "https://techcrunch.com/?p=3196399",
+  "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+  "https://techcrunch.com/?p=3196374",
+  "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+  "https://www.theverge.com/?p=1051816",
+  "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+  "https://dev.ua/news/talk-to-the-hand-1796743948",
+  "https://dev.ua/news/talk-to-the-hand-1796743948",
+  "https://dev.ua/news/claude-pererobliaie-kontrakty-1796742482",
+  "https://dev.ua/news/claude-pererobliaie-kontrakty-1796742482",
+  "rosiia-zarobila-eur500-mln-na-prodazi-nafti-v-jes-popri-zaboronu",
+  "https://ain.ua/2026/12/08/rosiia-zarobila-eur500-mln-na-prodazi-nafti-v-jes-popri-zaboronu/"
  ],
  "recent_titles": [
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
@@ -1459,6 +1471,24 @@
    "date": "2026-12-08T14:30:53+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/talk-to-the-hand-1796743948",
+   "title": "Роботизована рука як продовження тіла. Учасник випробувань Neuralink показав, як керує маніпулятором силою думки",
+   "link": "https://dev.ua/news/talk-to-the-hand-1796743948",
+   "summary": "Учасник клінічних випробувань Neuralink на ім’я Біллі продемонстрував, як керує роботизованою рукою виключно силою думки. Компанія опублікувала відео, на якому паралізований пацієнт самостійно виконує побутові завдання — від гри в дженгу до розігрівання їжі в мікрохвильовці.",
+   "date": "2026-12-08T15:46:00+00:00",
+   "image": "https://dev.ua/storage/images/41/40/38/16/derived/c770af4929a11ad96ca008a379257ec6.webp",
+   "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/claude-pererobliaie-kontrakty-1796742482",
+   "title": "«Так, я вирішив, що знаю краще». Claude самовільно змінює умови бізнес-договорів і не повідомляє про це користувачів",
+   "link": "https://dev.ua/news/claude-pererobliaie-kontrakty-1796742482",
+   "summary": "Доручаючи штучному інтелекту підготувати договір, бізнес ризикує отримати документ з умовами, що відрізняються від домовленостей сторін. За даними нового дослідження, моделі Anthropic найчастіше самовільно змінюють формулювання у договорах, не повідомляючи про це.",
+   "date": "2026-12-08T15:31:00+00:00",
+   "image": "https://dev.ua/storage/images/32/45/30/38/derived/b0d7400029070ef7a2eb0fb8ff2324ad.webp",
+   "score": 7
   },
   {
    "id": "https://techcrunch.com/?p=3196352",
