@@ -1331,10 +1331,19 @@
   "tg:aioftheday/5637",
   "https://t.me/aioftheday/5637",
   "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
-  "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995"
+  "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
+  "https://dev.ua/news/telehram-povernennia-akauntu-1796719722",
+  "https://dev.ua/news/telehram-povernennia-akauntu-1796719722",
+  "https://dev.ua/news/rosiia-posila-pershe-mistse-u-sviti-za-kilkistiu-poshukovykh-zapytiv-shchodo-chytiv-dlia-videoihor-1796715621",
+  "https://dev.ua/news/rosiia-posila-pershe-mistse-u-sviti-za-kilkistiu-poshukovykh-zapytiv-shchodo-chytiv-dlia-videoihor-1796715621",
+  "https://dev.ua/news/zasnovnyk-epam-arkadii-dobkin-zalyshyt-radu-dyrektoriv-kompanii-pislia-ponad-33-rokiv-roboty-1796718422",
+  "https://dev.ua/news/zasnovnyk-epam-arkadii-dobkin-zalyshyt-radu-dyrektoriv-kompanii-pislia-ponad-33-rokiv-roboty-1796718422",
+  "https://dev.ua/news/amodei-spovilnyty-shi-1796717511",
+  "https://dev.ua/news/amodei-spovilnyty-shi-1796717511",
+  "azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu",
+  "https://ain.ua/2026/12/04/azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu/"
  ],
  "recent_titles": [
-  "🤖 ШІ-агенти від OpenAI тепер доступні у фоні",
   "🦅 Новий ШІ-захист для бізнесу від OpenAI",
   "🤖 ШІ вже пише кожен п'ятий пост в LinkedIn",
   "🛰 ШІ для супутників за допомогою чипів NVIDIA",
@@ -1353,7 +1362,8 @@
   "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ",
   "🤖 ШІ створює новий тип компаній",
   "🤝 ШІ-агенти різних платформ зможуть об'єднатися",
-  "🤖 ШІ погіршив умови праці айтівців"
+  "🤖 ШІ погіршив умови праці айтівців",
+  "🤖 План Амодеї: як зупинити ШІ-перегони"
  ],
  "queue": [
   {
@@ -1439,5 +1449,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-08T06:00:45.397842+00:00"
+ "last_regular": "2026-12-08T09:00:45.616386+00:00"
 }
