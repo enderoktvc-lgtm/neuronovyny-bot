@@ -1,11 +1,5 @@
 {
  "seen": [
-  "polshha-prosit-nato-rozglianuti-perexoplennia-rosiiskix-raket-nad-ukrayinoiu-iakshho-voni-letiat-do-krayin-aliansu",
-  "https://ain.ua/2026/11/25/polshha-prosit-nato-rozglianuti-perexoplennia-rosiiskix-raket-nad-ukrayinoiu-iakshho-voni-letiat-do-krayin-aliansu/",
-  "jes-obmeziv-eksport-texnologii-dlia-15-rosiiskix-kompanii",
-  "https://ain.ua/2026/11/25/jes-obmeziv-eksport-texnologii-dlia-15-rosiiskix-kompanii/",
-  "tramp-dopuskaje-pridbannia-uriadom-ssa-castki-nvidia",
-  "https://ain.ua/2026/11/25/tramp-dopuskaje-pridbannia-uriadom-ssa-castki-nvidia/",
   "tg:aioftheday/5578",
   "https://t.me/aioftheday/5578",
   "tg:aioftheday/5579",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/ukraina-na-13-mistsi-u-sviti-za-perehliadamy-pornhub-u-poshuku-velyki-hrudy-obihnaly-khentai-1796822681",
   "https://dev.ua/news/ukraina-na-13-mistsi-u-sviti-za-perehliadamy-pornhub-u-poshuku-velyki-hrudy-obihnaly-khentai-1796822681",
   "anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia",
-  "https://ain.ua/2026/12/09/anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia/"
+  "https://ain.ua/2026/12/09/anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia/",
+  "https://www.theverge.com/?p=1052532",
+  "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+  "https://www.technologyreview.com/?p=1148896",
+  "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+  "https://dev.ua/news/narostyty-vyrobnytstvo-droniv-1796824655",
+  "https://dev.ua/news/narostyty-vyrobnytstvo-droniv-1796824655"
  ],
  "recent_titles": [
   "🤖 Alibaba випустила нову модель Qwen4",
@@ -1549,6 +1549,15 @@
    "summary": "Тепер колишні співробітники американських спецслужб допомагатимуть перевіряти покупців чипів Nvidia. Компанія створила власний розвідувальний підрозділ, який уже рекомендував перекрити постачання продукції деяким покупцям. Його керівник підпорядковуватиметься безпосередньо Дженсену Хуангу.",
    "date": "2026-12-09T09:35:00+00:00",
    "image": "https://dev.ua/storage/images/47/89/67/21/derived/6da597574e2ce6b19d6abcf80da93b37.webp",
+   "score": 7
+  },
+  {
+   "id": "https://www.theverge.com/?p=1052532",
+   "title": "Google is rolling out its Gemini AI agent for work",
+   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a … Read the full story at The Verge.",
+   "date": "2026-12-09T09:30:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
   },
   {
@@ -1738,15 +1747,6 @@
    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times . The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs, while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Hua … Read the full story at The Verge.",
    "date": "2026-12-08T14:40:46-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540",
-   "title": "Студент Львівської політехніки створив голосовий ШІ-пристрій для людей із порушеннями зору",
-   "link": "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540",
-   "summary": "Другокурсник Інституту економіки і менеджменту Львівської політехніки Євгеній Федоров (спеціальність «Маркетинг») самостійно розробив портативний голосовий пристрій зі штучним інтелектом для незрячих людей, яким складно освоїти сучасні смартфони та комп’ютери. Наразі розробник удосконалює пілотну модель, шукає партнерів і планує передати перші п’ять пристроїв у реабілітаційні центри.",
-   "date": "2026-12-08T14:08:00+00:00",
-   "image": "https://dev.ua/storage/images/29/10/07/34/derived/a6e26f81f252fbe6b95dd2af8d39cec0.webp",
    "score": 5
   },
   {
