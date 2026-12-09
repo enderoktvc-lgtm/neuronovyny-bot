@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/yak-ai-act-led-ne-znyshchyv-startap-iurydychnyi-keis-1795768496",
-  "https://dev.ua/news/yak-ai-act-led-ne-znyshchyv-startap-iurydychnyi-keis-1795768496",
   "spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo",
   "https://ain.ua/2026/11/26/spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo/",
   "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3197412",
   "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "https://www.theverge.com/?p=1053443",
+  "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
  ],
  "recent_titles": [
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1585,6 +1585,15 @@
    "summary": "Anthropic is also releasing a curated page of public artifacts.",
    "date": "2026-12-09T19:00:00+00:00",
    "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1053443",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. Families of the victims have accused OpenAI of failing to refer the suspected sh … Read the full story at The Verge.",
+   "date": "2026-12-09T18:19:04-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
