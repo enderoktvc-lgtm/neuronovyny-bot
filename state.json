@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/simky-1795681621",
-  "https://dev.ua/news/simky-1795681621",
-  "https://dev.ua/news/rezerv-na-zymu-zi-znyzhkoiu-de-ekonomiia-a-de-pastka-1795680755",
-  "https://dev.ua/news/rezerv-na-zymu-zi-znyzhkoiu-de-ekonomiia-a-de-pastka-1795680755",
-  "https://dev.ua/news/v-ukraini-pobilshalo-posadovtsiv-iz-virtualnymy-aktyvamy-1795678808",
-  "https://dev.ua/news/v-ukraini-pobilshalo-posadovtsiv-iz-virtualnymy-aktyvamy-1795678808",
   "https://dev.ua/news/serhii-flesh-poiasnyv-iak-naspravdi-pratsiuiut-lazerni-ustanovky-ppo-1795677456",
   "https://dev.ua/news/serhii-flesh-poiasnyv-iak-naspravdi-pratsiuiut-lazerni-ustanovky-ppo-1795677456",
   "https://dev.ua/news/ya-prodakt-i-dyzainer-claude-code-rozrobnyk-16-richnyi-rozrobnyk-iz-poltavshchyny-stvoryv-marketpleis-rybalskykh-tovariv-fishly-na-iakomu-vzhe-ponad-18-000-tovariv-1795668852",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/robotodavtsi-nazvaly-holovnu-navychku-dlia-novachkiv-na-rynku-pratsi-1796814523",
   "https://dev.ua/news/robotodavtsi-nazvaly-holovnu-navychku-dlia-novachkiv-na-rynku-pratsi-1796814523",
   "https://dev.ua/news/spilnotech-1796803135",
-  "https://dev.ua/news/spilnotech-1796803135"
+  "https://dev.ua/news/spilnotech-1796803135",
+  "https://dev.ua/news/arx-robotics-postavyt-polshchi-drony-1796816835",
+  "https://dev.ua/news/arx-robotics-postavyt-polshchi-drony-1796816835",
+  "https://dev.ua/news/sekretnyi-kod-u-hri-rayman-vidkryvaie-poslannia-dlia-ubisof-1796815993",
+  "https://dev.ua/news/sekretnyi-kod-u-hri-rayman-vidkryvaie-poslannia-dlia-ubisof-1796815993",
+  "zastosunok-azovu-4308-zavantazili-blizko-12-tisiac-raziv-ci-planuiut-na-nyomu-zarobliati",
+  "https://ain.ua/2026/12/09/zastosunok-azovu-4308-zavantazili-blizko-12-tisiac-raziv-ci-planuiut-na-nyomu-zarobliati/"
  ],
  "recent_titles": [
-  "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
   "🤖 Alibaba випустила нову модель Qwen4",
   "🤖 DeepSeek приховуватиме ваги потужних ШІ",
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1521,18 +1520,10 @@
   "⚖️ New York Times позивається до ШІ-підрозділу Маска",
   "💣 ШІ допоміг створити реальну вибухівку",
   "🚨 Microsoft: ШІ створив власну мову і виходить з-під контролю",
-  "🤖 ChatGPT дав ШІ-агентам власні email-адреси"
+  "🤖 ChatGPT дав ШІ-агентам власні email-адреси",
+  "🪐 ШІ знайшов нову карликову планету"
  ],
  "queue": [
-  {
-   "id": "claude-vid-dopomig-viiaviti-novu-karlikovu-planetu",
-   "title": "Claude від допоміг виявити нову карликову планету, яка понад десятиліття залишалася непоміченою на знімках телескопів",
-   "link": "https://ain.ua/2026/12/09/claude-vid-dopomig-viiaviti-novu-karlikovu-planetu/",
-   "summary": "Аспірант Університету Торонто Нолан Коблішке за допомогою Claude знайшов нового кандидата в карликові планети за орбітою Нептуна. Обʼєкт виявили на архівних знімках космічного телескопа NASA. Про це повідомили в Anthropic. На початку листопада Коблішке вирішив перевірити можливості Claude Fable 5.2 і доручив моделі знайти гіпотетичну девʼяту планету Сонячної системи, існування якої астрономи припускають, але досі не підтвердили. Дослідник дозволив ШІ використовувати відкриті астрономічні дані та зазначив, що альтернативним результатом може бути відкриття нового кандидата в карликові планети. Девʼяту планету Claude не знайшов, однак менш ніж за пʼять годин виявив інший обʼєкт за орбітою Нептуна. Як Claude знайшов небесне тіло Для пошуку Claude самостійно написав програму, яка аналізує архівні знімки телескопів. Вона використовувала метод shift and stack — поєднання багатьох зображень для виявлення слабких рухомих обʼєктів. Така програма зміщує послідовні знімки відповідно до можливого руху небесного тіла, а потім накладає їх один на одного. Так слабкий обʼєкт, який майже неможливо помітити на окремому зображенні, стає видимішим. Фото: Anthropic Claude обрав для пошуку ділянки неба поблизу Чумацького Шляху, де через велику кількість зірок астрономам складніше знаходити слабкі обʼєкти. Для кожної ділянки модель перевіряла до 25 тисяч можливих траєкторій руху. Уперше обʼєкт вдалося виявити на знімках космічного телескопа NASA TESS, зроблених у грудні 2019 року. Згодом Claude знай",
-   "date": "2026-12-09T13:00:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-09/E5MtauCI9SYJcn5hK79D0TS1M9cFGQzUGwiFUwoa.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
    "title": "Nvidia створює власний розвідувальний підрозділ для боротьби з контрабандою чипів. Команда підпорядковуватиметься особисто Хуангу",
@@ -1751,5 +1742,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-09T09:00:45.458390+00:00"
+ "last_regular": "2026-12-09T12:00:51.507343+00:00"
 }
