@@ -1489,7 +1489,13 @@
   "https://techcrunch.com/?p=3196616",
   "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
   "https://techcrunch.com/?p=3196011",
-  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+  "tg:aioftheday/5643",
+  "https://t.me/aioftheday/5643",
+  "https://dev.ua/news/dotmail-1796795939",
+  "https://dev.ua/news/dotmail-1796795939",
+  "https://dev.ua/news/mobilizatsiia-1796794830",
+  "https://dev.ua/news/mobilizatsiia-1796794830"
  ],
  "recent_titles": [
   "🧠 ШІ читає думки: Qwen розшифрував мозок",
@@ -1549,6 +1555,15 @@
    "date": "2026-12-08T13:21:20-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/dotmail-1796795939",
+   "title": "ChatGPT дав своїм ШІ-агентам власні email-адреси. Їм можна пересилати листи, доручати завдання і додавати в копію",
+   "link": "https://dev.ua/news/dotmail-1796795939",
+   "summary": "OpenAI запустила Dotmail — функцію, завдяки якій персональні ШІ-агенти Dot у ChatGPT можуть отримувати власні адреси електронної пошти. Тепер користувачі можуть надсилати їм завдання листом, пересилати робоче листування або додавати агента в копію email-треду.",
+   "date": "2026-12-09T06:09:00+00:00",
+   "image": "https://dev.ua/storage/images/10/41/82/52/derived/3a4498a4e1029e5d5bcfae2bd9e0e367.webp",
+   "score": 7
   },
   {
    "id": "nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo",
@@ -1641,13 +1656,13 @@
    "score": 7
   },
   {
-   "id": "tg:aioftheday/5636",
-   "title": "Alibaba выпустила HappyWan для генерации видео длиной до 45 секунд",
-   "link": "https://t.me/aioftheday/5636",
-   "summary": "Alibaba выпустила HappyWan для генерации видео длиной до 45 секунд\n\nМодель генерирует видео со звуком в разрешении до 1080p. В качестве референсов принимает картинки, видео и аудио.\n\nУмеет редактировать и продлевать готовые ролики, а также генерировать видео по заданным первому и последнему кадрам.\n\nПопробовать можно тут: https://www.happywan.com/new",
-   "date": "2026-12-08T06:04:01+00:00",
+   "id": "tg:aioftheday/5643",
+   "title": "Anthropic порезал математические способности Claude",
+   "link": "https://t.me/aioftheday/5643",
+   "summary": "Anthropic порезал математические способности Claude\n\nПод запрет попали попытки решить математические задачи, на сложности которых основаны современная и постквантовая криптография.\n\nИскать ошибки в коде криптографических библиотек по-прежнему можно. При этом Anthropic предупреждает, что под блокировку могут случайно попасть вполне безобидные исследования в области теории чисел.\n\nОграничения уже действуют в последних версиях Opus, Fable и Mythos. Исключений нет даже для специалистов по кибербезопасности.\n\nhttps://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "date": "2026-12-09T06:05:21+00:00",
    "image": null,
-   "score": 7
+   "score": 6
   },
   {
    "id": "pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu",
@@ -1791,15 +1806,6 @@
    "summary": "Компанія OpenAI спрощує продовження діалогів у сервісах ChatGPT Work та Codex завдяки новій функції Composer predictions. Замість того щоб чекати, доки користувач набере наступний запит вручну, система пропонує готове продовження одразу після завершення відповіді ШІ. Підказку можна прийняти, відредагувати або проігнорувати та написати власний текст.",
    "date": "2026-12-08T07:35:00+00:00",
    "image": "https://dev.ua/storage/images/32/35/03/43/derived/03ec745127e048701ab3f7bf3bf4d8ea.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419",
-   "title": "Google подвоїла ціни на API для моделей програмування Gemini",
-   "link": "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419",
-   "summary": "Компанія Google вдвічі підвищила вартість використання API для моделей Gemini 4 Carbon та Argon через завершення дії стартових знижок. Аналогічне здорожчання очікує на користувачів Gemini 3.8 Flash у січні 2027 року, що посилює занепокоєння розробників щодо зростання витрат на написання коду за допомогою ШІ.",
-   "date": "2026-12-08T06:15:00+00:00",
-   "image": "https://dev.ua/storage/images/12/72/32/79/derived/3ece8c37e22f4302da8484517c27ce9a.webp",
    "score": 5
   }
  ],
