@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/rosiiskyi-dron-vluchyv-u-holovnyi-korpus-khai-1795707000",
-  "https://dev.ua/news/rosiiskyi-dron-vluchyv-u-holovnyi-korpus-khai-1795707000",
-  "https://dev.ua/news/ukrainskyi-kartkovyi-dorfromantik-1795705916",
-  "https://dev.ua/news/ukrainskyi-kartkovyi-dorfromantik-1795705916",
   "https://dev.ua/news/na-odeshchyni-cholovik-za-dopomohoiu-chatgpt-pidrobyv-pensiine-posvidchennia-z-dovichnoiu-invalidnistiu-1795704422",
   "https://dev.ua/news/na-odeshchyni-cholovik-za-dopomohoiu-chatgpt-pidrobyv-pensiine-posvidchennia-z-dovichnoiu-invalidnistiu-1795704422",
   "https://dev.ua/news/klinika-neuralink-1795704395",
@@ -1499,7 +1495,11 @@
   "https://openai.com/index/mazda-openai-automotive-design-astra",
   "https://openai.com/index/mazda-openai-automotive-design-astra",
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-  "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+  "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "tg:aioftheday/5645",
+  "https://t.me/aioftheday/5645",
+  "https://techcrunch.com/?p=3196668",
+  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
  ],
  "recent_titles": [
   "🤖 DeepSeek приховуватиме ваги потужних ШІ",
@@ -1570,15 +1570,6 @@
    "score": 7
   },
   {
-   "id": "https://www.technologyreview.com/?p=1151617",
-   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "summary": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be. That’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.” With Vega, Niantic Sp",
-   "date": "2026-12-08T17:00:00+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
    "id": "https://www.theverge.com/?p=1052360",
    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
@@ -1586,6 +1577,15 @@
    "date": "2026-12-08T16:31:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "tg:aioftheday/5645",
+   "title": "Google запустил корпоративного AI-агента",
+   "link": "https://t.me/aioftheday/5645",
+   "summary": "Google запустил корпоративного AI-агента\n\nТеперь Gemini может взять задачу из одного приложения и выполнить её в другом. Например, он может получить вопрос в письме Gmail, найти нужные данные в Google Drive и подготовить письмо с ответом.\n\nДля регулярных задач сделали minis. Это агенты, которым можно своими словами поручить работу для себя или всей команды. Такой агент видит папки, которыми с ним поделились, и имеет свою рабочую почту.\n\nК агенту можно подключать Opus и Sonnet, модели OpenAI добавят на следующей неделе.\n\nhttps://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+   "date": "2026-12-09T16:54:30+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/google-predstavyla-mylykh-shi-pomichnykiv-minis-1796831851",
@@ -1660,30 +1660,21 @@
    "score": 6
   },
   {
-   "id": "https://techcrunch.com/?p=3196306",
-   "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
-   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-   "date": "2026-12-08T17:00:00+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://www.theverge.com/?p=1051620",
-   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app . As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object's color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistenc … Read the full story at The Verge.",
-   "date": "2026-12-08T12:00:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
    "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "title": "We’re co-designing an AI research assistant for policymakers.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
    "date": "2026-12-09T17:00:00+00:00",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
+   "score": 5
+  },
+  {
+   "id": "https://techcrunch.com/?p=3196668",
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+   "date": "2026-12-09T16:30:00+00:00",
+   "image": null,
    "score": 5
   },
   {
