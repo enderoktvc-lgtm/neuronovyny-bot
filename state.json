@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
-  "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
-  "https://dev.ua/news/rozrobnyky-zastosunkiv-dlia-android-nezabarom-budut-zmusheni-publichno-rozkryvaty-svoiu-adresu-1795764160",
-  "https://dev.ua/news/rozrobnyky-zastosunkiv-dlia-android-nezabarom-budut-zmusheni-publichno-rozkryvaty-svoiu-adresu-1795764160",
   "ukrayina-otrimala-450-mln-vid-svitovogo-banku-pid-garantiyi-iaponiyi",
   "https://ain.ua/2026/11/26/ukrayina-otrimala-450-mln-vid-svitovogo-banku-pid-garantiyi-iaponiyi/",
   "https://dev.ua/news/broniuvannia-cherez-diiu-1795767225",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3197286",
   "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
   "https://openai.com/index/violence-interventions-in-chatgpt",
-  "https://openai.com/index/violence-interventions-in-chatgpt"
+  "https://openai.com/index/violence-interventions-in-chatgpt",
+  "https://techcrunch.com/?p=3197200",
+  "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+  "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
  ],
  "recent_titles": [
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1559,6 +1559,15 @@
    "date": "2026-12-08T16:31:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3197200",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "date": "2026-12-09T21:17:22+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3197301",
@@ -1719,6 +1728,15 @@
    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
    "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
    "date": "2026-12-09T12:00:00+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
+   "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "title": "How much water and electricity does AI use?",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "date": "2026-12-09T09:00:00+00:00",
    "image": null,
    "score": 5
   }
