@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5578",
-  "https://t.me/aioftheday/5578",
-  "tg:aioftheday/5579",
-  "https://t.me/aioftheday/5579",
-  "tg:aioftheday/5580",
-  "https://t.me/aioftheday/5580",
-  "tg:aioftheday/5581",
-  "https://t.me/aioftheday/5581",
   "tg:aioftheday/5582",
   "https://t.me/aioftheday/5582",
   "tg:aioftheday/5583",
@@ -1499,10 +1491,17 @@
   "https://www.technologyreview.com/?p=1148896",
   "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
   "https://dev.ua/news/narostyty-vyrobnytstvo-droniv-1796824655",
-  "https://dev.ua/news/narostyty-vyrobnytstvo-droniv-1796824655"
+  "https://dev.ua/news/narostyty-vyrobnytstvo-droniv-1796824655",
+  "https://techcrunch.com/?p=3196813",
+  "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+  "https://dev.ua/news/robolab-1796826489",
+  "https://dev.ua/news/robolab-1796826489",
+  "https://dev.ua/news/trekinh-shvydkosti-futbolistiv-tempo-metrics-zhytomyorskykh-studentiv-1796825066",
+  "https://dev.ua/news/trekinh-shvydkosti-futbolistiv-tempo-metrics-zhytomyorskykh-studentiv-1796825066",
+  "mits-capital-investuvala-ponad-27-mln-u-piat-kompanii-tretyogo-naboru-svogo-akseleratora",
+  "https://ain.ua/2026/12/09/mits-capital-investuvala-ponad-27-mln-u-piat-kompanii-tretyogo-naboru-svogo-akseleratora/"
  ],
  "recent_titles": [
-  "🤖 Alibaba випустила нову модель Qwen4",
   "🤖 DeepSeek приховуватиме ваги потужних ШІ",
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
   "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре",
@@ -1521,18 +1520,10 @@
   "💣 ШІ допоміг створити реальну вибухівку",
   "🚨 Microsoft: ШІ створив власну мову і виходить з-під контролю",
   "🤖 ChatGPT дав ШІ-агентам власні email-адреси",
-  "🪐 ШІ знайшов нову карликову планету"
+  "🪐 ШІ знайшов нову карликову планету",
+  "🛰 ШІ вперше збив реактивний дрон у лоб"
  ],
  "queue": [
-  {
-   "id": "tg:itcua/60522",
-   "title": "Сили оборони вперше перехопили російський реактивний безпілотник «Герань-5» дроном, наведеним на ціль штучним інтелектом, і зробили це на зустрічному ",
-   "link": "https://t.me/itcua/60522",
-   "summary": "Сили оборони вперше перехопили російський реактивний безпілотник «Герань-5» дроном, наведеним на ціль штучним інтелектом, і зробили це на зустрічному курсі. Про це 8 грудня повідомило Міністерство оборони. Безпілотник створила американсько-українська компанія Perennial Autonomy, відома комплексами Merops, ударними дронами Hornet і квадрокоптерами Bumblebee. Назву моделі, підрозділ і місце перехоплення не уточнюють.\n\nАлгоритми на борту перехоплювача виконали майже всю роботу: виявили ціль і взяли її на супровід, розрахували точку зустрічі й траєкторію підходу, а в останні секунди навели дрон на «Герань» за допомогою тепловізора. Вручну, за даними Мілітарного, перехопити ціль на такій швидкості в лоб практично неможливо.\n«Герань-5» вперше перехопили на зустрічному курсі за допомогою штучного інтелекту, — повідомили в Brave1.\n\nPerennial Autonomy заснував колишній генеральний директор Google Ерік Шмідт у 2023 році, тоді вона мала назву White Stork. Згодом компанію перейменували на Project Eagle, а цього року — на Perennial Autonomy. Комплекс Merops створювали для українських військових з урахуванням досвіду боротьби з «Шахедами», і, за даними компанії, він уже знищив понад 4000 російських дронів.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-09T13:34:23+00:00",
-   "image": "https://cdn4.telesco.pe/file/pxvFnkAZhpEwP-Tgm9eRQPkE6WdCHCz2UGVwPlUmnWmt-maldrRsqqVGWQTS5cUaglppDOkirl3CpRfe__d7Sio_ykdoXYmF3yjxd_tHH8CPcR-hm71L-ZOvSY4CDRXV8-5onZYQZZmbG19KDu4KyHl-uGU3_sIXvQlb4ESqOgZpdoxx41nzyu98Ajr1Pl0I-ocbuUrM1Qh8n9O-x4ZY1Z0bhtSk4WcnTDnhdJAWpPaNgA5hnaldCHTNvqHdT_B9fgl3YUAZAZQT35KwdnGotHcv8jJ6bS4j-qKvE4QZc9rKytFcoaGBecOJ2l4mOBRTya7rk5OGB-NZ3nbe9lgvMQ.jpg",
-   "score": 8
-  },
   {
    "id": "anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia",
    "title": "Anthropic заборонила використовувати Claude для зламу шифрування: які обмеження запровадили",
@@ -1624,6 +1615,15 @@
    "score": 7
   },
   {
+   "id": "https://techcrunch.com/?p=3196813",
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "summary": "Google has launched its own breed of cute little AI helpers.",
+   "date": "2026-12-09T14:30:00+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
    "title": "Комітет Верховної Ради рекомендував декриміналізувати продаж власних інтимних фото, а за створення чужих за допомогою ШІ — штрафувати",
    "link": "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
@@ -1660,30 +1660,12 @@
    "score": 6
   },
   {
-   "id": "pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu",
-   "title": "Pai Defence планує до 2027 року розгорнути мережу сенсорів для виявлення дронів майже вздовж усього фронту",
-   "link": "https://ain.ua/2026/12/08/pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu/",
-   "summary": "Pai Defence, що нещодавно залучила €5 млн, робить ставку на єдину розподілену мережу пасивних радіочастотних сенсорів і ШІ-платформу, яка розшифровує сигнали, формує карту, відстежує польоти та виявляє закономірності активності дронів. Зараз їхня технологія відтестована в межах, що контролюються одним піхотним батальйоном. Протягом 2027 року компанія має амбіції покрити майже всю ділянку фронту. Про це СЕО та співзасновниця Pai Defence Тоня Закорчемна розповіла в інтервʼю AIN. «Ми досить ранні. Зараз ми тестуємо продукт у межах одного підрозділу. 100 тисяч дронів, що ми відстежили за три місяці роботи, — це буквально межа одного батальйону», — сказала Закорчемна. На те, щоб змогти покрити увесь фронт, впливають два моменти, пояснює СЕО, — спроможність Pai Defence виробляти і постачати потрібну кількість сенсорів і спроможність підрозділів або держави купувати модулі. Зараз компанія нарощує виробничі потужності, проходить кодифікацію та розвиває продажі, вже маючи чергу підрозділів, які очікують на тестування та потенційну купівлю. Компанія шукатиме керівників на виробничі процеси, а також не зупинятиметься на R&D. «Війна еволюціонує. Якщо ми хочемо бути конкурентними й актуальними через пів року і рік, вже сьогодні потрібно починати робити ці розробки», — додає Тоня Закорчемна. Pai Defence завжди шукає інженерів — embedded, machine learning, конструкторів, які працюють «над на голову вищими інноваціями». Читайте повністю інтервʼю: «Україна досі має низьку обізнаність про лета",
-   "date": "2026-12-08T17:00:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-08/EKUhY4lLWBdnC3j85KuOB2bPEJIWFsfP8nNLABPY.webp",
-   "score": 6
-  },
-  {
    "id": "https://techcrunch.com/?p=3196306",
    "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
    "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
    "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
    "date": "2026-12-08T17:00:00+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "tg:itcua/60519",
-   "title": "Австралійський Університет RMIT представив Sans AI — шрифт, який люди читають як звичайний текст, а для ботів, що збирають дані для навчання ШІ, він п",
-   "link": "https://t.me/itcua/60519",
-   "summary": "Австралійський Університет RMIT представив Sans AI — шрифт, який люди читають як звичайний текст, а для ботів, що збирають дані для навчання ШІ, він перетворюється на нісенітницю. Розробники називають його «машиностійким»: на екрані слова виглядають звично, але якщо текст скопіювати чи зібрати парсером, замість нього вийде безглуздий набір символів.\n\nІнструмент розробили в Школі медіа та комунікацій RMIT разом з Гільдією письменників Австралії та креативною агенцією TBWA\\Australia. Літери намалювали Ейно Коркала і Деніел Кулл із гельсінкської студії Public Letters, а принцип роботи RMIT показав в окремому відео.\n\nЯк працює шрифт Sans AI? Кожен символ тексту замінюється випадковим прихованим кодом. Перетворити цей код назад на правильну літеру може лише унікальна копія шрифту, вбудована саме в цей документ. До того ж код змінюється щоразу, коли текст обробляють наново, пояснюють в університеті. Тож шрифт не приховує видимі літери, а «ламає» машиночитаний шар під ними. Мета Sans AI — завадити масовому збору текстів для навчання ШІ без згоди авторів.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-08T14:37:11+00:00",
-   "image": "https://cdn4.telesco.pe/file/i6FI_Mkrmm4jFiQJBhb9dLr8RyvQOIZQV57vrduHF24VNT2xIUDDIssmMtP8FID4X5we7oPc4n_AiYutqoH9eyApVI-GGf0w4MBd360CRB2YhJdRbl6VzetlKve_gRA2hsIMnUAYqhTH4OVy0Adm3DAy1qz2oaOE0zv_0tXplt5vmW1qSw_40oEYR8Knw3d9oENYXGjTUHAfgD3Ku4uZFrR_tJxClp_PL9pn_GDY0TKshIvLIsUbMwqE6iBIey5UnDwufhFUD_UEMO_Grc8yYYq3swti7SFVQM6tj2gHbAtmoVQf8MeMe4_Ny1sMm8pIcGImZVPXsXOQlw30Ok29Pg.jpg",
    "score": 6
   },
   {
@@ -1760,5 +1742,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-09T12:00:51.507343+00:00"
+ "last_regular": "2026-12-09T15:00:50.611121+00:00"
 }
