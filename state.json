@@ -1492,7 +1492,6 @@
   "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
  ],
  "recent_titles": [
-  "🚨 ШІ-агент намагався зламати систему за хвилини",
   "🧠 ШІ читає думки: Qwen розшифрував мозок",
   "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
   "🤖 Alibaba випустила нову модель Qwen4",
@@ -1511,18 +1510,10 @@
   "🤖 План Амодеї: як зупинити ШІ-перегони",
   "🤖 Відставання ШІ від Microsoft — це свідомий вибір",
   "⚖️ New York Times позивається до ШІ-підрозділу Маска",
-  "💣 ШІ допоміг створити реальну вибухівку"
+  "💣 ШІ допоміг створити реальну вибухівку",
+  "🚨 Microsoft: ШІ створив власну мову і виходить з-під контролю"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3196616",
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-   "date": "2026-12-08T23:06:51+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi",
    "title": "«Герань-5» уперше збили на зустрічному курсі дроном зі ШІ",
@@ -1813,5 +1804,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-08T18:30:37.070242+00:00"
+ "last_regular": "2026-12-09T06:00:53.312190+00:00"
 }
