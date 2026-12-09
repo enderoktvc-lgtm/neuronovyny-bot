@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3192506",
-  "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-  "https://techcrunch.com/?p=3192412",
-  "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-  "https://techcrunch.com/?p=3192361",
-  "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-  "https://techcrunch.com/?post_type=tc_podcast&p=3192333",
-  "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
   "https://www.theverge.com/?p=1042620",
   "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
   "https://www.theverge.com/?p=1042221",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/dlia-mac-1796793472",
   "https://dev.ua/news/dlia-mac-1796793472",
   "https://dev.ua/news/bank-u-smartfoni-love-or-hate-depozyt-za-sekundy-ta-kovorkinh-v-tsentri-kyieva-v-odyn-klik-1796800064",
-  "https://dev.ua/news/bank-u-smartfoni-love-or-hate-depozyt-za-sekundy-ta-kovorkinh-v-tsentri-kyieva-v-odyn-klik-1796800064"
+  "https://dev.ua/news/bank-u-smartfoni-love-or-hate-depozyt-za-sekundy-ta-kovorkinh-v-tsentri-kyieva-v-odyn-klik-1796800064",
+  "https://dev.ua/news/monobank-dai-2-hryvni-1796802692",
+  "https://dev.ua/news/monobank-dai-2-hryvni-1796802692",
+  "https://dev.ua/news/zapamiataite-ioho-oblychchia-hlava-tsmc-publichno-nazvav-vynnykh-u-defitsyti-obladnannia-dlia-vyrobnytstva-chypiv",
+  "https://dev.ua/news/zapamiataite-ioho-oblychchia-hlava-tsmc-publichno-nazvav-vynnykh-u-defitsyti-obladnannia-dlia-vyrobnytstva-chypiv",
+  "https://dev.ua/news/lvivskoho-operatora-linkcom-zlamala-rusnia-1796801502",
+  "https://dev.ua/news/lvivskoho-operatora-linkcom-zlamala-rusnia-1796801502",
+  "rinok-doroslisaje-iak-buntar-aerospace-objednala-tri-komandi-i-comu-u-2027-roci-ocikuje-bilse-takix-ugod-v-oboronnii-galuzi-interviu-iz-bogdanom-sasom",
+  "https://ain.ua/2026/12/08/rinok-doroslisaje-iak-buntar-aerospace-objednala-tri-komandi-i-comu-u-2027-roci-ocikuje-bilse-takix-ugod-v-oboronnii-galuzi-interviu-iz-bogdanom-sasom/"
  ],
  "recent_titles": [
   "🧠 ШІ читає думки: Qwen розшифрував мозок",
@@ -1792,24 +1792,6 @@
    "summary": "«Нова пошта» запустила офіційний MCP-сервер, який дозволяє шукати відділення, розраховувати вартість, створювати та відстежувати відправлення по Україні й за кордон безпосередньо в діалозі з ШІ-агентом.",
    "date": "2026-12-08T09:20:00+00:00",
    "image": "https://dev.ua/storage/images/22/48/54/56/derived/91a9d52c894677364ebad66477b619b6.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/suno-khoche-poseivyty-svoikh-korystuvachiv-1796715121",
-   "title": "Suno прагне захистити своїх користувачів від блокувань на стримінгах і вводить різне маркування для повністю згенерованої ШІ-музики та часткової",
-   "link": "https://dev.ua/news/suno-khoche-poseivyty-svoikh-korystuvachiv-1796715121",
-   "summary": "Платформа для генерації музики Suno запроваджує спеціальну позначку, яка вказуватиме на ступінь залучення людини до створення пісні. Таким чином стартап намагається адаптуватися до жорстких правил стрімінгових сервісів щодо ШІ-контенту.",
-   "date": "2026-12-08T07:44:00+00:00",
-   "image": "https://dev.ua/storage/images/25/80/80/59/derived/29a711eb1c32ded2e8fdeba31ab30040.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
-   "title": "Функція Composer predictions від OpenAI може передбачати наступний запит у Codex та ChatGPT Work",
-   "link": "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
-   "summary": "Компанія OpenAI спрощує продовження діалогів у сервісах ChatGPT Work та Codex завдяки новій функції Composer predictions. Замість того щоб чекати, доки користувач набере наступний запит вручну, система пропонує готове продовження одразу після завершення відповіді ШІ. Підказку можна прийняти, відредагувати або проігнорувати та написати власний текст.",
-   "date": "2026-12-08T07:35:00+00:00",
-   "image": "https://dev.ua/storage/images/32/35/03/43/derived/03ec745127e048701ab3f7bf3bf4d8ea.webp",
    "score": 5
   }
  ],
