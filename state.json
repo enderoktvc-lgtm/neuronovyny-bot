@@ -1552,15 +1552,6 @@
    "score": 7
   },
   {
-   "id": "https://techcrunch.com/?p=3196540",
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-   "date": "2026-12-08T19:45:07+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
    "id": "https://www.theverge.com/?p=1052360",
    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
@@ -1720,15 +1711,6 @@
    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
    "date": "2026-12-08T20:32:13+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1052234",
-   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times . The updated indictment, unsealed on Tuesday, builds on a federal case against other individuals, including Super Micro co-founder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs, while coordinating their shipments to China. Megaspeed is the Singapore-based company at the center of Nvidia CEO Jensen Hua … Read the full story at The Verge.",
-   "date": "2026-12-08T14:40:46-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   }
  ],
