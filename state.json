@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ghatgpt-1795696453",
-  "https://dev.ua/news/ghatgpt-1795696453",
-  "https://dev.ua/news/gta-6-na-pc-vzhe-vydaie-30-fps-1795694795",
-  "https://dev.ua/news/gta-6-na-pc-vzhe-vydaie-30-fps-1795694795",
-  "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
-  "https://dev.ua/news/jetbrains-vypustyla-model-dlia-prohramuvannia-mellum21-instruct-1795694125",
   "https://dev.ua/news/ukrainka-stvoryla-zastosunok-iakyi-dopomahatyme-shukaty-zahublenykh-tvaryn-i-znakhodyty-im-novi-domivky-1795688976",
   "https://dev.ua/news/ukrainka-stvoryla-zastosunok-iakyi-dopomahatyme-shukaty-zahublenykh-tvaryn-i-znakhodyty-im-novi-domivky-1795688976",
   "https://dev.ua/news/ukrainski-prodavtsi-na-inozemnykh-marketpleisakh-ne-zmozhut-splachuvaty-10-pdfo-z-prodazhu-tovariv-1795690267",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/eks-zastupnytsia-kerivnyka-mintsyfry-ionan-vypuskaie-elektronnu-knyhu-government-freestyler-vona-vykhodyt-na-amazon-kindle-z-peredmovoiu-fedorova-1796807849",
   "https://dev.ua/news/eks-zastupnytsia-kerivnyka-mintsyfry-ionan-vypuskaie-elektronnu-knyhu-government-freestyler-vona-vykhodyt-na-amazon-kindle-z-peredmovoiu-fedorova-1796807849",
   "https://dev.ua/news/platforma-muzychnykh-video-vevo-prypynyt-robotu-u-2027-rotsi-1796806285",
-  "https://dev.ua/news/platforma-muzychnykh-video-vevo-prypynyt-robotu-u-2027-rotsi-1796806285"
+  "https://dev.ua/news/platforma-muzychnykh-video-vevo-prypynyt-robotu-u-2027-rotsi-1796806285",
+  "https://dev.ua/news/mits-capital-investuie-ponad-27-mln-u-piat-ukrainskykh-oboronnykh-startapiv-1796809085",
+  "https://dev.ua/news/mits-capital-investuie-ponad-27-mln-u-piat-ukrainskykh-oboronnykh-startapiv-1796809085",
+  "https://dev.ua/news/droneradar-1796802467",
+  "https://dev.ua/news/droneradar-1796802467",
+  "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
+  "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166"
  ],
  "recent_titles": [
   "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
@@ -1524,6 +1524,15 @@
   "🤖 ChatGPT дав ШІ-агентам власні email-адреси"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
+   "title": "Nvidia створює власний розвідувальний підрозділ для боротьби з контрабандою чипів. Команда підпорядковуватиметься особисто Хуангу",
+   "link": "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
+   "summary": "Тепер колишні співробітники американських спецслужб допомагатимуть перевіряти покупців чипів Nvidia. Компанія створила власний розвідувальний підрозділ, який уже рекомендував перекрити постачання продукції деяким покупцям. Його керівник підпорядковуватиметься безпосередньо Дженсену Хуангу.",
+   "date": "2026-12-09T09:35:00+00:00",
+   "image": "https://dev.ua/storage/images/47/89/67/21/derived/6da597574e2ce6b19d6abcf80da93b37.webp",
+   "score": 7
+  },
   {
    "id": "nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo",
    "title": "Непублічна угода NVIDIA з Китаєм привернула увагу через технології, які допомогли навчити DeepSeek V3: що про неї відомо",
