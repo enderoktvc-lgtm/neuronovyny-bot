@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/pivnichna-koreia-pryzupyniaie-viiskovu-pidtrymku-rf-1795701656",
-  "https://dev.ua/news/pivnichna-koreia-pryzupyniaie-viiskovu-pidtrymku-rf-1795701656",
-  "https://dev.ua/news/ukraintsi-hotuvalysia-hraty-v-gta-vi-bez-svitla-1795700589",
-  "https://dev.ua/news/ukraintsi-hotuvalysia-hraty-v-gta-vi-bez-svitla-1795700589",
-  "https://dev.ua/news/prykhovani-video-z-nlo-vytiahly-z-hry-za-dopomohoiu-shi-1795699588",
-  "https://dev.ua/news/prykhovani-video-z-nlo-vytiahly-z-hry-za-dopomohoiu-shi-1795699588",
-  "https://dev.ua/news/kozhen-chetvertyi-internet-mahazyn-u-zoni-ua-dosi-vidkryvaietsia-rosiiskoiu-1795697453",
-  "https://dev.ua/news/kozhen-chetvertyi-internet-mahazyn-u-zoni-ua-dosi-vidkryvaietsia-rosiiskoiu-1795697453",
   "https://dev.ua/news/ghatgpt-1795696453",
   "https://dev.ua/news/ghatgpt-1795696453",
   "https://dev.ua/news/gta-6-na-pc-vzhe-vydaie-30-fps-1795694795",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
   "https://dev.ua/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
   "u-nas-poslidovnist-taka-zakrivajemo-front-v-ukrayini-majemo-mexanizm-vixodu-na-miznarodni-rinki-gotovi-iti-za-popitom-interviu-z-seo-defence-pai",
-  "https://ain.ua/2026/12/08/u-nas-poslidovnist-taka-zakrivajemo-front-v-ukrayini-majemo-mexanizm-vixodu-na-miznarodni-rinki-gotovi-iti-za-popitom-interviu-z-seo-defence-pai/"
+  "https://ain.ua/2026/12/08/u-nas-poslidovnist-taka-zakrivajemo-front-v-ukrayini-majemo-mexanizm-vixodu-na-miznarodni-rinki-gotovi-iti-za-popitom-interviu-z-seo-defence-pai/",
+  "tg:aioftheday/5644",
+  "https://t.me/aioftheday/5644",
+  "https://dev.ua/news/u-spotify-zvilnennia-1796807676",
+  "https://dev.ua/news/u-spotify-zvilnennia-1796807676",
+  "https://dev.ua/news/eks-zastupnytsia-kerivnyka-mintsyfry-ionan-vypuskaie-elektronnu-knyhu-government-freestyler-vona-vykhodyt-na-amazon-kindle-z-peredmovoiu-fedorova-1796807849",
+  "https://dev.ua/news/eks-zastupnytsia-kerivnyka-mintsyfry-ionan-vypuskaie-elektronnu-knyhu-government-freestyler-vona-vykhodyt-na-amazon-kindle-z-peredmovoiu-fedorova-1796807849",
+  "https://dev.ua/news/platforma-muzychnykh-video-vevo-prypynyt-robotu-u-2027-rotsi-1796806285",
+  "https://dev.ua/news/platforma-muzychnykh-video-vevo-prypynyt-robotu-u-2027-rotsi-1796806285"
  ],
  "recent_titles": [
   "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
@@ -1729,15 +1729,6 @@
    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
    "date": "2026-12-08T11:00:00+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/mcp-novoi-poshty-1796719901",
-   "title": "«Нова пошта» запустила офіційний MCP-сервер для керування доставками через ШІ",
-   "link": "https://dev.ua/news/mcp-novoi-poshty-1796719901",
-   "summary": "«Нова пошта» запустила офіційний MCP-сервер, який дозволяє шукати відділення, розраховувати вартість, створювати та відстежувати відправлення по Україні й за кордон безпосередньо в діалозі з ШІ-агентом.",
-   "date": "2026-12-08T09:20:00+00:00",
-   "image": "https://dev.ua/storage/images/22/48/54/56/derived/91a9d52c894677364ebad66477b619b6.webp",
    "score": 5
   }
  ],
