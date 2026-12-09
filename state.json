@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/na-odeshchyni-cholovik-za-dopomohoiu-chatgpt-pidrobyv-pensiine-posvidchennia-z-dovichnoiu-invalidnistiu-1795704422",
-  "https://dev.ua/news/na-odeshchyni-cholovik-za-dopomohoiu-chatgpt-pidrobyv-pensiine-posvidchennia-z-dovichnoiu-invalidnistiu-1795704422",
-  "https://dev.ua/news/klinika-neuralink-1795704395",
-  "https://dev.ua/news/klinika-neuralink-1795704395",
-  "https://dev.ua/news/platformy-brave1-dataroom-ta-avengers-labs-obiednaiut-dlia-rozvytku-viiskovoho-shi-1795703413",
-  "https://dev.ua/news/platformy-brave1-dataroom-ta-avengers-labs-obiednaiut-dlia-rozvytku-viiskovoho-shi-1795703413",
   "brave1-dataroom-objednaiut-iz-avengers-labs-shhob-navcati-si-viiavliati-i-perexopliuvati-saxedi",
   "https://ain.ua/2026/11/26/brave1-dataroom-objednaiut-iz-avengers-labs-shhob-navcati-si-viiavliati-i-perexopliuvati-saxedi/",
   "u-1password-vikrali-imena-i-elektronni-adresi-castini-koristuvaciv",
@@ -1499,7 +1493,13 @@
   "tg:aioftheday/5645",
   "https://t.me/aioftheday/5645",
   "https://techcrunch.com/?p=3196668",
-  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
+  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+  "tg:aioftheday/5646",
+  "https://t.me/aioftheday/5646",
+  "https://techcrunch.com/?p=3196405",
+  "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+  "naibilsa-ugoda-v-istoriyi-kompaniyi-samsung-kupit-virobnika-sistem-oxolodzennia-data-centriv-za-145-mlrd",
+  "https://ain.ua/2026/12/09/naibilsa-ugoda-v-istoriyi-kompaniyi-samsung-kupit-virobnika-sistem-oxolodzennia-data-centriv-za-145-mlrd/"
  ],
  "recent_titles": [
   "🤖 DeepSeek приховуватиме ваги потужних ШІ",
@@ -1524,6 +1524,24 @@
   "🛰 ШІ вперше збив реактивний дрон у лоб"
  ],
  "queue": [
+  {
+   "id": "naibilsa-ugoda-v-istoriyi-kompaniyi-samsung-kupit-virobnika-sistem-oxolodzennia-data-centriv-za-145-mlrd",
+   "title": "Найбільша угода в історії компанії: Samsung купить виробника систем охолодження датацентрів за $14,5 млрд",
+   "link": "https://ain.ua/2026/12/09/naibilsa-ugoda-v-istoriyi-kompaniyi-samsung-kupit-virobnika-sistem-oxolodzennia-data-centriv-za-145-mlrd/",
+   "summary": "Samsung Electronics домовилася про придбання американської компанії Modexus Solutions, яка спеціалізується на системах охолодження датацентрів, опалення, вентиляції та кондиціонування повітря. Вартість угоди становить близько $14,5 млрд. Про це повідомила пресслужба Samsung. Це найбільше придбання в історії Samsung. Попереднім рекордом була купівля виробника автомобільної електроніки та аудіосистем Harman International за $8 млрд у 2017 році. Навіщо Samsung ця угода Зі зростанням попиту на інфраструктуру штучного інтелекту збільшується потреба в ефективних системах охолодження. Потужні ШІ-чипи споживають багато електроенергії та виділяють значну кількість тепла, яке необхідно відводити для стабільної роботи серверів. За прогнозом Samsung, до 2030 року світовий ринок систем опалення, вентиляції та кондиціонування для датацентрів зростатиме в середньому на 19% щороку та сягне $59 млрд. У 2025 році Samsung уже придбала німецького виробника кліматичного обладнання FläktGroup за €1,5 млрд. Купівля Modexus Solutions дозволить компанії посилити позиції на північноамериканському ринку. Samsung також планує надалі інвестувати в робототехніку та медичні технології, зокрема через поглинання інших компаній. Ради директорів обох компаній одностайно схвалили придбання. Угоду планують завершити в середині 2027 року після отримання дозволів регуляторів та схвалення власників щонайменше двох третин голосуючих акцій Modexus. Після цього Modexus Solutions працюватиме як самостійна дочірня компа",
+   "date": "2026-12-09T19:01:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-09/BbMlkN0wboxAKf93YFv6fpGkj2sl5n2H45oaImYa.webp",
+   "score": 8
+  },
+  {
+   "id": "tg:aioftheday/5646",
+   "title": "Meta* выпустила модель для «чтения мыслей»",
+   "link": "https://t.me/aioftheday/5646",
+   "summary": "Meta* выпустила модель для «чтения мыслей»\n\nUniversal Brain Model расшифровывает сигналы мозга как по ЭЭГ, когда электроды на голове измеряют электрическую активность мозга, так и по функциональной МРТ, когда отслеживается изменение кровотока. \n\nВ одном из экспериментов люди печатали текст, а модель по сигналам мозга восстановила 71% набранных символов. Предыдущая модель Meta*, созданная специально для этой задачи, распознала 63%. В другом тесте Universal Brain Model обнаружила 75% эпилептических приступов на записях новых для неё пациентов. В тесте NeuralBench модель заняла первое место. \n\nОдна из долгосрочных целей Meta* — помочь людям, потерявшим речь, общаться с компьютером без вживления электродов. Прогресс есть, но до рабочего результата ещё далеко. В опыте с набором текста участники физически нажимали клавиши, а для записи сигналов им требовалась комната с защитой от магнитных помех. \n\nВеса выложили на Hugging Face.\n\n*Meta признана экстремистской организацией и запрещена в РФ\n\nhttps://github.com/facebookresearch/universal-brain",
+   "date": "2026-12-09T17:22:15+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia",
    "title": "Anthropic заборонила використовувати Claude для зламу шифрування: які обмеження запровадили",
@@ -1577,6 +1595,15 @@
    "date": "2026-12-08T16:31:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3196405",
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+   "date": "2026-12-09T17:00:00+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "tg:aioftheday/5645",
