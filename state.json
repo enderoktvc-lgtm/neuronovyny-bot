@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/tsru-zlamaly-1795620923",
-  "https://dev.ua/news/tsru-zlamaly-1795620923",
-  "https://dev.ua/news/kyivstar-oshtrafuvaly-na-17-000-hrn-cherez-pidkliuchennia-abonentu-platnoho-paketa-1795618729",
-  "https://dev.ua/news/kyivstar-oshtrafuvaly-na-17-000-hrn-cherez-pidkliuchennia-abonentu-platnoho-paketa-1795618729",
-  "mincifri-onovilo-kriteriyi-kriticnosti-dlia-it-kompanii",
-  "https://ain.ua/2026/11/26/mincifri-onovilo-kriteriyi-kriticnosti-dlia-it-kompanii/",
-  "uriad-sprostiv-dopusk-oboronnix-rozrobok-do-viiska-zasobi-reb-kodifikuvatimut-za-10-dniv",
-  "https://ain.ua/2026/11/26/uriad-sprostiv-dopusk-oboronnix-rozrobok-do-viiska-zasobi-reb-kodifikuvatimut-za-10-dniv/",
   "ssa-sxvalili-prodaz-ukrayini-obladnannia-dlia-f-16",
   "https://ain.ua/2026/11/26/ssa-sxvalili-prodaz-ukrayini-obladnannia-dlia-f-16/",
   "era-fonovix-si-agentiv-iak-ukrayinski-komandi-gotuiut-roboci-miscia-do-2027-roku",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/luxoft-1796819731",
   "https://dev.ua/news/luxoft-1796819731",
   "rosiia-kupuje-kitaiski-pidvodni-roboti-iaki-mozna-vikoristovuvati-u-viiskovix-ciliax",
-  "https://ain.ua/2026/12/09/rosiia-kupuje-kitaiski-pidvodni-roboti-iaki-mozna-vikoristovuvati-u-viiskovix-ciliax/"
+  "https://ain.ua/2026/12/09/rosiia-kupuje-kitaiski-pidvodni-roboti-iaki-mozna-vikoristovuvati-u-viiskovix-ciliax/",
+  "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
+  "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
+  "https://dev.ua/news/luxoft-1796820445",
+  "https://dev.ua/news/luxoft-1796820445",
+  "https://dev.ua/news/buntar-1796818145",
+  "https://dev.ua/news/buntar-1796818145",
+  "https://dev.ua/news/hendyrektor-microsoft-satia-nadella-nazvav-holovnu-umovu-dlia-pobudovy-uspishnykh-komand-1796820772",
+  "https://dev.ua/news/hendyrektor-microsoft-satia-nadella-nazvav-holovnu-umovu-dlia-pobudovy-uspishnykh-komand-1796820772"
  ],
  "recent_titles": [
   "🤖 Alibaba випустила нову модель Qwen4",
@@ -1604,6 +1604,15 @@
    "date": "2026-12-08T13:45:00+00:00",
    "image": "https://dev.ua/storage/images/38/90/99/19/derived/9a6a3f6bce3d165318950cd467e63269.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
+   "title": "Комітет Верховної Ради рекомендував декриміналізувати продаж власних інтимних фото, а за створення чужих за допомогою ШІ — штрафувати",
+   "link": "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
+   "summary": "В Україні можуть скасувати кримінальну відповідальність за продаж інтимних фото та відео. Але за створення порнографічних діпфейків без згоди людини, за допомогою ШІ чи інших цифрових інструментів, можуть запровадити штраф до 85 000 грн.",
+   "date": "2026-12-09T13:26:00+00:00",
+   "image": "https://dev.ua/storage/images/89/60/73/74/derived/f04c8cfac8cd50382877adafc80afbfd.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/nevidomi-shi-ahenty-1796810013",
