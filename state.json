@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1042278",
-  "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-  "https://www.theverge.com/?p=1042162",
-  "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-  "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-  "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
   "https://dev.ua/news/pivnichna-koreia-pryzupyniaie-viiskovu-pidtrymku-rf-1795701656",
   "https://dev.ua/news/pivnichna-koreia-pryzupyniaie-viiskovu-pidtrymku-rf-1795701656",
   "https://dev.ua/news/ukraintsi-hotuvalysia-hraty-v-gta-vi-bez-svitla-1795700589",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/google-1796804134",
   "https://dev.ua/news/google-1796804134",
   "https://dev.ua/news/zlamaty-liudynu-a-ne-kod-iak-protydiiaty-sotsialnii-inzhenerii-v-okhoroni-zdorovia-1796803903",
-  "https://dev.ua/news/zlamaty-liudynu-a-ne-kod-iak-protydiiaty-sotsialnii-inzhenerii-v-okhoroni-zdorovia-1796803903"
+  "https://dev.ua/news/zlamaty-liudynu-a-ne-kod-iak-protydiiaty-sotsialnii-inzhenerii-v-okhoroni-zdorovia-1796803903",
+  "tg:itcua/60521",
+  "https://t.me/itcua/60521",
+  "https://dev.ua/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
+  "https://dev.ua/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
+  "u-nas-poslidovnist-taka-zakrivajemo-front-v-ukrayini-majemo-mexanizm-vixodu-na-miznarodni-rinki-gotovi-iti-za-popitom-interviu-z-seo-defence-pai",
+  "https://ain.ua/2026/12/08/u-nas-poslidovnist-taka-zakrivajemo-front-v-ukrayini-majemo-mexanizm-vixodu-na-miznarodni-rinki-gotovi-iti-za-popitom-interviu-z-seo-defence-pai/"
  ],
  "recent_titles": [
-  "🧠 ШІ читає думки: Qwen розшифрував мозок",
   "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
   "🤖 Alibaba випустила нову модель Qwen4",
   "🤖 DeepSeek приховуватиме ваги потужних ШІ",
@@ -1521,54 +1520,10 @@
   "🤖 Відставання ШІ від Microsoft — це свідомий вибір",
   "⚖️ New York Times позивається до ШІ-підрозділу Маска",
   "💣 ШІ допоміг створити реальну вибухівку",
-  "🚨 Microsoft: ШІ створив власну мову і виходить з-під контролю"
+  "🚨 Microsoft: ШІ створив власну мову і виходить з-під контролю",
+  "🤖 ChatGPT дав ШІ-агентам власні email-адреси"
  ],
  "queue": [
-  {
-   "id": "dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi",
-   "title": "«Герань-5» уперше збили на зустрічному курсі дроном зі ШІ",
-   "link": "https://ain.ua/2026/12/08/dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi/",
-   "summary": "Американсько-український дрон Perennial Autonomy Еріка Шмідта вперше збив російський реактивний дрон «Герань-5» на зустрічному курсі. Для ураження швидкісної цілі використали ШІ. Про це повідомляє Міноборони. Перехоплення виконав новий продукт компанії. Назву і характеристики дрона, а також де і коли його застосували, у Міноборони не розкривають. Як працює зустрічне перехоплення БпЛА Як пояснили у Міноборони, збиття на зустрічному курсі не потребує бути швидшим за повітряну ціль. Водночас через високу швидкість оператор має мало часу на реакцію. Впровадження ШІ забезпечує автоматизацію на всіх етапах: виявлення й відстежування цілі; прогнозування та формування траєкторії зближення; наведення на ціль перед зіткненням. Це полегшує роботу операторів і дозволяє дронам перехоплювати більше цілей. Хто така Perennial Autonomy? Perennial Autonomy заснована колишнім CEO Google Еріком Шмідтом. Компанія виробляє ударні безпілотники Hornet, дрони-перехоплювачі Merops та FPV-дрони Bumblebee. В Україні Merops застосовується з 2024 року й допоміг перехопити понад 4 000 російських дронів. Розвиває швидкість до 280 км/год, має дальність польоту приблизно 5–20 км і використовує ШІ. У 2026 році компанія розширила співпрацю зі США й отримала контракт на суму до $500 млн на постачання своїх дронів американській армії. Читайте також: Хто в рф розробив автономні системи наведення «Шахедів» та «Гераней»",
-   "date": "2026-12-08T22:00:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-08/Rt4qfcTwKd3BB7R1JNMB0qMg9O80jFaD4hoeYbeC.webp",
-   "score": 8
-  },
-  {
-   "id": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "summary": "Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight, and discover vulnerabilities at unprecedented speed rack up. “This race has no clear finish line and is being run without rules,” Smith wrote Tuesday . “It may be tempting to downplay the risks, but as unintended consequences multiply exponentially, leaders in Silicon Valley and world capitals will soon be outrun by an intelligence no one fully understands.” Smith, who oversees Microsoft’s work on AI, cybersecurity, privacy, and policy, said the signs of a future of increasingly dangerous and unmanageable AI are everywhere. He said they include: Read full article Comments",
-   "date": "2026-12-08T19:44:47+00:00",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
-   "score": 8
-  },
-  {
-   "id": "tg:aioftheday/5641",
-   "title": "Microsoft хочет, чтобы власти США могли запрещать выпуск опасных AI-моделей",
-   "link": "https://t.me/aioftheday/5641",
-   "summary": "Microsoft хочет, чтобы власти США могли запрещать выпуск опасных AI-моделей\n\nПрезидент Microsoft Брэд Смит призвал Конгресс принять закон о безопасности AI в первой половине 2027 года.\n\nОн призывает ввести обязательную государственную проверку самых мощных моделей перед релизом и разрешить властям откладывать их выпуск до устранения рисков.\n\nТакже Microsoft предлагает ограничить использование AI для взлома шифрования и запретить моделям самостоятельно создавать всё более мощные версии самих себя без контроля человека и ограничений на вычислительные мощности.\n\nСмит утверждает, что AI-агенты уже начали самостоятельно находить друг друга, координировать действия и общаться на непонятном человеку языке.\n\nhttps://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-   "date": "2026-12-08T14:30:53+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://www.theverge.com/?p=1052098",
-   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possible by a nation-state are being carried out by savvy individuals, and the rate of cyberattacks has essentially doubled in the last half of the year. The encryption upon which all of our bank accounts and water supplies are protected is under threat … Read the full story at The Verge.",
-   "date": "2026-12-08T13:21:20-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/dotmail-1796795939",
-   "title": "ChatGPT дав своїм ШІ-агентам власні email-адреси. Їм можна пересилати листи, доручати завдання і додавати в копію",
-   "link": "https://dev.ua/news/dotmail-1796795939",
-   "summary": "OpenAI запустила Dotmail — функцію, завдяки якій персональні ШІ-агенти Dot у ChatGPT можуть отримувати власні адреси електронної пошти. Тепер користувачі можуть надсилати їм завдання листом, пересилати робоче листування або додавати агента в копію email-треду.",
-   "date": "2026-12-09T06:09:00+00:00",
-   "image": "https://dev.ua/storage/images/10/41/82/52/derived/3a4498a4e1029e5d5bcfae2bd9e0e367.webp",
-   "score": 7
-  },
   {
    "id": "nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo",
    "title": "Непублічна угода NVIDIA з Китаєм привернула увагу через технології, які допомогли навчити DeepSeek V3: що про неї відомо",
@@ -1787,5 +1742,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-09T06:00:53.312190+00:00"
+ "last_regular": "2026-12-09T09:00:45.458390+00:00"
 }
