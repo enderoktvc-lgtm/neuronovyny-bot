@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1042620",
-  "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-  "https://www.theverge.com/?p=1042221",
-  "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
   "https://www.theverge.com/?p=1042278",
   "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
   "https://www.theverge.com/?p=1042162",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/lvivskoho-operatora-linkcom-zlamala-rusnia-1796801502",
   "https://dev.ua/news/lvivskoho-operatora-linkcom-zlamala-rusnia-1796801502",
   "rinok-doroslisaje-iak-buntar-aerospace-objednala-tri-komandi-i-comu-u-2027-roci-ocikuje-bilse-takix-ugod-v-oboronnii-galuzi-interviu-iz-bogdanom-sasom",
-  "https://ain.ua/2026/12/08/rinok-doroslisaje-iak-buntar-aerospace-objednala-tri-komandi-i-comu-u-2027-roci-ocikuje-bilse-takix-ugod-v-oboronnii-galuzi-interviu-iz-bogdanom-sasom/"
+  "https://ain.ua/2026/12/08/rinok-doroslisaje-iak-buntar-aerospace-objednala-tri-komandi-i-comu-u-2027-roci-ocikuje-bilse-takix-ugod-v-oboronnii-galuzi-interviu-iz-bogdanom-sasom/",
+  "https://dev.ua/news/google-1796804134",
+  "https://dev.ua/news/google-1796804134",
+  "https://dev.ua/news/zlamaty-liudynu-a-ne-kod-iak-protydiiaty-sotsialnii-inzhenerii-v-okhoroni-zdorovia-1796803903",
+  "https://dev.ua/news/zlamaty-liudynu-a-ne-kod-iak-protydiiaty-sotsialnii-inzhenerii-v-okhoroni-zdorovia-1796803903"
  ],
  "recent_titles": [
   "🧠 ШІ читає думки: Qwen розшифрував мозок",
@@ -1648,15 +1648,6 @@
    "summary": "В Україні вперше вдалося збити російський реактивний «Шахед» («Герань-5») дроном-перехоплювачем на зустрічному курсі. Уразити швидкісну ціль допоміг штучний інтелект.",
    "date": "2026-12-08T10:45:00+00:00",
    "image": "https://dev.ua/storage/images/70/27/13/33/derived/a5a48fa184d24871accb9e64fae153c1.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
-   "title": "Microsoft випустила локальну ШІ-модель Sico-GUI, яка може керувати Android-смартфоном",
-   "link": "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
-   "summary": "Компанія Microsoft представила нове сімейство безплатних локальних ШІ-моделей Sico-GUI, здатних самостійно взаємодіяти із застосунками на Android. Моделі вміють натискати на елементи інтерфейсу, прокручувати сторінки та вводити текст безпосередньо на пристрої без надсилання даних у хмару.",
-   "date": "2026-12-08T08:15:00+00:00",
-   "image": "https://dev.ua/storage/images/40/23/75/83/derived/252e0605861a8c7b6335b4593af5c478.webp",
    "score": 7
   },
   {
