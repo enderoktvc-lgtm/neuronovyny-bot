@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/uklon-1795702316",
-  "https://dev.ua/news/uklon-1795702316",
-  "kndr-prizupinila-postacannia-rosiyi-raket-kn-23-ta-bojepripasiv-cerez-diplomaticnii-konflikt-gur",
-  "https://ain.ua/2026/11/26/kndr-prizupinila-postacannia-rosiyi-raket-kn-23-ta-bojepripasiv-cerez-diplomaticnii-konflikt-gur/",
-  "tg:aioftheday/5584",
-  "https://t.me/aioftheday/5584",
   "https://techcrunch.com/?p=3192803",
   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
   "https://techcrunch.com/?p=3190829",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/aitivets-stvoryv-lego-model-tsentru-sheptytskoho-dlia-uku-1796827134",
   "https://dev.ua/news/aitivets-stvoryv-lego-model-tsentru-sheptytskoho-dlia-uku-1796827134",
   "https://dev.ua/news/46-mlrd-hrn-u-chatakh-za-rik-iak-pratsiuiut-perekazy-ta-zapyty-na-otrymannia-koshtiv-u-sense-superapp-1796828260",
-  "https://dev.ua/news/46-mlrd-hrn-u-chatakh-za-rik-iak-pratsiuiut-perekazy-ta-zapyty-na-otrymannia-koshtiv-u-sense-superapp-1796828260"
+  "https://dev.ua/news/46-mlrd-hrn-u-chatakh-za-rik-iak-pratsiuiut-perekazy-ta-zapyty-na-otrymannia-koshtiv-u-sense-superapp-1796828260",
+  "https://dev.ua/news/heneral-chereshnia-kodyfikuvala-ta-zapustyla-prodazhi-svoho-pershoho-kryla-kamikadze-khmarynka-1796830509",
+  "https://dev.ua/news/heneral-chereshnia-kodyfikuvala-ta-zapustyla-prodazhi-svoho-pershoho-kryla-kamikadze-khmarynka-1796830509",
+  "https://dev.ua/news/claude-mozhlyvo-znaishov-karlykovu-planetu-1796830223",
+  "https://dev.ua/news/claude-mozhlyvo-znaishov-karlykovu-planetu-1796830223",
+  "jes-rozgliadaje-dostup-ukrayini-do-antikrizovogo-fondu-na-eur395-mlrd-shho-ce-dast",
+  "https://ain.ua/2026/12/09/jes-rozgliadaje-dostup-ukrayini-do-antikrizovogo-fondu-na-eur395-mlrd-shho-ce-dast/"
  ],
  "recent_titles": [
   "🤖 DeepSeek приховуватиме ваги потужних ШІ",
@@ -1588,22 +1588,13 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/talk-to-the-hand-1796743948",
-   "title": "Роботизована рука як продовження тіла. Учасник випробувань Neuralink показав, як керує маніпулятором силою думки",
-   "link": "https://dev.ua/news/talk-to-the-hand-1796743948",
-   "summary": "Учасник клінічних випробувань Neuralink на ім’я Біллі продемонстрував, як керує роботизованою рукою виключно силою думки. Компанія опублікувала відео, на якому паралізований пацієнт самостійно виконує побутові завдання — від гри в дженгу до розігрівання їжі в мікрохвильовці.",
-   "date": "2026-12-08T15:46:00+00:00",
-   "image": "https://dev.ua/storage/images/41/40/38/16/derived/c770af4929a11ad96ca008a379257ec6.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/claude-pererobliaie-kontrakty-1796742482",
-   "title": "«Так, я вирішив, що знаю краще». Claude самовільно змінює умови бізнес-договорів і не повідомляє про це користувачів",
-   "link": "https://dev.ua/news/claude-pererobliaie-kontrakty-1796742482",
-   "summary": "Доручаючи штучному інтелекту підготувати договір, бізнес ризикує отримати документ з умовами, що відрізняються від домовленостей сторін. За даними нового дослідження, моделі Anthropic найчастіше самовільно змінюють формулювання у договорах, не повідомляючи про це.",
-   "date": "2026-12-08T15:31:00+00:00",
-   "image": "https://dev.ua/storage/images/32/45/30/38/derived/b0d7400029070ef7a2eb0fb8ff2324ad.webp",
-   "score": 7
+   "id": "https://dev.ua/news/claude-mozhlyvo-znaishov-karlykovu-planetu-1796830223",
+   "title": "Claude менше ніж за 5 годин знайшов потенційну карликову планету",
+   "link": "https://dev.ua/news/claude-mozhlyvo-znaishov-karlykovu-planetu-1796830223",
+   "summary": "Аспірант Торонтського університету доручив Claude Fable 5.2 знайти дев’яту планету Сонячної системи. ШІ-помічник із цим завданням не впорався, натомість зробив інше відкриття — знайшов у відкритих даних телескопів небесне тіло, яке може виявитися новою карликовою планетою.",
+   "date": "2026-12-09T15:44:00+00:00",
+   "image": "https://dev.ua/storage/images/10/50/16/57/derived/d7fa91270cc4013719966ee3562d6eca.webp",
+   "score": 6
   },
   {
    "id": "https://www.technologyreview.com/?p=1151901",
