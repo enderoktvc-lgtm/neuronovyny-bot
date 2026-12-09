@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/uriad-sprostyv-kodyfikatsiiu-vitchyznianykh-bpla-zasobiv-reb-1795765400",
-  "https://dev.ua/news/uriad-sprostyv-kodyfikatsiiu-vitchyznianykh-bpla-zasobiv-reb-1795765400",
-  "https://dev.ua/news/apple-predstavyv-novyi-macbook-pro-z-dyspleiem-proled-1795609040",
-  "https://dev.ua/news/apple-predstavyv-novyi-macbook-pro-z-dyspleiem-proled-1795609040",
   "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
   "https://dev.ua/news/rozrobnyk-agelong-pro-ai-1795765048",
   "https://dev.ua/news/rozrobnyky-zastosunkiv-dlia-android-nezabarom-budut-zmusheni-publichno-rozkryvaty-svoiu-adresu-1795764160",
@@ -1499,7 +1495,11 @@
   "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
   "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
   "https://techcrunch.com/?p=3197301",
-  "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+  "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+  "https://techcrunch.com/?p=3197286",
+  "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+  "https://openai.com/index/violence-interventions-in-chatgpt",
+  "https://openai.com/index/violence-interventions-in-chatgpt"
  ],
  "recent_titles": [
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1678,6 +1678,15 @@
    "score": 6
   },
   {
+   "id": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "date": "2026-12-09T18:00:00+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "title": "We’re co-designing an AI research assistant for policymakers.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
@@ -1710,15 +1719,6 @@
    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
    "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
    "date": "2026-12-09T12:00:00+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3196604",
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-   "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-   "date": "2026-12-08T20:32:13+00:00",
    "image": null,
    "score": 5
   }
