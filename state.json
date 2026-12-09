@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5585",
-  "https://t.me/aioftheday/5585",
   "https://dev.ua/news/v-anthropic-rozpovily-iak-shi-zminiuie-kryterii-kariernoho-zrostannia-ta-naimu-prohramistiv-1795762053",
   "https://dev.ua/news/v-anthropic-rozpovily-iak-shi-zminiuie-kryterii-kariernoho-zrostannia-ta-naimu-prohramistiv-1795762053",
   "https://dev.ua/news/zelenskyi-zaiavyv-pro-pozytyvni-syhnaly-vid-ssha-shchodo-obmezhen-starshield-1795759844",
@@ -1499,7 +1497,9 @@
   "https://www.theverge.com/?p=1052977",
   "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
   "vevo-pripiniaje-robotu-pislia-17-rokiv-muzicni-klipi-zalisatsia-na-youtube",
-  "https://ain.ua/2026/12/09/vevo-pripiniaje-robotu-pislia-17-rokiv-muzicni-klipi-zalisatsia-na-youtube/"
+  "https://ain.ua/2026/12/09/vevo-pripiniaje-robotu-pislia-17-rokiv-muzicni-klipi-zalisatsia-na-youtube/",
+  "https://www.theverge.com/?p=1052926",
+  "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
  ],
  "recent_titles": [
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1710,15 +1710,6 @@
    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
    "date": "2026-12-08T20:32:13+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3196455",
-   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-   "date": "2026-12-08T18:04:02+00:00",
    "image": null,
    "score": 5
   },
