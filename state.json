@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/skorochennia-u-sap-1795757796",
-  "https://dev.ua/news/skorochennia-u-sap-1795757796",
   "https://dev.ua/news/uriad-sprostyv-kodyfikatsiiu-vitchyznianykh-bpla-zasobiv-reb-1795765400",
   "https://dev.ua/news/uriad-sprostyv-kodyfikatsiiu-vitchyznianykh-bpla-zasobiv-reb-1795765400",
   "https://dev.ua/news/apple-predstavyv-novyi-macbook-pro-z-dyspleiem-proled-1795609040",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3197251",
   "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
   "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-  "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+  "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+  "https://techcrunch.com/?p=3197301",
+  "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
  ],
  "recent_titles": [
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1559,6 +1559,15 @@
    "date": "2026-12-08T16:31:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3197301",
+   "title": "AI’s Jevons paradox may be losing steam",
+   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+   "date": "2026-12-09T20:04:30+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3197251",
