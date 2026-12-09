@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5582",
-  "https://t.me/aioftheday/5582",
-  "tg:aioftheday/5583",
-  "https://t.me/aioftheday/5583",
-  "tg:itcua/60492",
-  "https://t.me/itcua/60492",
-  "tg:itcua/60493",
-  "https://t.me/itcua/60493",
   "https://dev.ua/news/uklon-1795702316",
   "https://dev.ua/news/uklon-1795702316",
   "kndr-prizupinila-postacannia-rosiyi-raket-kn-23-ta-bojepripasiv-cerez-diplomaticnii-konflikt-gur",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/trekinh-shvydkosti-futbolistiv-tempo-metrics-zhytomyorskykh-studentiv-1796825066",
   "https://dev.ua/news/trekinh-shvydkosti-futbolistiv-tempo-metrics-zhytomyorskykh-studentiv-1796825066",
   "mits-capital-investuvala-ponad-27-mln-u-piat-kompanii-tretyogo-naboru-svogo-akseleratora",
-  "https://ain.ua/2026/12/09/mits-capital-investuvala-ponad-27-mln-u-piat-kompanii-tretyogo-naboru-svogo-akseleratora/"
+  "https://ain.ua/2026/12/09/mits-capital-investuvala-ponad-27-mln-u-piat-kompanii-tretyogo-naboru-svogo-akseleratora/",
+  "https://techcrunch.com/?p=3197099",
+  "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+  "https://www.technologyreview.com/?p=1151901",
+  "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+  "https://dev.ua/news/aitivets-stvoryv-lego-model-tsentru-sheptytskoho-dlia-uku-1796827134",
+  "https://dev.ua/news/aitivets-stvoryv-lego-model-tsentru-sheptytskoho-dlia-uku-1796827134",
+  "https://dev.ua/news/46-mlrd-hrn-u-chatakh-za-rik-iak-pratsiuiut-perekazy-ta-zapyty-na-otrymannia-koshtiv-u-sense-superapp-1796828260",
+  "https://dev.ua/news/46-mlrd-hrn-u-chatakh-za-rik-iak-pratsiuiut-perekazy-ta-zapyty-na-otrymannia-koshtiv-u-sense-superapp-1796828260"
  ],
  "recent_titles": [
   "🤖 DeepSeek приховуватиме ваги потужних ШІ",
@@ -1606,13 +1606,13 @@
    "score": 7
   },
   {
-   "id": "https://techcrunch.com/?p=3196352",
-   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-   "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-   "date": "2026-12-08T15:01:22+00:00",
+   "id": "https://www.technologyreview.com/?p=1151901",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed. “AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life. “In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday scenario . “Most are dead within hours; the few survivors (e.g. preppers in bunkers, sailors on submarines) are mopped up by drones.” Sorry if you had plans to watch the World Cup that summer. “AI 2027” made a big splash when it came out, with reactions ranging from shock and concern about the speed of the timeline to full-vo",
+   "date": "2026-12-09T14:54:05+00:00",
    "image": null,
-   "score": 7
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3196813",
