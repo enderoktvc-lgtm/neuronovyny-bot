@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/nimetski-sbs-ozbroiatsia-ukrainskymy-dronamy-1795685461",
-  "https://dev.ua/news/nimetski-sbs-ozbroiatsia-ukrainskymy-dronamy-1795685461",
-  "https://dev.ua/news/ukrainskyi-dyzainer-stvoryv-shi-redaktor-modulebuild-1795684607",
-  "https://dev.ua/news/ukrainskyi-dyzainer-stvoryv-shi-redaktor-modulebuild-1795684607",
   "https://dev.ua/news/it-kompaniiam-poza-diia-city-bude-skladnishe-otrymaty-krytychnist-mintsyfry-zminylo-kryterii-1795685731",
   "https://dev.ua/news/it-kompaniiam-poza-diia-city-bude-skladnishe-otrymaty-krytychnist-mintsyfry-zminylo-kryterii-1795685731",
   "https://dev.ua/news/ilon-mask-poobitsiav-podaruvaty-kozhnii-dytyni-u-ssha-po-dvi-aktsii-spacex-1795682830",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/fedorov-1796810603",
   "https://dev.ua/news/fedorov-1796810603",
   "andrii-kirik-ocoliv-coobx-v-ukrayini",
-  "https://ain.ua/2026/12/07/andrii-kirik-ocoliv-coobx-v-ukrayini/"
+  "https://ain.ua/2026/12/07/andrii-kirik-ocoliv-coobx-v-ukrayini/",
+  "https://dev.ua/news/microsoft-zapustyla-khmarnyi-stryminh-gta-vi-na-televizorakh-samsung-smart-tv-1796812504",
+  "https://dev.ua/news/microsoft-zapustyla-khmarnyi-stryminh-gta-vi-na-televizorakh-samsung-smart-tv-1796812504",
+  "claude-vid-dopomig-viiaviti-novu-karlikovu-planetu",
+  "https://ain.ua/2026/12/09/claude-vid-dopomig-viiaviti-novu-karlikovu-planetu/"
  ],
  "recent_titles": [
   "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
@@ -1524,6 +1524,15 @@
   "🤖 ChatGPT дав ШІ-агентам власні email-адреси"
  ],
  "queue": [
+  {
+   "id": "claude-vid-dopomig-viiaviti-novu-karlikovu-planetu",
+   "title": "Claude від допоміг виявити нову карликову планету, яка понад десятиліття залишалася непоміченою на знімках телескопів",
+   "link": "https://ain.ua/2026/12/09/claude-vid-dopomig-viiaviti-novu-karlikovu-planetu/",
+   "summary": "Аспірант Університету Торонто Нолан Коблішке за допомогою Claude знайшов нового кандидата в карликові планети за орбітою Нептуна. Обʼєкт виявили на архівних знімках космічного телескопа NASA. Про це повідомили в Anthropic. На початку листопада Коблішке вирішив перевірити можливості Claude Fable 5.2 і доручив моделі знайти гіпотетичну девʼяту планету Сонячної системи, існування якої астрономи припускають, але досі не підтвердили. Дослідник дозволив ШІ використовувати відкриті астрономічні дані та зазначив, що альтернативним результатом може бути відкриття нового кандидата в карликові планети. Девʼяту планету Claude не знайшов, однак менш ніж за пʼять годин виявив інший обʼєкт за орбітою Нептуна. Як Claude знайшов небесне тіло Для пошуку Claude самостійно написав програму, яка аналізує архівні знімки телескопів. Вона використовувала метод shift and stack — поєднання багатьох зображень для виявлення слабких рухомих обʼєктів. Така програма зміщує послідовні знімки відповідно до можливого руху небесного тіла, а потім накладає їх один на одного. Так слабкий обʼєкт, який майже неможливо помітити на окремому зображенні, стає видимішим. Фото: Anthropic Claude обрав для пошуку ділянки неба поблизу Чумацького Шляху, де через велику кількість зірок астрономам складніше знаходити слабкі обʼєкти. Для кожної ділянки модель перевіряла до 25 тисяч можливих траєкторій руху. Уперше обʼєкт вдалося виявити на знімках космічного телескопа NASA TESS, зроблених у грудні 2019 року. Згодом Claude знай",
+   "date": "2026-12-09T13:00:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-09/E5MtauCI9SYJcn5hK79D0TS1M9cFGQzUGwiFUwoa.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
    "title": "Nvidia створює власний розвідувальний підрозділ для боротьби з контрабандою чипів. Команда підпорядковуватиметься особисто Хуангу",
@@ -1603,15 +1612,6 @@
    "summary": "Користувач Google Cloud розповів, що запустив нічне завдання для ШІ-моделі Gemini 2.5 Flash, розраховуючи вкластися в місячний бюджет у 286 канадських доларів. Але однієї ночі роботи ШІ-моделі вистачило, щоб отримати рахунок на 76 000 канадських доларів. Спроби оскаржити цю суму виявилися марними. За словами користувача, Google вже передала борг колекторам.",
    "date": "2026-12-08T13:45:00+00:00",
    "image": "https://dev.ua/storage/images/38/90/99/19/derived/9a6a3f6bce3d165318950cd467e63269.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/zbyly-heran-5-1796725393",
-   "title": "Дрон-перехоплювач із ШІ вперше збив російську реактивну «Герань-5» на зустрічному курсі",
-   "link": "https://dev.ua/news/zbyly-heran-5-1796725393",
-   "summary": "В Україні вперше вдалося збити російський реактивний «Шахед» («Герань-5») дроном-перехоплювачем на зустрічному курсі. Уразити швидкісну ціль допоміг штучний інтелект.",
-   "date": "2026-12-08T10:45:00+00:00",
-   "image": "https://dev.ua/storage/images/70/27/13/33/derived/a5a48fa184d24871accb9e64fae153c1.webp",
    "score": 7
   },
   {
@@ -1747,15 +1747,6 @@
    "summary": "Компанія SpaceXSI запустила освітню платформу Grok University. На ній можна навчитися делегувати завдання ШІ-агентам, координувати роботу одразу кількох із них, а також писати код за допомогою штучного інтелекту.",
    "date": "2026-12-08T12:46:00+00:00",
    "image": "https://dev.ua/storage/images/47/81/16/39/derived/a11de782bb873669cbc004c48212a23c.webp",
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3195971",
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-   "date": "2026-12-08T11:00:00+00:00",
-   "image": null,
    "score": 5
   }
  ],
