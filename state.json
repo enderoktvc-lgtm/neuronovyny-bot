@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/broniuvannia-cherez-diiu-1795767225",
-  "https://dev.ua/news/broniuvannia-cherez-diiu-1795767225",
-  "https://dev.ua/news/rozrobnyk-zapustyv-50-shi-ahentiv-odnochasno-i-ioho-mac-perestav-spravliatysia-1795768683",
-  "https://dev.ua/news/rozrobnyk-zapustyv-50-shi-ahentiv-odnochasno-i-ioho-mac-perestav-spravliatysia-1795768683",
   "https://dev.ua/news/ai-atakuie-1795769237",
   "https://dev.ua/news/ai-atakuie-1795769237",
   "https://dev.ua/news/yak-ai-act-led-ne-znyshchyv-startap-iurydychnyi-keis-1795768496",
@@ -1499,7 +1495,11 @@
   "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
   "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
   "https://techcrunch.com/?p=3197414",
-  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+  "https://techcrunch.com/?p=3197273",
+  "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+  "https://techcrunch.com/?p=3197412",
+  "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
  ],
  "recent_titles": [
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1550,6 +1550,15 @@
    "date": "2026-12-09T09:30:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3197412",
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+   "date": "2026-12-09T22:19:32+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3197200",
