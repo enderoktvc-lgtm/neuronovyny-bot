@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ukrayina-otrimala-450-mln-vid-svitovogo-banku-pid-garantiyi-iaponiyi",
-  "https://ain.ua/2026/11/26/ukrayina-otrimala-450-mln-vid-svitovogo-banku-pid-garantiyi-iaponiyi/",
   "https://dev.ua/news/broniuvannia-cherez-diiu-1795767225",
   "https://dev.ua/news/broniuvannia-cherez-diiu-1795767225",
   "https://dev.ua/news/rozrobnyk-zapustyv-50-shi-ahentiv-odnochasno-i-ioho-mac-perestav-spravliatysia-1795768683",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3197200",
   "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
   "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-  "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "https://techcrunch.com/?p=3197414",
+  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
  ],
  "recent_titles": [
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1549,15 +1549,6 @@
    "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a … Read the full story at The Verge.",
    "date": "2026-12-09T09:30:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 7
-  },
-  {
-   "id": "https://www.theverge.com/?p=1052360",
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement , Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2. Cryptography involves using math … Read the full story at The Verge.",
-   "date": "2026-12-08T16:31:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
   },
   {
