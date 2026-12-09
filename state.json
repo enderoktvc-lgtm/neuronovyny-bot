@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/v-anthropic-rozpovily-iak-shi-zminiuie-kryterii-kariernoho-zrostannia-ta-naimu-prohramistiv-1795762053",
-  "https://dev.ua/news/v-anthropic-rozpovily-iak-shi-zminiuie-kryterii-kariernoho-zrostannia-ta-naimu-prohramistiv-1795762053",
-  "https://dev.ua/news/zelenskyi-zaiavyv-pro-pozytyvni-syhnaly-vid-ssha-shchodo-obmezhen-starshield-1795759844",
-  "https://dev.ua/news/zelenskyi-zaiavyv-pro-pozytyvni-syhnaly-vid-ssha-shchodo-obmezhen-starshield-1795759844",
   "https://dev.ua/news/skorochennia-u-sap-1795757796",
   "https://dev.ua/news/skorochennia-u-sap-1795757796",
   "https://dev.ua/news/uriad-sprostyv-kodyfikatsiiu-vitchyznianykh-bpla-zasobiv-reb-1795765400",
@@ -1499,7 +1495,11 @@
   "vevo-pripiniaje-robotu-pislia-17-rokiv-muzicni-klipi-zalisatsia-na-youtube",
   "https://ain.ua/2026/12/09/vevo-pripiniaje-robotu-pislia-17-rokiv-muzicni-klipi-zalisatsia-na-youtube/",
   "https://www.theverge.com/?p=1052926",
-  "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+  "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+  "https://techcrunch.com/?p=3197251",
+  "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+  "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+  "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
  ],
  "recent_titles": [
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1568,6 +1568,15 @@
    "date": "2026-12-08T16:31:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3197251",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "summary": "Anthropic is also releasing a curated page of public artifacts.",
+   "date": "2026-12-09T19:00:00+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3197217",
