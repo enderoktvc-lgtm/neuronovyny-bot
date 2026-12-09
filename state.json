@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/lazerni-ustanovky-ppo-blysk-vid-kompanii-carmin-sky-pokazaly-pershi-boiovi-rezultaty-1795622311",
-  "https://dev.ua/news/lazerni-ustanovky-ppo-blysk-vid-kompanii-carmin-sky-pokazaly-pershi-boiovi-rezultaty-1795622311",
-  "https://dev.ua/news/platforma-intym-posluh-hotcom-dopustyla-vytik-122-tb-danykh-1795620593",
-  "https://dev.ua/news/platforma-intym-posluh-hotcom-dopustyla-vytik-122-tb-danykh-1795620593",
   "https://dev.ua/news/tsru-zlamaly-1795620923",
   "https://dev.ua/news/tsru-zlamaly-1795620923",
   "https://dev.ua/news/kyivstar-oshtrafuvaly-na-17-000-hrn-cherez-pidkliuchennia-abonentu-platnoho-paketa-1795618729",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/buntar-1796817890",
   "https://dev.ua/news/buntar-1796817890",
   "https://dev.ua/news/zbilshennia-vyplat-viiskovym-1796816311",
-  "https://dev.ua/news/zbilshennia-vyplat-viiskovym-1796816311"
+  "https://dev.ua/news/zbilshennia-vyplat-viiskovym-1796816311",
+  "https://dev.ua/news/luxoft-1796819731",
+  "https://dev.ua/news/luxoft-1796819731",
+  "rosiia-kupuje-kitaiski-pidvodni-roboti-iaki-mozna-vikoristovuvati-u-viiskovix-ciliax",
+  "https://ain.ua/2026/12/09/rosiia-kupuje-kitaiski-pidvodni-roboti-iaki-mozna-vikoristovuvati-u-viiskovix-ciliax/"
  ],
  "recent_titles": [
   "🤖 Alibaba випустила нову модель Qwen4",
@@ -1747,15 +1747,6 @@
    "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or by taking it into Canva's editor yourself. Cora is a replacement for Canva's AI assistant, which the company launched in April as part of its big AI 2.0 update . It paused the rollout of its update shortly afterward, citing concerns about cost and server load . Months after reworki … Read the full story at The Verge.",
    "date": "2026-12-08T13:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/grok-university-1796732016",
-   "title": "Компанія Маска запустила Grok University — безкоштовну платформу для навчання роботі з ШІ. Що там є?",
-   "link": "https://dev.ua/news/grok-university-1796732016",
-   "summary": "Компанія SpaceXSI запустила освітню платформу Grok University. На ній можна навчитися делегувати завдання ШІ-агентам, координувати роботу одразу кількох із них, а також писати код за допомогою штучного інтелекту.",
-   "date": "2026-12-08T12:46:00+00:00",
-   "image": "https://dev.ua/storage/images/47/81/16/39/derived/a11de782bb873669cbc004c48212a23c.webp",
    "score": 5
   }
  ],
