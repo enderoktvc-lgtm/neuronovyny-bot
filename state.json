@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ukrainka-stvoryla-zastosunok-iakyi-dopomahatyme-shukaty-zahublenykh-tvaryn-i-znakhodyty-im-novi-domivky-1795688976",
-  "https://dev.ua/news/ukrainka-stvoryla-zastosunok-iakyi-dopomahatyme-shukaty-zahublenykh-tvaryn-i-znakhodyty-im-novi-domivky-1795688976",
-  "https://dev.ua/news/ukrainski-prodavtsi-na-inozemnykh-marketpleisakh-ne-zmozhut-splachuvaty-10-pdfo-z-prodazhu-tovariv-1795690267",
-  "https://dev.ua/news/ukrainski-prodavtsi-na-inozemnykh-marketpleisakh-ne-zmozhut-splachuvaty-10-pdfo-z-prodazhu-tovariv-1795690267",
-  "https://dev.ua/news/wainhold-1795689414",
-  "https://dev.ua/news/wainhold-1795689414",
-  "https://dev.ua/news/trustee-1795688748",
-  "https://dev.ua/news/trustee-1795688748",
-  "https://dev.ua/news/khakery-vykraly-vnutrishni-dokumenty-ta-biznes-informatsiiu-fifa-1795687290",
-  "https://dev.ua/news/khakery-vykraly-vnutrishni-dokumenty-ta-biznes-informatsiiu-fifa-1795687290",
   "https://dev.ua/news/nimetski-sbs-ozbroiatsia-ukrainskymy-dronamy-1795685461",
   "https://dev.ua/news/nimetski-sbs-ozbroiatsia-ukrainskymy-dronamy-1795685461",
   "https://dev.ua/news/ukrainskyi-dyzainer-stvoryv-shi-redaktor-modulebuild-1795684607",
@@ -1499,7 +1489,17 @@
   "https://dev.ua/news/droneradar-1796802467",
   "https://dev.ua/news/droneradar-1796802467",
   "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
-  "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166"
+  "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
+  "https://dev.ua/news/nevidomi-shi-ahenty-1796810013",
+  "https://dev.ua/news/nevidomi-shi-ahenty-1796810013",
+  "https://dev.ua/news/my-khaknuly-rosiiu-fedorov-rozpoviv-u-chomu-ukraina-vzhe-vyperedzhaie-voroha-tekhnolohichno-1796810920",
+  "https://dev.ua/news/my-khaknuly-rosiiu-fedorov-rozpoviv-u-chomu-ukraina-vzhe-vyperedzhaie-voroha-tekhnolohichno-1796810920",
+  "https://dev.ua/news/kiberaaka-rf-na-estonskoho-vyrobnyka-droniv-threod-systems-1796811065",
+  "https://dev.ua/news/kiberaaka-rf-na-estonskoho-vyrobnyka-droniv-threod-systems-1796811065",
+  "https://dev.ua/news/fedorov-1796810603",
+  "https://dev.ua/news/fedorov-1796810603",
+  "andrii-kirik-ocoliv-coobx-v-ukrayini",
+  "https://ain.ua/2026/12/07/andrii-kirik-ocoliv-coobx-v-ukrayini/"
  ],
  "recent_titles": [
   "🤖 Нова модель MiniMax M4 на 2,74 трлн параметрів",
@@ -1613,6 +1613,24 @@
    "date": "2026-12-08T10:45:00+00:00",
    "image": "https://dev.ua/storage/images/70/27/13/33/derived/a5a48fa184d24871accb9e64fae153c1.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/nevidomi-shi-ahenty-1796810013",
+   "title": "Компанії знаходять у власних системах ШІ-агентів, про яких не знали їхні служби безпеки. У Microsoft попереджають про нову загрозу",
+   "link": "https://dev.ua/news/nevidomi-shi-ahenty-1796810013",
+   "summary": "Компанії дедалі активніше делегують роботу штучному інтелекту, але не завжди можуть належно його контролювати. Як застерігає представниця Microsoft, у корпоративних мережах уже можуть працювати ШІ-агенти, про існування яких навіть не здогадуються власні служби кібербезпеки компаній. На масштаб цієї проблеми вказують і результати нового дослідження компанії NewCore.",
+   "date": "2026-12-09T10:28:00+00:00",
+   "image": "https://dev.ua/storage/images/84/86/41/53/derived/f17e14d1004aaf83427608e7acd62323.webp",
+   "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/fedorov-1796810603",
+   "title": "«Люди, які не працюють на Claude, нам не підходять». Федоров розповів, як збирає команду для нової defence-компанії",
+   "link": "https://dev.ua/news/fedorov-1796810603",
+   "summary": "Михайло Федоров, який після роботи в Міноборони розвиває власну defence-компанію Mission Defense Partners, розповів про принципи формування команди. За його словами, він збирає фахівців, які сильніші за нього у своїх напрямах, а сам зосереджується на ухваленні рішень.",
+   "date": "2026-12-09T10:06:00+00:00",
+   "image": "https://dev.ua/storage/images/10/55/30/33/derived/31da4418729fb6e49b48ca19d07070eb.webp",
+   "score": 6
   },
   {
    "id": "tg:aioftheday/5643",
