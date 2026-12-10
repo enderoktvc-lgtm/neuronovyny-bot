@@ -1,7 +1,5 @@
 {
  "seen": [
-  "spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo",
-  "https://ain.ua/2026/11/26/spacex-otrimala-dozvil-na-milion-suputnikiv-dlia-data-centriv-u-kosmosi-shho-pro-nix-vidomo/",
   "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
   "https://dev.ua/news/ukrainskyi-rozrobnyk-upershe-natrapyv-na-feikovu-kaptchu-1795771596",
   "https://dev.ua/news/december1-1795770272",
@@ -1499,7 +1497,9 @@
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
   "https://www.theverge.com/?p=1053443",
-  "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+  "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+  "https://techcrunch.com/?p=3197455",
+  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
  ],
  "recent_titles": [
   "📈 Річний дохід OpenAI тримається біля $50 млрд",
@@ -1694,6 +1694,15 @@
    "date": "2026-12-09T06:05:21+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3197455",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "date": "2026-12-10T00:38:14+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://openai.com/index/violence-interventions-in-chatgpt",
