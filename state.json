@@ -1,15 +1,5 @@
 {
  "seen": [
-  "xakeri-zlamali-xmarnu-platformu-povitrianix-sil-ssa-cloud-one",
-  "https://ain.ua/2026/11/27/xakeri-zlamali-xmarnu-platformu-povitrianix-sil-ssa-cloud-one/",
-  "https://dev.ua/news/shcho-take-sap-i-navishcho-biznesu-erp-systema-1795794316",
-  "https://dev.ua/news/shcho-take-sap-i-navishcho-biznesu-erp-systema-1795794316",
-  "https://dev.ua/news/chy-mriiut-ukrainski-shkoliari-pro-harni-otsinky-1795792818",
-  "https://dev.ua/news/chy-mriiut-ukrainski-shkoliari-pro-harni-otsinky-1795792818",
-  "https://dev.ua/news/k-pop-humanoidni-roboty-1795791563",
-  "https://dev.ua/news/k-pop-humanoidni-roboty-1795791563",
-  "zbivati-reaktivni-saxedi-budut-z-bezpilotnix-nosiyiv-zenitnimi-dronami-u-fondi-prituli-rozkrili-detali-projektu-kniaginia-olga",
-  "https://ain.ua/2026/11/27/zbivati-reaktivni-saxedi-budut-z-bezpilotnix-nosiyiv-zenitnimi-dronami-u-fondi-prituli-rozkrili-detali-projektu-kniaginia-olga/",
   "tg:aioftheday/5588",
   "https://t.me/aioftheday/5588",
   "ukrayina-zupinila-eksport-elektriki-vnaslidok-rosiiskix-atak",
@@ -1499,7 +1489,17 @@
   "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
   "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
   "unwave-predstavila-cotiri-droni-litakovogo-tipu-dlia-rozvidki-ta-udariv-iz-navantazenniam-do-15-kg",
-  "https://ain.ua/2026/12/10/unwave-predstavila-cotiri-droni-litakovogo-tipu-dlia-rozvidki-ta-udariv-iz-navantazenniam-do-15-kg/"
+  "https://ain.ua/2026/12/10/unwave-predstavila-cotiri-droni-litakovogo-tipu-dlia-rozvidki-ta-udariv-iz-navantazenniam-do-15-kg/",
+  "https://techcrunch.com/?p=3197219",
+  "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+  "https://dev.ua/news/zastosunok-mizhbank-dlia-monitorynhu-kursiv-valiut-1796905682",
+  "https://dev.ua/news/zastosunok-mizhbank-dlia-monitorynhu-kursiv-valiut-1796905682",
+  "https://dev.ua/news/shcho-zminytsia-dlia-ukrainskykh-frilanseriv-na-upwork-ekspert-dav-porady-iak-rakhuvaty-sumu-podatkiv-i-vyvodyty-koshty-1796906253",
+  "https://dev.ua/news/shcho-zminytsia-dlia-ukrainskykh-frilanseriv-na-upwork-ekspert-dav-porady-iak-rakhuvaty-sumu-podatkiv-i-vyvodyty-koshty-1796906253",
+  "https://dev.ua/news/tsyfrove-ievro-1796905121",
+  "https://dev.ua/news/tsyfrove-ievro-1796905121",
+  "u-mincifri-zvilnili-dvox-zastupnikiv-ministra",
+  "https://ain.ua/2026/12/10/u-mincifri-zvilnili-dvox-zastupnikiv-ministra/"
  ],
  "recent_titles": [
   "🎵 YouTube скасовує монетизацію музики від ШІ",
@@ -1685,6 +1685,15 @@
    "date": "2026-12-09T13:26:00+00:00",
    "image": "https://dev.ua/storage/images/89/60/73/74/derived/f04c8cfac8cd50382877adafc80afbfd.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3197219",
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "date": "2026-12-10T13:00:00+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/tsum-kyiv-zapustyv-virtualnu-prymirku-odiahu-na-osnovi-shtuchnoho-intelektu-1796900192",
