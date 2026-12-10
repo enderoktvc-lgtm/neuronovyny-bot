@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5589",
-  "https://t.me/aioftheday/5589",
-  "https://dev.ua/news/oleh-1795786617",
-  "https://dev.ua/news/oleh-1795786617",
-  "https://dev.ua/news/temu-1795854304",
-  "https://dev.ua/news/temu-1795854304",
-  "https://dev.ua/news/durov-1795852824",
-  "https://dev.ua/news/durov-1795852824",
   "https://dev.ua/news/mozhna-1795855667",
   "https://dev.ua/news/mozhna-1795855667",
   "https://dev.ua/news/strichka-novyn-1795857429",
@@ -1499,10 +1491,17 @@
   "https://dev.ua/news/zhenia-bondenko-1796906979",
   "https://dev.ua/news/zhenia-bondenko-1796906979",
   "https://www.theverge.com/?p=1053553",
-  "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
+  "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+  "https://dev.ua/news/ai-roku-za-versiieiu-time",
+  "https://dev.ua/news/ai-roku-za-versiieiu-time",
+  "https://dev.ua/news/rada-ukhvalyla-derzhbiudzhet-2027-1796909556",
+  "https://dev.ua/news/rada-ukhvalyla-derzhbiudzhet-2027-1796909556",
+  "nvidia-skorotila-zarplatu-dzensena-xuanga-do-1-na-rik-pislia-povernennia-na-posadu-ceo",
+  "https://ain.ua/2026/12/10/nvidia-skorotila-zarplatu-dzensena-xuanga-do-1-na-rik-pislia-povernennia-na-posadu-ceo/",
+  "https://openai.com/index/honoring-human-rights-defenders",
+  "https://openai.com/index/honoring-human-rights-defenders"
  ],
  "recent_titles": [
-  "🎵 YouTube скасовує монетизацію музики від ШІ",
   "🤖 Apple готує окремий магазин для ШІ-агентів",
   "🤖 Команди з кількох ШІ-агентів поступаються одному",
   "🤖 Anthropic відмовилася від Git через ШІ",
@@ -1521,7 +1520,8 @@
   "🧠 Meta випустила ШІ-модель для читання думок",
   "🔒 Anthropic заборонила ламати шифрування",
   "🤖 ChatGPT тепер блокуватиме акаунти за загрозу насильства",
-  "🤖 Стартап Mecka залучив $126 млн для навчання роботів"
+  "🤖 Стартап Mecka залучив $126 млн для навчання роботів",
+  "🏆 Даріо Амодеї став людиною року"
  ],
  "queue": [
   {
@@ -1558,15 +1558,6 @@
    "summary": "Samsung Electronics придбає 100% акцій компанії Modexus Solutions, яка займається розробкою систем охолодження для центрів обробки даних, зокрема — для штучного інтелекту.",
    "date": "2026-12-10T06:01:00+00:00",
    "image": "https://dev.ua/storage/images/64/12/36/37/derived/3b738b2c738931a0e7defbe0ff187833.webp",
-   "score": 7
-  },
-  {
-   "id": "https://www.theverge.com/?p=1052532",
-   "title": "Google is rolling out its Gemini AI agent for work",
-   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-   "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions a … Read the full story at The Verge.",
-   "date": "2026-12-09T09:30:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
   },
   {
@@ -1669,15 +1660,6 @@
    "score": 6
   },
   {
-   "id": "https://techcrunch.com/?p=3196813",
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "summary": "Google has launched its own breed of cute little AI helpers.",
-   "date": "2026-12-09T14:30:00+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://techcrunch.com/?p=3197219",
    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
@@ -1750,6 +1732,8 @@
    "score": 5
   }
  ],
- "urgent_log": [],
+ "urgent_log": [
+  "2026-12-10T14:30:37.585305+00:00"
+ ],
  "last_regular": "2026-12-10T12:00:49.461926+00:00"
 }
