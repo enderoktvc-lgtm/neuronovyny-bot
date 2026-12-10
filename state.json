@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/leru",
-  "https://dev.ua/news/leru",
   "iaki-zenitni-droni-ta-kalibri-potribni-dlia-znishhennia-reaktivnix-saxediv-ta-comu-skladno-stvoriti-zenitnu-raketu-kirilo-liukov-kerivnik-viddilu-bezpilotnix-texnologii-fondu-sergiia-prituli",
   "https://ain.ua/2026/11/27/iaki-zenitni-droni-ta-kalibri-potribni-dlia-znishhennia-reaktivnix-saxediv-ta-comu-skladno-stvoriti-zenitnu-raketu-kirilo-liukov-kerivnik-viddilu-bezpilotnix-texnologii-fondu-sergiia-prituli/",
   "tg:aioftheday/5593",
@@ -1499,10 +1497,11 @@
   "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
   "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
   "https://www.theverge.com/?p=1053594",
-  "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+  "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+  "https://techcrunch.com/?p=3197744",
+  "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
  ],
  "recent_titles": [
-  "🤖 Команди з кількох ШІ-агентів поступаються одному",
   "🤖 Anthropic відмовилася від Git через ШІ",
   "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ",
   "🤖 ШІ створює новий тип компаній",
@@ -1521,18 +1520,10 @@
   "🤖 ChatGPT тепер блокуватиме акаунти за загрозу насильства",
   "🤖 Стартап Mecka залучив $126 млн для навчання роботів",
   "🏆 Даріо Амодеї став людиною року",
-  "🤖 ШІ-агент без зайвих інструментів"
+  "🤖 ШІ-агент без зайвих інструментів",
+  "🚀 DeepSeek готується до IPO"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/deepseek-planuie-vyity-na-ipo-z-otsinkoiu-u-250-mlrd-1796920801",
-   "title": "Китайський ШІ-стартап DeepSeek планує вийти на IPO з оцінкою у $250 млрд",
-   "link": "https://dev.ua/news/deepseek-planuie-vyity-na-ipo-z-otsinkoiu-u-250-mlrd-1796920801",
-   "summary": "Китайська компанія DeepSeek, що спеціалізується на розробці рішень у сфері штучного інтелекту, прагне досягти оцінки вартості близько $250 млрд під час первинного публічного розміщення акцій (IPO).",
-   "date": "2026-12-10T16:53:00+00:00",
-   "image": "https://dev.ua/storage/images/15/35/07/14/derived/db96294f81a3ffdf4478da112cecc8b4.webp",
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
    "title": "Пляшки води вистачить на 250 000 промптів. OpenAI вперше порахувала витрати електрики та води на роботу ChatGPT",
@@ -1624,15 +1615,6 @@
    "score": 6
   },
   {
-   "id": "https://techcrunch.com/?p=3197251",
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "summary": "Anthropic is also releasing a curated page of public artifacts.",
-   "date": "2026-12-09T19:00:00+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1053443",
    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
@@ -1640,6 +1622,15 @@
    "date": "2026-12-09T18:19:04-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3197744",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+   "date": "2026-12-10T18:49:39+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
@@ -1726,5 +1717,5 @@
  "urgent_log": [
   "2026-12-10T14:30:37.585305+00:00"
  ],
- "last_regular": "2026-12-10T15:30:37.799805+00:00"
+ "last_regular": "2026-12-10T19:00:47.540689+00:00"
 }
