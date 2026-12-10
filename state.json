@@ -1,7 +1,5 @@
 {
  "seen": [
-  "iak-viina-zminila-energorinok-ukrayini-ta-shho-dast-integraciia-z-jes",
-  "https://ain.ua/2026/11/27/iak-viina-zminila-energorinok-ukrayini-ta-shho-dast-integraciia-z-jes/",
   "https://dev.ua/news/google-1795952055",
   "https://dev.ua/news/google-1795952055",
   "https://dev.ua/news/leru",
@@ -1499,7 +1497,9 @@
   "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
   "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
   "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
  ],
  "recent_titles": [
   "🤖 Команди з кількох ШІ-агентів поступаються одному",
@@ -1642,21 +1642,21 @@
    "score": 6
   },
   {
-   "id": "https://techcrunch.com/?p=3197217",
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-   "date": "2026-12-09T17:50:19+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "title": "Playground is expanding to more countries and languages around the world.",
    "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
    "date": "2026-12-10T17:00:00+00:00",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
+   "score": 5
+  },
+  {
+   "id": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "date": "2026-12-10T17:00:00+00:00",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
    "score": 5
   },
   {
@@ -1719,15 +1719,6 @@
    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
    "date": "2026-12-10T00:38:14+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "date": "2026-12-09T18:00:00+00:00",
    "image": null,
    "score": 5
   }
