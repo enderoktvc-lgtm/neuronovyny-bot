@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/mozhna-1795855667",
-  "https://dev.ua/news/mozhna-1795855667",
   "https://dev.ua/news/strichka-novyn-1795857429",
   "https://dev.ua/news/strichka-novyn-1795857429",
   "https://dev.ua/news/vyshyvka-1795856347",
@@ -1499,7 +1497,9 @@
   "nvidia-skorotila-zarplatu-dzensena-xuanga-do-1-na-rik-pislia-povernennia-na-posadu-ceo",
   "https://ain.ua/2026/12/10/nvidia-skorotila-zarplatu-dzensena-xuanga-do-1-na-rik-pislia-povernennia-na-posadu-ceo/",
   "https://openai.com/index/honoring-human-rights-defenders",
-  "https://openai.com/index/honoring-human-rights-defenders"
+  "https://openai.com/index/honoring-human-rights-defenders",
+  "https://techcrunch.com/?p=3197637",
+  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
  ],
  "recent_titles": [
   "🤖 Apple готує окремий магазин для ШІ-агентів",
@@ -1559,6 +1559,15 @@
    "date": "2026-12-10T06:01:00+00:00",
    "image": "https://dev.ua/storage/images/64/12/36/37/derived/3b738b2c738931a0e7defbe0ff187833.webp",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3197637",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+   "date": "2026-12-10T14:58:02+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3197412",
@@ -1648,15 +1657,6 @@
    "summary": "Аспірант Торонтського університету доручив Claude Fable 5.2 знайти дев’яту планету Сонячної системи. ШІ-помічник із цим завданням не впорався, натомість зробив інше відкриття — знайшов у відкритих даних телескопів небесне тіло, яке може виявитися новою карликовою планетою.",
    "date": "2026-12-09T15:44:00+00:00",
    "image": "https://dev.ua/storage/images/10/50/16/57/derived/d7fa91270cc4013719966ee3562d6eca.webp",
-   "score": 6
-  },
-  {
-   "id": "https://www.technologyreview.com/?p=1151901",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed. “AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life. “In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday scenario . “Most are dead within hours; the few survivors (e.g. preppers in bunkers, sailors on submarines) are mopped up by drones.” Sorry if you had plans to watch the World Cup that summer. “AI 2027” made a big splash when it came out, with reactions ranging from shock and concern about the speed of the timeline to full-vo",
-   "date": "2026-12-09T14:54:05+00:00",
-   "image": null,
    "score": 6
   },
   {
