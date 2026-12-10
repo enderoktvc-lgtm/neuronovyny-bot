@@ -1,19 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/strichka-novyn-1795857429",
-  "https://dev.ua/news/strichka-novyn-1795857429",
-  "https://dev.ua/news/vyshyvka-1795856347",
-  "https://dev.ua/news/vyshyvka-1795856347",
-  "jevropeiskii-defense-tech-zaluciv-ponad-eur1-mlrd-za-listopad-bilse-polovini-z-cijeyi-sumi-otrimala-kompaniia-ukrayinskogo-poxodzennia",
-  "https://ain.ua/2026/11/26/jevropeiskii-defense-tech-zaluciv-ponad-eur1-mlrd-za-listopad-bilse-polovini-z-cijeyi-sumi-otrimala-kompaniia-ukrayinskogo-poxodzennia/",
-  "tg:aioftheday/5590",
-  "https://t.me/aioftheday/5590",
-  "zbig-servis",
-  "https://ain.ua/2026/11/27/zbig-servis/",
-  "https://dev.ua/news/gta-1795873533",
-  "https://dev.ua/news/gta-1795873533",
-  "https://dev.ua/news/bron-1795872700",
-  "https://dev.ua/news/bron-1795872700",
   "https://techcrunch.com/?p=3192694",
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
   "https://dev.ua/news/def-tech-1795874424",
@@ -1499,10 +1485,23 @@
   "https://openai.com/index/honoring-human-rights-defenders",
   "https://openai.com/index/honoring-human-rights-defenders",
   "https://techcrunch.com/?p=3197637",
-  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+  "tg:aioftheday/5653",
+  "https://t.me/aioftheday/5653",
+  "https://techcrunch.com/?p=3197627",
+  "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+  "https://www.theverge.com/?p=1049441",
+  "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+  "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
+  "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
+  "https://dev.ua/news/sens-dronotsentryzmu-1796915037",
+  "https://dev.ua/news/sens-dronotsentryzmu-1796915037",
+  "krai-xaosu-iak-model-upravlinnia-dosvid-i-keisi-kyivstartech",
+  "https://ain.ua/2026/12/10/krai-xaosu-iak-model-upravlinnia-dosvid-i-keisi-kyivstartech/",
+  "https://openai.com/index/investing-in-san-francisco-housing",
+  "https://openai.com/index/investing-in-san-francisco-housing"
  ],
  "recent_titles": [
-  "🤖 Apple готує окремий магазин для ШІ-агентів",
   "🤖 Команди з кількох ШІ-агентів поступаються одному",
   "🤖 Anthropic відмовилася від Git через ШІ",
   "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ",
@@ -1521,18 +1520,10 @@
   "🔒 Anthropic заборонила ламати шифрування",
   "🤖 ChatGPT тепер блокуватиме акаунти за загрозу насильства",
   "🤖 Стартап Mecka залучив $126 млн для навчання роботів",
-  "🏆 Даріо Амодеї став людиною року"
+  "🏆 Даріо Амодеї став людиною року",
+  "🤖 ШІ-агент без зайвих інструментів"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
-   "title": "Інженер Google DeepMind видалив 90% обв’язки свого ШІ-агента — і вдвічі скоротив витрати на інференс",
-   "link": "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
-   "summary": "Провідний інженер Google DeepMind Філіпп Шмід суттєво спростив архітектуру свого агента для програмування: замість 16 спеціалізованих інструментів та 12 400 токенів системних інструкцій він залишив лише один інструмент Bash і 574 токени промпту. Експеримент показав, що значна частина інфраструктури, яку розробники вибудовували навколо мовних моделей, більше не потрібна — і лише підвищує витрати.",
-   "date": "2026-12-10T12:09:00+00:00",
-   "image": "https://dev.ua/storage/images/90/37/08/35/derived/12158fe1513ba7c51d2cd60fd63d59ba.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
    "title": "Пляшки води вистачить на 250 000 промптів. OpenAI вперше порахувала витрати електрики та води на роботу ChatGPT",
@@ -1660,6 +1651,15 @@
    "score": 6
   },
   {
+   "id": "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
+   "title": "Розробник за допомогою ШІ написав драйвери для 23-річної робочої станції Sun Blade та запустив на ній сучасний Debian",
+   "link": "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
+   "summary": "Розробник із Румунії Богдан Ватра подарував друге життя вінтажній робочій станції Sun Blade 2500 2003 року випуску. За допомогою ШІ-інструментів він створив набір сучасних драйверів для неофіційного порту Debian SPARC64, забезпечив апаратне прискорення графіки для топової відеокарти тих часів та розробив власне графічне середовище у стилі BeOS.",
+   "date": "2026-12-10T15:21:00+00:00",
+   "image": "https://dev.ua/storage/images/58/53/67/79/derived/017600c7a871d1016826331e8035aabb.webp",
+   "score": 5
+  },
+  {
    "id": "https://techcrunch.com/?p=3197219",
    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
@@ -1735,5 +1735,5 @@
  "urgent_log": [
   "2026-12-10T14:30:37.585305+00:00"
  ],
- "last_regular": "2026-12-10T12:00:49.461926+00:00"
+ "last_regular": "2026-12-10T15:30:37.799805+00:00"
 }
