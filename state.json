@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/yak-ukrainskyi-rozrobnyk-prokachav-linkedin-shchob-shvydko-znaity-robotu-1795788033",
-  "https://dev.ua/news/yak-ukrainskyi-rozrobnyk-prokachav-linkedin-shchob-shvydko-znaity-robotu-1795788033",
-  "https://dev.ua/news/playcity-loterei-1795792126",
-  "https://dev.ua/news/playcity-loterei-1795792126",
-  "https://dev.ua/news/mac-dead-fly-450-1795791614",
-  "https://dev.ua/news/mac-dead-fly-450-1795791614",
   "xakeri-zlamali-xmarnu-platformu-povitrianix-sil-ssa-cloud-one",
   "https://ain.ua/2026/11/27/xakeri-zlamali-xmarnu-platformu-povitrianix-sil-ssa-cloud-one/",
   "https://dev.ua/news/shcho-take-sap-i-navishcho-biznesu-erp-systema-1795794316",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/iapontsi-voskhitilis-transformatorom-dtek",
   "https://dev.ua/news/iapontsi-voskhitilis-transformatorom-dtek",
   "povojenna-oborona-ukrayini-kostuvatime-do-900-mlrd",
-  "https://ain.ua/2026/12/10/povojenna-oborona-ukrayini-kostuvatime-do-900-mlrd/"
+  "https://ain.ua/2026/12/10/povojenna-oborona-ukrayini-kostuvatime-do-900-mlrd/",
+  "tg:aioftheday/5652",
+  "https://t.me/aioftheday/5652",
+  "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
+  "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
+  "unwave-predstavila-cotiri-droni-litakovogo-tipu-dlia-rozvidki-ta-udariv-iz-navantazenniam-do-15-kg",
+  "https://ain.ua/2026/12/10/unwave-predstavila-cotiri-droni-litakovogo-tipu-dlia-rozvidki-ta-udariv-iz-navantazenniam-do-15-kg/"
  ],
  "recent_titles": [
   "🎵 YouTube скасовує монетизацію музики від ШІ",
@@ -1524,6 +1524,15 @@
   "🤖 Стартап Mecka залучив $126 млн для навчання роботів"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
+   "title": "Інженер Google DeepMind видалив 90% обв’язки свого ШІ-агента — і вдвічі скоротив витрати на інференс",
+   "link": "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
+   "summary": "Провідний інженер Google DeepMind Філіпп Шмід суттєво спростив архітектуру свого агента для програмування: замість 16 спеціалізованих інструментів та 12 400 токенів системних інструкцій він залишив лише один інструмент Bash і 574 токени промпту. Експеримент показав, що значна частина інфраструктури, яку розробники вибудовували навколо мовних моделей, більше не потрібна — і лише підвищує витрати.",
+   "date": "2026-12-10T12:09:00+00:00",
+   "image": "https://dev.ua/storage/images/90/37/08/35/derived/12158fe1513ba7c51d2cd60fd63d59ba.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
    "title": "Пляшки води вистачить на 250 000 промптів. OpenAI вперше порахувала витрати електрики та води на роботу ChatGPT",
@@ -1738,15 +1747,6 @@
    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
    "date": "2026-12-09T16:30:00+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/shi-vymahaiut-u-kozhnii-chetvertii-vakansii-na-djinni-1796817984",
-   "title": "ШІ згадують у кожній четвертій вакансії на Djinni: у лідерах — Claude. Яких спеціалістів це стосується найчастіше?",
-   "link": "https://dev.ua/news/shi-vymahaiut-u-kozhnii-chetvertii-vakansii-na-djinni-1796817984",
-   "summary": "Частка вакансій на сервісі анонімного пошуку роботи Djinni, у яких згадується штучний інтелект, сягнула рекордної позначки — близько 24%. Проте після стрімкого стрибка в першій половині 2026 року зростання сповільнилося, свідчить аналітика платформи.",
-   "date": "2026-12-09T12:29:00+00:00",
-   "image": "https://dev.ua/storage/images/33/29/55/88/derived/e192af8949185aa35362ca04b76b7150.webp",
    "score": 5
   }
  ],
