@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/december1-1795770272",
-  "https://dev.ua/news/december1-1795770272",
-  "xto-kupuje-ovdp-portret-ukrayinskogo-investora-vid-sense-bank",
-  "https://ain.ua/2026/11/26/xto-kupuje-ovdp-portret-ukrayinskogo-investora-vid-sense-bank/",
   "tg:itcua/60494",
   "https://t.me/itcua/60494",
   "tg:itcua/60495",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3197455",
   "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
   "https://techcrunch.com/?p=3196905",
-  "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+  "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+  "tg:aioftheday/5647",
+  "https://t.me/aioftheday/5647",
+  "https://dev.ua/news/samsung-kupuie-za-145-mlrd-kompaniiu-iaka-spetsializuietsia-na-okholodzhenni-tsentriv-obrobky-danykh-dlia-shi-shcho-vidomo-pro-uhodu-1796846942",
+  "https://dev.ua/news/samsung-kupuie-za-145-mlrd-kompaniiu-iaka-spetsializuietsia-na-okholodzhenni-tsentriv-obrobky-danykh-dlia-shi-shcho-vidomo-pro-uhodu-1796846942"
  ],
  "recent_titles": [
   "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре",
@@ -1524,6 +1524,15 @@
   "🔒 Anthropic заборонила ламати шифрування"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/samsung-kupuie-za-145-mlrd-kompaniiu-iaka-spetsializuietsia-na-okholodzhenni-tsentriv-obrobky-danykh-dlia-shi-shcho-vidomo-pro-uhodu-1796846942",
+   "title": "Samsung купує за $14,5 млрд компанію, яка спеціалізується на охолодженні центрів обробки даних для ШІ. Що відомо про угоду",
+   "link": "https://dev.ua/news/samsung-kupuie-za-145-mlrd-kompaniiu-iaka-spetsializuietsia-na-okholodzhenni-tsentriv-obrobky-danykh-dlia-shi-shcho-vidomo-pro-uhodu-1796846942",
+   "summary": "Samsung Electronics придбає 100% акцій компанії Modexus Solutions, яка займається розробкою систем охолодження для центрів обробки даних, зокрема — для штучного інтелекту.",
+   "date": "2026-12-10T06:01:00+00:00",
+   "image": "https://dev.ua/storage/images/64/12/36/37/derived/3b738b2c738931a0e7defbe0ff187833.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
    "title": "Nvidia створює власний розвідувальний підрозділ для боротьби з контрабандою чипів. Команда підпорядковуватиметься особисто Хуангу",
@@ -1675,15 +1684,6 @@
    "summary": "Михайло Федоров, який після роботи в Міноборони розвиває власну defence-компанію Mission Defense Partners, розповів про принципи формування команди. За його словами, він збирає фахівців, які сильніші за нього у своїх напрямах, а сам зосереджується на ухваленні рішень.",
    "date": "2026-12-09T10:06:00+00:00",
    "image": "https://dev.ua/storage/images/10/55/30/33/derived/31da4418729fb6e49b48ca19d07070eb.webp",
-   "score": 6
-  },
-  {
-   "id": "tg:aioftheday/5643",
-   "title": "Anthropic порезал математические способности Claude",
-   "link": "https://t.me/aioftheday/5643",
-   "summary": "Anthropic порезал математические способности Claude\n\nПод запрет попали попытки решить математические задачи, на сложности которых основаны современная и постквантовая криптография.\n\nИскать ошибки в коде криптографических библиотек по-прежнему можно. При этом Anthropic предупреждает, что под блокировку могут случайно попасть вполне безобидные исследования в области теории чисел.\n\nОграничения уже действуют в последних версиях Opus, Fable и Mythos. Исключений нет даже для специалистов по кибербезопасности.\n\nhttps://claude.com/changelog/cyber-safeguards-cryptanalysis",
-   "date": "2026-12-09T06:05:21+00:00",
-   "image": null,
    "score": 6
   },
   {
