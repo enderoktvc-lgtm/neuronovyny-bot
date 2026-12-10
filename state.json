@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5588",
-  "https://t.me/aioftheday/5588",
   "ukrayina-zupinila-eksport-elektriki-vnaslidok-rosiiskix-atak",
   "https://ain.ua/2026/11/27/ukrayina-zupinila-eksport-elektriki-vnaslidok-rosiiskix-atak/",
   "tg:aioftheday/5589",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/tsyfrove-ievro-1796905121",
   "https://dev.ua/news/tsyfrove-ievro-1796905121",
   "u-mincifri-zvilnili-dvox-zastupnikiv-ministra",
-  "https://ain.ua/2026/12/10/u-mincifri-zvilnili-dvox-zastupnikiv-ministra/"
+  "https://ain.ua/2026/12/10/u-mincifri-zvilnili-dvox-zastupnikiv-ministra/",
+  "https://dev.ua/news/zhenia-bondenko-1796906979",
+  "https://dev.ua/news/zhenia-bondenko-1796906979"
  ],
  "recent_titles": [
   "🎵 YouTube скасовує монетизацію музики від ШІ",
@@ -1675,15 +1675,6 @@
    "summary": "Google has launched its own breed of cute little AI helpers.",
    "date": "2026-12-09T14:30:00+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
-   "title": "Комітет Верховної Ради рекомендував декриміналізувати продаж власних інтимних фото, а за створення чужих за допомогою ШІ — штрафувати",
-   "link": "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
-   "summary": "В Україні можуть скасувати кримінальну відповідальність за продаж інтимних фото та відео. Але за створення порнографічних діпфейків без згоди людини, за допомогою ШІ чи інших цифрових інструментів, можуть запровадити штраф до 85 000 грн.",
-   "date": "2026-12-09T13:26:00+00:00",
-   "image": "https://dev.ua/storage/images/89/60/73/74/derived/f04c8cfac8cd50382877adafc80afbfd.webp",
    "score": 6
   },
   {
