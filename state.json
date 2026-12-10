@@ -1,9 +1,5 @@
 {
  "seen": [
-  "google-zmusit-android-rozrobnikiv-vkazuvati-svoiu-adresu-ta-telefon",
-  "https://ain.ua/2026/11/27/google-zmusit-android-rozrobnikiv-vkazuvati-svoiu-adresu-ta-telefon/",
-  "https://dev.ua/news/fedorov-rozpoviv-iak-treba-spilkuvatysia-z-vlasnykom-spacex-1795778580",
-  "https://dev.ua/news/fedorov-rozpoviv-iak-treba-spilkuvatysia-z-vlasnykom-spacex-1795778580",
   "https://dev.ua/news/bitkoin-kapituliatsiia-1795776803",
   "https://dev.ua/news/bitkoin-kapituliatsiia-1795776803",
   "https://dev.ua/news/rosiiska-shtuchna-dusha-dopysala-mertvi-dushi-hoholia-1795776784",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/my-buly-v-shotsi-flesh-rozpoviv-iak-ukrainski-viiskovi-masovo-vstanovyly-sobi-virusnyi-soft-cherez-iakyi-vykraly-lohiny-ta-paroli-do-delty-1796883547",
   "https://dev.ua/news/my-buly-v-shotsi-flesh-rozpoviv-iak-ukrainski-viiskovi-masovo-vstanovyly-sobi-virusnyi-soft-cherez-iakyi-vykraly-lohiny-ta-paroli-do-delty-1796883547",
   "shho-guglili-ukrayinci-u-2026-roci",
-  "https://ain.ua/2026/12/09/shho-guglili-ukrayinci-u-2026-roci/"
+  "https://ain.ua/2026/12/09/shho-guglili-ukrayinci-u-2026-roci/",
+  "https://dev.ua/news/vvusta-1796884558",
+  "https://dev.ua/news/vvusta-1796884558",
+  "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417",
+  "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417"
  ],
  "recent_titles": [
   "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре",
@@ -1694,6 +1694,15 @@
    "date": "2026-12-09T10:06:00+00:00",
    "image": "https://dev.ua/storage/images/10/55/30/33/derived/31da4418729fb6e49b48ca19d07070eb.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417",
+   "title": "У Claude з’явилася сторінка Explore для пошуку та адаптації артефактів колег",
+   "link": "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417",
+   "summary": "Компанія Anthropic запустила нову сторінку Explore у чат-боті Claude. Вона дає змогу користувачам знаходити «артефакти» (документи, дашборди, невеликі застосунки та інші матеріали, згенеровані за текстовим описом), створені їхніми колегами, та адаптувати їх під власні робочі завдання.",
+   "date": "2026-12-10T08:08:00+00:00",
+   "image": "https://dev.ua/storage/images/15/39/69/10/derived/90a27d27bbec2b2fe27b128068255634.webp",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3197455",
