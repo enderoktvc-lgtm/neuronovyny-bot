@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/bitkoin-kapituliatsiia-1795776803",
-  "https://dev.ua/news/bitkoin-kapituliatsiia-1795776803",
-  "https://dev.ua/news/rosiiska-shtuchna-dusha-dopysala-mertvi-dushi-hoholia-1795776784",
-  "https://dev.ua/news/rosiiska-shtuchna-dusha-dopysala-mertvi-dushi-hoholia-1795776784",
-  "https://dev.ua/news/pereviriat-oblikovi-dani-cholovikiv-1795779875",
-  "https://dev.ua/news/pereviriat-oblikovi-dani-cholovikiv-1795779875",
-  "https://dev.ua/news/shakhrai-poshyriuiut-virusy-pid-vyhliadom-portiv-gta-vi-dlia-pk-na-github-1795778424",
-  "https://dev.ua/news/shakhrai-poshyriuiut-virusy-pid-vyhliadom-portiv-gta-vi-dlia-pk-na-github-1795778424",
   "https://dev.ua/news/v-ubisoft-poskarzhylysia-na-prymusove-vykorystannia-ai-1795780974",
   "https://dev.ua/news/v-ubisoft-poskarzhylysia-na-prymusove-vykorystannia-ai-1795780974",
   "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-povnu-ukrainizatsiiu-interfeisu-orca-1795780612",
@@ -1499,10 +1491,17 @@
   "https://dev.ua/news/vvusta-1796884558",
   "https://dev.ua/news/vvusta-1796884558",
   "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417",
-  "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417"
+  "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417",
+  "https://dev.ua/news/fursevych-1796892264",
+  "https://dev.ua/news/fursevych-1796892264",
+  "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
+  "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
+  "https://dev.ua/news/u-mintsyfry-novyi-zastupnyk-1796890544",
+  "https://dev.ua/news/u-mintsyfry-novyi-zastupnyk-1796890544",
+  "openai-zmoze-blokuvati-cati-ta-zamorozuvati-akaunti-na-24-godini-cerez-zagrozu-nasilstva",
+  "https://ain.ua/2026/12/10/openai-zmoze-blokuvati-cati-ta-zamorozuvati-akaunti-na-24-godini-cerez-zagrozu-nasilstva/"
  ],
  "recent_titles": [
-  "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре",
   "⚡️ FLUX 3.1 створює зображення лише за 3 секунди",
   "🎵 YouTube скасовує монетизацію музики від ШІ",
   "🤖 Apple готує окремий магазин для ШІ-агентів",
@@ -1521,9 +1520,19 @@
   "🪐 ШІ знайшов нову карликову планету",
   "🛰 ШІ вперше збив реактивний дрон у лоб",
   "🧠 Meta випустила ШІ-модель для читання думок",
-  "🔒 Anthropic заборонила ламати шифрування"
+  "🔒 Anthropic заборонила ламати шифрування",
+  "🤖 ChatGPT тепер блокуватиме акаунти за загрозу насильства"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
+   "title": "Пляшки води вистачить на 250 000 промптів. OpenAI вперше порахувала витрати електрики та води на роботу ChatGPT",
+   "link": "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
+   "summary": "Компанія OpenAI провела дослідження реального споживання води та електроенергії на один запит у ChatGPT і Codex. Згідно з розрахунками, на один типовий запит іде крихітна крапля розміром із кунжутну насінину та стільки ж електрики, скільки споживає телевізор за 15 секунд.",
+   "date": "2026-12-10T08:35:00+00:00",
+   "image": "https://dev.ua/storage/images/21/17/16/08/derived/2500559cc012277cdab2aa0823c7818f.webp",
+   "score": 7
+  },
   {
    "id": "tg:aioftheday/5649",
    "title": "Амодеи признался, что лично одобрил скачивание 5 миллионов книг с торрентов для обучения Claude",
@@ -1757,17 +1766,8 @@
    "date": "2026-12-09T12:00:00+00:00",
    "image": null,
    "score": 5
-  },
-  {
-   "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "title": "How much water and electricity does AI use?",
-   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-   "date": "2026-12-09T09:00:00+00:00",
-   "image": null,
-   "score": 5
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-10T06:00:44.586788+00:00"
+ "last_regular": "2026-12-10T09:00:46.506881+00:00"
 }
