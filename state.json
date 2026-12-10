@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1045337",
-  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
   "https://techcrunch.com/?p=3192857",
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
   "https://dev.ua/news/tilky-linyva-it-kompaniia-ne-pochala-robyty-shchos-u-defense-abo-military-tech-u-mintsyfry-poiasnyly-iak-viina-zminiuie-ukrainskyi-rynok-1795941933",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/10-holovnykh-insaitiv-vid-ai-lida-osvitnoi-ekosystemy-mriia-1796917154",
   "https://dev.ua/news/10-holovnykh-insaitiv-vid-ai-lida-osvitnoi-ekosystemy-mriia-1796917154",
   "oboronna-kopaniia-auterion-zalucaje-150-mln-investicii-skilki-droniv-iz-yiyi-texnologiiami-otrimala-ukrayina",
-  "https://ain.ua/2026/12/10/oboronna-kopaniia-auterion-zalucaje-150-mln-investicii-skilki-droniv-iz-yiyi-texnologiiami-otrimala-ukrayina/"
+  "https://ain.ua/2026/12/10/oboronna-kopaniia-auterion-zalucaje-150-mln-investicii-skilki-droniv-iz-yiyi-texnologiiami-otrimala-ukrayina/",
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
  ],
  "recent_titles": [
   "🤖 Команди з кількох ШІ-агентів поступаються одному",
@@ -1651,15 +1651,6 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/google-predstavyla-mylykh-shi-pomichnykiv-minis-1796831851",
-   "title": "Google представила «милих» ШІ-помічників Minis для Google Workspace із власними поштовими скриньками та Google Диском",
-   "link": "https://dev.ua/news/google-predstavyla-mylykh-shi-pomichnykiv-minis-1796831851",
-   "summary": "Компанія Google оголосила про масштабне оновлення корпоративних інструментів Gemini, головною новинкою якого стали віртуальні субагенти Minis («Міні»). Це «милі» різнокольорові ШІ-асистенти обтічної форми — аналог аватарів Muse від Meta та Dots від OpenAI, — створені для допомоги з щоденними робочими завданнями у сервісах Google Workspace.",
-   "date": "2026-12-09T16:20:00+00:00",
-   "image": "https://dev.ua/storage/images/97/58/49/90/derived/5cb2eb54ebb28ac3b842f4eb7415e116.webp",
-   "score": 6
-  },
-  {
    "id": "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
    "title": "Розробник за допомогою ШІ написав драйвери для 23-річної робочої станції Sun Blade та запустив на ній сучасний Debian",
    "link": "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
@@ -1729,15 +1720,6 @@
    "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
    "date": "2026-12-09T17:00:00+00:00",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3196668",
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-   "date": "2026-12-09T16:30:00+00:00",
-   "image": null,
    "score": 5
   }
  ],
