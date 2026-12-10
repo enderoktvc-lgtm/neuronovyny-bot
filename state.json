@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/lozhka-slopu-v-bochtsi-khani-trepu-1795787547",
-  "https://dev.ua/news/lozhka-slopu-v-bochtsi-khani-trepu-1795787547",
-  "interviu-z-zastupnikom-ministra-ekonomiki-bezkaravainim-2-castina",
-  "https://ain.ua/2026/11/26/interviu-z-zastupnikom-ministra-ekonomiki-bezkaravainim-2-castina/",
-  "tg:aioftheday/5587",
-  "https://t.me/aioftheday/5587",
   "https://dev.ua/news/yak-ukrainskyi-rozrobnyk-prokachav-linkedin-shchob-shvydko-znaity-robotu-1795788033",
   "https://dev.ua/news/yak-ukrainskyi-rozrobnyk-prokachav-linkedin-shchob-shvydko-znaity-robotu-1795788033",
   "https://dev.ua/news/playcity-loterei-1795792126",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/unwave-rozshyriuie-liniiku-produktsii-na-drony-litakovoho-typu-yaki-novynky-pokazala-kompaniia-1796900749",
   "https://dev.ua/news/unwave-rozshyriuie-liniiku-produktsii-na-drony-litakovoho-typu-yaki-novynky-pokazala-kompaniia-1796900749",
   "startapu-mecka-iakii-prodaje-si-laboratoriiam-dani-dlia-navcannia-robotiv-zaluciv-126-mln",
-  "https://ain.ua/2026/12/10/startapu-mecka-iakii-prodaje-si-laboratoriiam-dani-dlia-navcannia-robotiv-zaluciv-126-mln/"
+  "https://ain.ua/2026/12/10/startapu-mecka-iakii-prodaje-si-laboratoriiam-dani-dlia-navcannia-robotiv-zaluciv-126-mln/",
+  "https://dev.ua/news/velyki-ukrainski-autsorsynhovi-kompanii-skorochuiut-shtat-a-malenki-naroshchuiut-pro-shcho-svidchyt-doslidzhennia-ahentsii-42dm-1796902425",
+  "https://dev.ua/news/velyki-ukrainski-autsorsynhovi-kompanii-skorochuiut-shtat-a-malenki-naroshchuiut-pro-shcho-svidchyt-doslidzhennia-ahentsii-42dm-1796902425",
+  "https://dev.ua/news/iapontsi-voskhitilis-transformatorom-dtek",
+  "https://dev.ua/news/iapontsi-voskhitilis-transformatorom-dtek",
+  "povojenna-oborona-ukrayini-kostuvatime-do-900-mlrd",
+  "https://ain.ua/2026/12/10/povojenna-oborona-ukrayini-kostuvatime-do-900-mlrd/"
  ],
  "recent_titles": [
-  "⚡️ FLUX 3.1 створює зображення лише за 3 секунди",
   "🎵 YouTube скасовує монетизацію музики від ШІ",
   "🤖 Apple готує окремий магазин для ШІ-агентів",
   "🤖 Команди з кількох ШІ-агентів поступаються одному",
@@ -1521,18 +1520,10 @@
   "🛰 ШІ вперше збив реактивний дрон у лоб",
   "🧠 Meta випустила ШІ-модель для читання думок",
   "🔒 Anthropic заборонила ламати шифрування",
-  "🤖 ChatGPT тепер блокуватиме акаунти за загрозу насильства"
+  "🤖 ChatGPT тепер блокуватиме акаунти за загрозу насильства",
+  "🤖 Стартап Mecka залучив $126 млн для навчання роботів"
  ],
  "queue": [
-  {
-   "id": "startapu-mecka-iakii-prodaje-si-laboratoriiam-dani-dlia-navcannia-robotiv-zaluciv-126-mln",
-   "title": "Стартап Mecka, який продає ШІ-лабораторіям дані для навчання роботів, залучив $126 млн",
-   "link": "https://ain.ua/2026/12/10/startapu-mecka-iakii-prodaje-si-laboratoriiam-dani-dlia-navcannia-robotiv-zaluciv-126-mln/",
-   "summary": "Стартап Mecka, який продає ШІ-лабораторіям дані для навчання роботів, залучив $126 млн інвестиції в раунді С, що вдвічі більше за попередній раунд фінансування. Оцінка компанії — $1,4 млрд. Про це повідомляє американський Forbes. Раунд С очолила інвестиційна компанія Lightspeed Venture Partners. У жовтні 2026 року в рамках серії В Mecka залучила $60 млн від Sequoia Capital, NVIDIA, венчурного фонду Microsoft – M12, Samsung та інші. У червні 2026 року виторг Mecka перевищив $100 млн. До кінця року компанія очікує збільшити його до $300 млн. На що підуть кошти Mecka заробляє на постачанні даних компаніям, які потрібні для розробки роботів. Співпрацює з лабораторіями та кількома компаніями з Mag 7 (група з 7 технологічних компаній). Назви не розголошуються, але до групи входять Apple, Microsoft Google, Amazon, NVIDIA, Meta, Tesla. Залучені кошти підуть на масштабування збору даних і вдосконалення моделей. Компанія не виробляє роботів, а створює дані, необхідні для їхнього навчання. Mecka розробляє власні тактильні рукавички та датчики тіла, що відстежують рухи людей при виконанні повсякденних завдань. Компанія аналізує зібрану інформацію за допомогою власних систем ШІ. Про компанію Американська компанія Mecka спеціалізується на робототехніці та ШІ. Заснована фанатом наукової фантастики Джошем Гао та Джейсоном Чонгом у 2025 році. CEO компанії прагне зробити роботів звичною частиною життя, як сьогодні ChatGPT. Mecka планує направляти свої команди на підприємства, щоб допомагати за",
-   "date": "2026-12-10T13:01:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-10/nkPrLqTBX4wnutCiR3cBYOAyceeQx7TH1Z9NqwWb.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
    "title": "Пляшки води вистачить на 250 000 промптів. OpenAI вперше порахувала витрати електрики та води на роботу ChatGPT",
@@ -1757,17 +1748,8 @@
    "date": "2026-12-09T12:29:00+00:00",
    "image": "https://dev.ua/storage/images/33/29/55/88/derived/e192af8949185aa35362ca04b76b7150.webp",
    "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3196547",
-   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-   "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
-   "date": "2026-12-09T12:00:00+00:00",
-   "image": null,
-   "score": 5
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-10T09:00:46.506881+00:00"
+ "last_regular": "2026-12-10T12:00:49.461926+00:00"
 }
