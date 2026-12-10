@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ai-agents-1795986764",
-  "https://dev.ua/news/ai-agents-1795986764",
   "https://dev.ua/news/microsoft-prybere-kliient-telnet-iz-maibutnikh-versii-windows-1796019700",
   "https://dev.ua/news/microsoft-prybere-kliient-telnet-iz-maibutnikh-versii-windows-1796019700",
   "pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics",
@@ -1499,7 +1497,9 @@
   "https://www.theverge.com/?p=1054033",
   "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
   "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-  "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+  "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+  "https://www.theverge.com/?p=1054113",
+  "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
  ],
  "recent_titles": [
   "🤖 Anthropic відмовилася від Git через ШІ",
@@ -1639,15 +1639,6 @@
    "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says . The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1 : Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. Gemini Transcribe 1 : Built for batch transcription on audio up to 8 hours long, offering word-level t … Read the full story at The Verge.",
    "date": "2026-12-10T14:29:32-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
-   "id": "https://techcrunch.com/?p=3197412",
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-   "date": "2026-12-09T22:19:32+00:00",
-   "image": null,
    "score": 6
   },
   {
