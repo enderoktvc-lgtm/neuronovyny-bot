@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5593",
-  "https://t.me/aioftheday/5593",
   "https://techcrunch.com/?p=3192870",
   "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
   "apple-praciuje-nad-skladanim-ipad-vin-moze-kostuvati-3-5-tisiac-i-viide-u-2029-roci",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3197744",
   "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
   "https://www.theverge.com/?p=1053977",
-  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+  "tg:aioftheday/5654",
+  "https://t.me/aioftheday/5654"
  ],
  "recent_titles": [
   "🤖 Anthropic відмовилася від Git через ШІ",
@@ -1524,6 +1524,15 @@
   "🚀 DeepSeek готується до IPO"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5654",
+   "title": "Anthropic открыл доступ к своему проактивному агенту Claude Duet",
+   "link": "https://t.me/aioftheday/5654",
+   "summary": "Anthropic открыл доступ к своему проактивному агенту Claude Duet\n\nClaude Duet следит за подключённой почтой, календарём и рабочими чатами и сам берётся за задачи. Например, если вы пообещали прислать отчёт, он заметит это в переписке и подготовит черновик. А если встреча совпадёт с другими важными делами, предложит её перенести.\n\nПо умолчанию Duet работает на Opus 5.5. У него есть свой компьютер и браузер в облаке. Лимит общий с обычным чатом и Claude Code.\n\nДоступен в браузере, на Mac, iOS и Android во всех платных подписках. В Великобритании, Швейцарии и ЕС появится позже. \n\nhttps://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "date": "2026-12-10T19:52:56+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
    "title": "Пляшки води вистачить на 250 000 промптів. OpenAI вперше порахувала витрати електрики та води на роботу ChatGPT",
