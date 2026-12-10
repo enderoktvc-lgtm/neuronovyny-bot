@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/yakym-bachat-maibutnie-ukrainy-biznes-derzhava-ta-suspilstvo-kliuchovi-temy-xi-forumu-dyryhenty-zmin-vid-deloitte-ukraine-1795773732",
-  "https://dev.ua/news/yakym-bachat-maibutnie-ukrainy-biznes-derzhava-ta-suspilstvo-kliuchovi-temy-xi-forumu-dyryhenty-zmin-vid-deloitte-ukraine-1795773732",
-  "https://dev.ua/news/birzha-okx-zapustyla-finalne-treidynhove-zmahannia-roku-z-pryzovym-fondom-3-mln-1795772206",
-  "https://dev.ua/news/birzha-okx-zapustyla-finalne-treidynhove-zmahannia-roku-z-pryzovym-fondom-3-mln-1795772206",
-  "https://dev.ua/news/zakat-1795772677",
-  "https://dev.ua/news/zakat-1795772677",
-  "https://dev.ua/news/djinni-zapustyv-shi-asystenta-1795776019",
-  "https://dev.ua/news/djinni-zapustyv-shi-asystenta-1795776019",
   "https://dev.ua/news/ferchuk-bachyt-rozvytok-avtomatyzovanoi-lohistyky-odnym-z-priorytetiv-mintsyfry-na-naiblyzhchi-roky-pro-shcho-idetsia-1795775938",
   "https://dev.ua/news/ferchuk-bachyt-rozvytok-avtomatyzovanoi-lohistyky-odnym-z-priorytetiv-mintsyfry-na-naiblyzhchi-roky-pro-shcho-idetsia-1795775938",
   "google-zmusit-android-rozrobnikiv-vkazuvati-svoiu-adresu-ta-telefon",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/stellarion-drones",
   "https://dev.ua/news/stellarion-drones",
   "https://dev.ua/news/ponad-polovyna-ukrainskykh-startapiv-zoseredylysia-v-dvokh-oblastiakh-shche-12-maiut-holovni-ofisy-za-mezhamy-ukrainy-pro-shcho-svidchat-dani-novoho-opytuvannia-1796841384",
-  "https://dev.ua/news/ponad-polovyna-ukrainskykh-startapiv-zoseredylysia-v-dvokh-oblastiakh-shche-12-maiut-holovni-ofisy-za-mezhamy-ukrainy-pro-shcho-svidchat-dani-novoho-opytuvannia-1796841384"
+  "https://dev.ua/news/ponad-polovyna-ukrainskykh-startapiv-zoseredylysia-v-dvokh-oblastiakh-shche-12-maiut-holovni-ofisy-za-mezhamy-ukrainy-pro-shcho-svidchat-dani-novoho-opytuvannia-1796841384",
+  "tg:aioftheday/5649",
+  "https://t.me/aioftheday/5649",
+  "https://dev.ua/news/cert-ua-poperedzhaie-pro-krytychnu-vrazlyvist-u-microsoft-net-framework-iaku-vzhe-vykorystovuiut-khakery-1796886643",
+  "https://dev.ua/news/cert-ua-poperedzhaie-pro-krytychnu-vrazlyvist-u-microsoft-net-framework-iaku-vzhe-vykorystovuiut-khakery-1796886643",
+  "https://dev.ua/news/khuanh-otrymuvatyme-zarplatu-1-ta-ne-pretenduvatyme-na-zhodni-premii-do-kintsia-2028-roku-tym-chasom-nvidia-podala-svii-zvit-z-faktoramy-ryzyku-1796887045",
+  "https://dev.ua/news/khuanh-otrymuvatyme-zarplatu-1-ta-ne-pretenduvatyme-na-zhodni-premii-do-kintsia-2028-roku-tym-chasom-nvidia-podala-svii-zvit-z-faktoramy-ryzyku-1796887045",
+  "https://dev.ua/news/my-buly-v-shotsi-flesh-rozpoviv-iak-ukrainski-viiskovi-masovo-vstanovyly-sobi-virusnyi-soft-cherez-iakyi-vykraly-lohiny-ta-paroli-do-delty-1796883547",
+  "https://dev.ua/news/my-buly-v-shotsi-flesh-rozpoviv-iak-ukrainski-viiskovi-masovo-vstanovyly-sobi-virusnyi-soft-cherez-iakyi-vykraly-lohiny-ta-paroli-do-delty-1796883547"
  ],
  "recent_titles": [
   "🧠 ШІ від OpenAI спростував гіпотезу Пуанкаре",
@@ -1524,6 +1524,15 @@
   "🔒 Anthropic заборонила ламати шифрування"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5649",
+   "title": "Амодеи признался, что лично одобрил скачивание 5 миллионов книг с торрентов для обучения Claude",
+   "link": "https://t.me/aioftheday/5649",
+   "summary": "Амодеи признался, что лично одобрил скачивание 5 миллионов книг с торрентов для обучения Claude\n\nТеперь издатели собираются привлечь главу Anthropic к личной ответственности за нарушение авторских прав.\n\nРанее Anthropic уже согласился выплатить 1.5 миллиарда долларов авторам спираченных книг.\n\nhttps://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+   "date": "2026-12-10T07:10:22+00:00",
+   "image": null,
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/samsung-kupuie-za-145-mlrd-kompaniiu-iaka-spetsializuietsia-na-okholodzhenni-tsentriv-obrobky-danykh-dlia-shi-shcho-vidomo-pro-uhodu-1796846942",
    "title": "Samsung купує за $14,5 млрд компанію, яка спеціалізується на охолодженні центрів обробки даних для ШІ. Що відомо про угоду",
