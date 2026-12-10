@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3192870",
-  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-  "apple-praciuje-nad-skladanim-ipad-vin-moze-kostuvati-3-5-tisiac-i-viide-u-2029-roci",
-  "https://ain.ua/2026/11/27/apple-praciuje-nad-skladanim-ipad-vin-moze-kostuvati-3-5-tisiac-i-viide-u-2029-roci/",
-  "https://techcrunch.com/?p=3192903",
-  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
   "https://techcrunch.com/?p=3192900",
   "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
   "https://www.theverge.com/?p=1046023",
@@ -1499,7 +1493,13 @@
   "https://www.theverge.com/?p=1053977",
   "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
   "tg:aioftheday/5654",
-  "https://t.me/aioftheday/5654"
+  "https://t.me/aioftheday/5654",
+  "andrii-pisnii-prosit-pro-vidstavku-z-posadi-golovi-nbu",
+  "https://ain.ua/2026/12/10/andrii-pisnii-prosit-pro-vidstavku-z-posadi-golovi-nbu/",
+  "https://openai.com/policies/au-privacy-information",
+  "https://openai.com/policies/au-privacy-information",
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai"
  ],
  "recent_titles": [
   "🤖 Anthropic відмовилася від Git через ШІ",
@@ -1530,6 +1530,15 @@
    "link": "https://t.me/aioftheday/5654",
    "summary": "Anthropic открыл доступ к своему проактивному агенту Claude Duet\n\nClaude Duet следит за подключённой почтой, календарём и рабочими чатами и сам берётся за задачи. Например, если вы пообещали прислать отчёт, он заметит это в переписке и подготовит черновик. А если встреча совпадёт с другими важными делами, предложит её перенести.\n\nПо умолчанию Duet работает на Opus 5.5. У него есть свой компьютер и браузер в облаке. Лимит общий с обычным чатом и Claude Code.\n\nДоступен в браузере, на Mac, iOS и Android во всех платных подписках. В Великобритании, Швейцарии и ЕС появится позже. \n\nhttps://claude.com/resources/articles/claude-duet-waitlist-lifted",
    "date": "2026-12-10T19:52:56+00:00",
+   "image": null,
+   "score": 8
+  },
+  {
+   "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "title": "Reconstructing molecular structures with AI",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "date": "2026-12-10T08:00:00+00:00",
    "image": null,
    "score": 8
   },
