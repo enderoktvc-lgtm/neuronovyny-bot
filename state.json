@@ -1,11 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5592",
-  "https://t.me/aioftheday/5592",
-  "https://dev.ua/news/lava-1795945883",
-  "https://dev.ua/news/lava-1795945883",
-  "https://dev.ua/news/kyivstar-1795946848",
-  "https://dev.ua/news/kyivstar-1795946848",
   "iak-viina-zminila-energorinok-ukrayini-ta-shho-dast-integraciia-z-jes",
   "https://ain.ua/2026/11/27/iak-viina-zminila-energorinok-ukrayini-ta-shho-dast-integraciia-z-jes/",
   "https://dev.ua/news/google-1795952055",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/deepseek-planuie-vyity-na-ipo-z-otsinkoiu-u-250-mlrd-1796920801",
   "https://dev.ua/news/deepseek-planuie-vyity-na-ipo-z-otsinkoiu-u-250-mlrd-1796920801",
   "https://dev.ua/news/lazerne-rozminuvannia-1796918917",
-  "https://dev.ua/news/lazerne-rozminuvannia-1796918917"
+  "https://dev.ua/news/lazerne-rozminuvannia-1796918917",
+  "rada-uxvalila-biudzet-na-2027-rik-na-bezpeku-i-oboronu-peredbacili-486-trln-grn",
+  "https://ain.ua/2026/12/10/rada-uxvalila-biudzet-na-2027-rik-na-bezpeku-i-oboronu-peredbacili-486-trln-grn/",
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
  ],
  "recent_titles": [
   "🤖 Команди з кількох ШІ-агентів поступаються одному",
@@ -1567,6 +1567,15 @@
    "summary": "Американська оборонна компанія Auterion залучає $150 млн у раунді C з оцінкою $1,75 млрд. Вона розробляє програмне забезпечення для БПЛА з використанням ШІ. Про це повідомили в пресрелізі на сайті компанії. Раунд очолила інвестиційна компанія Valor Equity Partners, за участю 137 Ventures і попередніх інвесторів — Bessemer Venture Partners (очолив раунд B на $130 млн у 2025 році), Lakestar, Mosaic Ventures і Costanoa Ventures. Куди спрямують інвестиції Auterion пропонує виробникам систему керування дронів, яку можна встановлювати на різні моделі дронів. ШІ використовується в Skynode X та Nemyx для донаведення на ціль. Серед продуктів Auterion: AuterionOS — операційна система, що керує виконанням завдань. Skynode X — обладнання, що відповідає за політ, обробку інформації та звʼязок. Nemyx — система об’єднання кількох дронів одночасно. Залучені гроші Auterion спрямує на розширення виробництва в Німеччині та США. Кошти також інвестують у розвиток Auterion Fabric — систему, що обʼєднує автономні транспортні засоби та операторів у різних сферах. Компанія постачає продукцію для Європи та країн-союзників. У січні 2026 року Auterion продемонструвала рій ударних БПЛА за програмою Swarm Forge на полігоні Camp Blanding у США. Один оператор одночасно керував трьома автономними дронами, які уразили три окремі цілі. Співпраця з Україною У лютому 2026 року Auterion створила спільне підприємство з українською Airlogix для виробництва ударних безпілотних систем у Німеччині. За контрактом, проф",
    "date": "2026-12-10T18:00:00+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-10/SExhm72bXXEPOds9AlwO0Ot1VYcwB5Ioeiwi4EDe.webp",
+   "score": 6
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "title": "New updates to SynthID Detector",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "date": "2026-12-10T17:00:00+00:00",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
    "score": 6
   },
   {
@@ -1640,6 +1649,15 @@
    "date": "2026-12-09T17:50:19+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "date": "2026-12-10T17:00:00+00:00",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3197715",
