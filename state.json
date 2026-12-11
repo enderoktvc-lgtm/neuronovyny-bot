@@ -1502,7 +1502,6 @@
   "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
  ],
  "recent_titles": [
-  "🤖 Anthropic відмовилася від Git через ШІ",
   "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ",
   "🤖 ШІ створює новий тип компаній",
   "🤝 ШІ-агенти різних платформ зможуть об'єднатися",
@@ -1521,27 +1520,10 @@
   "🤖 Стартап Mecka залучив $126 млн для навчання роботів",
   "🏆 Даріо Амодеї став людиною року",
   "🤖 ШІ-агент без зайвих інструментів",
-  "🚀 DeepSeek готується до IPO"
+  "🚀 DeepSeek готується до IPO",
+  "🤖 ШІ тестують на молекулярних структурах"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5654",
-   "title": "Anthropic открыл доступ к своему проактивному агенту Claude Duet",
-   "link": "https://t.me/aioftheday/5654",
-   "summary": "Anthropic открыл доступ к своему проактивному агенту Claude Duet\n\nClaude Duet следит за подключённой почтой, календарём и рабочими чатами и сам берётся за задачи. Например, если вы пообещали прислать отчёт, он заметит это в переписке и подготовит черновик. А если встреча совпадёт с другими важными делами, предложит её перенести.\n\nПо умолчанию Duet работает на Opus 5.5. У него есть свой компьютер и браузер в облаке. Лимит общий с обычным чатом и Claude Code.\n\nДоступен в браузере, на Mac, iOS и Android во всех платных подписках. В Великобритании, Швейцарии и ЕС появится позже. \n\nhttps://claude.com/resources/articles/claude-duet-waitlist-lifted",
-   "date": "2026-12-10T19:52:56+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "title": "Reconstructing molecular structures with AI",
-   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-   "date": "2026-12-10T08:00:00+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://techcrunch.com/?p=3197808",
    "title": "Google engineer resigns over ‘reckless pace of AI development’",
@@ -1726,5 +1708,5 @@
  "urgent_log": [
   "2026-12-10T14:30:37.585305+00:00"
  ],
- "last_regular": "2026-12-10T19:00:47.540689+00:00"
+ "last_regular": "2026-12-11T06:00:49.823440+00:00"
 }
