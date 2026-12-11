@@ -1,9 +1,5 @@
 {
  "seen": [
-  "pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics",
-  "https://ain.ua/2026/11/27/pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics/",
-  "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
-  "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
   "https://dev.ua/news/google-blokuie-za-gravity-1796023899",
   "https://dev.ua/news/google-blokuie-za-gravity-1796023899",
   "https://dev.ua/news/astrolabe-studio-1796024118",
@@ -1499,7 +1495,11 @@
   "https://www.theverge.com/?p=1054113",
   "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
   "https://techcrunch.com/?p=3197894",
-  "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+  "tg:aioftheday/5655",
+  "https://t.me/aioftheday/5655",
+  "https://dev.ua/news/vidmak-4-glory-to-ukraine",
+  "https://dev.ua/news/vidmak-4-glory-to-ukraine"
  ],
  "recent_titles": [
   "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ",
@@ -1549,15 +1549,6 @@
    "summary": "Амодеи признался, что лично одобрил скачивание 5 миллионов книг с торрентов для обучения Claude\n\nТеперь издатели собираются привлечь главу Anthropic к личной ответственности за нарушение авторских прав.\n\nРанее Anthropic уже согласился выплатить 1.5 миллиарда долларов авторам спираченных книг.\n\nhttps://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
    "date": "2026-12-10T07:10:22+00:00",
    "image": null,
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/samsung-kupuie-za-145-mlrd-kompaniiu-iaka-spetsializuietsia-na-okholodzhenni-tsentriv-obrobky-danykh-dlia-shi-shcho-vidomo-pro-uhodu-1796846942",
-   "title": "Samsung купує за $14,5 млрд компанію, яка спеціалізується на охолодженні центрів обробки даних для ШІ. Що відомо про угоду",
-   "link": "https://dev.ua/news/samsung-kupuie-za-145-mlrd-kompaniiu-iaka-spetsializuietsia-na-okholodzhenni-tsentriv-obrobky-danykh-dlia-shi-shcho-vidomo-pro-uhodu-1796846942",
-   "summary": "Samsung Electronics придбає 100% акцій компанії Modexus Solutions, яка займається розробкою систем охолодження для центрів обробки даних, зокрема — для штучного інтелекту.",
-   "date": "2026-12-10T06:01:00+00:00",
-   "image": "https://dev.ua/storage/images/64/12/36/37/derived/3b738b2c738931a0e7defbe0ff187833.webp",
    "score": 7
   },
   {
@@ -1622,6 +1613,15 @@
    "date": "2026-12-10T14:29:32-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "tg:aioftheday/5655",
+   "title": "Google выпустил две модели для расшифровки речи",
+   "link": "https://t.me/aioftheday/5655",
+   "summary": "Google выпустил две модели для расшифровки речи\n\nGemini Transcribe 1 расшифровывает записи длиной до восьми часов и понимает русский. На записях короче 15 минут модель также отмечает, кто что сказал, даже если в разговоре участвуют до восьми человек.\n\nGemini Transcribe Live 1 распознаёт речь во время звонка. В Google говорят, что улучшили понимание коротких ответов на фоне шума и запись букв и цифр, которые диктует собеседник. \n\nОбеим моделям можно заранее дать словарь из терминов, например названий лекарств.\n\nОбе уже доступны в Google AI Studio и через API. По расчётам Google, час готовой записи обойдётся примерно в 19 центов, а час расшифровки в реальном времени в 38 центов.\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "date": "2026-12-11T06:10:25+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3197744",
