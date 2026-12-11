@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ukrtelekom-proklav-ponad-13-tys-km-optychnykh-linii-u-chotyrokh-rehionakh-ukrainy-1796040011",
-  "https://dev.ua/news/ukrtelekom-proklav-ponad-13-tys-km-optychnykh-linii-u-chotyrokh-rehionakh-ukrainy-1796040011",
-  "https://dev.ua/news/bezmezhnyi-robochyi-den-z-shi-1796040883",
-  "https://dev.ua/news/bezmezhnyi-robochyi-den-z-shi-1796040883",
-  "up-nv-i-nizna-muzicnix-gurtiv-vtratili-kriticnist-comu",
-  "https://ain.ua/2026/11/30/up-nv-i-nizna-muzicnix-gurtiv-vtratili-kriticnist-comu/",
   "https://www.theverge.com/?p=1046293",
   "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
   "https://dev.ua/news/novyi-sposib-reiestratsii-terminaliv-starlink-1796043973",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/nastupnym-krokom-stane-poiava-humanoidnykh-robotiv-komandyr-225-ho-oshp-sprohnozuvav-transformatsiiu-polia-boiu-cherez-shi-ta-robototekhniku",
   "https://dev.ua/news/nastupnym-krokom-stane-poiava-humanoidnykh-robotiv-komandyr-225-ho-oshp-sprohnozuvav-transformatsiiu-polia-boiu-cherez-shi-ta-robototekhniku",
   "deepseek-planuje-viiti-na-birzu-z-ocinkoiu-250-mlrd",
-  "https://ain.ua/2026/12/11/deepseek-planuje-viiti-na-birzu-z-ocinkoiu-250-mlrd/"
+  "https://ain.ua/2026/12/11/deepseek-planuje-viiti-na-birzu-z-ocinkoiu-250-mlrd/",
+  "tg:itcua/60526",
+  "https://t.me/itcua/60526",
+  "https://dev.ua/news/djinni-pidsumky-1796986873",
+  "https://dev.ua/news/djinni-pidsumky-1796986873",
+  "https://dev.ua/news/discord-phoenix-1796988293",
+  "https://dev.ua/news/discord-phoenix-1796988293"
  ],
  "recent_titles": [
-  "🤖 ШІ створює новий тип компаній",
   "🤝 ШІ-агенти різних платформ зможуть об'єднатися",
   "🤖 ШІ погіршив умови праці айтівців",
   "🤖 План Амодеї: як зупинити ШІ-перегони",
@@ -1521,18 +1520,10 @@
   "🤖 ШІ-агент без зайвих інструментів",
   "🚀 DeepSeek готується до IPO",
   "🤖 ШІ тестують на молекулярних структурах",
-  "🤖 Adobe інтегрувала інструменти в ШІ-агенти"
+  "🤖 Adobe інтегрувала інструменти в ШІ-агенти",
+  "🚨 Інженер звільнився з Google через ШІ для зброї"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/inzhener-google-ne-khoche-buduvaty-skynet-1796973903",
-   "title": "Інженер звільнився з Google після 14 років роботи через «божевільну гонку» за самоудосконалюваним ШІ для зброї",
-   "link": "https://dev.ua/news/inzhener-google-ne-khoche-buduvaty-skynet-1796973903",
-   "summary": "Інженер Джеф Клінгнер, який пропрацював у Google 14 років, публічно оголосив про відставку через занепокоєння безпекою штучного інтелекту та темпами його розвитку. У своєму листі про звільнення він заявив, що компанія порушила обіцянку не розробляти ШІ для автономної зброї, а також звернув увагу на ризики створення систем, здатних до рекурсивного самоудосконалення.",
-   "date": "2026-12-11T07:45:00+00:00",
-   "image": "https://dev.ua/storage/images/79/69/97/82/derived/f4d08d96700b1f92cc24ab53a232232f.webp",
-   "score": 7
-  },
   {
    "id": "https://techcrunch.com/?p=3197808",
    "title": "Google engineer resigns over ‘reckless pace of AI development’",
@@ -1541,6 +1532,15 @@
    "date": "2026-12-10T21:14:59+00:00",
    "image": null,
    "score": 7
+  },
+  {
+   "id": "tg:itcua/60526",
+   "title": "Чоловік прийшов до ChatGPT за порадами, як полагодити комп’ютер, а натомість отримав від бота екстрене направлення у швидку через підозру на неврологі",
+   "link": "https://t.me/itcua/60526",
+   "summary": "Чоловік прийшов до ChatGPT за порадами, як полагодити комп’ютер, а натомість отримав від бота екстрене направлення у швидку через підозру на неврологію. Медики в лікарні підтвердили — вийшов рідкісний випадок, коли ШІ врятував здоров’я, хоча його про це навіть не просили. \n\nЗвісно, чат-боти ще не раз вигадають хвороби на рівному місці, та цього разу алгоритм виявився уважнішим за самого власника. Виходить, ШІ може рятувати життя… В тих випадках, коли не намагається знищити людство.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-11T11:32:36+00:00",
+   "image": "https://cdn4.telesco.pe/file/QDvP49eC9N06_t0RRlK8_Sxfy1qKO_Y88XcufQnuMViTka7-GqLxFRIDdvTBxW0irAJcL2C-gMuRwX1V0xrgHyjt7SzUGNV85xkE4NJoQ6wgSegVQKpUFRGkMjnv8_Dt4c8Hc3tjUCL6lu63-xegphDkpaJgOX7WL9pi47fsAdTBRka-5n_TZ-5ZoCCyqa9MIxvKVWaZzrKhKBgcEV_DGNYggdQKJGQYlSDOImR5I2o4ebHX9WJlvtZjpsOSBV5IgLMP4P3VRutwQVATIbj3Hrcz9gB-LQq7PlVkDEv-D5jEkmybfWrfqAGQO0gJSDEeStGxZJ2pdxPFsu7tQew5Nw.jpg",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/u-gemini-v-chrome-zapratsiuvaly-kontekstni-faily-i-avtozapusk-navychok-1796932244",
@@ -1708,5 +1708,5 @@
  "urgent_log": [
   "2026-12-10T14:30:37.585305+00:00"
  ],
- "last_regular": "2026-12-11T09:00:47.062185+00:00"
+ "last_regular": "2026-12-11T12:00:48.319996+00:00"
 }
