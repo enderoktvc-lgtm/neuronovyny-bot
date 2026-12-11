@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1046453",
-  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-  "https://www.theverge.com/?p=1046511",
-  "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
   "https://www.theverge.com/?p=1046451",
   "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
   "https://dev.ua/news/zminy-v-kolyshnomu-infopulse-1796051001",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/finska-vaisala-modernizuie-meteomerezhu-ukrainy-na-16-mln-ievro-dlia-tochnishoho-prohnozuvannia-shtormiv-i-pavodkiv-1797000034",
   "https://dev.ua/news/finska-vaisala-modernizuie-meteomerezhu-ukrainy-na-16-mln-ievro-dlia-tochnishoho-prohnozuvannia-shtormiv-i-pavodkiv-1797000034",
   "https://dev.ua/news/servis-dlia-perevirky-ta-splaty-mainovykh-podatkiv-1796999494",
-  "https://dev.ua/news/servis-dlia-perevirky-ta-splaty-mainovykh-podatkiv-1796999494"
+  "https://dev.ua/news/servis-dlia-perevirky-ta-splaty-mainovykh-podatkiv-1796999494",
+  "https://dev.ua/news/platform-one-kytaitsi-rusnia-1796999721",
+  "https://dev.ua/news/platform-one-kytaitsi-rusnia-1796999721",
+  "kiyivstar-masstabuje-5g-pilot-u-lvovi-kompaniia-rozsirila-pokrittia-u-misti-bils-niz-utrici",
+  "https://ain.ua/2026/12/11/kiyivstar-masstabuje-5g-pilot-u-lvovi-kompaniia-rozsirila-pokrittia-u-misti-bils-niz-utrici/"
  ],
  "recent_titles": [
   "🤖 ШІ погіршив умови праці айтівців",
@@ -1711,15 +1711,6 @@
    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
    "date": "2026-12-10T16:39:55+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
-   "title": "Розробник за допомогою ШІ написав драйвери для 23-річної робочої станції Sun Blade та запустив на ній сучасний Debian",
-   "link": "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
-   "summary": "Розробник із Румунії Богдан Ватра подарував друге життя вінтажній робочій станції Sun Blade 2500 2003 року випуску. За допомогою ШІ-інструментів він створив набір сучасних драйверів для неофіційного порту Debian SPARC64, забезпечив апаратне прискорення графіки для топової відеокарти тих часів та розробив власне графічне середовище у стилі BeOS.",
-   "date": "2026-12-10T15:21:00+00:00",
-   "image": "https://dev.ua/storage/images/58/53/67/79/derived/017600c7a871d1016826331e8035aabb.webp",
    "score": 5
   }
  ],
