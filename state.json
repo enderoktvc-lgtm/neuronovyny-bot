@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/microsoft-prybere-kliient-telnet-iz-maibutnikh-versii-windows-1796019700",
-  "https://dev.ua/news/microsoft-prybere-kliient-telnet-iz-maibutnikh-versii-windows-1796019700",
   "pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics",
   "https://ain.ua/2026/11/27/pridivliajemosia-do-insix-kompanii-norda-dynamics-poglinula-dva-startapi-za-rik-i-rozgliadaje-novi-ma-interviu-z-ceo-norda-dynamics/",
   "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
@@ -1499,7 +1497,9 @@
   "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
   "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
   "https://www.theverge.com/?p=1054113",
-  "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+  "https://techcrunch.com/?p=3197894",
+  "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
  ],
  "recent_titles": [
   "🤖 Anthropic відмовилася від Git через ШІ",
@@ -1720,15 +1720,6 @@
    "summary": "Компанія Anthropic запустила нову сторінку Explore у чат-боті Claude. Вона дає змогу користувачам знаходити «артефакти» (документи, дашборди, невеликі застосунки та інші матеріали, згенеровані за текстовим описом), створені їхніми колегами, та адаптувати їх під власні робочі завдання.",
    "date": "2026-12-10T08:08:00+00:00",
    "image": "https://dev.ua/storage/images/15/39/69/10/derived/90a27d27bbec2b2fe27b128068255634.webp",
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3197455",
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-   "date": "2026-12-10T00:38:14+00:00",
-   "image": null,
    "score": 5
   }
  ],
