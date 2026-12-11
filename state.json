@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1046451",
-  "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-  "https://dev.ua/news/zminy-v-kolyshnomu-infopulse-1796051001",
-  "https://dev.ua/news/zminy-v-kolyshnomu-infopulse-1796051001",
-  "https://dev.ua/news/engineer-service-1796049330",
-  "https://dev.ua/news/engineer-service-1796049330",
   "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
   "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
   "tg:aioftheday/5597",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/platform-one-kytaitsi-rusnia-1796999721",
   "https://dev.ua/news/platform-one-kytaitsi-rusnia-1796999721",
   "kiyivstar-masstabuje-5g-pilot-u-lvovi-kompaniia-rozsirila-pokrittia-u-misti-bils-niz-utrici",
-  "https://ain.ua/2026/12/11/kiyivstar-masstabuje-5g-pilot-u-lvovi-kompaniia-rozsirila-pokrittia-u-misti-bils-niz-utrici/"
+  "https://ain.ua/2026/12/11/kiyivstar-masstabuje-5g-pilot-u-lvovi-kompaniia-rozsirila-pokrittia-u-misti-bils-niz-utrici/",
+  "https://techcrunch.com/?p=3197946",
+  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+  "https://dev.ua/news/epic-games-vypustyla-unreal-engine-59-z-pidtrymkoiu-shi-ahentiv-1797002980",
+  "https://dev.ua/news/epic-games-vypustyla-unreal-engine-59-z-pidtrymkoiu-shi-ahentiv-1797002980",
+  "nimeccina-planuje-vstanoviti-sistemi-dlia-viiavlennia-balistiki-poblizu-ukrayini-shho-pro-ce-vidomo",
+  "https://ain.ua/2026/12/11/nimeccina-planuje-vstanoviti-sistemi-dlia-viiavlennia-balistiki-poblizu-ukrayini-shho-pro-ce-vidomo/"
  ],
  "recent_titles": [
   "🤖 ШІ погіршив умови праці айтівців",
@@ -1588,15 +1588,6 @@
    "score": 6
   },
   {
-   "id": "oboronna-kopaniia-auterion-zalucaje-150-mln-investicii-skilki-droniv-iz-yiyi-texnologiiami-otrimala-ukrayina",
-   "title": "Оборонна компанія Auterion залучає $150 млн інвестицій: скільки дронів із її технологіями отримала Україна",
-   "link": "https://ain.ua/2026/12/10/oboronna-kopaniia-auterion-zalucaje-150-mln-investicii-skilki-droniv-iz-yiyi-texnologiiami-otrimala-ukrayina/",
-   "summary": "Американська оборонна компанія Auterion залучає $150 млн у раунді C з оцінкою $1,75 млрд. Вона розробляє програмне забезпечення для БПЛА з використанням ШІ. Про це повідомили в пресрелізі на сайті компанії. Раунд очолила інвестиційна компанія Valor Equity Partners, за участю 137 Ventures і попередніх інвесторів — Bessemer Venture Partners (очолив раунд B на $130 млн у 2025 році), Lakestar, Mosaic Ventures і Costanoa Ventures. Куди спрямують інвестиції Auterion пропонує виробникам систему керування дронів, яку можна встановлювати на різні моделі дронів. ШІ використовується в Skynode X та Nemyx для донаведення на ціль. Серед продуктів Auterion: AuterionOS — операційна система, що керує виконанням завдань. Skynode X — обладнання, що відповідає за політ, обробку інформації та звʼязок. Nemyx — система об’єднання кількох дронів одночасно. Залучені гроші Auterion спрямує на розширення виробництва в Німеччині та США. Кошти також інвестують у розвиток Auterion Fabric — систему, що обʼєднує автономні транспортні засоби та операторів у різних сферах. Компанія постачає продукцію для Європи та країн-союзників. У січні 2026 року Auterion продемонструвала рій ударних БПЛА за програмою Swarm Forge на полігоні Camp Blanding у США. Один оператор одночасно керував трьома автономними дронами, які уразили три окремі цілі. Співпраця з Україною У лютому 2026 року Auterion створила спільне підприємство з українською Airlogix для виробництва ударних безпілотних систем у Німеччині. За контрактом, проф",
-   "date": "2026-12-10T18:00:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-10/SExhm72bXXEPOds9AlwO0Ot1VYcwB5Ioeiwi4EDe.webp",
-   "score": 6
-  },
-  {
    "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
    "title": "New updates to SynthID Detector",
    "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -1612,15 +1603,6 @@
    "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg . \"Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,\" Huang's prepared remarks say. The new framework will give Nvidia \"visibility into where every system is and who is using it,\" according … Read the full story at The Verge.",
    "date": "2026-12-10T16:28:16-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/10-holovnykh-insaitiv-vid-ai-lida-osvitnoi-ekosystemy-mriia-1796917154",
-   "title": "«Заборонити дітям ChatGPT неможливо». Як у «Мрії» хочуть перехитрити школярів за допомогою ШІ",
-   "link": "https://dev.ua/news/10-holovnykh-insaitiv-vid-ai-lida-osvitnoi-ekosystemy-mriia-1796917154",
-   "summary": "У свіжому випуску подкасту «ШО по ШІ» ведучі — СЕО dev.ua Стас Юрасов, ШІ-апологет Олексій Мінаков та COO UCloud Сергій Колесниченко — поспілкувалися з Дмитром Войтахом, керівником напряму штучного інтелекту в державній освітній екосистемі «Мрія».",
-   "date": "2026-12-10T15:49:00+00:00",
-   "image": "https://dev.ua/storage/images/27/84/55/81/derived/7b15f37145a9b2001c686dfeb32743d4.webp",
    "score": 6
   },
   {
