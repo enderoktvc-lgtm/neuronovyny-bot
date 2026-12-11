@@ -1502,7 +1502,6 @@
   "https://openai.com/business/customer-stories/mozilla-firefox-security"
  ],
  "recent_titles": [
-  "🤖 ШІ погіршив умови праці айтівців",
   "🤖 План Амодеї: як зупинити ШІ-перегони",
   "🤖 Відставання ШІ від Microsoft — це свідомий вибір",
   "⚖️ New York Times позивається до ШІ-підрозділу Маска",
@@ -1521,18 +1520,10 @@
   "🤖 ШІ тестують на молекулярних структурах",
   "🤖 Adobe інтегрувала інструменти в ШІ-агенти",
   "🚨 Інженер звільнився з Google через ШІ для зброї",
-  "🇺🇸 США хочуть знати, хто завантажує китайські ШІ-моделі"
+  "🇺🇸 США хочуть знати, хто завантажує китайські ШІ-моделі",
+  "👓 Google запустила у продаж розумні окуляри з Gemini"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5658",
-   "title": "Gemini переехал в очки: Google начала продажи моделей с камерой и переводчиком",
-   "link": "https://t.me/aioftheday/5658",
-   "summary": "Gemini переехал в очки: Google начала продажи моделей с камерой и переводчиком\n\nGoogle вывела умные очки с Gemini в розницу. Они переводят речь и надписи, подсказывают маршрут через Google Maps, снимают видео и работают с Gmail, календарём и Keep.\n\nОправы выпускают Warby Parker и Gentle Monster, цены начинаются от $395. Функции у коллекций одинаковые, а главный барьер остаётся прежним: камера и микрофоны находятся на лице весь день.\n\n🔗 Читать: https://shareai.space/blog/2026/gemini-pereehal-v-ochki-google-nachala-prodazhi-modeley-s-ka",
-   "date": "2026-12-11T17:37:27+00:00",
-   "image": "https://cdn4.telesco.pe/file/TUEnowJ6iJT0UlAWLCilTpYhTuEkQGAXEZpXMi7L1F4jJ7EVH0VJFvFBjDfcfnaLf4FHxObkzPWvhvIfTaXLksN8ORf3eFbGp2uDCwA7s0yOqH9w2lC54BVruA_blEuBN_88L_fmyD-4lJdeYfGL_CHzJX1NpNkaDyE12K2cV7rKrjuAs-Hn8GRwUuqh_llfQ7FWt4hnYWVgTdiwS8Y6JZfVo4zCCj0z0AhqgN6-VjcASU1U2TMCD3-5m-Yi3mp_JX0FH3RdfdgqGKEIaQmPDNyq_bZ9DPDSWqdddeXRxrrFM09MCKp6QArOtBZ08x0UoAE9WhT8F5V2zA_QHzdQuw.jpg",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
    "title": "Nvidia змінює свою бізнес-модель, щоб зупинити контрабанду ШІ-чипів",
@@ -1706,5 +1697,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-11T15:00:49.717152+00:00"
+ "last_regular": "2026-12-11T18:00:44.527307+00:00"
 }
