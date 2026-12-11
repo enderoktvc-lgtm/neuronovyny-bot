@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/bloheram-treba-bude-vesty-kontent-ukrainskoiu-1796028101",
-  "https://dev.ua/news/bloheram-treba-bude-vesty-kontent-ukrainskoiu-1796028101",
   "tg:itcua/60497",
   "https://t.me/itcua/60497",
   "tg:itcua/60498",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/u-gemini-v-chrome-zapratsiuvaly-kontekstni-faily-i-avtozapusk-navychok-1796932244",
   "https://dev.ua/news/u-gemini-v-chrome-zapratsiuvaly-kontekstni-faily-i-avtozapusk-navychok-1796932244",
   "anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude",
-  "https://ain.ua/2026/12/10/anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude/"
+  "https://ain.ua/2026/12/10/anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude/",
+  "https://dev.ua/news/epic-games-onovyla-litsenziiu-unreal-engine-59",
+  "https://dev.ua/news/epic-games-onovyla-litsenziiu-unreal-engine-59"
  ],
  "recent_titles": [
   "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ",
@@ -1711,15 +1711,6 @@
    "summary": "29,3% українців мають намір використовувати ШІ для пошуку новорічних подарунків на свята.",
    "date": "2026-12-10T10:25:00+00:00",
    "image": "https://dev.ua/storage/images/72/35/18/35/derived/8c912507814f0c29df42734546e7e156.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417",
-   "title": "У Claude з’явилася сторінка Explore для пошуку та адаптації артефактів колег",
-   "link": "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417",
-   "summary": "Компанія Anthropic запустила нову сторінку Explore у чат-боті Claude. Вона дає змогу користувачам знаходити «артефакти» (документи, дашборди, невеликі застосунки та інші матеріали, згенеровані за текстовим описом), створені їхніми колегами, та адаптувати їх під власні робочі завдання.",
-   "date": "2026-12-10T08:08:00+00:00",
-   "image": "https://dev.ua/storage/images/15/39/69/10/derived/90a27d27bbec2b2fe27b128068255634.webp",
    "score": 5
   }
  ],
