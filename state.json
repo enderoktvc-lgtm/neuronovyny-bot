@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/softserve-komanda-robotics-1796054540",
-  "https://dev.ua/news/softserve-komanda-robotics-1796054540",
-  "rockstar-vipustila-velike-onovlennia-dlia-gta-6-shho-vipravili",
-  "https://ain.ua/2026/11/30/rockstar-vipustila-velike-onovlennia-dlia-gta-6-shho-vipravili/",
   "https://techcrunch.com/?p=3193146",
   "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
   "https://dev.ua/news/thefourthlaw-zapuskaie-oplachuvanu-ml-internaturu-1796057096",
@@ -1499,10 +1495,13 @@
   "tg:aioftheday/5658",
   "https://t.me/aioftheday/5658",
   "https://openai.com/business/customer-stories/mozilla-firefox-security",
-  "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "https://www.theverge.com/?p=1054987",
+  "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "https://www.technologyreview.com/?p=1152208",
+  "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
  ],
  "recent_titles": [
-  "🤖 План Амодеї: як зупинити ШІ-перегони",
   "🤖 Відставання ШІ від Microsoft — це свідомий вибір",
   "⚖️ New York Times позивається до ШІ-підрозділу Маска",
   "💣 ШІ допоміг створити реальну вибухівку",
@@ -1521,7 +1520,8 @@
   "🤖 Adobe інтегрувала інструменти в ШІ-агенти",
   "🚨 Інженер звільнився з Google через ШІ для зброї",
   "🇺🇸 США хочуть знати, хто завантажує китайські ШІ-моделі",
-  "👓 Google запустила у продаж розумні окуляри з Gemini"
+  "👓 Google запустила у продаж розумні окуляри з Gemini",
+  "🎥 OpenAI випустила модель GPT-6.3 Astra"
  ],
  "queue": [
   {
@@ -1624,6 +1624,15 @@
    "score": 6
   },
   {
+   "id": "https://www.technologyreview.com/?p=1152208",
+   "title": "Why dim software factories are the way forward",
+   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching. The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overhauled its entire factory system, moving from building for volume and fixing what broke to getting it right the first time, with no rework required. Quality wasn’t a tax on speed; it was the source of it. Software is facing similar challenges with coding agents. A study published by the National Bureau of Economic Research found that after developers adopted autonomous agents, lines of code rose 2,450% while releases rose just 30%. We’ve gotten very good at producing code with AI, but haven’t figured out how to ship it with confidence. A typical response to ensuring code is ready to ship is having a “human in the loop” to check it. Many business leaders I talk to still require a human to review every line of code, and some regulations mandate it. But when AI agents create 10 or 100 times the code, reviewers can’t read everything, and they start deferring to AI to check it for them. In Wharton research , participants followed AI’s advice 93% of the time when it was right and still follow",
+   "date": "2026-12-11T18:23:07+00:00",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+   "score": 5
+  },
+  {
    "id": "https://techcrunch.com/?p=3197947",
    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
@@ -1685,17 +1694,10 @@
    "date": "2026-12-11T00:00:00+00:00",
    "image": null,
    "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3197744",
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-   "date": "2026-12-10T18:49:39+00:00",
-   "image": null,
-   "score": 5
   }
  ],
- "urgent_log": [],
+ "urgent_log": [
+  "2026-12-11T19:00:44.713178+00:00"
+ ],
  "last_regular": "2026-12-11T18:00:44.527307+00:00"
 }
