@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/chornyi-zhovten-u-kiberbezpetsi-1796042287",
-  "https://dev.ua/news/chornyi-zhovten-u-kiberbezpetsi-1796042287",
-  "geografiia-raketnix-udariv-zvuzilasia-ale-xarkiv-ta-dnipro-pid-shhodennimi-udarami-rosiiski-ataki-za-23-29-listopada-analitika-minos",
-  "https://ain.ua/2026/11/30/geografiia-raketnix-udariv-zvuzilasia-ale-xarkiv-ta-dnipro-pid-shhodennimi-udarami-rosiiski-ataki-za-23-29-listopada-analitika-minos/",
-  "tg:aioftheday/5596",
-  "https://t.me/aioftheday/5596",
   "https://techcrunch.com/?p=3192935",
   "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
   "https://www.technologyreview.com/?p=1148915",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
   "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
   "https://dev.ua/news/mova-shi-1796909592",
-  "https://dev.ua/news/mova-shi-1796909592"
+  "https://dev.ua/news/mova-shi-1796909592",
+  "https://dev.ua/news/kilkist-korystuvachiv-5g-vid-vodafone-u-kyievi-siahnula-1-miliona-a-zahalom-po-ukraini-2-milioniv-1796993280",
+  "https://dev.ua/news/kilkist-korystuvachiv-5g-vid-vodafone-u-kyievi-siahnula-1-miliona-a-zahalom-po-ukraini-2-milioniv-1796993280",
+  "https://dev.ua/news/100-broniuvannia-v-obmin-na-mobilizatsiiu-pratsivnykiv-1796990971",
+  "https://dev.ua/news/100-broniuvannia-v-obmin-na-mobilizatsiiu-pratsivnykiv-1796990971",
+  "pasportni-dani-princa-garri-megan-markl-i-sema-altmana-mogli-potrapiti-u-vitik-shho-vidomo",
+  "https://ain.ua/2026/12/11/pasportni-dani-princa-garri-megan-markl-i-sema-altmana-mogli-potrapiti-u-vitik-shho-vidomo/"
  ],
  "recent_titles": [
   "🤝 ШІ-агенти різних платформ зможуть об'єднатися",
@@ -1702,15 +1702,6 @@
    "summary": "Розробник із Румунії Богдан Ватра подарував друге життя вінтажній робочій станції Sun Blade 2500 2003 року випуску. За допомогою ШІ-інструментів він створив набір сучасних драйверів для неофіційного порту Debian SPARC64, забезпечив апаратне прискорення графіки для топової відеокарти тих часів та розробив власне графічне середовище у стилі BeOS.",
    "date": "2026-12-10T15:21:00+00:00",
    "image": "https://dev.ua/storage/images/58/53/67/79/derived/017600c7a871d1016826331e8035aabb.webp",
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3197219",
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-   "date": "2026-12-10T13:00:00+00:00",
-   "image": null,
    "score": 5
   }
  ],
