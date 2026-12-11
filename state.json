@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/nuvacore-1796047221",
-  "https://dev.ua/news/nuvacore-1796047221",
-  "https://dev.ua/news/shakhraistvo-na-it-spivbesidi-1796046278",
-  "https://dev.ua/news/shakhraistvo-na-it-spivbesidi-1796046278",
   "motanka-vc-rozkrila-svoiu-persu-investiciiu-neiu-stala-pai-defence",
   "https://ain.ua/2026/11/30/motanka-vc-rozkrila-svoiu-persu-investiciiu-neiu-stala-pai-defence/",
   "https://dev.ua/news/hendyrektor-anthropic-dario-amodei-predstavyv-plan-obmezhennia-shvydkosti-1796049849",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/shi-vyiavliatyme-ludomaniv-v-ukraini-1796995962",
   "https://dev.ua/news/shi-vyiavliatyme-ludomaniv-v-ukraini-1796995962",
   "https://dev.ua/news/gitlab-prykhovani-instruktsii-1796994068",
-  "https://dev.ua/news/gitlab-prykhovani-instruktsii-1796994068"
+  "https://dev.ua/news/gitlab-prykhovani-instruktsii-1796994068",
+  "tg:aioftheday/5657",
+  "https://t.me/aioftheday/5657",
+  "https://dev.ua/news/tymchasovyi-zakhyst-u-krainakh-yes-1796997304",
+  "https://dev.ua/news/tymchasovyi-zakhyst-u-krainakh-yes-1796997304"
  ],
  "recent_titles": [
   "🤝 ШІ-агенти різних платформ зможуть об'єднатися",
@@ -1524,6 +1524,15 @@
   "🚨 Інженер звільнився з Google через ШІ для зброї"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5657",
+   "title": "В США хотят знать имена всех, кто скачивает китайские AI-модели",
+   "link": "https://t.me/aioftheday/5657",
+   "summary": "В США хотят знать имена всех, кто скачивает китайские AI-модели\n\nВ Палату представителей внесли TRACE Act. Законопроект обяжет площадки вроде Hugging Face и GitHub регистрировать пользователей перед скачиванием определённых AI-моделей из Китая и других стран, которые США считают противниками. Авторы объясняют это борьбой с хакерами, использующими открытые модели для атак. \n\nЕсли закон примут, то перед скачиванием нужно будет указать имя, страну, подтверждённые email и телефон, а также организацию, от имени которой вы действуете, если такая есть. Каждое скачивание будет регистрироваться с указанием времени и IP-адреса. Штраф за ложные сведения — 10 тысяч долларов.\n\nhttps://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+   "date": "2026-12-11T14:23:17+00:00",
+   "image": null,
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
    "title": "Nvidia змінює свою бізнес-модель, щоб зупинити контрабанду ШІ-чипів",
@@ -1732,8 +1741,6 @@
    "score": 5
   }
  ],
- "urgent_log": [
-  "2026-12-10T14:30:37.585305+00:00"
- ],
+ "urgent_log": [],
  "last_regular": "2026-12-11T12:00:48.319996+00:00"
 }
