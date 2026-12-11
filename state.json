@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60496",
-  "https://t.me/itcua/60496",
-  "https://dev.ua/news/rsa-2048-1796026263",
-  "https://dev.ua/news/rsa-2048-1796026263",
-  "https://dev.ua/news/khakery-atakuvaly-ukrainskykh-derzhsluzhbovtsiv-1796026403",
-  "https://dev.ua/news/khakery-atakuvaly-ukrainskykh-derzhsluzhbovtsiv-1796026403",
-  "autonomous-weapons",
-  "https://ain.ua/2026/11/27/autonomous-weapons/",
   "https://dev.ua/news/bloheram-treba-bude-vesty-kontent-ukrainskoiu-1796028101",
   "https://dev.ua/news/bloheram-treba-bude-vesty-kontent-ukrainskoiu-1796028101",
   "tg:itcua/60497",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/grand-theft-auto-vi-stala-hroiu-roku-na-the-game-awards-2026-i-zdobula-sim-nahorod-1796970269",
   "https://dev.ua/news/grand-theft-auto-vi-stala-hroiu-roku-na-the-game-awards-2026-i-zdobula-sim-nahorod-1796970269",
   "https://dev.ua/news/u-rf-khochut-buduvaty-pidzemni-data-tsentry-sudnoho-dnia-v-arktychnykh-vuhilnykh-shakhtakh-pislia-udariv-ukrainskykh-droniv-1796971867",
-  "https://dev.ua/news/u-rf-khochut-buduvaty-pidzemni-data-tsentry-sudnoho-dnia-v-arktychnykh-vuhilnykh-shakhtakh-pislia-udariv-ukrainskykh-droniv-1796971867"
+  "https://dev.ua/news/u-rf-khochut-buduvaty-pidzemni-data-tsentry-sudnoho-dnia-v-arktychnykh-vuhilnykh-shakhtakh-pislia-udariv-ukrainskykh-droniv-1796971867",
+  "https://techcrunch.com/?p=3197921",
+  "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  "https://dev.ua/news/inzhener-google-ne-khoche-buduvaty-skynet-1796973903",
+  "https://dev.ua/news/inzhener-google-ne-khoche-buduvaty-skynet-1796973903",
+  "https://dev.ua/news/u-gemini-v-chrome-zapratsiuvaly-kontekstni-faily-i-avtozapusk-navychok-1796932244",
+  "https://dev.ua/news/u-gemini-v-chrome-zapratsiuvaly-kontekstni-faily-i-avtozapusk-navychok-1796932244",
+  "anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude",
+  "https://ain.ua/2026/12/10/anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude/"
  ],
  "recent_titles": [
   "🚨 Головний науковець OpenAI боїться неконтрольованого ШІ",
@@ -1525,6 +1525,15 @@
  ],
  "queue": [
   {
+   "id": "https://dev.ua/news/inzhener-google-ne-khoche-buduvaty-skynet-1796973903",
+   "title": "Інженер звільнився з Google після 14 років роботи через «божевільну гонку» за самоудосконалюваним ШІ для зброї",
+   "link": "https://dev.ua/news/inzhener-google-ne-khoche-buduvaty-skynet-1796973903",
+   "summary": "Інженер Джеф Клінгнер, який пропрацював у Google 14 років, публічно оголосив про відставку через занепокоєння безпекою штучного інтелекту та темпами його розвитку. У своєму листі про звільнення він заявив, що компанія порушила обіцянку не розробляти ШІ для автономної зброї, а також звернув увагу на ризики створення систем, здатних до рекурсивного самоудосконалення.",
+   "date": "2026-12-11T07:45:00+00:00",
+   "image": "https://dev.ua/storage/images/79/69/97/82/derived/f4d08d96700b1f92cc24ab53a232232f.webp",
+   "score": 7
+  },
+  {
    "id": "https://techcrunch.com/?p=3197808",
    "title": "Google engineer resigns over ‘reckless pace of AI development’",
    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
@@ -1541,6 +1550,15 @@
    "date": "2026-12-10T08:35:00+00:00",
    "image": "https://dev.ua/storage/images/21/17/16/08/derived/2500559cc012277cdab2aa0823c7818f.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/u-gemini-v-chrome-zapratsiuvaly-kontekstni-faily-i-avtozapusk-navychok-1796932244",
+   "title": "У Gemini в Chrome запрацювали контекстні файли й автозапуск навичок",
+   "link": "https://dev.ua/news/u-gemini-v-chrome-zapratsiuvaly-kontekstni-faily-i-avtozapusk-navychok-1796932244",
+   "summary": "Google випустила три оновлення для навичок (skills) у Gemini в Chrome — інструменту для автоматизації повторюваних задач у браузері. Нові функції додають підтримку довідкових файлів, розмовне створення сценаріїв та автоматичне застосування навичок під контекст відкритої сторінки.",
+   "date": "2026-12-11T07:33:00+00:00",
+   "image": "https://dev.ua/storage/images/17/92/92/36/derived/170da285d3b96eef130e98e6717176bb.webp",
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3197785",
@@ -1604,6 +1622,15 @@
    "date": "2026-12-10T14:29:32-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude",
+   "title": "Anthropic запустила каталог Explore для обміну ШІ-інструментами Claude: як він працює",
+   "link": "https://ain.ua/2026/12/10/anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude/",
+   "summary": "Anthropic запустила в Claude новий розділ Explore, де співробітники компаній можуть знаходити інструменти, створені їхніми колегами за допомогою штучного інтелекту. Про це повідомили в компанії. Explore працює з так званими артефактами (Artifacts) — інтерактивними інструментами, які можна створювати в Claude за допомогою текстових запитів без написання коду. Наприклад, це можуть бути дашборди для аналізу даних, калькулятори цін, трекери завдань або інші невеликі застосунки. Як працює Explore Новий розділ дозволяє працівникам компаній знаходити інструменти, якими поділилися їхні колеги, та використовувати їх для власної роботи. Раніше такі інструменти зазвичай залишалися доступними лише авторам або людям, яким вони безпосередньо надіслали посилання. Через це різні команди могли створювати однакові застосунки, не знаючи про вже готові рішення. Тепер співробітники можуть відкрити Explore, знайти потрібний інструмент і скористатися ним або натиснути Make your own, щоб створити приватну копію та змінити її за допомогою Claude. Наприклад, якщо одна команда створила трекер завдань, інша зможе скопіювати його, змінити етапи роботи чи додати додаткові погодження. Адміністратори компаній також можуть закріплювати найкорисніші артефакти у верхній частині сторінки, щоб співробітникам було легше їх знаходити. Що доступно звичайним користувачам Крім корпоративної версії, Anthropic запустила публічний Explore. На цій сторінці зібрані приклади інструментів, створених співробітниками Anthropi",
+   "date": "2026-12-11T09:40:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-10/ePY7tIEP6CaqDcTKpylmH9ib9lnLiDvgIP9Hi0zl.webp",
+   "score": 5
   },
   {
    "id": "tg:aioftheday/5655",
