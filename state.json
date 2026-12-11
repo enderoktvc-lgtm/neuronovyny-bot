@@ -1,19 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/giraffe-v-ukraini-1796031367",
-  "https://dev.ua/news/giraffe-v-ukraini-1796031367",
-  "https://dev.ua/news/retn-1796030808",
-  "https://dev.ua/news/retn-1796030808",
-  "https://dev.ua/news/global-optic-backbone-1796029805",
-  "https://dev.ua/news/global-optic-backbone-1796029805",
-  "rheinmetall-moze-vidmovitisia-vid-zavodu-155-mm-bojepripasiv-v-ukrayini",
-  "https://ain.ua/2026/11/30/rheinmetall-moze-vidmovitisia-vid-zavodu-155-mm-bojepripasiv-v-ukrayini/",
-  "tg:aioftheday/5595",
-  "https://t.me/aioftheday/5595",
-  "tg:itcua/60502",
-  "https://t.me/itcua/60502",
-  "https://www.technologyreview.com/?p=1149877",
-  "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
   "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182",
   "https://dev.ua/news/chomu-kupleni-pidpysky-na-ai-instrumenty-shche-ne-oznachaiut-zrostannia-produktyvnosti-biznesu-1796033182",
   "https://dev.ua/news/pawell-battery-napivtverdotilni-akumuliatory-1796033880",
@@ -1499,7 +1485,21 @@
   "https://dev.ua/news/nrk-shi-1796981465",
   "https://dev.ua/news/nrk-shi-1796981465",
   "https://dev.ua/news/ukrainskyi-startap-abitly-zapustyv-mcp-server-dlia-analizu-danykh-pro-vstup-do-vyshiv-cherez-chatgpt-i-claude-1796972454",
-  "https://dev.ua/news/ukrainskyi-startap-abitly-zapustyv-mcp-server-dlia-analizu-danykh-pro-vstup-do-vyshiv-cherez-chatgpt-i-claude-1796972454"
+  "https://dev.ua/news/ukrainskyi-startap-abitly-zapustyv-mcp-server-dlia-analizu-danykh-pro-vstup-do-vyshiv-cherez-chatgpt-i-claude-1796972454",
+  "tg:aioftheday/5656",
+  "https://t.me/aioftheday/5656",
+  "https://dev.ua/news/kyivstar-masshtabuie-5g-pilot-u-lvovi-1796983896",
+  "https://dev.ua/news/kyivstar-masshtabuie-5g-pilot-u-lvovi-1796983896",
+  "https://dev.ua/news/ai-v-rekrutynhu-de-prokhodyt-mezha-mizh-avtomatyzatsiieiu-ta-vytokom-personalnykh-danykh-1796984108",
+  "https://dev.ua/news/ai-v-rekrutynhu-de-prokhodyt-mezha-mizh-avtomatyzatsiieiu-ta-vytokom-personalnykh-danykh-1796984108",
+  "https://dev.ua/news/yevrokomisiia-vydilyt-35-mln-ievro-na-hranty-dlia-oboronnykh-startapiv-ukrainy-ta-yes-cherez-klaster-brave1-1796979792",
+  "https://dev.ua/news/yevrokomisiia-vydilyt-35-mln-ievro-na-hranty-dlia-oboronnykh-startapiv-ukrainy-ta-yes-cherez-klaster-brave1-1796979792",
+  "https://dev.ua/news/naim-c-level-v-ukrainske-it-pid-chas-viiny-chomu-cto-ta-cmo-shukaiut-misiatsiamy-i-iak-tse-pryskoryty-1796982646",
+  "https://dev.ua/news/naim-c-level-v-ukrainske-it-pid-chas-viiny-chomu-cto-ta-cmo-shukaiut-misiatsiamy-i-iak-tse-pryskoryty-1796982646",
+  "https://dev.ua/news/d3-prodav-chastku-v-swarmer-1796982449",
+  "https://dev.ua/news/d3-prodav-chastku-v-swarmer-1796982449",
+  "shho-pro-ukrayinsku-oboronku-xocut-znati-za-kordonom-golovne-z-vebinaru-slova-tech-pr-i-molfar-intelligence",
+  "https://ain.ua/2026/12/11/shho-pro-ukrayinsku-oboronku-xocut-znati-za-kordonom-golovne-z-vebinaru-slova-tech-pr-i-molfar-intelligence/"
  ],
  "recent_titles": [
   "🤖 ШІ створює новий тип компаній",
@@ -1615,6 +1615,15 @@
    "score": 6
   },
   {
+   "id": "https://dev.ua/news/ai-v-rekrutynhu-de-prokhodyt-mezha-mizh-avtomatyzatsiieiu-ta-vytokom-personalnykh-danykh-1796984108",
+   "title": "AI в рекрутингу: де проходить межа між автоматизацією та витоком персональних даних",
+   "link": "https://dev.ua/news/ai-v-rekrutynhu-de-prokhodyt-mezha-mizh-avtomatyzatsiieiu-ta-vytokom-personalnykh-danykh-1796984108",
+   "summary": "Ще кілька років тому в резюме писали «впевнений користувач Google-пакета». Сьогодні так само звично звучить «вміє працювати з AI». Штучним інтелектом користуються майже всі: маркетологи, фінансисти, розробники і, звісно, ми, рекрутери.",
+   "date": "2026-12-11T10:16:00+00:00",
+   "image": "https://dev.ua/storage/images/10/96/12/77/derived/f95df2ab4007d0e40fed0da8399dc14e.webp",
+   "score": 5
+  },
+  {
    "id": "anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude",
    "title": "Anthropic запустила каталог Explore для обміну ШІ-інструментами Claude: як він працює",
    "link": "https://ain.ua/2026/12/10/anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude/",
@@ -1693,15 +1702,6 @@
    "summary": "Столичний універмаг ЦУМ Київ представив новий онлайн-сервіс віртуальної примірки одягу на базі штучного інтелекту. Інструмент дає змогу покупцям протестувати, як виглядатимуть речі з асортименту на їхній фігурі, ще до оформлення замовлення.",
    "date": "2026-12-10T11:16:00+00:00",
    "image": "https://dev.ua/storage/images/27/21/37/48/derived/6112db754d1fc9780dcfced8cdebd3ec.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/maizhe-30-ukraintsiv-planuiut-vykorystovuvaty-shi-dlia-poshuku-novorichnykh-podarunkiv-shcho-shche-kazhe-doslidzhennia-deloitte-ukraine-1796897941",
-   "title": "Майже 30% українців планують використовувати ШІ для пошуку новорічних подарунків. Що ще каже дослідження Deloitte Ukraine",
-   "link": "https://dev.ua/news/maizhe-30-ukraintsiv-planuiut-vykorystovuvaty-shi-dlia-poshuku-novorichnykh-podarunkiv-shcho-shche-kazhe-doslidzhennia-deloitte-ukraine-1796897941",
-   "summary": "29,3% українців мають намір використовувати ШІ для пошуку новорічних подарунків на свята.",
-   "date": "2026-12-10T10:25:00+00:00",
-   "image": "https://dev.ua/storage/images/72/35/18/35/derived/8c912507814f0c29df42734546e7e156.webp",
    "score": 5
   }
  ],
