@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1046293",
-  "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-  "https://dev.ua/news/novyi-sposib-reiestratsii-terminaliv-starlink-1796043973",
-  "https://dev.ua/news/novyi-sposib-reiestratsii-terminaliv-starlink-1796043973",
   "https://dev.ua/news/chornyi-zhovten-u-kiberbezpetsi-1796042287",
   "https://dev.ua/news/chornyi-zhovten-u-kiberbezpetsi-1796042287",
   "geografiia-raketnix-udariv-zvuzilasia-ale-xarkiv-ta-dnipro-pid-shhodennimi-udarami-rosiiski-ataki-za-23-29-listopada-analitika-minos",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/djinni-pidsumky-1796986873",
   "https://dev.ua/news/djinni-pidsumky-1796986873",
   "https://dev.ua/news/discord-phoenix-1796988293",
-  "https://dev.ua/news/discord-phoenix-1796988293"
+  "https://dev.ua/news/discord-phoenix-1796988293",
+  "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
+  "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
+  "https://dev.ua/news/mova-shi-1796909592",
+  "https://dev.ua/news/mova-shi-1796909592"
  ],
  "recent_titles": [
   "🤝 ШІ-агенти різних платформ зможуть об'єднатися",
@@ -1524,6 +1524,15 @@
   "🚨 Інженер звільнився з Google через ШІ для зброї"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
+   "title": "Nvidia змінює свою бізнес-модель, щоб зупинити контрабанду ШІ-чипів",
+   "link": "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
+   "summary": "Компанія Nvidia залишатиметься власником новітніх систем на базі чипів Vera Rubin протягом усього терміну їхньої служби і передаватиме їх регіональним хмарним провайдерам лише в експлуатацію без права перепродажу. Нова модель передбачає фізичні інспекції, розкриття кінцевих користувачів і запуск телеметрії для відстеження локації кожного графічного процесора.",
+   "date": "2026-12-11T12:20:00+00:00",
+   "image": "https://dev.ua/storage/images/26/72/79/12/derived/1f007393baf07a3468299615be8239cb.webp",
+   "score": 7
+  },
   {
    "id": "https://techcrunch.com/?p=3197808",
    "title": "Google engineer resigns over ‘reckless pace of AI development’",
