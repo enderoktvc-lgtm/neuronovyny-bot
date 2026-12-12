@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/gta-vi-pc-master-race",
-  "https://dev.ua/news/gta-vi-pc-master-race",
   "https://dev.ua/news/ukrainskyi-veteran-vyviv-na-rynok-prystrii-iakyi-heneruie-bud-iaki-radiochastotni-syhnaly-shchob-zaplutaty-voroha-yak-pratsiuie-mockingbird-1796104022",
   "https://dev.ua/news/ukrainskyi-veteran-vyviv-na-rynok-prystrii-iakyi-heneruie-bud-iaki-radiochastotni-syhnaly-shchob-zaplutaty-voroha-yak-pratsiuie-mockingbird-1796104022",
   "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060",
@@ -1499,10 +1497,11 @@
   "https://techcrunch.com/?p=3198263",
   "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
   "https://www.theverge.com/?p=1055225",
-  "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+  "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "https://techcrunch.com/?p=3198240",
+  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
  ],
  "recent_titles": [
-  "🤖 ChatGPT дав ШІ-агентам власні email-адреси",
   "🪐 ШІ знайшов нову карликову планету",
   "🛰 ШІ вперше збив реактивний дрон у лоб",
   "🧠 Meta випустила ШІ-модель для читання думок",
@@ -1521,7 +1520,8 @@
   "🚫 Nvidia триматиме нові чипи у власній власності",
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
   "📉 ШІ скорочує вакансії розробників і тестувальників",
-  "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США"
+  "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
+  "⚖️ Експрацівники OpenAI та Anthropic закликають пригальмувати ШІ"
  ],
  "queue": [
   {
@@ -1564,5 +1564,5 @@
  "urgent_log": [
   "2026-12-11T19:00:44.713178+00:00"
  ],
- "last_regular": "2026-12-12T15:00:49.688378+00:00"
+ "last_regular": "2026-12-12T18:00:43.716507+00:00"
 }
