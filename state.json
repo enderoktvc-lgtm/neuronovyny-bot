@@ -1658,15 +1658,6 @@
    "date": "2026-12-11T06:10:25+00:00",
    "image": null,
    "score": 5
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-   "date": "2026-12-11T00:00:00+00:00",
-   "image": null,
-   "score": 5
   }
  ],
  "urgent_log": [
