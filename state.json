@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1046922",
-  "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
   "https://openai.com/index/people-must-remain-in-control-of-the-future",
   "https://openai.com/index/people-must-remain-in-control-of-the-future",
   "https://techcrunch.com/?p=3192448",
@@ -1499,7 +1497,9 @@
   "tg:aioftheday/5660",
   "https://t.me/aioftheday/5660",
   "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345",
-  "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345"
+  "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345",
+  "https://dev.ua/news/khuanhu-ne-doviriaiut-1797069671",
+  "https://dev.ua/news/khuanhu-ne-doviriaiut-1797069671"
  ],
  "recent_titles": [
   "💣 ШІ допоміг створити реальну вибухівку",
@@ -1524,6 +1524,15 @@
   "🔍 ШІ підганяє результати пошуку під власні здогадки"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/khuanhu-ne-doviriaiut-1797069671",
+   "title": "Американські конгресмени закликають Хуанга піти з посади CEO Nvidia. Тепер у них є запитання й до адміністрації Трампа",
+   "link": "https://dev.ua/news/khuanhu-ne-doviriaiut-1797069671",
+   "summary": "«Бувають дні, коли від цієї роботи нудить», — так один з американських конгресменів відреагував на черговий допит CEO Nvidia Дженсена Хуанга. Після засекречених слухань представники і Демократичної, і Республіканської партій заявили, що Хуанг не має залишатися на чолі Nvidia. Наразі у законодавців виникає дедалі більше запитань як до керівництва Nvidia, так і до адміністрації Дональда Трампа.",
+   "date": "2026-12-12T10:26:00+00:00",
+   "image": "https://dev.ua/storage/images/60/59/50/34/derived/0f3caf7c158fb6e25d8dab98303839f9.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345",
    "title": "AI на ринку праці 2027–2032: кого замінять алгоритми, чому падає попит на кодинг і які навички рятують кар'єру",
