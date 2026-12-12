@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1150179",
-  "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
   "https://openai.com/business/customer-stories/netomi-2026",
   "https://openai.com/business/customer-stories/netomi-2026",
   "https://openai.com/business/customer-stories/smart-biz-it-dots",
@@ -1499,10 +1497,11 @@
   "https://techcrunch.com/?p=3198032",
   "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
   "ci-je-ukrayina-maibutnim-xabom-dlia-zelenogo-vodniu-ta-biometanu-dlia-jes",
-  "https://ain.ua/2026/12/11/ci-je-ukrayina-maibutnim-xabom-dlia-zelenogo-vodniu-ta-biometanu-dlia-jes/"
+  "https://ain.ua/2026/12/11/ci-je-ukrayina-maibutnim-xabom-dlia-zelenogo-vodniu-ta-biometanu-dlia-jes/",
+  "https://dev.ua/news/gpt-63-astra-1797063683",
+  "https://dev.ua/news/gpt-63-astra-1797063683"
  ],
  "recent_titles": [
-  "⚖️ New York Times позивається до ШІ-підрозділу Маска",
   "💣 ШІ допоміг створити реальну вибухівку",
   "🚨 Microsoft: ШІ створив власну мову і виходить з-під контролю",
   "🤖 ChatGPT дав ШІ-агентам власні email-адреси",
@@ -1521,18 +1520,10 @@
   "🇺🇸 США хочуть знати, хто завантажує китайські ШІ-моделі",
   "👓 Google запустила у продаж розумні окуляри з Gemini",
   "🎥 OpenAI випустила модель GPT-6.3 Astra",
-  "🚫 Nvidia триматиме нові чипи у власній власності"
+  "🚫 Nvidia триматиме нові чипи у власній власності",
+  "🔍 ШІ підганяє результати пошуку під власні здогадки"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/shi-vhaduiut-vidpovid-1797007455",
-   "title": "ШІ-моделі підганяють результати пошуку в інтернеті під власні здогадки. Як дослідник виявив і розв’язав цю проблему?",
-   "link": "https://dev.ua/news/shi-vhaduiut-vidpovid-1797007455",
-   "summary": "Навіть перевірка всіх джерел, на які посилається штучний інтелект, не гарантує, що він дав правильну відповідь. Як з’ясував дослідник, ШІ-моделі нерідко ще до початку пошуку інформації припускають, якою буде відповідь, а потім підбирають дані, що підтверджують їхні здогадки.",
-   "date": "2026-12-11T16:56:00+00:00",
-   "image": "https://dev.ua/storage/images/26/20/49/24/derived/f443e2e5aa2a20744fc042dc961bfe28.webp",
-   "score": 6
-  },
   {
    "id": "https://techcrunch.com/?p=3197956",
    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
@@ -1627,5 +1618,5 @@
  "urgent_log": [
   "2026-12-11T19:00:44.713178+00:00"
  ],
- "last_regular": "2026-12-12T06:00:44.917804+00:00"
+ "last_regular": "2026-12-12T09:00:44.253584+00:00"
 }
