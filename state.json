@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ukrainskyi-veteran-vyviv-na-rynok-prystrii-iakyi-heneruie-bud-iaki-radiochastotni-syhnaly-shchob-zaplutaty-voroha-yak-pratsiuie-mockingbird-1796104022",
-  "https://dev.ua/news/ukrainskyi-veteran-vyviv-na-rynok-prystrii-iakyi-heneruie-bud-iaki-radiochastotni-syhnaly-shchob-zaplutaty-voroha-yak-pratsiuie-mockingbird-1796104022",
   "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060",
   "https://dev.ua/news/tse-iak-druzhyty-zi-svoim-narkodylerom-zalezhni-vid-chatgpt-ta-claude-masovo-zvertaiutsia-u-hrupy-pidtrymky-shcho-pratsiuiut-za-pryntsypom-anonimnykh-alkoholikiv-1796100060",
   "https://dev.ua/news/odyn-z-zastupnykiv-ministra-tsyfrovoi-transformatsii-pishov-z-posady-shcho-pro-tse-vidomo-1796109400",
@@ -1499,7 +1497,9 @@
   "https://www.theverge.com/?p=1055225",
   "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
   "https://techcrunch.com/?p=3198240",
-  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "https://www.theverge.com/?p=1055420",
+  "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
  ],
  "recent_titles": [
   "🪐 ШІ знайшов нову карликову планету",
@@ -1534,6 +1534,15 @@
    "score": 7
   },
   {
+   "id": "https://www.theverge.com/?p=1055420",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of the more advanced models seemed able to quickly … Read the full story at The Verge.",
+   "date": "2026-12-12T14:13:02-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 5
+  },
+  {
    "id": "https://dev.ua/news/duzhe-shvydkyi-internet-1797073068",
    "title": "IEEE затвердив новий стандарт Ethernet зі швидкістю 1,6 Тбіт/с. Чому заради нього ШІ-компаніям доведеться перебудовувати дата-центри?",
    "link": "https://dev.ua/news/duzhe-shvydkyi-internet-1797073068",
@@ -1552,8 +1561,6 @@
    "score": 5
   }
  ],
- "urgent_log": [
-  "2026-12-11T19:00:44.713178+00:00"
- ],
+ "urgent_log": [],
  "last_regular": "2026-12-12T18:00:43.716507+00:00"
 }
