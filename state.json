@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://openai.com/index/people-must-remain-in-control-of-the-future",
-  "https://openai.com/index/people-must-remain-in-control-of-the-future",
-  "https://techcrunch.com/?p=3192448",
-  "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-  "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-  "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
   "https://techcrunch.com/?p=3193488",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345",
   "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345",
   "https://dev.ua/news/khuanhu-ne-doviriaiut-1797069671",
-  "https://dev.ua/news/khuanhu-ne-doviriaiut-1797069671"
+  "https://dev.ua/news/khuanhu-ne-doviriaiut-1797069671",
+  "https://www.theverge.com/?p=1055263",
+  "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "https://dev.ua/news/duzhe-shvydkyi-internet-1797073068",
+  "https://dev.ua/news/duzhe-shvydkyi-internet-1797073068",
+  "pereotrimannia-kriticnosti-moze-zainiati-ponad-40-kalendarnix-dniv-dlia-oboronnogo-virobnictvo-ce-dovgo-igor-fedirko-pro-novi-pravila-broniuvannia",
+  "https://ain.ua/2026/12/11/pereotrimannia-kriticnosti-moze-zainiati-ponad-40-kalendarnix-dniv-dlia-oboronnogo-virobnictvo-ce-dovgo-igor-fedirko-pro-novi-pravila-broniuvannia/"
  ],
  "recent_titles": [
-  "💣 ШІ допоміг створити реальну вибухівку",
   "🚨 Microsoft: ШІ створив власну мову і виходить з-під контролю",
   "🤖 ChatGPT дав ШІ-агентам власні email-адреси",
   "🪐 ШІ знайшов нову карликову планету",
@@ -1521,27 +1520,10 @@
   "👓 Google запустила у продаж розумні окуляри з Gemini",
   "🎥 OpenAI випустила модель GPT-6.3 Astra",
   "🚫 Nvidia триматиме нові чипи у власній власності",
-  "🔍 ШІ підганяє результати пошуку під власні здогадки"
+  "🔍 ШІ підганяє результати пошуку під власні здогадки",
+  "📉 ШІ скорочує вакансії розробників і тестувальників"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/khuanhu-ne-doviriaiut-1797069671",
-   "title": "Американські конгресмени закликають Хуанга піти з посади CEO Nvidia. Тепер у них є запитання й до адміністрації Трампа",
-   "link": "https://dev.ua/news/khuanhu-ne-doviriaiut-1797069671",
-   "summary": "«Бувають дні, коли від цієї роботи нудить», — так один з американських конгресменів відреагував на черговий допит CEO Nvidia Дженсена Хуанга. Після засекречених слухань представники і Демократичної, і Республіканської партій заявили, що Хуанг не має залишатися на чолі Nvidia. Наразі у законодавців виникає дедалі більше запитань як до керівництва Nvidia, так і до адміністрації Дональда Трампа.",
-   "date": "2026-12-12T10:26:00+00:00",
-   "image": "https://dev.ua/storage/images/60/59/50/34/derived/0f3caf7c158fb6e25d8dab98303839f9.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345",
-   "title": "AI на ринку праці 2027–2032: кого замінять алгоритми, чому падає попит на кодинг і які навички рятують кар'єру",
-   "link": "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345",
-   "summary": "Всесвітній економічний форум (WEF) опублікував шостий звіт Future of Jobs Report 2027 (підготовлений у грудні 2026 року на основі опитування понад 1500 глобальних роботодавців із 55 країн та 28 індустрій, де сукупно працюють понад 24 млн людей). Головний висновок для техноіндустрії: генеративний та агентний штучний інтелект (AI) став драйвером трансформації бізнесу № 1. Водночас він не просто змінює правила найму, а й заходить на територію самих айтівців — веброзробники та тестувальники потрапили до списку професій, що скорочуються найшвидше. Зібрали ключові цифри та інсайти про вплив AI на ринок праці у найближчі п’ять років.",
-   "date": "2026-12-12T09:34:00+00:00",
-   "image": "https://dev.ua/storage/images/18/41/86/14/derived/3766255ecd6781e032d7258a1f57ff1b.webp",
-   "score": 7
-  },
   {
    "id": "https://techcrunch.com/?p=3197956",
    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
@@ -1561,15 +1543,6 @@
    "score": 6
   },
   {
-   "id": "tg:itcua/60526",
-   "title": "Чоловік прийшов до ChatGPT за порадами, як полагодити комп’ютер, а натомість отримав від бота екстрене направлення у швидку через підозру на неврологі",
-   "link": "https://t.me/itcua/60526",
-   "summary": "Чоловік прийшов до ChatGPT за порадами, як полагодити комп’ютер, а натомість отримав від бота екстрене направлення у швидку через підозру на неврологію. Медики в лікарні підтвердили — вийшов рідкісний випадок, коли ШІ врятував здоров’я, хоча його про це навіть не просили. \n\nЗвісно, чат-боти ще не раз вигадають хвороби на рівному місці, та цього разу алгоритм виявився уважнішим за самого власника. Виходить, ШІ може рятувати життя… В тих випадках, коли не намагається знищити людство.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-11T11:32:36+00:00",
-   "image": "https://cdn4.telesco.pe/file/QDvP49eC9N06_t0RRlK8_Sxfy1qKO_Y88XcufQnuMViTka7-GqLxFRIDdvTBxW0irAJcL2C-gMuRwX1V0xrgHyjt7SzUGNV85xkE4NJoQ6wgSegVQKpUFRGkMjnv8_Dt4c8Hc3tjUCL6lu63-xegphDkpaJgOX7WL9pi47fsAdTBRka-5n_TZ-5ZoCCyqa9MIxvKVWaZzrKhKBgcEV_DGNYggdQKJGQYlSDOImR5I2o4ebHX9WJlvtZjpsOSBV5IgLMP4P3VRutwQVATIbj3Hrcz9gB-LQq7PlVkDEv-D5jEkmybfWrfqAGQO0gJSDEeStGxZJ2pdxPFsu7tQew5Nw.jpg",
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1054194",
    "title": "Elizabeth Warren is sharpening her knives for AI industry",
    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
@@ -1577,6 +1550,15 @@
    "date": "2026-12-11T08:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/duzhe-shvydkyi-internet-1797073068",
+   "title": "IEEE затвердив новий стандарт Ethernet зі швидкістю 1,6 Тбіт/с. Чому заради нього ШІ-компаніям доведеться перебудовувати дата-центри?",
+   "link": "https://dev.ua/news/duzhe-shvydkyi-internet-1797073068",
+   "summary": "Інститут інженерів з електротехніки та електроніки затвердив новий стандарт Ethernet, який дозволяє передавати до 200 ГБ даних за секунду через один мережевий порт. Найбільше від цього можуть виграти розробники штучного інтелекту та користувачі суперкомп’ютерів. Але для операторів дата-центрів цей перехід на новий стандарт може виявитися непростим.",
+   "date": "2026-12-12T11:28:00+00:00",
+   "image": "https://dev.ua/storage/images/97/98/93/21/derived/54082dc8e7e84dffc63c743b138b6b40.webp",
+   "score": 5
   },
   {
    "id": "https://www.technologyreview.com/?p=1152208",
@@ -1618,5 +1600,5 @@
  "urgent_log": [
   "2026-12-11T19:00:44.713178+00:00"
  ],
- "last_regular": "2026-12-12T09:00:44.253584+00:00"
+ "last_regular": "2026-12-12T12:00:44.465907+00:00"
 }
