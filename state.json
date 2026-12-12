@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1047164",
-  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-  "https://www.theverge.com/?p=1047388",
-  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
   "tg:aioftheday/5599",
   "https://t.me/aioftheday/5599",
   "tg:aioftheday/5600",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/github-ziv-donaty-1797076165",
   "https://dev.ua/news/github-ziv-donaty-1797076165",
   "https://dev.ua/news/avstraliiu-atakuiut-1797081697",
-  "https://dev.ua/news/avstraliiu-atakuiut-1797081697"
+  "https://dev.ua/news/avstraliiu-atakuiut-1797081697",
+  "tg:aioftheday/5661",
+  "https://t.me/aioftheday/5661",
+  "https://dev.ua/news/terra-drone-shantazh-rusni-1797084345",
+  "https://dev.ua/news/terra-drone-shantazh-rusni-1797084345",
+  "nvidia-perebuduje-model-prodazu-si-cipivcerez-rizik-yixnyogo-potrapliannia-do-kitaiu",
+  "https://ain.ua/2026/12/11/nvidia-perebuduje-model-prodazu-si-cipivcerez-rizik-yixnyogo-potrapliannia-do-kitaiu/"
  ],
  "recent_titles": [
-  "🚨 Microsoft: ШІ створив власну мову і виходить з-під контролю",
   "🤖 ChatGPT дав ШІ-агентам власні email-адреси",
   "🪐 ШІ знайшов нову карликову планету",
   "🛰 ШІ вперше збив реактивний дрон у лоб",
@@ -1521,18 +1520,10 @@
   "🎥 OpenAI випустила модель GPT-6.3 Astra",
   "🚫 Nvidia триматиме нові чипи у власній власності",
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
-  "📉 ШІ скорочує вакансії розробників і тестувальників"
+  "📉 ШІ скорочує вакансії розробників і тестувальників",
+  "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3197956",
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-   "date": "2026-12-11T16:05:06+00:00",
-   "image": null,
-   "score": 6
-  },
   {
    "id": "https://dev.ua/news/duzhe-shvydkyi-internet-1797073068",
    "title": "IEEE затвердив новий стандарт Ethernet зі швидкістю 1,6 Тбіт/с. Чому заради нього ШІ-компаніям доведеться перебудовувати дата-центри?",
@@ -1573,5 +1564,5 @@
  "urgent_log": [
   "2026-12-11T19:00:44.713178+00:00"
  ],
- "last_regular": "2026-12-12T12:00:44.465907+00:00"
+ "last_regular": "2026-12-12T15:00:49.688378+00:00"
 }
