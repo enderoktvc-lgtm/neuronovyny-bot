@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5599",
-  "https://t.me/aioftheday/5599",
-  "tg:aioftheday/5600",
-  "https://t.me/aioftheday/5600",
   "https://dev.ua/news/gta-vi-pc-master-race",
   "https://dev.ua/news/gta-vi-pc-master-race",
   "https://dev.ua/news/ukrainskyi-veteran-vyviv-na-rynok-prystrii-iakyi-heneruie-bud-iaki-radiochastotni-syhnaly-shchob-zaplutaty-voroha-yak-pratsiuie-mockingbird-1796104022",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/terra-drone-shantazh-rusni-1797084345",
   "https://dev.ua/news/terra-drone-shantazh-rusni-1797084345",
   "nvidia-perebuduje-model-prodazu-si-cipivcerez-rizik-yixnyogo-potrapliannia-do-kitaiu",
-  "https://ain.ua/2026/12/11/nvidia-perebuduje-model-prodazu-si-cipivcerez-rizik-yixnyogo-potrapliannia-do-kitaiu/"
+  "https://ain.ua/2026/12/11/nvidia-perebuduje-model-prodazu-si-cipivcerez-rizik-yixnyogo-potrapliannia-do-kitaiu/",
+  "https://techcrunch.com/?p=3198263",
+  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "https://www.theverge.com/?p=1055225",
+  "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
  ],
  "recent_titles": [
   "🤖 ChatGPT дав ШІ-агентам власні email-адреси",
@@ -1524,6 +1524,15 @@
   "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3198263",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "date": "2026-12-12T17:27:55+00:00",
+   "image": null,
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/duzhe-shvydkyi-internet-1797073068",
    "title": "IEEE затвердив новий стандарт Ethernet зі швидкістю 1,6 Тбіт/с. Чому заради нього ШІ-компаніям доведеться перебудовувати дата-центри?",
