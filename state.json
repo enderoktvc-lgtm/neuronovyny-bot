@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/odyn-z-zastupnykiv-ministra-tsyfrovoi-transformatsii-pishov-z-posady-shcho-pro-tse-vidomo-1796109400",
-  "https://dev.ua/news/odyn-z-zastupnykiv-ministra-tsyfrovoi-transformatsii-pishov-z-posady-shcho-pro-tse-vidomo-1796109400",
   "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
   "https://dev.ua/news/google-dodav-mozhlyvist-vidmovytysia-vid-toho-aby-istoriia-vashoho-poshuku-bula-vykorystana-dlia-navchannia-shi-modelei-yak-tse-zrobyty-1796105734",
   "tg:itcua/60503",
@@ -1499,7 +1497,9 @@
   "https://www.theverge.com/?p=1055420",
   "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
   "https://techcrunch.com/?p=3198274",
-  "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "tg:aioftheday/5662",
+  "https://t.me/aioftheday/5662"
  ],
  "recent_titles": [
   "🛰 ШІ вперше збив реактивний дрон у лоб",
@@ -1524,6 +1524,15 @@
   "📉 OpenAI зафіксувала значне сповільнення доходів"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5662",
+   "title": "IKEA сделала бумажный каталог, состоящий из одного промпта",
+   "link": "https://t.me/aioftheday/5662",
+   "summary": "IKEA сделала бумажный каталог, состоящий из одного промпта\n\nВ Саудовской Аравии и Бахрейне IKEA выпустила бумажный каталог на одном листе. На нём напечатан промпт из 992 слов.\n\nКопируете промпт в ChatGPT, кладёте лист на пол (он выполняет роль линейки) и фотографируете комнату. Дальше AI задаст несколько уточняющих вопросов и сгенерирует визуализацию того, как будет выглядеть ваша комната с товарами из местной IKEA.\n\nhttps://promptedcatalogue.ikea.com.sa/?lang=en",
+   "date": "2026-12-13T07:12:01+00:00",
+   "image": null,
+   "score": 5
+  },
   {
    "id": "https://www.theverge.com/?p=1055420",
    "title": "Researchers derailed AI cyberattacks with video games",
