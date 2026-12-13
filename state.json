@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60503",
-  "https://t.me/itcua/60503",
   "https://techcrunch.com/?p=3193649",
   "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
   "https://dev.ua/news/eksport-ukrainskykh-it-posluh-troshky-vozrostaie-1796109909",
@@ -1499,10 +1497,11 @@
   "tg:aioftheday/5662",
   "https://t.me/aioftheday/5662",
   "vidmak-4-otrimaje-oficiine-ukrayinske-ozvucennia",
-  "https://ain.ua/2026/12/11/vidmak-4-otrimaje-oficiine-ukrayinske-ozvucennia/"
+  "https://ain.ua/2026/12/11/vidmak-4-otrimaje-oficiine-ukrayinske-ozvucennia/",
+  "https://dev.ua/news/diia-perekazy-1797149696",
+  "https://dev.ua/news/diia-perekazy-1797149696"
  ],
  "recent_titles": [
-  "🛰 ШІ вперше збив реактивний дрон у лоб",
   "🧠 Meta випустила ШІ-модель для читання думок",
   "🔒 Anthropic заборонила ламати шифрування",
   "🤖 ChatGPT тепер блокуватиме акаунти за загрозу насильства",
@@ -1521,18 +1520,10 @@
   "📉 ШІ скорочує вакансії розробників і тестувальників",
   "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
   "⚖️ Експрацівники OpenAI та Anthropic закликають пригальмувати ШІ",
-  "📉 OpenAI зафіксувала значне сповільнення доходів"
+  "📉 OpenAI зафіксувала значне сповільнення доходів",
+  "📖 IKEA випустила паперовий каталог з одного промпту"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5662",
-   "title": "IKEA сделала бумажный каталог, состоящий из одного промпта",
-   "link": "https://t.me/aioftheday/5662",
-   "summary": "IKEA сделала бумажный каталог, состоящий из одного промпта\n\nВ Саудовской Аравии и Бахрейне IKEA выпустила бумажный каталог на одном листе. На нём напечатан промпт из 992 слов.\n\nКопируете промпт в ChatGPT, кладёте лист на пол (он выполняет роль линейки) и фотографируете комнату. Дальше AI задаст несколько уточняющих вопросов и сгенерирует визуализацию того, как будет выглядеть ваша комната с товарами из местной IKEA.\n\nhttps://promptedcatalogue.ikea.com.sa/?lang=en",
-   "date": "2026-12-13T07:12:01+00:00",
-   "image": null,
-   "score": 5
-  },
   {
    "id": "https://www.theverge.com/?p=1055420",
    "title": "Researchers derailed AI cyberattacks with video games",
@@ -1553,5 +1544,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-13T06:00:43.900551+00:00"
+ "last_regular": "2026-12-13T09:00:45.018988+00:00"
 }
