@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/rosiisku-sotsmerezhu-vkontakte-zamaskuvaly-u-app-store-pid-dodatok-dlia-sobachnykiv-vkusniashka-1796115152",
-  "https://dev.ua/news/rosiisku-sotsmerezhu-vkontakte-zamaskuvaly-u-app-store-pid-dodatok-dlia-sobachnykiv-vkusniashka-1796115152",
   "https://dev.ua/news/ai-ne-u-vsikh-vidbyraie-robotu-1796118517",
   "https://dev.ua/news/ai-ne-u-vsikh-vidbyraie-robotu-1796118517",
   "https://dev.ua/news/za-misiats-do-rezhymu-defence-city-pryiednalysia-7-pidpryiemstv-1796117750",
@@ -1499,10 +1497,11 @@
   "https://techcrunch.com/?p=3198282",
   "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
   "https://techcrunch.com/?p=3197984",
-  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+  "https://techcrunch.com/?p=3198302",
+  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
  ],
  "recent_titles": [
-  "🤖 Стартап Mecka залучив $126 млн для навчання роботів",
   "🏆 Даріо Амодеї став людиною року",
   "🤖 ШІ-агент без зайвих інструментів",
   "🚀 DeepSeek готується до IPO",
@@ -1521,11 +1520,12 @@
   "📖 IKEA випустила паперовий каталог з одного промпту",
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
   "🎮 ШІ-хакерів зупиняють відеоіграми",
-  "🔍 Google відкрила API для перевірки картинок на ШІ"
+  "🔍 Google відкрила API для перевірки картинок на ШІ",
+  "🛡 Користувачі Claude понад усе просять безпечний ШІ"
  ],
  "queue": [],
  "urgent_log": [
   "2026-12-13T10:00:42.395951+00:00"
  ],
- "last_regular": "2026-12-13T14:55:14.601198+00:00"
+ "last_regular": "2026-12-13T20:00:42.939566+00:00"
 }
