@@ -1502,7 +1502,6 @@
   "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
  ],
  "recent_titles": [
-  "🪐 ШІ знайшов нову карликову планету",
   "🛰 ШІ вперше збив реактивний дрон у лоб",
   "🧠 Meta випустила ШІ-модель для читання думок",
   "🔒 Anthropic заборонила ламати шифрування",
@@ -1521,18 +1520,10 @@
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
   "📉 ШІ скорочує вакансії розробників і тестувальників",
   "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
-  "⚖️ Експрацівники OpenAI та Anthropic закликають пригальмувати ШІ"
+  "⚖️ Експрацівники OpenAI та Anthropic закликають пригальмувати ШІ",
+  "📉 OpenAI зафіксувала значне сповільнення доходів"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3198263",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-   "date": "2026-12-12T17:27:55+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://www.theverge.com/?p=1055420",
    "title": "Researchers derailed AI cyberattacks with video games",
@@ -1553,5 +1544,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-12T18:00:43.716507+00:00"
+ "last_regular": "2026-12-13T06:00:43.900551+00:00"
 }
