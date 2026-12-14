@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1048395",
-  "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-  "https://techcrunch.com/?p=3194135",
-  "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-  "https://techcrunch.com/?p=3194140",
-  "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-  "https://www.theverge.com/?p=1048360",
-  "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-  "https://techcrunch.com/?p=3194106",
-  "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
   "https://www.theverge.com/?p=1048416",
   "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
   "https://techcrunch.com/?p=3194181",
@@ -1499,7 +1489,17 @@
   "https://www.theverge.com/?p=1055677",
   "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
   "https://dev.ua/news/kiberpolitsiia-vykryla-mizhrehionalnu-merezhu-dropiv-dlia-vidmyvannia-koshtiv-onlain-kazyno-1797259851",
-  "https://dev.ua/news/kiberpolitsiia-vykryla-mizhrehionalnu-merezhu-dropiv-dlia-vidmyvannia-koshtiv-onlain-kazyno-1797259851"
+  "https://dev.ua/news/kiberpolitsiia-vykryla-mizhrehionalnu-merezhu-dropiv-dlia-vidmyvannia-koshtiv-onlain-kazyno-1797259851",
+  "tg:aioftheday/5667",
+  "https://t.me/aioftheday/5667",
+  "tg:aioftheday/5668",
+  "https://t.me/aioftheday/5668",
+  "https://dev.ua/news/cherez-shi-bum-i-skraperiv-vytraty-vikipedii-na-obladnannia-zrosly-vtrychi-za-rik-1797262335",
+  "https://dev.ua/news/cherez-shi-bum-i-skraperiv-vytraty-vikipedii-na-obladnannia-zrosly-vtrychi-za-rik-1797262335",
+  "https://dev.ua/news/finansovyi-bezviz-blyzko-1797261711",
+  "https://dev.ua/news/finansovyi-bezviz-blyzko-1797261711",
+  "lockheed-martin-viprobuvala-avtonomnii-rii-droniv-iz-texnologiiami-amerikansko-ukrayinskoyi-swarmer",
+  "https://ain.ua/2026/12/14/lockheed-martin-viprobuvala-avtonomnii-rii-droniv-iz-texnologiiami-amerikansko-ukrayinskoyi-swarmer/"
  ],
  "recent_titles": [
   "🤖 ШІ тестують на молекулярних структурах",
@@ -1525,6 +1525,15 @@
  ],
  "queue": [
   {
+   "id": "lockheed-martin-viprobuvala-avtonomnii-rii-droniv-iz-texnologiiami-amerikansko-ukrayinskoyi-swarmer",
+   "title": "Lockheed Martin випробувала автономний рій дронів із технологіями американсько-української Swarmer",
+   "link": "https://ain.ua/2026/12/14/lockheed-martin-viprobuvala-avtonomnii-rii-droniv-iz-texnologiiami-amerikansko-ukrayinskoyi-swarmer/",
+   "summary": "Lockheed Martin продемонструвала систему Lion Swarm Autonomy, яка координувала роботу понад 30 безпілотників різних типів у пʼяти місіях. До випробувань долучилася американсько-українська Swarmer — її технології забезпечили можливості ударів FPV-дронами. Про це йдеться у релізі компанії. Під час випробувань команда перейшла від безпосереднього керування апаратами до автономних ударних та оборонних місій. Оператор стежив за обстановкою та зберігав право схвалювати удари. Як працює система Оператор задавав мету й параметри місії через наземну станцію VCSi від підрозділу Skunk Works. Далі бортове програмне забезпечення самостійно розподіляло завдання між дронами. Технологія Breaker Industries також дозволяла давати команди звичайною мовою. За повідомленням Lockheed Martin, під час демонстрації перевірили: автономний пошук і автоматизоване розпізнавання цілей; визначення координат і супровід цілей; ударні місії; роботу оборонного рою за даними системи протидії безпілотникам Sanctum. Lion поєднувала квадрокоптери та дрони літакового типу, зокрема Indago 4. Для стійкого зв’язку використали рішення Domo Tactical Communications, а для навігації без GPS — Tailwind від KEF Robotics і Northstar від Lockheed Martin. За словами президента компанії та CEO її американського бізнесу Алекса Фінка, це було перше застосування місії Fire Raid у США. Фінк заявив, що інформацію про ціль передали з безпілотника Lockheed Martin безпосередньо до інтерфейсу Swarmer протягом однієї секунди. За його сло",
+   "date": "2026-12-14T17:50:10+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-14/u065PIrS350mOTSBHBOpLmDE9kAk6jorigVi1BPi.webp",
+   "score": 7
+  },
+  {
    "id": "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
    "title": "В Україні запустили MedTech Sandbox для тестування медичних ШІ-рішень: як долучитися стартапам і розробникам",
    "link": "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
@@ -1541,6 +1550,24 @@
    "date": "2026-12-14T10:27:04-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/cherez-shi-bum-i-skraperiv-vytraty-vikipedii-na-obladnannia-zrosly-vtrychi-za-rik-1797262335",
+   "title": "Через ШІ-бум і скраперів витрати Wikimedia на обладнання зросли втричі за рік",
+   "link": "https://dev.ua/news/cherez-shi-bum-i-skraperiv-vytraty-vikipedii-na-obladnannia-zrosly-vtrychi-za-rik-1797262335",
+   "summary": "Некомерційна організація Wikimedia Foundation, яка керує Вікіпедією та ще 12 проєктами відкритих знань, повідомила про триразове зростання витрат на апаратне забезпечення протягом останнього року. За оцінками фонду, найближчим часом тенденція до здорожчання не зміниться.",
+   "date": "2026-12-14T15:52:00+00:00",
+   "image": "https://dev.ua/storage/images/11/59/08/68/derived/9a7c8976ec22957b805efde992afcc93.webp",
+   "score": 6
+  },
+  {
+   "id": "tg:aioftheday/5667",
+   "title": "DeepSeek обновил V4.1 Flash с упором на AI-агентов",
+   "link": "https://t.me/aioftheday/5667",
+   "summary": "DeepSeek обновил V4.1 Flash с упором на AI-агентов\n\nВышла V4.1-Flash-1214. Говорят, что подтянули программирование, математику, управление компьютером и создание 3D-моделей. За счёт параллельного вызова инструментов сократили время выполнения сложных задач.\n\nПо собственным замерам в кодинге и управлении компьютером модель близка к 6.2 So и Opus 5.5.\n\nЦены не изменились. Миллион входных токенов стоит 30 центов, выходных 1.2 доллара. Вне часов пик вдвое дешевле. Контекст на 1 миллион токенов.\n\nВеса уже на Hugging Face.\n\nhttps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "date": "2026-12-14T15:35:47+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/cursor-avtomatychno-vykonav-shkidlyvyi-kod-bez-zhody-rozrobnyka-1797235344",
