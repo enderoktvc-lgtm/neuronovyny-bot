@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/claude-pid-rukoiu-1796201368",
-  "https://dev.ua/news/claude-pid-rukoiu-1796201368",
-  "https://dev.ua/news/dijini-naidorozhchi-naimy-1796199053",
-  "https://dev.ua/news/dijini-naidorozhchi-naimy-1796199053",
   "xakeri-vikrali-ponad-125-tisiac-failiv-iz-sistemi-oboronnogo-eksportu-uriadu-kanadi",
   "https://ain.ua/2026/12/02/xakeri-vikrali-ponad-125-tisiac-failiv-iz-sistemi-oboronnogo-eksportu-uriadu-kanadi/",
   "tg:aioftheday/5607",
@@ -1499,7 +1495,11 @@
   "postacannia-raket-dlia-nasams-vidkladaiut-do-sicnia-cerez-problemi-z-pz-u-ssa",
   "https://ain.ua/2026/12/14/postacannia-raket-dlia-nasams-vidkladaiut-do-sicnia-cerez-problemi-z-pz-u-ssa/",
   "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-  "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+  "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "https://www.theverge.com/?p=1055610",
+  "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+  "https://www.technologyreview.com/?p=1152838",
+  "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
  ],
  "recent_titles": [
   "🤖 Adobe інтегрувала інструменти в ШІ-агенти",
@@ -1576,6 +1576,15 @@
    "summary": "DeepSeek обновил V4.1 Flash с упором на AI-агентов\n\nВышла V4.1-Flash-1214. Говорят, что подтянули программирование, математику, управление компьютером и создание 3D-моделей. За счёт параллельного вызова инструментов сократили время выполнения сложных задач.\n\nПо собственным замерам в кодинге и управлении компьютером модель близка к 6.2 So и Opus 5.5.\n\nЦены не изменились. Миллион входных токенов стоит 30 центов, выходных 1.2 доллара. Вне часов пик вдвое дешевле. Контекст на 1 миллион токенов.\n\nВеса уже на Hugging Face.\n\nhttps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "date": "2026-12-14T15:35:47+00:00",
    "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1055610",
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year , in line with the iPhone's 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to … Read the full story at The Verge.",
+   "date": "2026-12-14T13:32:19-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
