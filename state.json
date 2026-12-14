@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-  "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-  "https://techcrunch.com/?p=3194139",
-  "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-  "https://techcrunch.com/?p=3194095",
-  "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
   "https://www.theverge.com/?p=1048395",
   "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
   "https://techcrunch.com/?p=3194135",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
   "https://dev.ua/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
   "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
-  "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012"
+  "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
+  "tg:itcua/60531",
+  "https://t.me/itcua/60531",
+  "https://www.theverge.com/?p=1055677",
+  "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+  "https://dev.ua/news/kiberpolitsiia-vykryla-mizhrehionalnu-merezhu-dropiv-dlia-vidmyvannia-koshtiv-onlain-kazyno-1797259851",
+  "https://dev.ua/news/kiberpolitsiia-vykryla-mizhrehionalnu-merezhu-dropiv-dlia-vidmyvannia-koshtiv-onlain-kazyno-1797259851"
  ],
  "recent_titles": [
   "🤖 ШІ тестують на молекулярних структурах",
@@ -1531,6 +1531,15 @@
    "summary": "В Україні запустили експериментальний проєкт MedTech Sandbox. Регуляторна пісочниця працюватиме протягом двох років і дозволить розробникам перевіряти цифрові медичні технології та ШІ-рішення в контрольованих умовах перед виходом на ринок.",
    "date": "2026-12-14T14:33:00+00:00",
    "image": "https://dev.ua/storage/images/30/55/08/47/derived/efa896b32bfa403e40d0e11d936bfe9f.webp",
+   "score": 7
+  },
+  {
+   "id": "https://www.theverge.com/?p=1055677",
+   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico . Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at one point involved plans to purchase and scan up to 20 million books within months, Politico reports. The documents surfaced after hundreds of authors sued Meta in October , accusing the company of copyright infringement for allegedly training its Muse Spark AI models on pirated copies of th … Read the full story at The Verge.",
+   "date": "2026-12-14T10:27:04-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
   },
   {
