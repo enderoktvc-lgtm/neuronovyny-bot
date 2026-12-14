@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3193596",
-  "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-  "https://dev.ua/news/uniia-the-fourth-law-ta-odd-systems-1796132646",
-  "https://dev.ua/news/uniia-the-fourth-law-ta-odd-systems-1796132646",
-  "https://dev.ua/news/entuziast-stvoryv-vidkrytyi-linux-draiver-dlia-videokart-nvidia-za-dopomohoiu-shi-1796131731",
-  "https://dev.ua/news/entuziast-stvoryv-vidkrytyi-linux-draiver-dlia-videokart-nvidia-za-dopomohoiu-shi-1796131731",
-  "apple-zvinuvatila-openai-u-kradizci-481-komerciinoyi-tajemnici",
-  "https://ain.ua/2026/12/01/apple-zvinuvatila-openai-u-kradizci-481-komerciinoyi-tajemnici/",
   "https://dev.ua/news/oksfordskyi-slovnyk-obrav-slopaganda-slovom-2026-roku-1796134494",
   "https://dev.ua/news/oksfordskyi-slovnyk-obrav-slopaganda-slovom-2026-roku-1796134494",
   "the-fourth-law-ta-odd-systems-objednalisia-kameri-i-avtonomnist-dlia-droniv-rozvivatimut-pid-odnim-brendom",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/retrostyle-games-zaminyla-rozrobnykiv-shi-ahentamy-1797241376",
   "https://dev.ua/news/retrostyle-games-zaminyla-rozrobnykiv-shi-ahentamy-1797241376",
   "vid-14-do-106-tisiac-griven-iaki-galuzi-lidiruiut-za-zarplatami",
-  "https://ain.ua/2026/12/14/vid-14-do-106-tisiac-griven-iaki-galuzi-lidiruiut-za-zarplatami/"
+  "https://ain.ua/2026/12/14/vid-14-do-106-tisiac-griven-iaki-galuzi-lidiruiut-za-zarplatami/",
+  "tg:aioftheday/5665",
+  "https://t.me/aioftheday/5665",
+  "tg:itcua/60528",
+  "https://t.me/itcua/60528",
+  "https://dev.ua/news/troianskyi-max-1797245171",
+  "https://dev.ua/news/troianskyi-max-1797245171",
+  "https://dev.ua/news/stavka-za-ekskliuzyvnyi-nomer-kyivstar-380-77-777-77-77-siahnula-105-mln-hrn-1797244801",
+  "https://dev.ua/news/stavka-za-ekskliuzyvnyi-nomer-kyivstar-380-77-777-77-77-siahnula-105-mln-hrn-1797244801"
  ],
  "recent_titles": [
   "🚀 DeepSeek готується до IPO",
@@ -1524,6 +1524,15 @@
   "🎮 Студія замінила розробників і QA на ШІ-агентів"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5665",
+   "title": "Амодеи заявил, что он и его разработчики не знают, как работают AI-модели",
+   "link": "https://t.me/aioftheday/5665",
+   "summary": "Амодеи заявил, что он и его разработчики не знают, как работают AI-модели\n\n«Мы загружаем огромное количество данных в AI-модели, и они, по сути, обучаются сами. Мы не знаем, как они работают, верно?», — сказал Амодеи в интервью.\n\nВероятность того, что AI уничтожит человечество в ближайшие десять лет, Амодеи оценил значительно ниже 10%. В сентябре исследователь безопасности Anthropic Эван Хубингер оценил её выше 10%.\n\nhttps://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+   "date": "2026-12-14T11:12:27+00:00",
+   "image": null,
+   "score": 6
+  },
   {
    "id": "https://dev.ua/news/cursor-avtomatychno-vykonav-shkidlyvyi-kod-bez-zhody-rozrobnyka-1797235344",
    "title": "Український розробник заявив, що Cursor автоматично виконав шкідливий код без його згоди під час шахрайської співбесіди",
