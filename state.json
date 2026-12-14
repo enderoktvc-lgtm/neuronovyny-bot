@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/vrazlyvist-u-docker-sandboxes-1796128303",
-  "https://dev.ua/news/vrazlyvist-u-docker-sandboxes-1796128303",
-  "https://dev.ua/news/korystuvachi-uklon-zmozhut-vstanovyty-dodatkovu-esim-i-otrymuvaty-hihabaity-trafiku-za-kozhnu-zavershenu-poizdku-shcho-shche-peredbachaie-posluha-uklon-connect-1796129044",
-  "https://dev.ua/news/korystuvachi-uklon-zmozhut-vstanovyty-dodatkovu-esim-i-otrymuvaty-hihabaity-trafiku-za-kozhnu-zavershenu-poizdku-shcho-shche-peredbachaie-posluha-uklon-connect-1796129044",
   "tg:itcua/60504",
   "https://t.me/itcua/60504",
   "tg:itcua/60505",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/velyka-brytaniia-zvynuvatyla-rosiisku-fsb-u-kiberatatsi-na-svii-enerhetychnyi-sektor-1797238670",
   "https://dev.ua/news/velyka-brytaniia-zvynuvatyla-rosiisku-fsb-u-kiberatatsi-na-svii-enerhetychnyi-sektor-1797238670",
   "https://dev.ua/news/onlypets-1797231130",
-  "https://dev.ua/news/onlypets-1797231130"
+  "https://dev.ua/news/onlypets-1797231130",
+  "https://dev.ua/news/yak-ai-dopomih-meni-otsinyty-efektyvnist-komandy-i-pereity-vid-sposterezhen-do-rishen-1797241492",
+  "https://dev.ua/news/yak-ai-dopomih-meni-otsinyty-efektyvnist-komandy-i-pereity-vid-sposterezhen-do-rishen-1797241492",
+  "rosiia-proponuje-stvoriti-zi-ssa-fond-dlia-vidbudovi-ukrayini",
+  "https://ain.ua/2026/12/14/rosiia-proponuje-stvoriti-zi-ssa-fond-dlia-vidbudovi-ukrayini/"
  ],
  "recent_titles": [
   "🤖 ШІ-агент без зайвих інструментів",
@@ -1543,8 +1543,6 @@
    "score": 5
   }
  ],
- "urgent_log": [
-  "2026-12-13T10:00:42.395951+00:00"
- ],
+ "urgent_log": [],
  "last_regular": "2026-12-14T07:30:34.348569+00:00"
 }
