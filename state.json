@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3193377",
-  "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-  "https://www.theverge.com/?p=1037317",
-  "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-  "https://techcrunch.com/?p=3194081",
-  "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
   "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
   "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
   "https://techcrunch.com/?p=3194139",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/playciti-oshtrafuvalo-stolychne-kazyno-na-562-mln-hrn-1797256839",
   "https://dev.ua/news/playciti-oshtrafuvalo-stolychne-kazyno-na-562-mln-hrn-1797256839",
   "https://dev.ua/news/khakery-vykorystovuiut-feikovyi-servis-znaiomstv-ukrainian-queens-1797255755",
-  "https://dev.ua/news/khakery-vykorystovuiut-feikovyi-servis-znaiomstv-ukrainian-queens-1797255755"
+  "https://dev.ua/news/khakery-vykorystovuiut-feikovyi-servis-znaiomstv-ukrainian-queens-1797255755",
+  "https://www.theverge.com/?p=1049447",
+  "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+  "https://dev.ua/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
+  "https://dev.ua/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
+  "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
+  "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012"
  ],
  "recent_titles": [
   "🤖 ШІ тестують на молекулярних структурах",
@@ -1524,6 +1524,15 @@
   "🤖 Чому розробники не розуміють роботу ШІ"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
+   "title": "В Україні запустили MedTech Sandbox для тестування медичних ШІ-рішень: як долучитися стартапам і розробникам",
+   "link": "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
+   "summary": "В Україні запустили експериментальний проєкт MedTech Sandbox. Регуляторна пісочниця працюватиме протягом двох років і дозволить розробникам перевіряти цифрові медичні технології та ШІ-рішення в контрольованих умовах перед виходом на ринок.",
+   "date": "2026-12-14T14:33:00+00:00",
+   "image": "https://dev.ua/storage/images/30/55/08/47/derived/efa896b32bfa403e40d0e11d936bfe9f.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/cursor-avtomatychno-vykonav-shkidlyvyi-kod-bez-zhody-rozrobnyka-1797235344",
    "title": "Український розробник заявив, що Cursor автоматично виконав шкідливий код без його згоди під час шахрайської співбесіди",
