@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1150237",
-  "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-  "https://dev.ua/news/u-app-store-ziavytsia-interaktyvna-mapa-kyieva-na-iakii-mozhna-bude-oznaiomytysia-z-istoriieiu-budynkiv-stolytsi-koly-vona-stane-dostupnoiu-1796121262",
-  "https://dev.ua/news/u-app-store-ziavytsia-interaktyvna-mapa-kyieva-na-iakii-mozhna-bude-oznaiomytysia-z-istoriieiu-budynkiv-stolytsi-koly-vona-stane-dostupnoiu-1796121262",
-  "https://dev.ua/news/chomu-u-2026-rotsi-zdatnist-navchatysia-stala-vazhlyvishoiu-za-dosvid-1796120809",
-  "https://dev.ua/news/chomu-u-2026-rotsi-zdatnist-navchatysia-stala-vazhlyvishoiu-za-dosvid-1796120809",
   "model-openai-za-20-xvilin-dopomogla-vstanoviti-nevidomogo-avtora-zamalyovok-kanadi-1808-roku",
   "https://ain.ua/2026/12/01/model-openai-za-20-xvilin-dopomogla-vstanoviti-nevidomogo-avtora-zamalyovok-kanadi-1808-roku/",
   "https://dev.ua/news/kabmin-vvodyt-tsyfrovu-sotsialnu-oznaku-zamist-33-vydiv-pidtverdzhuiuchykh-dokumentiv-yak-pratsiuvatyme-novyi-mekhanizm-vydachi-derzhdopomohy-1796123208",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/fedorov-1797224869",
   "https://dev.ua/news/fedorov-1797224869",
   "https://dev.ua/news/olx-1797227071",
-  "https://dev.ua/news/olx-1797227071"
+  "https://dev.ua/news/olx-1797227071",
+  "https://dev.ua/news/frankenshtein-1797225458",
+  "https://dev.ua/news/frankenshtein-1797225458",
+  "https://dev.ua/news/novynky-apple-u-2027-rotsi-1797232365",
+  "https://dev.ua/news/novynky-apple-u-2027-rotsi-1797232365",
+  "https://dev.ua/news/smit-1797228542",
+  "https://dev.ua/news/smit-1797228542"
  ],
  "recent_titles": [
-  "🏆 Даріо Амодеї став людиною року",
   "🤖 ШІ-агент без зайвих інструментів",
   "🚀 DeepSeek готується до IPO",
   "🤖 ШІ тестують на молекулярних структурах",
@@ -1521,11 +1520,22 @@
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
   "🎮 ШІ-хакерів зупиняють відеоіграми",
   "🔍 Google відкрила API для перевірки картинок на ШІ",
-  "🛡 Користувачі Claude понад усе просять безпечний ШІ"
+  "🛡 Користувачі Claude понад усе просять безпечний ШІ",
+  "🤖 Якими будуть бойові роботи майбутнього"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://dev.ua/news/smit-1797228542",
+   "title": "«ШІ на стероїдах»: президент Microsoft попередив про нову хвилю кібератак. Найближча загроза — люди, які використовують ШІ",
+   "link": "https://dev.ua/news/smit-1797228542",
+   "summary": "Президент і віцепрезидент Microsoft Бред Сміт попередив про «ідеальний шторм» у кібербезпеці. За його словами, атаки за допомогою AI-агентів стають потужнішими, а компанії та державні установи не встигають оновлювати захист своїх систем. Водночас найближчими місяцями найбільшу небезпеку, на його думку, становитимуть не самостійні дії штучного інтелекту, а люди, які використовують нові технології для атак.",
+   "date": "2026-12-14T07:13:00+00:00",
+   "image": "https://dev.ua/storage/images/15/98/33/74/derived/3d17db7fe38c20ba7d18e0709fa72fb0.webp",
+   "score": 5
+  }
+ ],
  "urgent_log": [
   "2026-12-13T10:00:42.395951+00:00"
  ],
- "last_regular": "2026-12-13T20:00:42.939566+00:00"
+ "last_regular": "2026-12-14T07:30:34.348569+00:00"
 }
