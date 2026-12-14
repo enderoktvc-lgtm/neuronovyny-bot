@@ -1,25 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5603",
-  "https://t.me/aioftheday/5603",
-  "https://techcrunch.com/?p=3193921",
-  "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-  "https://www.theverge.com/?p=1048093",
-  "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-  "https://www.technologyreview.com/?p=1148615",
-  "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-  "https://dev.ua/news/entuziast-stvoryv-fpv-dron-iz-3d-drukovanym-balonchykom-farby-navishcho-1796138854",
-  "https://dev.ua/news/entuziast-stvoryv-fpv-dron-iz-3d-drukovanym-balonchykom-farby-navishcho-1796138854",
-  "https://dev.ua/news/kod-chervonyi-pro-shcho-hovoryly-na-konferentsii-forbes-tech-vid-forbes-ukraine-1796137827",
-  "https://dev.ua/news/kod-chervonyi-pro-shcho-hovoryly-na-konferentsii-forbes-tech-vid-forbes-ukraine-1796137827",
-  "https://dev.ua/news/placer-1-1796138459",
-  "https://dev.ua/news/placer-1-1796138459",
-  "tg:aioftheday/5604",
-  "https://t.me/aioftheday/5604",
-  "https://techcrunch.com/?p=3193873",
-  "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-  "https://dev.ua/news/bitkoin-vtratyv-ponad-350-miliardiv-za-lystopad-1796141244",
-  "https://dev.ua/news/bitkoin-vtratyv-ponad-350-miliardiv-za-lystopad-1796141244",
   "https://dev.ua/news/z-15-hrudnia-v-ukraini-startuie-prohrama-transportnoi-pidtrymky-hromad-1796142604",
   "https://dev.ua/news/z-15-hrudnia-v-ukraini-startuie-prohrama-transportnoi-pidtrymky-hromad-1796142604",
   "https://openai.com/index/openai-aws-reinvent-2026",
@@ -1499,10 +1479,29 @@
   "https://dev.ua/news/nvidia-1797249950",
   "https://dev.ua/news/nvidia-1797249950",
   "https://dev.ua/news/bebradron-100-1797249030",
-  "https://dev.ua/news/bebradron-100-1797249030"
+  "https://dev.ua/news/bebradron-100-1797249030",
+  "tg:aioftheday/5666",
+  "https://t.me/aioftheday/5666",
+  "tg:itcua/60529",
+  "https://t.me/itcua/60529",
+  "tg:itcua/60530",
+  "https://t.me/itcua/60530",
+  "https://dev.ua/news/u-dii-zapustyly-beta-test-ievropeiskoho-tsyfrovoho-hamantsia-1797254433",
+  "https://dev.ua/news/u-dii-zapustyly-beta-test-ievropeiskoho-tsyfrovoho-hamantsia-1797254433",
+  "https://dev.ua/news/openai-dodala-v-chatgpt-model-gpt-63-astra-1797252055",
+  "https://dev.ua/news/openai-dodala-v-chatgpt-model-gpt-63-astra-1797252055",
+  "https://dev.ua/news/iak-ukrainskyi-senior-uiux-designer-iz-maizhe-10-richnym-dosvidom-pishov-pratsiuvaty-v-taksi-1797249298",
+  "https://dev.ua/news/iak-ukrainskyi-senior-uiux-designer-iz-maizhe-10-richnym-dosvidom-pishov-pratsiuvaty-v-taksi-1797249298",
+  "https://dev.ua/news/mapa-sternenka-1797252175",
+  "https://dev.ua/news/mapa-sternenka-1797252175",
+  "https://dev.ua/news/titomic-1797251955",
+  "https://dev.ua/news/titomic-1797251955",
+  "https://dev.ua/news/it-fop-1797251057",
+  "https://dev.ua/news/it-fop-1797251057",
+  "apple-gotuje-rekordnu-kilkist-novinok-do-20-riccia-iphone",
+  "https://ain.ua/2026/12/14/apple-gotuje-rekordnu-kilkist-novinok-do-20-riccia-iphone/"
  ],
  "recent_titles": [
-  "🚀 DeepSeek готується до IPO",
   "🤖 ШІ тестують на молекулярних структурах",
   "🤖 Adobe інтегрувала інструменти в ШІ-агенти",
   "🚨 Інженер звільнився з Google через ШІ для зброї",
@@ -1521,18 +1520,10 @@
   "🔍 Google відкрила API для перевірки картинок на ШІ",
   "🛡 Користувачі Claude понад усе просять безпечний ШІ",
   "🤖 Якими будуть бойові роботи майбутнього",
-  "🎮 Студія замінила розробників і QA на ШІ-агентів"
+  "🎮 Студія замінила розробників і QA на ШІ-агентів",
+  "🤖 Чому розробники не розуміють роботу ШІ"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5665",
-   "title": "Амодеи заявил, что он и его разработчики не знают, как работают AI-модели",
-   "link": "https://t.me/aioftheday/5665",
-   "summary": "Амодеи заявил, что он и его разработчики не знают, как работают AI-модели\n\n«Мы загружаем огромное количество данных в AI-модели, и они, по сути, обучаются сами. Мы не знаем, как они работают, верно?», — сказал Амодеи в интервью.\n\nВероятность того, что AI уничтожит человечество в ближайшие десять лет, Амодеи оценил значительно ниже 10%. В сентябре исследователь безопасности Anthropic Эван Хубингер оценил её выше 10%.\n\nhttps://www.bbc.com/news/articles/cr0qjxl5dkwdo",
-   "date": "2026-12-14T11:12:27+00:00",
-   "image": null,
-   "score": 6
-  },
   {
    "id": "https://dev.ua/news/cursor-avtomatychno-vykonav-shkidlyvyi-kod-bez-zhody-rozrobnyka-1797235344",
    "title": "Український розробник заявив, що Cursor автоматично виконав шкідливий код без його згоди під час шахрайської співбесіди",
@@ -1571,5 +1562,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-14T10:30:36.711663+00:00"
+ "last_regular": "2026-12-14T13:30:38.823982+00:00"
 }
