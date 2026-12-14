@@ -1,17 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60504",
-  "https://t.me/itcua/60504",
-  "tg:itcua/60505",
-  "https://t.me/itcua/60505",
-  "https://www.technologyreview.com/?p=1149847",
-  "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-  "https://dev.ua/news/103-hryvni-na-temu-i-trokhy-tokeniv-claude-ekspert-brdo-stvoryv-rishennia-iake-pereviriaie-naiavnist-svitla-vdoma-cherez-boiler-yak-tse-pratsiuie-1796130870",
-  "https://dev.ua/news/103-hryvni-na-temu-i-trokhy-tokeniv-claude-ekspert-brdo-stvoryv-rishennia-iake-pereviriaie-naiavnist-svitla-vdoma-cherez-boiler-yak-tse-pratsiuie-1796130870",
-  "https://dev.ua/news/kyber-galaxy-1796130114",
-  "https://dev.ua/news/kyber-galaxy-1796130114",
-  "https://techcrunch.com/?p=3193271",
-  "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
   "https://techcrunch.com/?p=3193596",
   "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
   "https://dev.ua/news/uniia-the-fourth-law-ta-odd-systems-1796132646",
@@ -1499,10 +1487,21 @@
   "https://dev.ua/news/yak-ai-dopomih-meni-otsinyty-efektyvnist-komandy-i-pereity-vid-sposterezhen-do-rishen-1797241492",
   "https://dev.ua/news/yak-ai-dopomih-meni-otsinyty-efektyvnist-komandy-i-pereity-vid-sposterezhen-do-rishen-1797241492",
   "rosiia-proponuje-stvoriti-zi-ssa-fond-dlia-vidbudovi-ukrayini",
-  "https://ain.ua/2026/12/14/rosiia-proponuje-stvoriti-zi-ssa-fond-dlia-vidbudovi-ukrayini/"
+  "https://ain.ua/2026/12/14/rosiia-proponuje-stvoriti-zi-ssa-fond-dlia-vidbudovi-ukrayini/",
+  "tg:itcua/60527",
+  "https://t.me/itcua/60527",
+  "https://www.technologyreview.com/?p=1152751",
+  "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+  "https://dev.ua/news/khostynh-1797243477",
+  "https://dev.ua/news/khostynh-1797243477",
+  "https://dev.ua/news/open-source-instrument-interview-review-dlia-analizu-tekhnichnykh-spivbesid-1797241459",
+  "https://dev.ua/news/open-source-instrument-interview-review-dlia-analizu-tekhnichnykh-spivbesid-1797241459",
+  "https://dev.ua/news/retrostyle-games-zaminyla-rozrobnykiv-shi-ahentamy-1797241376",
+  "https://dev.ua/news/retrostyle-games-zaminyla-rozrobnykiv-shi-ahentamy-1797241376",
+  "vid-14-do-106-tisiac-griven-iaki-galuzi-lidiruiut-za-zarplatami",
+  "https://ain.ua/2026/12/14/vid-14-do-106-tisiac-griven-iaki-galuzi-lidiruiut-za-zarplatami/"
  ],
  "recent_titles": [
-  "🤖 ШІ-агент без зайвих інструментів",
   "🚀 DeepSeek готується до IPO",
   "🤖 ШІ тестують на молекулярних структурах",
   "🤖 Adobe інтегрувала інструменти в ШІ-агенти",
@@ -1521,7 +1520,8 @@
   "🎮 ШІ-хакерів зупиняють відеоіграми",
   "🔍 Google відкрила API для перевірки картинок на ШІ",
   "🛡 Користувачі Claude понад усе просять безпечний ШІ",
-  "🤖 Якими будуть бойові роботи майбутнього"
+  "🤖 Якими будуть бойові роботи майбутнього",
+  "🎮 Студія замінила розробників і QA на ШІ-агентів"
  ],
  "queue": [
   {
@@ -1534,6 +1534,15 @@
    "score": 6
   },
   {
+   "id": "https://www.technologyreview.com/?p=1152751",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors in various specialties to learn how they make decisions, like how they weigh a treatment’s effectiveness against its side effects. They use those answers to train AI models designed to respond just as each individual doctor would. Pharma companies can then pay to poll the clones, which are less expensive and more accessible than the physicians themselves, on everything from their preferred cancer treatments to their prescribing habits for GLP-1s. It’s part of a burgeoning industry built around using AI to simulate populations and individuals for research purposes, with startups like Simile and Aaru attracting hundreds of millions of dollars in investment. The question is whether the clones capture the views of individual people faithfully enough to predict how they would respond to entirely new questions. And that turns out to be exceedingly difficult to answer. For doctors, though, the rise of these startups has created a new side hustle. Brox, one of these startups, has brought more than 1,000 physicians on board. Most of them are either oncologists, who can make around $3,000 each for training a clone, or dermatologists, who make slightly less. It counts",
+   "date": "2026-12-14T10:00:00+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://dev.ua/news/smit-1797228542",
    "title": "«ШІ на стероїдах»: президент Microsoft попередив про нову хвилю кібератак. Найближча загроза — люди, які використовують ШІ",
    "link": "https://dev.ua/news/smit-1797228542",
@@ -1544,5 +1553,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-14T07:30:34.348569+00:00"
+ "last_regular": "2026-12-14T10:30:36.711663+00:00"
 }
