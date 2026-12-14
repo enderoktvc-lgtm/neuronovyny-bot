@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/apple-prybrala-vsi-produkty-z-holovnoi-storinky-saitu-shchob-vshanuvaty-pamiat-vorrena-baffeta-1796210050",
-  "https://dev.ua/news/apple-prybrala-vsi-produkty-z-holovnoi-storinky-saitu-shchob-vshanuvaty-pamiat-vorrena-baffeta-1796210050",
   "anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje",
   "https://ain.ua/2026/12/02/anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje/",
   "tg:aioftheday/5608",
@@ -1499,7 +1497,9 @@
   "https://openai.com/index/is-insurance-the-answer",
   "https://openai.com/index/is-insurance-the-answer",
   "https://techcrunch.com/?p=3198218",
-  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+  "https://openai.com/index/preserving-human-understanding",
+  "https://openai.com/index/preserving-human-understanding"
  ],
  "recent_titles": [
   "🚨 Інженер звільнився з Google через ШІ для зброї",
@@ -1540,6 +1540,15 @@
    "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive , and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl … Read the full story at The Verge.",
    "date": "2026-12-14T14:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 8
+  },
+  {
+   "id": "https://openai.com/index/preserving-human-understanding",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "link": "https://openai.com/index/preserving-human-understanding",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "date": "2026-12-14T12:00:00+00:00",
+   "image": null,
    "score": 8
   },
   {
