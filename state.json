@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/vyiavlennia-droniv-u-mori-1796209391",
-  "https://dev.ua/news/vyiavlennia-droniv-u-mori-1796209391",
   "https://dev.ua/news/apple-prybrala-vsi-produkty-z-holovnoi-storinky-saitu-shchob-vshanuvaty-pamiat-vorrena-baffeta-1796210050",
   "https://dev.ua/news/apple-prybrala-vsi-produkty-z-holovnoi-storinky-saitu-shchob-vshanuvaty-pamiat-vorrena-baffeta-1796210050",
   "anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje",
@@ -1499,7 +1497,9 @@
   "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
   "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
   "https://openai.com/index/is-insurance-the-answer",
-  "https://openai.com/index/is-insurance-the-answer"
+  "https://openai.com/index/is-insurance-the-answer",
+  "https://techcrunch.com/?p=3198218",
+  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
  ],
  "recent_titles": [
   "🚨 Інженер звільнився з Google через ШІ для зброї",
@@ -1568,6 +1568,15 @@
    "date": "2026-12-14T10:27:04-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3198218",
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "date": "2026-12-14T17:00:00+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/iak-mutuie-stack-overflow-1797264991",
