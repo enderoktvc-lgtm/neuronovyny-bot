@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/viber-oplata-1796204689",
-  "https://dev.ua/news/viber-oplata-1796204689",
-  "https://dev.ua/news/ruska-matroshka-polamala-sait-dtek-1796204806",
-  "https://dev.ua/news/ruska-matroshka-polamala-sait-dtek-1796204806",
-  "https://dev.ua/news/sanktsii-velykobrytanii-1796203516",
-  "https://dev.ua/news/sanktsii-velykobrytanii-1796203516",
   "ceo-palantir-zaiaviv-shho-yizdit-iz-18-oxoronciami-cerez-zagrozi-z-boku-rosiyi",
   "https://ain.ua/2026/12/02/ceo-palantir-zaiaviv-shho-yizdit-iz-18-oxoronciami-cerez-zagrozi-z-boku-rosiyi/",
   "https://dev.ua/news/hydra-zmiyar-1796207702",
@@ -1499,7 +1493,13 @@
   "https://www.theverge.com/?p=1055846",
   "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
   "https://openai.com/index/meet-skydive",
-  "https://openai.com/index/meet-skydive"
+  "https://openai.com/index/meet-skydive",
+  "tg:aioftheday/5670",
+  "https://t.me/aioftheday/5670",
+  "https://techcrunch.com/?p=3198446",
+  "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+  "https://techcrunch.com/?p=3198439",
+  "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
  ],
  "recent_titles": [
   "🚨 Інженер звільнився з Google через ШІ для зброї",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-14T14:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 8
+  },
+  {
+   "id": "tg:aioftheday/5670",
+   "title": "OpenAI показала Skydive для голосового управления компьютером",
+   "link": "https://t.me/aioftheday/5670",
+   "summary": "OpenAI показала Skydive для голосового управления компьютером\n\nAI в реальном времени видит ваш экран, управляет мышкой, печатает и работает с приложениями. Причём выполнять задачу он может начать ещё до того, как вы закончите её формулировать. По ходу работы можно давать дополнительные указания.\n\nМожно и просто попросить научить вас пользоваться какой-нибудь программой. Например, Skydive покажет прямо на экране, куда нажимать, чтобы создать маску слоя в фоторедакторе.\n\nРаньше ChatGPT после каждого действия запрашивал новый скриншот экрана. Теперь модель получает непрерывный видеопоток. По замерам OpenAI, среднее время выполнения задачи сократилось с 11 до 2 минут.\n\nПока только на macOS для подписчиков Pro и Business Premium. В зависимости от тарифа недельного лимита хватит на 5–25 часов работы. Лимиты общие с ChatGPT и Codex и расходуются, даже когда AI просто слушает.\n\nhttps://openai.com/index/meet-skydive/",
+   "date": "2026-12-14T19:39:31+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
@@ -1604,6 +1613,15 @@
    "date": "2026-12-14T08:30:00+00:00",
    "image": "https://dev.ua/storage/images/16/60/61/27/derived/325b5aadd31afe5ae1e19fe568c642da.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3198439",
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+   "date": "2026-12-14T19:32:28+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://www.theverge.com/?p=1055729",
