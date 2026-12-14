@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1047999",
-  "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-  "https://dev.ua/news/kodyfikovanyi-tryton-1796135745",
-  "https://dev.ua/news/kodyfikovanyi-tryton-1796135745",
-  "https://dev.ua/news/trek-iz-shi-vokalom-stav-naipopuliarnishoiu-pisneiu-2026-roku-v-ukrainskomu-apple-music-1796135932",
-  "https://dev.ua/news/trek-iz-shi-vokalom-stav-naipopuliarnishoiu-pisneiu-2026-roku-v-ukrainskomu-apple-music-1796135932",
   "tg:aioftheday/5603",
   "https://t.me/aioftheday/5603",
   "https://techcrunch.com/?p=3193921",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/ceo-linkedin-sprohnozuvav-holovne-zapytannia-na-spivbesidakh-u-2027-rotsi-1797246848",
   "https://dev.ua/news/ceo-linkedin-sprohnozuvav-holovne-zapytannia-na-spivbesidakh-u-2027-rotsi-1797246848",
   "britaniia-vvela-sankciyi-proti-xakerskogo-centru-rosiiskoyi-fsb",
-  "https://ain.ua/2026/12/14/britaniia-vvela-sankciyi-proti-xakerskogo-centru-rosiiskoyi-fsb/"
+  "https://ain.ua/2026/12/14/britaniia-vvela-sankciyi-proti-xakerskogo-centru-rosiiskoyi-fsb/",
+  "https://dev.ua/news/uklon-1797250318",
+  "https://dev.ua/news/uklon-1797250318",
+  "https://dev.ua/news/nvidia-1797249950",
+  "https://dev.ua/news/nvidia-1797249950",
+  "https://dev.ua/news/bebradron-100-1797249030",
+  "https://dev.ua/news/bebradron-100-1797249030"
  ],
  "recent_titles": [
   "🚀 DeepSeek готується до IPO",
@@ -1541,6 +1541,15 @@
    "date": "2026-12-14T08:30:00+00:00",
    "image": "https://dev.ua/storage/images/16/60/61/27/derived/325b5aadd31afe5ae1e19fe568c642da.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/uklon-1797250318",
+   "title": "Uklon інтегрувався з ChatGPT та Claude. Тепер вартість поїздки можна дізнатися просто в чаті з AI",
+   "link": "https://dev.ua/news/uklon-1797250318",
+   "summary": "Український сервіс виклику авто Uklon запустив інтеграції з ChatGPT та Claude. Тепер користувачі можуть прямо в чаті з AI-асистентом розрахувати орієнтовну вартість поїздки, порівняти класи автомобілів і перейти до замовлення в застосунку Uklon.",
+   "date": "2026-12-14T12:14:00+00:00",
+   "image": "https://dev.ua/storage/images/87/04/69/10/derived/5f60d4968e918c4ca65a71351301c211.webp",
+   "score": 5
   },
   {
    "id": "https://www.technologyreview.com/?p=1152751",
