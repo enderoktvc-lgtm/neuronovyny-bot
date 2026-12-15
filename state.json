@@ -1,15 +1,5 @@
 {
  "seen": [
-  "green-flag-ventures-zaluciv-eur201-mln-dlia-novogo-fondu-z-fokusom-na-ukrayinskii-defense-tech",
-  "https://ain.ua/2026/12/02/green-flag-ventures-zaluciv-eur201-mln-dlia-novogo-fondu-z-fokusom-na-ukrayinskii-defense-tech/",
-  "https://dev.ua/news/dictator-shcho-mozhe-novyi-shi-ahent-u-telegram-i-chy-zdaten-vin-zaminyty-zvychni-instrumenty-1796286171",
-  "https://dev.ua/news/dictator-shcho-mozhe-novyi-shi-ahent-u-telegram-i-chy-zdaten-vin-zaminyty-zvychni-instrumenty-1796286171",
-  "https://dev.ua/news/u-google-meet-ziavyvsia-novyi-indykator-capturing-1796287720",
-  "https://dev.ua/news/u-google-meet-ziavyvsia-novyi-indykator-capturing-1796287720",
-  "https://dev.ua/news/spotify-wrapped-blyzniuk-1796286988",
-  "https://dev.ua/news/spotify-wrapped-blyzniuk-1796286988",
-  "https://dev.ua/news/shyfruvannia-1796286700",
-  "https://dev.ua/news/shyfruvannia-1796286700",
   "https://dev.ua/news/sapsan-1796286136",
   "https://dev.ua/news/sapsan-1796286136",
   "ukrayinski-tenderi-z-prozorro-publikuvatimut-na-portali-jes",
@@ -1499,7 +1489,17 @@
   "https://dev.ua/news/nova-post-stala-partnerom-ievropeiskoho-marketpleisu-avtozapchastyn-ovoko-1797348216",
   "https://dev.ua/news/nova-post-stala-partnerom-ievropeiskoho-marketpleisu-avtozapchastyn-ovoko-1797348216",
   "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376",
-  "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376"
+  "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376",
+  "tg:aioftheday/5675",
+  "https://t.me/aioftheday/5675",
+  "https://www.theverge.com/?p=1056001",
+  "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+  "https://www.theverge.com/?p=1056406",
+  "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+  "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
+  "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
+  "advent-kalendar-vid-kredobanku-vidkrivajemo-ukrayinskii-kraft-razom",
+  "https://ain.ua/2026/12/10/advent-kalendar-vid-kredobanku-vidkrivajemo-ukrayinskii-kraft-razom/"
  ],
  "recent_titles": [
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
@@ -1577,6 +1577,15 @@
    "date": "2026-12-14T19:39:31+00:00",
    "image": null,
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
+   "title": "Вчені створили ШІ-пластир, який виявляє зіпсовані продукти",
+   "link": "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
+   "summary": "Дослідники з південнокорейського Університету Сонгюнгван та Каліфорнійського технологічного інституту розробили «розумний» пластир FOOD на базі штучного інтелекту. Пристрій виявляє ранні ознаки псування їжі та напоїв при звичайному контакті з їхньою поверхнею, не покладаючись на дату на упаковці чи органи чуття людини.",
+   "date": "2026-12-15T16:10:00+00:00",
+   "image": "https://dev.ua/storage/images/26/18/26/45/derived/56f8edcb24adbab9cf9401c1af9ec0c2.webp",
+   "score": 6
   },
   {
    "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
