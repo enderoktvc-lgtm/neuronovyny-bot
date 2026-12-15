@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://openai.com/business/customer-stories/leave-a-nest",
-  "https://openai.com/business/customer-stories/leave-a-nest",
-  "https://techcrunch.com/?p=3194696",
-  "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-  "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "tg:aioftheday/5613",
-  "https://t.me/aioftheday/5613",
-  "https://dev.ua/news/bulbashka-shi-1796278241",
-  "https://dev.ua/news/bulbashka-shi-1796278241",
-  "https://dev.ua/news/relokeit-u-kyiv-tse-iak-motyvatsiia-ity-na-zabii-aitivtsi-sperechaiutsia-pro-vymohu-pratsiuvaty-z-ofisu-pislia-masovanoho-obstrilu-stolytsi-reaktyvnymy-dronamy-1796276983",
-  "https://dev.ua/news/relokeit-u-kyiv-tse-iak-motyvatsiia-ity-na-zabii-aitivtsi-sperechaiutsia-pro-vymohu-pratsiuvaty-z-ofisu-pislia-masovanoho-obstrilu-stolytsi-reaktyvnymy-dronamy-1796276983",
   "https://dev.ua/news/veterans-1796220388",
   "https://dev.ua/news/veterans-1796220388",
   "u-macpaw-vikrali-kod-i-castinu-danix-koristuvaciv-cerez-zarazenu-si-biblioteku-iak-ce-vidbulosia",
@@ -1499,10 +1487,21 @@
   "nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ",
   "https://ain.ua/2026/12/15/nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ/",
   "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "tg:aioftheday/5674",
+  "https://t.me/aioftheday/5674",
+  "https://techcrunch.com/?p=3198486",
+  "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+  "https://dev.ua/news/hovard-baffet-profinansuvav-remont-budivli-kabminu-pislia-raketnoho-udaru-1797344395",
+  "https://dev.ua/news/hovard-baffet-profinansuvav-remont-budivli-kabminu-pislia-raketnoho-udaru-1797344395",
+  "https://dev.ua/news/cloudflare-vanhuie-tiazhki-roky-dlia-kiberbezpeky-1797344631",
+  "https://dev.ua/news/cloudflare-vanhuie-tiazhki-roky-dlia-kiberbezpeky-1797344631",
+  "https://openai.com/index/enterprise-ai-in-2027",
+  "https://openai.com/index/enterprise-ai-in-2027",
+  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
  ],
  "recent_titles": [
-  "🚫 Nvidia триматиме нові чипи у власній власності",
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
   "📉 ШІ скорочує вакансії розробників і тестувальників",
   "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
@@ -1521,27 +1520,10 @@
   "📈 Оцінка Perplexity сягнула $35 млрд",
   "⚡️ OpenAI випустила Skydive для macOS",
   "🤖 Контроль над суперінтелектом",
-  "🤖 ChatGPT об'єднав Chat та Work в один режим"
+  "🤖 ChatGPT об'єднав Chat та Work в один режим",
+  "⚖️ ШІ знайшов тисячі помилок у законах США"
  ],
  "queue": [
-  {
-   "id": "nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ",
-   "title": "NVIDIA надає Amazon відстрочку: рік на оплату чипів та пошук альтернатив",
-   "link": "https://ain.ua/2026/12/15/nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ/",
-   "summary": "NVIDIA надала Amazon рік на оплату ШІ-чипів на десятки мільярдів доларів. Компанія прагне зберегти лідерство на ринку та допомогти Amazon зменшити початкові витрати на будівництво дата-центрів. Про це повідомляють The Financial Times з посиланням на власні джерела. Цього року NVIDIA підписала контракт з Amazon, який дає компанії 364 дні на оплату поставок своїх найсучасніших чипів. Meta також отримала відстрочку — 90 днів. У попередніх звітах, NVIDIA зазначає, що клієнти мають оплачувати чипи невдовзі після їх отримання. Компанія намагається втримати клієнтів і конкурентоспроможність, оскільки NVIDIA опинилася втягнутою у скандал , пов'язаний з керівництвом та нацбезпекою , після відставки та поновлення на посаді генерального директора Дженсена Хуанга. Виручка NVIDIA За контрактами з компаніями, NVIDIA врахувала продаж чипів як дохід за 2026 рік, попри відстрочку оплати. Після угод з Amazon та Meta несплачені рахунки клієнтів NVIDIA зросли більш ніж удвічі. Середній термін отримання оплати — 64 дні. Amazon і Meta разом зі SpaceX, Google, Microsoft та Oracle входять до шістки техногігантів, за рахунок NVIDIA має понад половину свого доходу. За прогнозами компанії, виручка досягне близько $750 млрд у 2028 фінансовому році. Пошук альтернатив Amazon та Meta шукають альтернативу NVIDIA й розробляють власні чипи. Amazon інвестує $50 млрд у OpenAI з використанням власних 2 ГВт ШІ-чипів «Trainium». Anthropic зобов'язався витратити $100 млрд упродовж 10 років на інфраструктуру AWS, як",
-   "date": "2026-12-15T16:16:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-15/tmrLsCgXzbgba702wdtVQnf2d6mkkHhXurPwfwTB.webp",
-   "score": 8
-  },
-  {
-   "id": "https://techcrunch.com/?p=3198487",
-   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-   "date": "2026-12-15T12:00:00+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
    "title": "Папа Римський засудив автоматизовані системи наведення на ціль із ШІ у війнах та закликав світових лідерів створити правила для технології",
@@ -1579,15 +1561,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
-   "title": "В Україні запустили MedTech Sandbox для тестування медичних ШІ-рішень: як долучитися стартапам і розробникам",
-   "link": "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
-   "summary": "В Україні запустили експериментальний проєкт MedTech Sandbox. Регуляторна пісочниця працюватиме протягом двох років і дозволить розробникам перевіряти цифрові медичні технології та ШІ-рішення в контрольованих умовах перед виходом на ринок.",
-   "date": "2026-12-14T14:33:00+00:00",
-   "image": "https://dev.ua/storage/images/30/55/08/47/derived/efa896b32bfa403e40d0e11d936bfe9f.webp",
-   "score": 7
-  },
-  {
    "id": "https://www.theverge.com/?p=1055677",
    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
@@ -1595,6 +1568,15 @@
    "date": "2026-12-14T10:27:04-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+   "date": "2026-12-15T15:00:00+00:00",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/startap-halter-shcho-rozrobliaie-rozumni-shi-nashyinyky-dlia-koriv-zaluchyv-255-mln-ta-zris-v-otsintsi-do-53-mlrd-1797343455",
@@ -1620,6 +1602,15 @@
    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning psychologist Daniel Kahneman in the book Thinking Fast and Slow . System 2 is slow and thoughtful, while System 1 is fast and reactive. Consider the task of setting a dinner table. System 2 helps us plan out where all the plates and cutlery need to go. But System 1 would catch a glass that’s about to fall over. There’s a similar dynamic at play in robotics. A planner decides what sequence of actions a robot should take to complete a task. A controller then executes that plan. Planning now improves with every new frontier model. But to make progress in execution, most of the field has turned to imitation. This means learning from a person, often in a teleoperation rig, who steer s the robot through a task for hundreds or thousands of hours, so that the robot can imitate the movements. In other cases, robots learn from videos of people at work, or from people wearing gloves fitted with sensors that measure force. And while this sort of teleoperated data is the main bet in robotics today, I don’t think it gets us there. The company I cofounded, Eka Robotics, is betting that imitation teaches",
    "date": "2026-12-15T08:24:23+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/index/enterprise-ai-in-2027",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "link": "https://openai.com/index/enterprise-ai-in-2027",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "date": "2026-12-15T06:00:00+00:00",
    "image": null,
    "score": 6
   },
@@ -1735,5 +1726,5 @@
  "urgent_log": [
   "2026-12-15T06:30:33.510383+00:00"
  ],
- "last_regular": "2026-12-15T12:00:31.732296+00:00"
+ "last_regular": "2026-12-15T15:01:00.604914+00:00"
 }
