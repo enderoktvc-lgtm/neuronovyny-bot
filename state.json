@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1048977",
-  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-  "https://openai.com/index/the-demand-for-frontier-intelligence",
-  "https://openai.com/index/the-demand-for-frontier-intelligence",
-  "https://techcrunch.com/?p=3194381",
-  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-  "https://openai.com/index/expanding-our-salesforce-partnership",
-  "https://openai.com/index/expanding-our-salesforce-partnership",
   "https://openai.com/business/customer-stories/leave-a-nest",
   "https://openai.com/business/customer-stories/leave-a-nest",
   "https://techcrunch.com/?p=3194696",
@@ -1499,7 +1491,15 @@
   "openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi",
   "https://ain.ua/2026/12/15/openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi/",
   "https://dev.ua/news/kyivstar-prodav-nomer-iz-deviatma-simkamy-za-ponad-30-mln-hrn-1797342055",
-  "https://dev.ua/news/kyivstar-prodav-nomer-iz-deviatma-simkamy-za-ponad-30-mln-hrn-1797342055"
+  "https://dev.ua/news/kyivstar-prodav-nomer-iz-deviatma-simkamy-za-ponad-30-mln-hrn-1797342055",
+  "tg:itcua/60535",
+  "https://t.me/itcua/60535",
+  "https://dev.ua/news/startap-halter-shcho-rozrobliaie-rozumni-shi-nashyinyky-dlia-koriv-zaluchyv-255-mln-ta-zris-v-otsintsi-do-53-mlrd-1797343455",
+  "https://dev.ua/news/startap-halter-shcho-rozrobliaie-rozumni-shi-nashyinyky-dlia-koriv-zaluchyv-255-mln-ta-zris-v-otsintsi-do-53-mlrd-1797343455",
+  "nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ",
+  "https://ain.ua/2026/12/15/nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ/",
+  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
  ],
  "recent_titles": [
   "🚫 Nvidia триматиме нові чипи у власній власності",
@@ -1524,6 +1524,15 @@
   "🤖 ChatGPT об'єднав Chat та Work в один режим"
  ],
  "queue": [
+  {
+   "id": "nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ",
+   "title": "NVIDIA надає Amazon відстрочку: рік на оплату чипів та пошук альтернатив",
+   "link": "https://ain.ua/2026/12/15/nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ/",
+   "summary": "NVIDIA надала Amazon рік на оплату ШІ-чипів на десятки мільярдів доларів. Компанія прагне зберегти лідерство на ринку та допомогти Amazon зменшити початкові витрати на будівництво дата-центрів. Про це повідомляють The Financial Times з посиланням на власні джерела. Цього року NVIDIA підписала контракт з Amazon, який дає компанії 364 дні на оплату поставок своїх найсучасніших чипів. Meta також отримала відстрочку — 90 днів. У попередніх звітах, NVIDIA зазначає, що клієнти мають оплачувати чипи невдовзі після їх отримання. Компанія намагається втримати клієнтів і конкурентоспроможність, оскільки NVIDIA опинилася втягнутою у скандал , пов'язаний з керівництвом та нацбезпекою , після відставки та поновлення на посаді генерального директора Дженсена Хуанга. Виручка NVIDIA За контрактами з компаніями, NVIDIA врахувала продаж чипів як дохід за 2026 рік, попри відстрочку оплати. Після угод з Amazon та Meta несплачені рахунки клієнтів NVIDIA зросли більш ніж удвічі. Середній термін отримання оплати — 64 дні. Amazon і Meta разом зі SpaceX, Google, Microsoft та Oracle входять до шістки техногігантів, за рахунок NVIDIA має понад половину свого доходу. За прогнозами компанії, виручка досягне близько $750 млрд у 2028 фінансовому році. Пошук альтернатив Amazon та Meta шукають альтернативу NVIDIA й розробляють власні чипи. Amazon інвестує $50 млрд у OpenAI з використанням власних 2 ГВт ШІ-чипів «Trainium». Anthropic зобов'язався витратити $100 млрд упродовж 10 років на інфраструктуру AWS, як",
+   "date": "2026-12-15T16:16:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-15/tmrLsCgXzbgba702wdtVQnf2d6mkkHhXurPwfwTB.webp",
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3198487",
    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
@@ -1586,6 +1595,15 @@
    "date": "2026-12-14T10:27:04-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/startap-halter-shcho-rozrobliaie-rozumni-shi-nashyinyky-dlia-koriv-zaluchyv-255-mln-ta-zris-v-otsintsi-do-53-mlrd-1797343455",
+   "title": "Стартап Halter, що розробляє розумні ШІ-нашийники для корів, залучив $255 млн та зріс в оцінці до $5,3 млрд",
+   "link": "https://dev.ua/news/startap-halter-shcho-rozrobliaie-rozumni-shi-nashyinyky-dlia-koriv-zaluchyv-255-mln-ta-zris-v-otsintsi-do-53-mlrd-1797343455",
+   "summary": "Агротехнологічний стартап Halter, який створює нашийники з підтримкою штучного інтелекту для дистанційного керування стадом і моніторингу здоров’я худоби, залучив $255 млн у межах раунду фінансування Серії F. Завдяки новим інвестиціям оцінка компанії зросла більш ніж удвічі до $5,3 млрд.",
+   "date": "2026-12-15T14:18:00+00:00",
+   "image": "https://dev.ua/storage/images/17/61/22/01/derived/5fd2a2d3eb1c30df261c12ebc7444daa.webp",
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3198723",
@@ -1658,6 +1676,15 @@
    "date": "2026-12-14T12:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "title": "3 things we learned from 60 million AI interactions",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+   "date": "2026-12-15T14:00:00+00:00",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/ponad-62-ukrainskykh-frylanseriv-dorobliaiut-za-shi-1797328200",
