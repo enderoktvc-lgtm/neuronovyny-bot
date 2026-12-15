@@ -1,15 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5611",
-  "https://t.me/aioftheday/5611",
-  "tg:aioftheday/5612",
-  "https://t.me/aioftheday/5612",
-  "https://dev.ua/news/flesh-khaotychni-udary-1796230600",
-  "https://dev.ua/news/flesh-khaotychni-udary-1796230600",
-  "za-novim-rosiiskim-analogom-starlink-vid-kompaniyi-geoskan-stoyit-donka-putina",
-  "https://ain.ua/2026/12/02/za-novim-rosiiskim-analogom-starlink-vid-kompaniyi-geoskan-stoyit-donka-putina/",
-  "https://techcrunch.com/?p=3194377",
-  "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
   "https://techcrunch.com/?p=3194462",
   "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
   "https://www.theverge.com/?p=1048977",
@@ -1499,7 +1489,17 @@
   "https://dev.ua/news/korystuvachi-iphone-u-merezhi-kyivstar-otrymaly-dostup-do-suputnykovoi-peredachi-danykh-cherez-starlink-direct-to-cell-1797332271",
   "https://dev.ua/news/korystuvachi-iphone-u-merezhi-kyivstar-otrymaly-dostup-do-suputnykovoi-peredachi-danykh-cherez-starlink-direct-to-cell-1797332271",
   "spilne-pidprijemstvo-quantum-systems-i-frontline-robotics-vigotovilo-v-nimeccini-10-000-droniv-dlia-ukrayini",
-  "https://ain.ua/2026/12/15/spilne-pidprijemstvo-quantum-systems-i-frontline-robotics-vigotovilo-v-nimeccini-10-000-droniv-dlia-ukrayini/"
+  "https://ain.ua/2026/12/15/spilne-pidprijemstvo-quantum-systems-i-frontline-robotics-vigotovilo-v-nimeccini-10-000-droniv-dlia-ukrayini/",
+  "https://techcrunch.com/?p=3198726",
+  "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+  "https://dev.ua/news/rosiiski-heimdev-koty-pid-sanktsiiamy-ies-1797339191",
+  "https://dev.ua/news/rosiiski-heimdev-koty-pid-sanktsiiamy-ies-1797339191",
+  "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
+  "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
+  "https://dev.ua/news/moder-zapustyv-povnotsinnyi-emuliator-ps2-prosto-na-televizori-v-gta-6-1797336714",
+  "https://dev.ua/news/moder-zapustyv-povnotsinnyi-emuliator-ps2-prosto-na-televizori-v-gta-6-1797336714",
+  "openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi",
+  "https://ain.ua/2026/12/15/openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi/"
  ],
  "recent_titles": [
   "🚫 Nvidia триматиме нові чипи у власній власності",
@@ -1532,6 +1532,24 @@
    "date": "2026-12-15T12:00:00+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
+   "title": "Папа Римський засудив автоматизовані системи наведення на ціль із ШІ у війнах та закликав світових лідерів створити правила для технології",
+   "link": "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
+   "summary": "Папа Римський Лев засудив використання автоматизованих систем наведення на ціль на основі штучного інтелекту у військовій справі, попередивши, що такі технології можуть призвести до грубих порушень міжнародного права та спровокувати цикл нескінченних світових воєн. У своєму щорічному посланні до Всесвітнього дня миру (1 січня), оприлюдненому напередодні 2027 року, понтифік закликав світових лідерів створити глобальну систему регулювання ШІ.",
+   "date": "2026-12-15T13:06:00+00:00",
+   "image": "https://dev.ua/storage/images/15/71/63/26/derived/1e57077e84f3fb93fe590a1ca7894ae6.webp",
+   "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3198726",
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+   "date": "2026-12-15T12:41:58+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
