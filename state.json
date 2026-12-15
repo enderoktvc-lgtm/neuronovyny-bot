@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
-  "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
-  "https://dev.ua/news/v-ukraini-zapratsiuvala-iecherha-dlia-lehkovykh-avto-na-kordoni-z-moldovoiu-1796217498",
-  "https://dev.ua/news/v-ukraini-zapratsiuvala-iecherha-dlia-lehkovykh-avto-na-kordoni-z-moldovoiu-1796217498",
-  "https://dev.ua/news/telegram-strichka-1796218201",
-  "https://dev.ua/news/telegram-strichka-1796218201",
   "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
   "https://dev.ua/news/nvidia-prohnulasia-pid-trampovyi-superintelekt-1796213904",
   "amazon-vipustila-vidkritu-si-model-ergo",
@@ -1499,7 +1493,13 @@
   "https://www.technologyreview.com/?p=1152972",
   "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
   "xakeri-vikrali-maize-9-mlrd-u-kriptovaliuti-u-2026-roci-iak-si-prisvidsuje-kiberataki",
-  "https://ain.ua/2026/12/14/xakeri-vikrali-maize-9-mlrd-u-kriptovaliuti-u-2026-roci-iak-si-prisvidsuje-kiberataki/"
+  "https://ain.ua/2026/12/14/xakeri-vikrali-maize-9-mlrd-u-kriptovaliuti-u-2026-roci-iak-si-prisvidsuje-kiberataki/",
+  "https://dev.ua/news/ukraintsi-zibraly-piv-miliona-dolariv-na-kickstarter-1797325520",
+  "https://dev.ua/news/ukraintsi-zibraly-piv-miliona-dolariv-na-kickstarter-1797325520",
+  "https://dev.ua/news/u-rosii-planuiut-obmezhyty-dostup-do-inozemnykh-saitiv-limitom-u-50-hb-na-misiats-ta-zaprovadyty-doplatu-za-perevyshchennia-1797326604",
+  "https://dev.ua/news/u-rosii-planuiut-obmezhyty-dostup-do-inozemnykh-saitiv-limitom-u-50-hb-na-misiats-ta-zaprovadyty-doplatu-za-perevyshchennia-1797326604",
+  "https://dev.ua/news/kozhen-tretii-sait-ukrainskoho-maloho-biznesu-pratsiuie-na-zastarilomu-pz-1797326068",
+  "https://dev.ua/news/kozhen-tretii-sait-ukrainskoho-maloho-biznesu-pratsiuie-na-zastarilomu-pz-1797326068"
  ],
  "recent_titles": [
   "🎥 OpenAI випустила модель GPT-6.3 Astra",
@@ -1657,15 +1657,6 @@
    "summary": "Український сервіс виклику авто Uklon запустив інтеграції з ChatGPT та Claude. Тепер користувачі можуть прямо в чаті з AI-асистентом розрахувати орієнтовну вартість поїздки, порівняти класи автомобілів і перейти до замовлення в застосунку Uklon.",
    "date": "2026-12-14T12:14:00+00:00",
    "image": "https://dev.ua/storage/images/87/04/69/10/derived/5f60d4968e918c4ca65a71351301c211.webp",
-   "score": 5
-  },
-  {
-   "id": "https://www.technologyreview.com/?p=1152751",
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors in various specialties to learn how they make decisions, like how they weigh a treatment’s effectiveness against its side effects. They use those answers to train AI models designed to respond just as each individual doctor would. Pharma companies can then pay to poll the clones, which are less expensive and more accessible than the physicians themselves, on everything from their preferred cancer treatments to their prescribing habits for GLP-1s. It’s part of a burgeoning industry built around using AI to simulate populations and individuals for research purposes, with startups like Simile and Aaru attracting hundreds of millions of dollars in investment. The question is whether the clones capture the views of individual people faithfully enough to predict how they would respond to entirely new questions. And that turns out to be exceedingly difficult to answer. For doctors, though, the rise of these startups has created a new side hustle. Brox, one of these startups, has brought more than 1,000 physicians on board. Most of them are either oncologists, who can make around $3,000 each for training a clone, or dermatologists, who make slightly less. It counts",
-   "date": "2026-12-14T10:00:00+00:00",
-   "image": null,
    "score": 5
   }
  ],
