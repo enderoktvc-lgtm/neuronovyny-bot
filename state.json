@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/deephoard-1796298564",
-  "https://dev.ua/news/deephoard-1796298564",
-  "https://dev.ua/news/avtonomnyi-shi-ahent-atakuvav-perplexity-1796301934",
-  "https://dev.ua/news/avtonomnyi-shi-ahent-atakuvav-perplexity-1796301934",
   "https://dev.ua/news/frylans-shi-1796301028",
   "https://dev.ua/news/frylans-shi-1796301028",
   "alians-droniv-jevrokomisiia-sukaje-novix-ucasnikiv-objednanoyi-ekosistemi-sered-virobnikiv-bpla",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3199191",
   "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
   "https://www.theverge.com/?p=1056950",
-  "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+  "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "https://techcrunch.com/?p=3199070",
+  "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "https://www.theverge.com/?p=1057060",
+  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
  ],
  "recent_titles": [
   "📉 ШІ скорочує вакансії розробників і тестувальників",
@@ -1550,6 +1550,24 @@
    "date": "2026-12-15T15:11:14+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3199070",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "date": "2026-12-15T21:34:10+00:00",
+   "image": null,
+   "score": 7
+  },
+  {
+   "id": "https://www.theverge.com/?p=1057060",
+   "title": "Gemini’s computer use is now free on Mac",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\" The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts for users over 18 in the US, India, Japan, and Kor … Read the full story at The Verge.",
+   "date": "2026-12-15T16:45:14-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
