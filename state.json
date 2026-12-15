@@ -1,19 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5610",
-  "https://t.me/aioftheday/5610",
-  "https://techcrunch.com/?p=3193981",
-  "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-  "https://dev.ua/news/amazon-ergo-1796226598",
-  "https://dev.ua/news/amazon-ergo-1796226598",
-  "britaniia-vvela-sankciyi-proti-rozrobnikiv-rosiiskogo-analoga-starlink",
-  "https://ain.ua/2026/12/02/britaniia-vvela-sankciyi-proti-rozrobnikiv-rosiiskogo-analoga-starlink/",
-  "https://dev.ua/news/superhuman-hoop-1796228415",
-  "https://dev.ua/news/superhuman-hoop-1796228415",
-  "https://techcrunch.com/?p=3194388",
-  "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-  "https://dev.ua/news/sybiha-rozviddani-starlink-1796229751",
-  "https://dev.ua/news/sybiha-rozviddani-starlink-1796229751",
   "tg:aioftheday/5611",
   "https://t.me/aioftheday/5611",
   "tg:aioftheday/5612",
@@ -1499,7 +1485,21 @@
   "https://dev.ua/news/plotmydoc-peretvoriuie-pocherk-na-shryft-dlia-napysannia-lystivok-ploterom-abo-3d-prynterom-1797333721",
   "https://dev.ua/news/plotmydoc-peretvoriuie-pocherk-na-shryft-dlia-napysannia-lystivok-ploterom-abo-3d-prynterom-1797333721",
   "https://dev.ua/news/operatsiinyi-dyrektor-epic-games-zaiavyv-shcho-shi-zmozhe-stvoryty-hru-rivnia-gta-6-za-kilka-misiatsiv-1797333250",
-  "https://dev.ua/news/operatsiinyi-dyrektor-epic-games-zaiavyv-shcho-shi-zmozhe-stvoryty-hru-rivnia-gta-6-za-kilka-misiatsiv-1797333250"
+  "https://dev.ua/news/operatsiinyi-dyrektor-epic-games-zaiavyv-shcho-shi-zmozhe-stvoryty-hru-rivnia-gta-6-za-kilka-misiatsiv-1797333250",
+  "tg:aioftheday/5673",
+  "https://t.me/aioftheday/5673",
+  "tg:itcua/60534",
+  "https://t.me/itcua/60534",
+  "https://techcrunch.com/?p=3198723",
+  "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+  "https://techcrunch.com/?p=3198487",
+  "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+  "https://dev.ua/news/dyspetcher-brekhni-1797335851",
+  "https://dev.ua/news/dyspetcher-brekhni-1797335851",
+  "https://dev.ua/news/korystuvachi-iphone-u-merezhi-kyivstar-otrymaly-dostup-do-suputnykovoi-peredachi-danykh-cherez-starlink-direct-to-cell-1797332271",
+  "https://dev.ua/news/korystuvachi-iphone-u-merezhi-kyivstar-otrymaly-dostup-do-suputnykovoi-peredachi-danykh-cherez-starlink-direct-to-cell-1797332271",
+  "spilne-pidprijemstvo-quantum-systems-i-frontline-robotics-vigotovilo-v-nimeccini-10-000-droniv-dlia-ukrayini",
+  "https://ain.ua/2026/12/15/spilne-pidprijemstvo-quantum-systems-i-frontline-robotics-vigotovilo-v-nimeccini-10-000-droniv-dlia-ukrayini/"
  ],
  "recent_titles": [
   "🚫 Nvidia триматиме нові чипи у власній власності",
@@ -1524,6 +1524,15 @@
   "🤖 ChatGPT об'єднав Chat та Work в один режим"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3198487",
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+   "date": "2026-12-15T12:00:00+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
    "title": "«Ми просто не знаємо, що це буде». Президент Фінляндії спрогнозував катастрофу через ШІ у найближчі пів року",
@@ -1559,6 +1568,15 @@
    "date": "2026-12-14T10:27:04-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3198723",
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+   "date": "2026-12-15T12:24:20+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://www.technologyreview.com/?p=1152972",
@@ -1666,15 +1684,6 @@
    "summary": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson Nikki Rothberg said in an official statement sent to The Verge. A newsroom post from Apple also confirms the features will be still be available in the developer and public betas. Originally slated to arrive this year, Siri Recap and Live Rewind are part of a suite of features referred to as Audio Intellig … Read the full story at The Verge.",
    "date": "2026-12-14T13:16:12-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/uklon-1797250318",
-   "title": "Uklon інтегрувався з ChatGPT та Claude. Тепер вартість поїздки можна дізнатися просто в чаті з AI",
-   "link": "https://dev.ua/news/uklon-1797250318",
-   "summary": "Український сервіс виклику авто Uklon запустив інтеграції з ChatGPT та Claude. Тепер користувачі можуть прямо в чаті з AI-асистентом розрахувати орієнтовну вартість поїздки, порівняти класи автомобілів і перейти до замовлення в застосунку Uklon.",
-   "date": "2026-12-14T12:14:00+00:00",
-   "image": "https://dev.ua/storage/images/87/04/69/10/derived/5f60d4968e918c4ca65a71351301c211.webp",
    "score": 5
   }
  ],
