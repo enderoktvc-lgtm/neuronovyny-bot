@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/sapsan-1796286136",
-  "https://dev.ua/news/sapsan-1796286136",
-  "ukrayinski-tenderi-z-prozorro-publikuvatimut-na-portali-jes",
-  "https://ain.ua/2026/12/03/ukrayinski-tenderi-z-prozorro-publikuvatimut-na-portali-jes/",
   "https://dev.ua/news/zvychainu-konsol-xbox-teper-mozhna-vykorystovuvaty-dlia-rozrobky-ihor-1796288753",
   "https://dev.ua/news/zvychainu-konsol-xbox-teper-mozhna-vykorystovuvaty-dlia-rozrobky-ihor-1796288753",
   "tg:aioftheday/5615",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
   "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
   "advent-kalendar-vid-kredobanku-vidkrivajemo-ukrayinskii-kraft-razom",
-  "https://ain.ua/2026/12/10/advent-kalendar-vid-kredobanku-vidkrivajemo-ukrayinskii-kraft-razom/"
+  "https://ain.ua/2026/12/10/advent-kalendar-vid-kredobanku-vidkrivajemo-ukrayinskii-kraft-razom/",
+  "https://www.theverge.com/?p=1056516",
+  "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+  "https://dev.ua/news/ukrainets-zmusyv-chatgpt-prokhodyty-dark-souls-na-virtualnii-klaviaturi-1797349849",
+  "https://dev.ua/news/ukrainets-zmusyv-chatgpt-prokhodyty-dark-souls-na-virtualnii-klaviaturi-1797349849"
  ],
  "recent_titles": [
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
@@ -1639,15 +1639,6 @@
    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
    "date": "2026-12-14T17:00:00+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/iak-mutuie-stack-overflow-1797264991",
-   "title": "CEO Stack Overflow розповів, що сервіс трансформується з Q&A-форуму в інфраструктуру знань для розробників та ШІ-агентів",
-   "link": "https://dev.ua/news/iak-mutuie-stack-overflow-1797264991",
-   "summary": "Платформа Stack Overflow, яка понад 16 років працювала як класичний форум запитань і відповідей для програмістів, перебудовує свою архітектуру та бізнес-модель. Компанія розділяє розвиток на три окремі напрями, щоб одночасно обслуговувати розробників, корпоративний сектор і автономних ШІ-агентів.",
-   "date": "2026-12-14T16:40:00+00:00",
-   "image": "https://dev.ua/storage/images/17/42/45/61/derived/b434f407d3fd60e12b4482a7c34933e3.webp",
    "score": 6
   },
   {
