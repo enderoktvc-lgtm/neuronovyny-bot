@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ponad-try-misiatsi-bez-zarplaty-zvilneni-aitivtsi-unicorn-nest-denysa-dovhopoloho-publichno-vymahaiut-vyplatyty-zarplaty-shcho-vidbuvaietsia-zi-startapom-i-shcho-kazhe-zasnovnyk-1796298081",
-  "https://dev.ua/news/ponad-try-misiatsi-bez-zarplaty-zvilneni-aitivtsi-unicorn-nest-denysa-dovhopoloho-publichno-vymahaiut-vyplatyty-zarplaty-shcho-vidbuvaietsia-zi-startapom-i-shcho-kazhe-zasnovnyk-1796298081",
   "xbox-dozvolila-rozrobliati-igri-na-zvicainix-konsoliax",
   "https://ain.ua/2026/12/03/xbox-dozvolila-rozrobliati-igri-na-zvicainix-konsoliax/",
   "https://dev.ua/news/novyi-antyfrod-freimvork-ukrainskoho-fintekh-eksperta-maksyma-trubiia-poklykanyi-usunuty-prohalyny-v-systemakh-bezpeky-tysiach-finansovykh-ustanov-ssha-1796299406",
@@ -1499,7 +1497,9 @@
   "nato-kupuje-raketi-perexopliuvaci-patriot-na-26-mlrd-dlia-cotiryox-jevropeiskix-krayin-skilki-ce-raket-na-odnu-krayinu",
   "https://ain.ua/2026/12/15/nato-kupuje-raketi-perexopliuvaci-patriot-na-26-mlrd-dlia-cotiryox-jevropeiskix-krayin-skilki-ce-raket-na-odnu-krayinu/",
   "https://techcrunch.com/?p=3199101",
-  "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+  "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "https://techcrunch.com/?p=3197985",
+  "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
  ],
  "recent_titles": [
   "📉 ШІ скорочує вакансії розробників і тестувальників",
@@ -1649,6 +1649,15 @@
    "date": "2026-12-15T06:00:00+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3197985",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "date": "2026-12-15T20:28:45+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3199101",
