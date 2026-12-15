@@ -1502,7 +1502,6 @@
   "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
  ],
  "recent_titles": [
-  "🚨 Інженер звільнився з Google через ШІ для зброї",
   "🇺🇸 США хочуть знати, хто завантажує китайські ШІ-моделі",
   "👓 Google запустила у продаж розумні окуляри з Gemini",
   "🎥 OpenAI випустила модель GPT-6.3 Astra",
@@ -1521,18 +1520,10 @@
   "🎮 Студія замінила розробників і QA на ШІ-агентів",
   "🤖 Чому розробники не розуміють роботу ШІ",
   "🤖 Рої дрони тепер наступають самі",
-  "🚀 Новий ШІ-агент Gemini від Google"
+  "🚀 Новий ШІ-агент Gemini від Google",
+  "📈 Оцінка Perplexity сягнула $35 млрд"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3198430",
-   "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "summary": "Perplexity's pivot to enterprise AI is working.",
-   "date": "2026-12-14T20:41:52+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://www.theverge.com/?p=1055846",
    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
@@ -1697,5 +1688,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-14T19:30:38.767379+00:00"
+ "last_regular": "2026-12-15T06:00:41.745949+00:00"
 }
