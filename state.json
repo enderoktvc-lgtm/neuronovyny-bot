@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/novyi-antyfrod-freimvork-ukrainskoho-fintekh-eksperta-maksyma-trubiia-poklykanyi-usunuty-prohalyny-v-systemakh-bezpeky-tysiach-finansovykh-ustanov-ssha-1796299406",
-  "https://dev.ua/news/novyi-antyfrod-freimvork-ukrainskoho-fintekh-eksperta-maksyma-trubiia-poklykanyi-usunuty-prohalyny-v-systemakh-bezpeky-tysiach-finansovykh-ustanov-ssha-1796299406",
   "https://dev.ua/news/deephoard-1796298564",
   "https://dev.ua/news/deephoard-1796298564",
   "https://dev.ua/news/avtonomnyi-shi-ahent-atakuvav-perplexity-1796301934",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3197985",
   "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
   "https://techcrunch.com/?p=3199191",
-  "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+  "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "https://www.theverge.com/?p=1056950",
+  "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
  ],
  "recent_titles": [
   "📉 ШІ скорочує вакансії розробників і тестувальників",
@@ -1531,6 +1531,15 @@
    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
    "date": "2026-12-15T18:00:00+00:00",
    "image": null,
+   "score": 8
+  },
+  {
+   "id": "https://www.theverge.com/?p=1056950",
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday . Under the multiyear agreement, Google can train its AI models on the NYT 's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap . This marks the second AI licensing agreement for the NYT , which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft , Perplexity , and SpaceX , claiming the companies' AI models produce \"verbatim\" copies of the NYT 's work. In October, Google announced that its News AI pilot pr … Read the full story at The Verge.",
+   "date": "2026-12-15T16:09:49-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 8
   },
   {
