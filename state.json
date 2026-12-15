@@ -1,7 +1,5 @@
 {
  "seen": [
-  "anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje",
-  "https://ain.ua/2026/12/02/anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje/",
   "tg:aioftheday/5608",
   "https://t.me/aioftheday/5608",
   "https://dev.ua/news/nova-poshta-pershoiu-v-ukraini-zareiestruvala-svii-firmovyi-chervonyi-kolir-iak-torhovelnu-marku-1796211388",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3198218",
   "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
   "https://openai.com/index/preserving-human-understanding",
-  "https://openai.com/index/preserving-human-understanding"
+  "https://openai.com/index/preserving-human-understanding",
+  "https://techcrunch.com/?p=3198614",
+  "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
  ],
  "recent_titles": [
   "🚨 Інженер звільнився з Google через ШІ для зброї",
@@ -1640,6 +1640,15 @@
    "date": "2026-12-14T08:30:00+00:00",
    "image": "https://dev.ua/storage/images/16/60/61/27/derived/325b5aadd31afe5ae1e19fe568c642da.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3198614",
+   "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+   "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "date": "2026-12-15T00:46:47+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3198439",
