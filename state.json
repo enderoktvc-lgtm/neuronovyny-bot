@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tramplin-dlia-zrostannia-cogo-investiciyi-v-sport-navcili-mene-pro-it-biznes",
-  "https://ain.ua/2026/12/02/tramplin-dlia-zrostannia-cogo-investiciyi-v-sport-navcili-mene-pro-it-biznes/",
-  "https://dev.ua/news/dots-u-chatgpt-plus-1796292412",
-  "https://dev.ua/news/dots-u-chatgpt-plus-1796292412",
-  "https://dev.ua/news/simmery-1796291789",
-  "https://dev.ua/news/simmery-1796291789",
-  "https://www.theverge.com/?p=1049263",
-  "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
   "https://dev.ua/news/shi-platforma-npcrecruiters-1796290284",
   "https://dev.ua/news/shi-platforma-npcrecruiters-1796290284",
   "openai-google-ta-insi-texnokompaniyi-zaklikali-onoviti-sifruvannia-cerez-rozvitok-si-shho-ce-oznacaje",
@@ -1499,7 +1491,15 @@
   "https://openai.com/business/customer-stories/meesho-code-review-codex",
   "https://openai.com/business/customer-stories/meesho-code-review-codex",
   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "https://www.theverge.com/?p=1056741",
+  "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+  "https://openai.com/index/the-judgement-bubble",
+  "https://openai.com/index/the-judgement-bubble",
+  "https://openai.com/index/dynamic-weird-machine-programming",
+  "https://openai.com/index/dynamic-weird-machine-programming",
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
  ],
  "recent_titles": [
   "📉 ШІ скорочує вакансії розробників і тестувальників",
@@ -1524,6 +1524,15 @@
   "🤖 Тисячі ШІ-агентів працюють в Anthropic"
  ],
  "queue": [
+  {
+   "id": "https://openai.com/index/dynamic-weird-machine-programming",
+   "title": "Dynamic Weird Machine Programming",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "date": "2026-12-15T18:00:00+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3198785",
    "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -1594,6 +1603,15 @@
    "summary": "Агротехнологічний стартап Halter, який створює нашийники з підтримкою штучного інтелекту для дистанційного керування стадом і моніторингу здоров’я худоби, залучив $255 млн у межах раунду фінансування Серії F. Завдяки новим інвестиціям оцінка компанії зросла більш ніж удвічі до $5,3 млрд.",
    "date": "2026-12-15T14:18:00+00:00",
    "image": "https://dev.ua/storage/images/17/61/22/01/derived/5fd2a2d3eb1c30df261c12ebc7444daa.webp",
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1056741",
+   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+   "summary": "Lyria 4, the latest version of Google's music-making AI , will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song. The expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google says you can use to \"extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve exact vocals while repla … Read the full story at The Verge.",
+   "date": "2026-12-15T13:12:17-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
@@ -1675,15 +1693,6 @@
    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
    "date": "2026-12-14T19:32:28+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1055729",
-   "title": "Apple is delaying Siri Recap and Live Rewind",
-   "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "summary": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson Nikki Rothberg said in an official statement sent to The Verge. A newsroom post from Apple also confirms the features will be still be available in the developer and public betas. Originally slated to arrive this year, Siri Recap and Live Rewind are part of a suite of features referred to as Audio Intellig … Read the full story at The Verge.",
-   "date": "2026-12-14T13:16:12-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   }
  ],
