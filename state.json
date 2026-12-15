@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "bezoplatnii-proyizd-dodatkovi-avtobusi-ta-broniuvannia-vodiyiv-shho-uriad-gotuje-dlia-mist",
-  "https://ain.ua/2026/12/02/bezoplatnii-proyizd-dodatkovi-avtobusi-ta-broniuvannia-vodiyiv-shho-uriad-gotuje-dlia-mist/",
-  "https://www.theverge.com/?p=1048699",
-  "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-  "https://dev.ua/news/minoborony-poiasnylo-iak-podaty-dokumenty-dlia-broniuvannia-pratsivnykiv-instruktsiia-1796223045",
-  "https://dev.ua/news/minoborony-poiasnylo-iak-podaty-dokumenty-dlia-broniuvannia-pratsivnykiv-instruktsiia-1796223045",
   "tg:aioftheday/5610",
   "https://t.me/aioftheday/5610",
   "https://techcrunch.com/?p=3193981",
@@ -1499,10 +1491,17 @@
   "https://dev.ua/news/amerykantsia-zatrymaly-pislia-sproby-vidtvoryty-zlochyny-z-gta-6-u-realnomu-zhytti-1797332035",
   "https://dev.ua/news/amerykantsia-zatrymaly-pislia-sproby-vidtvoryty-zlochyny-z-gta-6-u-realnomu-zhytti-1797332035",
   "andrii-pisnii-stane-predstavnikom-ukrayini-pri-mvf",
-  "https://ain.ua/2026/12/15/andrii-pisnii-stane-predstavnikom-ukrayini-pri-mvf/"
+  "https://ain.ua/2026/12/15/andrii-pisnii-stane-predstavnikom-ukrayini-pri-mvf/",
+  "https://www.theverge.com/?p=1049455",
+  "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+  "https://www.theverge.com/?p=1056214",
+  "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+  "https://dev.ua/news/plotmydoc-peretvoriuie-pocherk-na-shryft-dlia-napysannia-lystivok-ploterom-abo-3d-prynterom-1797333721",
+  "https://dev.ua/news/plotmydoc-peretvoriuie-pocherk-na-shryft-dlia-napysannia-lystivok-ploterom-abo-3d-prynterom-1797333721",
+  "https://dev.ua/news/operatsiinyi-dyrektor-epic-games-zaiavyv-shcho-shi-zmozhe-stvoryty-hru-rivnia-gta-6-za-kilka-misiatsiv-1797333250",
+  "https://dev.ua/news/operatsiinyi-dyrektor-epic-games-zaiavyv-shcho-shi-zmozhe-stvoryty-hru-rivnia-gta-6-za-kilka-misiatsiv-1797333250"
  ],
  "recent_titles": [
-  "🎥 OpenAI випустила модель GPT-6.3 Astra",
   "🚫 Nvidia триматиме нові чипи у власній власності",
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
   "📉 ШІ скорочує вакансії розробників і тестувальників",
@@ -1521,18 +1520,10 @@
   "🚀 Новий ШІ-агент Gemini від Google",
   "📈 Оцінка Perplexity сягнула $35 млрд",
   "⚡️ OpenAI випустила Skydive для macOS",
-  "🤖 Контроль над суперінтелектом"
+  "🤖 Контроль над суперінтелектом",
+  "🤖 ChatGPT об'єднав Chat та Work в один режим"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/openai-obiednuie-rezhymy-chat-ta-work-v-iedynyi-interfeis-chatgpt-1797329609",
-   "title": "OpenAI об’єднує режими Chat та Work в єдиний інтерфейс ChatGPT",
-   "link": "https://dev.ua/news/openai-obiednuie-rezhymy-chat-ta-work-v-iedynyi-interfeis-chatgpt-1797329609",
-   "summary": "Компанія OpenAI оголосила про об’єднання режимів Chat та Work у єдиний спрощений інтерфейс ChatGPT. Оновлення усуває межу між повсякденними розмовами та виконанням складних агентських завдань — тепер в одному чаті можна як дізнатися рахунок матчу чи прогноз погоди, так і створити вебсайт або презентацію.",
-   "date": "2026-12-15T10:20:00+00:00",
-   "image": "https://dev.ua/storage/images/37/49/14/30/derived/e7a681ab7a5bb81fb866a96e78b41e9c.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
    "title": "«Ми просто не знаємо, що це буде». Президент Фінляндії спрогнозував катастрофу через ШІ у найближчі пів року",
@@ -1642,6 +1633,15 @@
    "score": 5
   },
   {
+   "id": "https://www.theverge.com/?p=1049455",
+   "title": "In 2026, AI entertainment was still too sloppy for its own good",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of how the entertainment industry is changing. Few … Read the full story at The Verge.",
+   "date": "2026-12-15T07:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 5
+  },
+  {
    "id": "https://techcrunch.com/?p=3198614",
    "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
    "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
@@ -1681,5 +1681,5 @@
  "urgent_log": [
   "2026-12-15T06:30:33.510383+00:00"
  ],
- "last_regular": "2026-12-15T09:00:28.933569+00:00"
+ "last_regular": "2026-12-15T12:00:31.732296+00:00"
 }
