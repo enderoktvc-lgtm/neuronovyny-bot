@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/bezkoshtovnyi-proizd-1796212034",
-  "https://dev.ua/news/bezkoshtovnyi-proizd-1796212034",
   "tg:aioftheday/5609",
   "https://t.me/aioftheday/5609",
   "tg:itcua/60506",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/google-zapustyla-bezkoshtovnoho-shi-ahenta-gemini-1797282052",
   "https://dev.ua/news/google-zapustyla-bezkoshtovnoho-shi-ahenta-gemini-1797282052",
   "xakeri-za-dopomogoiu-si-atakuvali-nasa",
-  "https://ain.ua/2026/12/14/xakeri-za-dopomogoiu-si-atakuvali-nasa/"
+  "https://ain.ua/2026/12/14/xakeri-za-dopomogoiu-si-atakuvali-nasa/",
+  "https://dev.ua/news/ukrainska-shi-platforma-lapathoniia-zavershuie-vidkryte-beta-testuvannia-api-vymknut-20-hrudnia-1797316619",
+  "https://dev.ua/news/ukrainska-shi-platforma-lapathoniia-zavershuie-vidkryte-beta-testuvannia-api-vymknut-20-hrudnia-1797316619"
  ],
  "recent_titles": [
   "👓 Google запустила у продаж розумні окуляри з Gemini",
@@ -1675,15 +1675,6 @@
    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors in various specialties to learn how they make decisions, like how they weigh a treatment’s effectiveness against its side effects. They use those answers to train AI models designed to respond just as each individual doctor would. Pharma companies can then pay to poll the clones, which are less expensive and more accessible than the physicians themselves, on everything from their preferred cancer treatments to their prescribing habits for GLP-1s. It’s part of a burgeoning industry built around using AI to simulate populations and individuals for research purposes, with startups like Simile and Aaru attracting hundreds of millions of dollars in investment. The question is whether the clones capture the views of individual people faithfully enough to predict how they would respond to entirely new questions. And that turns out to be exceedingly difficult to answer. For doctors, though, the rise of these startups has created a new side hustle. Brox, one of these startups, has brought more than 1,000 physicians on board. Most of them are either oncologists, who can make around $3,000 each for training a clone, or dermatologists, who make slightly less. It counts",
    "date": "2026-12-14T10:00:00+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/smit-1797228542",
-   "title": "«ШІ на стероїдах»: президент Microsoft попередив про нову хвилю кібератак. Найближча загроза — люди, які використовують ШІ",
-   "link": "https://dev.ua/news/smit-1797228542",
-   "summary": "Президент і віцепрезидент Microsoft Бред Сміт попередив про «ідеальний шторм» у кібербезпеці. За його словами, атаки за допомогою AI-агентів стають потужнішими, а компанії та державні установи не встигають оновлювати захист своїх систем. Водночас найближчими місяцями найбільшу небезпеку, на його думку, становитимуть не самостійні дії штучного інтелекту, а люди, які використовують нові технології для атак.",
-   "date": "2026-12-14T07:13:00+00:00",
-   "image": "https://dev.ua/storage/images/15/98/33/74/derived/3d17db7fe38c20ba7d18e0709fa72fb0.webp",
    "score": 5
   }
  ],
