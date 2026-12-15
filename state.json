@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5614",
-  "https://t.me/aioftheday/5614",
-  "https://dev.ua/news/openai-peredumala-vidkliuchaty-svoi-modeli-v-grok-build-vid-spacex-1796282472",
-  "https://dev.ua/news/openai-peredumala-vidkliuchaty-svoi-modeli-v-grok-build-vid-spacex-1796282472",
   "green-flag-ventures-zaluciv-eur201-mln-dlia-novogo-fondu-z-fokusom-na-ukrayinskii-defense-tech",
   "https://ain.ua/2026/12/02/green-flag-ventures-zaluciv-eur201-mln-dlia-novogo-fondu-z-fokusom-na-ukrayinskii-defense-tech/",
   "https://dev.ua/news/dictator-shcho-mozhe-novyi-shi-ahent-u-telegram-i-chy-zdaten-vin-zaminyty-zvychni-instrumenty-1796286171",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/ukrainskyi-vyrobnyk-skyriper-vyviv-na-rynok-modernizovanyi-nosii-retransliatora-skyriper-15-r-1797346492",
   "https://dev.ua/news/ukrainskyi-vyrobnyk-skyriper-vyviv-na-rynok-modernizovanyi-nosii-retransliatora-skyriper-15-r-1797346492",
   "kiyivstar-zapustiv-testuvannia-mesendzeriv-i-map-cerez-starlink-na-iphone-iak-ce-praciuje",
-  "https://ain.ua/2026/12/15/kiyivstar-zapustiv-testuvannia-mesendzeriv-i-map-cerez-starlink-na-iphone-iak-ce-praciuje/"
+  "https://ain.ua/2026/12/15/kiyivstar-zapustiv-testuvannia-mesendzeriv-i-map-cerez-starlink-na-iphone-iak-ce-praciuje/",
+  "https://dev.ua/news/nova-post-stala-partnerom-ievropeiskoho-marketpleisu-avtozapchastyn-ovoko-1797348216",
+  "https://dev.ua/news/nova-post-stala-partnerom-ievropeiskoho-marketpleisu-avtozapchastyn-ovoko-1797348216",
+  "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376",
+  "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376"
  ],
  "recent_titles": [
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
@@ -1524,6 +1524,15 @@
   "⚖️ ШІ знайшов тисячі помилок у законах США"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376",
+   "title": "У Anthropic одночасно працюють 43 000 ШІ-агентів — у вісім разів більше, ніж людей у штаті",
+   "link": "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376",
+   "summary": "У жовтні на найпопулярнішій внутрішній платформі Anthropic одночасно працювали близько 43 000 ШІ-агентів, тоді як у штаті компанії налічується приблизно 5 300 людей. За вісім місяців обсяг роботи, яку виконують агенти, зріс майже у 195 разів — тепер вони пишуть понад 90% коду для релізів.",
+   "date": "2026-12-15T15:30:00+00:00",
+   "image": "https://dev.ua/storage/images/25/01/84/25/derived/4e69440702927f36a856920e71055878.webp",
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3198785",
    "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -1630,24 +1639,6 @@
    "summary": "Платформа Stack Overflow, яка понад 16 років працювала як класичний форум запитань і відповідей для програмістів, перебудовує свою архітектуру та бізнес-модель. Компанія розділяє розвиток на три окремі напрями, щоб одночасно обслуговувати розробників, корпоративний сектор і автономних ШІ-агентів.",
    "date": "2026-12-14T16:40:00+00:00",
    "image": "https://dev.ua/storage/images/17/42/45/61/derived/b434f407d3fd60e12b4482a7c34933e3.webp",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/cherez-shi-bum-i-skraperiv-vytraty-vikipedii-na-obladnannia-zrosly-vtrychi-za-rik-1797262335",
-   "title": "Через ШІ-бум і скраперів витрати Wikimedia на обладнання зросли втричі за рік",
-   "link": "https://dev.ua/news/cherez-shi-bum-i-skraperiv-vytraty-vikipedii-na-obladnannia-zrosly-vtrychi-za-rik-1797262335",
-   "summary": "Некомерційна організація Wikimedia Foundation, яка керує Вікіпедією та ще 12 проєктами відкритих знань, повідомила про триразове зростання витрат на апаратне забезпечення протягом останнього року. За оцінками фонду, найближчим часом тенденція до здорожчання не зміниться.",
-   "date": "2026-12-14T15:52:00+00:00",
-   "image": "https://dev.ua/storage/images/11/59/08/68/derived/9a7c8976ec22957b805efde992afcc93.webp",
-   "score": 6
-  },
-  {
-   "id": "tg:aioftheday/5667",
-   "title": "DeepSeek обновил V4.1 Flash с упором на AI-агентов",
-   "link": "https://t.me/aioftheday/5667",
-   "summary": "DeepSeek обновил V4.1 Flash с упором на AI-агентов\n\nВышла V4.1-Flash-1214. Говорят, что подтянули программирование, математику, управление компьютером и создание 3D-моделей. За счёт параллельного вызова инструментов сократили время выполнения сложных задач.\n\nПо собственным замерам в кодинге и управлении компьютером модель близка к 6.2 So и Opus 5.5.\n\nЦены не изменились. Миллион входных токенов стоит 30 центов, выходных 1.2 доллара. Вне часов пик вдвое дешевле. Контекст на 1 миллион токенов.\n\nВеса уже на Hugging Face.\n\nhttps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "date": "2026-12-14T15:35:47+00:00",
-   "image": null,
    "score": 6
   },
   {
