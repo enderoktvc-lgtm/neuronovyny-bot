@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3194268",
-  "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-  "https://dev.ua/news/hrudneve-onovlennia-android-1796214963",
-  "https://dev.ua/news/hrudneve-onovlennia-android-1796214963",
   "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
   "https://dev.ua/news/hendyrektor-nvidia-dzhensen-khuanh-pislia-11-hodynnoho-dopytu-v-konhresi-vyznav-shcho-chastyna-chypiv-kompanii-potrapyla-do-kytaiu",
   "https://dev.ua/news/v-ukraini-zapratsiuvala-iecherha-dlia-lehkovykh-avto-na-kordoni-z-moldovoiu-1796217498",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
   "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
   "https://dev.ua/news/nimetsko-ukrainske-pidpryiemstvo-10-000-droniv-linza-30",
-  "https://dev.ua/news/nimetsko-ukrainske-pidpryiemstvo-10-000-droniv-linza-30"
+  "https://dev.ua/news/nimetsko-ukrainske-pidpryiemstvo-10-000-droniv-linza-30",
+  "https://www.technologyreview.com/?p=1152972",
+  "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "xakeri-vikrali-maize-9-mlrd-u-kriptovaliuti-u-2026-roci-iak-si-prisvidsuje-kiberataki",
+  "https://ain.ua/2026/12/14/xakeri-vikrali-maize-9-mlrd-u-kriptovaliuti-u-2026-roci-iak-si-prisvidsuje-kiberataki/"
  ],
  "recent_titles": [
-  "👓 Google запустила у продаж розумні окуляри з Gemini",
   "🎥 OpenAI випустила модель GPT-6.3 Astra",
   "🚫 Nvidia триматиме нові чипи у власній власності",
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
@@ -1521,27 +1520,10 @@
   "🤖 Рої дрони тепер наступають самі",
   "🚀 Новий ШІ-агент Gemini від Google",
   "📈 Оцінка Perplexity сягнула $35 млрд",
-  "⚡️ OpenAI випустила Skydive для macOS"
+  "⚡️ OpenAI випустила Skydive для macOS",
+  "🤖 Контроль над суперінтелектом"
  ],
  "queue": [
-  {
-   "id": "https://www.theverge.com/?p=1055846",
-   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive , and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl … Read the full story at The Verge.",
-   "date": "2026-12-14T14:00:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 8
-  },
-  {
-   "id": "https://openai.com/index/preserving-human-understanding",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "link": "https://openai.com/index/preserving-human-understanding",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "date": "2026-12-14T12:00:00+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
    "title": "«Ми просто не знаємо, що це буде». Президент Фінляндії спрогнозував катастрофу через ШІ у найближчі пів року",
@@ -1577,6 +1559,15 @@
    "date": "2026-12-14T10:27:04-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://www.technologyreview.com/?p=1152972",
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning psychologist Daniel Kahneman in the book Thinking Fast and Slow . System 2 is slow and thoughtful, while System 1 is fast and reactive. Consider the task of setting a dinner table. System 2 helps us plan out where all the plates and cutlery need to go. But System 1 would catch a glass that’s about to fall over. There’s a similar dynamic at play in robotics. A planner decides what sequence of actions a robot should take to complete a task. A controller then executes that plan. Planning now improves with every new frontier model. But to make progress in execution, most of the field has turned to imitation. This means learning from a person, often in a teleoperation rig, who steer s the robot through a task for hundreds or thousands of hours, so that the robot can imitate the movements. In other cases, robots learn from videos of people at work, or from people wearing gloves fitted with sensors that measure force. And while this sort of teleoperated data is the main bet in robotics today, I don’t think it gets us there. The company I cofounded, Eka Robotics, is betting that imitation teaches",
+   "date": "2026-12-15T08:24:23+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3198218",
@@ -1681,5 +1672,5 @@
  "urgent_log": [
   "2026-12-15T06:30:33.510383+00:00"
  ],
- "last_regular": "2026-12-15T06:00:41.745949+00:00"
+ "last_regular": "2026-12-15T09:00:28.933569+00:00"
 }
