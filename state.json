@@ -1,13 +1,5 @@
 {
  "seen": [
-  "ponovlenii-gendirektor-nvidia-dzensen-xuang-viznav-shho-cipi-nvidia-kontrabandoiu-potrapliali-do-kitaiu",
-  "https://ain.ua/2026/12/02/ponovlenii-gendirektor-nvidia-dzensen-xuang-viznav-shho-cipi-nvidia-kontrabandoiu-potrapliali-do-kitaiu/",
-  "tg:itcua/60507",
-  "https://t.me/itcua/60507",
-  "https://techcrunch.com/?p=3194281",
-  "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-  "https://techcrunch.com/?p=3194090",
-  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
   "https://techcrunch.com/?p=3194268",
   "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
   "https://dev.ua/news/hrudneve-onovlennia-android-1796214963",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/derzhspetszviazku-poperedzhaie-pro-novu-khvyliu-fishynhu-pid-vyhliadom-povidomlen-vid-poshtovykh-operatoriv-yak-zakhystytys-1797319444",
   "https://dev.ua/news/derzhspetszviazku-poperedzhaie-pro-novu-khvyliu-fishynhu-pid-vyhliadom-povidomlen-vid-poshtovykh-operatoriv-yak-zakhystytys-1797319444",
   "ukrayinskii-medtech-sandbox-iak-novi-medicni-texnologiyi-testuvatimut-u-realnix-klinicnix-umovax",
-  "https://ain.ua/2026/12/14/ukrayinskii-medtech-sandbox-iak-novi-medicni-texnologiyi-testuvatimut-u-realnix-klinicnix-umovax/"
+  "https://ain.ua/2026/12/14/ukrayinskii-medtech-sandbox-iak-novi-medicni-texnologiyi-testuvatimut-u-realnix-klinicnix-umovax/",
+  "tg:aioftheday/5672",
+  "https://t.me/aioftheday/5672",
+  "tg:itcua/60532",
+  "https://t.me/itcua/60532",
+  "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
+  "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
+  "https://dev.ua/news/nimetsko-ukrainske-pidpryiemstvo-10-000-droniv-linza-30",
+  "https://dev.ua/news/nimetsko-ukrainske-pidpryiemstvo-10-000-droniv-linza-30"
  ],
  "recent_titles": [
   "👓 Google запустила у продаж розумні окуляри з Gemini",
@@ -1541,6 +1541,15 @@
    "date": "2026-12-14T12:00:00+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
+   "title": "«Ми просто не знаємо, що це буде». Президент Фінляндії спрогнозував катастрофу через ШІ у найближчі пів року",
+   "link": "https://dev.ua/news/prezydent-finliandii-sprohnozuvav-katastrofu-cherez-shi-1797322348",
+   "summary": "Президент Фінляндії Олександр Стабб під час відкриття саміту G20 у Маямі заявив, що протягом найближчих шести місяців у світі може статися «катастрофа, пов’язана зі штучним інтелектом, в тій чи іншій формі». Серед головних загроз він виділив «неконтрольованих агентів ШІ» та «нестримні передові моделі».",
+   "date": "2026-12-15T08:28:00+00:00",
+   "image": "https://dev.ua/storage/images/51/34/65/97/derived/53679dbb069d725ceca6ff8901b606db.webp",
+   "score": 7
   },
   {
    "id": "tg:aioftheday/5670",
@@ -1621,15 +1630,6 @@
    "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year , that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing harder to position Gemini as a competitor in the AI agent race. Google is pitching the updated Gemini agent, available in a new \"Agent\" tab, as a tool to give you \"personal, proactive … Read the full story at The Verge.",
    "date": "2026-12-14T12:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/cursor-avtomatychno-vykonav-shkidlyvyi-kod-bez-zhody-rozrobnyka-1797235344",
-   "title": "Український розробник заявив, що Cursor автоматично виконав шкідливий код без його згоди під час шахрайської співбесіди",
-   "link": "https://dev.ua/news/cursor-avtomatychno-vykonav-shkidlyvyi-kod-bez-zhody-rozrobnyka-1797235344",
-   "summary": "Про серйозну прогалину в безпеці ШІ-редактора Cursor повідомив Forward Deployed Engineer Олег Рогальський. У своєму дописі в LinkedIn він описав, як під час фейкової співбесіди програма самостійно активувала прихований скрипт із проєкту та заразила його комп’ютер шкідливим ПЗ.",
-   "date": "2026-12-14T08:30:00+00:00",
-   "image": "https://dev.ua/storage/images/16/60/61/27/derived/325b5aadd31afe5ae1e19fe568c642da.webp",
    "score": 6
   },
   {
