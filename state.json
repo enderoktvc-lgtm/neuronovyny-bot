@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/shi-platforma-npcrecruiters-1796290284",
-  "https://dev.ua/news/shi-platforma-npcrecruiters-1796290284",
-  "openai-google-ta-insi-texnokompaniyi-zaklikali-onoviti-sifruvannia-cerez-rozvitok-si-shho-ce-oznacaje",
-  "https://ain.ua/2026/12/03/openai-google-ta-insi-texnokompaniyi-zaklikali-onoviti-sifruvannia-cerez-rozvitok-si-shho-ce-oznacaje/",
-  "https://dev.ua/news/zlam-nvidia-1796295790",
-  "https://dev.ua/news/zlam-nvidia-1796295790",
-  "tg:aioftheday/5616",
-  "https://t.me/aioftheday/5616",
   "https://dev.ua/news/cody-solutions-1796298527",
   "https://dev.ua/news/cody-solutions-1796298527",
   "https://dev.ua/news/ponad-try-misiatsi-bez-zarplaty-zvilneni-aitivtsi-unicorn-nest-denysa-dovhopoloho-publichno-vymahaiut-vyplatyty-zarplaty-shcho-vidbuvaietsia-zi-startapom-i-shcho-kazhe-zasnovnyk-1796298081",
@@ -1499,7 +1491,15 @@
   "https://openai.com/index/dynamic-weird-machine-programming",
   "https://openai.com/index/dynamic-weird-machine-programming",
   "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "tg:itcua/60536",
+  "https://t.me/itcua/60536",
+  "https://www.theverge.com/?p=1056752",
+  "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "https://www.theverge.com/?p=1056824",
+  "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+  "nato-kupuje-raketi-perexopliuvaci-patriot-na-26-mlrd-dlia-cotiryox-jevropeiskix-krayin-skilki-ce-raket-na-odnu-krayinu",
+  "https://ain.ua/2026/12/15/nato-kupuje-raketi-perexopliuvaci-patriot-na-26-mlrd-dlia-cotiryox-jevropeiskix-krayin-skilki-ce-raket-na-odnu-krayinu/"
  ],
  "recent_titles": [
   "📉 ШІ скорочує вакансії розробників і тестувальників",
@@ -1579,6 +1579,15 @@
    "score": 7
   },
   {
+   "id": "tg:itcua/60536",
+   "title": "🛡 ШІ-модель довела експлойт до виконання коду на NGINX у кожній спробі",
+   "link": "https://t.me/itcua/60536",
+   "summary": "🛡 ШІ-модель довела експлойт до виконання коду на NGINX у кожній спробі\n\nOpenAI розповіла про техніку dynamic weird machine programming: модель підлаштовує атаку під сервер просто під час роботи.\n\nУ тестах із вразливістю NGINX HTTP/2 GPT‑6 Cyber виконала код у кожному запуску, а звичайний експлойт за тих самих умов щоразу зупинявся.\n\nУразливість має номер CVE-2026-123007. F5 випустила виправлення у NGINX Open Source версій 1.31.9 і 1.30.7: якщо користуєтеся NGINX, оновіться.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-15T18:39:07+00:00",
+   "image": "https://cdn4.telesco.pe/file/hnwq5VQOVKBS5nwPH03UTQobaLFHxw6tyDw22GYGvT50zP13aENxThW5BJ1db-kcZ_VOVQog0w3x2wWU3flXHB_cva7pzheiw4JGxwtf_7IYAjSaloHf-fbU0BF4gW6cm88PtnSlndJ0Vyc4lz2FALaDM_k08Aev34Lr_46lK2taGgLCvYXNNyEU5jRZz7sO90j4a5obJ594XXIlKBuyD7wrciHKx_sBl1RFwrbasJsQiFuBMowyes_tvUqIfHOW1-k3q8Lh8JIDGwwf3Cc5CrcoFks4tRNgYZFJMcKywwBzo7S91Sn3P8K6R4H1a-nLFH69G4OIBoWLIhs-RIosHQ.jpg",
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
    "title": "Вчені створили ШІ-пластир, який виявляє зіпсовані продукти",
    "link": "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
@@ -1603,6 +1612,15 @@
    "summary": "Агротехнологічний стартап Halter, який створює нашийники з підтримкою штучного інтелекту для дистанційного керування стадом і моніторингу здоров’я худоби, залучив $255 млн у межах раунду фінансування Серії F. Завдяки новим інвестиціям оцінка компанії зросла більш ніж удвічі до $5,3 млрд.",
    "date": "2026-12-15T14:18:00+00:00",
    "image": "https://dev.ua/storage/images/17/61/22/01/derived/5fd2a2d3eb1c30df261c12ebc7444daa.webp",
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1056752",
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an A … Read the full story at The Verge.",
+   "date": "2026-12-15T14:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
@@ -1642,21 +1660,21 @@
    "score": 6
   },
   {
-   "id": "https://www.theverge.com/?p=1055610",
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year , in line with the iPhone's 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to … Read the full story at The Verge.",
-   "date": "2026-12-14T13:32:19-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
    "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
    "title": "3 things we learned from 60 million AI interactions",
    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
    "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
    "date": "2026-12-15T14:00:00+00:00",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
+   "score": 5
+  },
+  {
+   "id": "https://www.theverge.com/?p=1056824",
+   "title": "Muse AI now has a Windows app",
+   "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store . Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September . (That Mac launch arrived a little over a week after it released Muse itself .) This new app is a full Windows app, not a Progressive Web App, and it supports both x64 and ARM64 machines, Windows Central reports . You can give the app permissions to use your PC, though they're optional. Muse is a hit for Meta , with the company saying in October that more … Read the full story at The Verge.",
+   "date": "2026-12-15T13:46:25-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   },
   {
