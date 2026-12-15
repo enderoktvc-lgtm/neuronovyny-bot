@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/cody-solutions-1796298527",
-  "https://dev.ua/news/cody-solutions-1796298527",
   "https://dev.ua/news/ponad-try-misiatsi-bez-zarplaty-zvilneni-aitivtsi-unicorn-nest-denysa-dovhopoloho-publichno-vymahaiut-vyplatyty-zarplaty-shcho-vidbuvaietsia-zi-startapom-i-shcho-kazhe-zasnovnyk-1796298081",
   "https://dev.ua/news/ponad-try-misiatsi-bez-zarplaty-zvilneni-aitivtsi-unicorn-nest-denysa-dovhopoloho-publichno-vymahaiut-vyplatyty-zarplaty-shcho-vidbuvaietsia-zi-startapom-i-shcho-kazhe-zasnovnyk-1796298081",
   "xbox-dozvolila-rozrobliati-igri-na-zvicainix-konsoliax",
@@ -1499,7 +1497,9 @@
   "https://www.theverge.com/?p=1056824",
   "https://www.theverge.com/games/1056824/meta-muse-windows-app",
   "nato-kupuje-raketi-perexopliuvaci-patriot-na-26-mlrd-dlia-cotiryox-jevropeiskix-krayin-skilki-ce-raket-na-odnu-krayinu",
-  "https://ain.ua/2026/12/15/nato-kupuje-raketi-perexopliuvaci-patriot-na-26-mlrd-dlia-cotiryox-jevropeiskix-krayin-skilki-ce-raket-na-odnu-krayinu/"
+  "https://ain.ua/2026/12/15/nato-kupuje-raketi-perexopliuvaci-patriot-na-26-mlrd-dlia-cotiryox-jevropeiskix-krayin-skilki-ce-raket-na-odnu-krayinu/",
+  "https://techcrunch.com/?p=3199101",
+  "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
  ],
  "recent_titles": [
   "📉 ШІ скорочує вакансії розробників і тестувальників",
@@ -1567,15 +1567,6 @@
    "summary": "Президент Фінляндії Олександр Стабб під час відкриття саміту G20 у Маямі заявив, що протягом найближчих шести місяців у світі може статися «катастрофа, пов’язана зі штучним інтелектом, в тій чи іншій формі». Серед головних загроз він виділив «неконтрольованих агентів ШІ» та «нестримні передові моделі».",
    "date": "2026-12-15T08:28:00+00:00",
    "image": "https://dev.ua/storage/images/51/34/65/97/derived/53679dbb069d725ceca6ff8901b606db.webp",
-   "score": 7
-  },
-  {
-   "id": "tg:aioftheday/5670",
-   "title": "OpenAI показала Skydive для голосового управления компьютером",
-   "link": "https://t.me/aioftheday/5670",
-   "summary": "OpenAI показала Skydive для голосового управления компьютером\n\nAI в реальном времени видит ваш экран, управляет мышкой, печатает и работает с приложениями. Причём выполнять задачу он может начать ещё до того, как вы закончите её формулировать. По ходу работы можно давать дополнительные указания.\n\nМожно и просто попросить научить вас пользоваться какой-нибудь программой. Например, Skydive покажет прямо на экране, куда нажимать, чтобы создать маску слоя в фоторедакторе.\n\nРаньше ChatGPT после каждого действия запрашивал новый скриншот экрана. Теперь модель получает непрерывный видеопоток. По замерам OpenAI, среднее время выполнения задачи сократилось с 11 до 2 минут.\n\nПока только на macOS для подписчиков Pro и Business Premium. В зависимости от тарифа недельного лимита хватит на 5–25 часов работы. Лимиты общие с ChatGPT и Codex и расходуются, даже когда AI просто слушает.\n\nhttps://openai.com/index/meet-skydive/",
-   "date": "2026-12-14T19:39:31+00:00",
-   "image": null,
    "score": 7
   },
   {
@@ -1660,6 +1651,15 @@
    "score": 6
   },
   {
+   "id": "https://techcrunch.com/?p=3199101",
+   "title": "AI agents are running into a busywork problem",
+   "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "date": "2026-12-15T19:48:51+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
    "title": "3 things we learned from 60 million AI interactions",
    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
@@ -1701,15 +1701,6 @@
    "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
    "date": "2026-12-15T00:46:47+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3198439",
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-   "date": "2026-12-14T19:32:28+00:00",
    "image": null,
    "score": 5
   }
