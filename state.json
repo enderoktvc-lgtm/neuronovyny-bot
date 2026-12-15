@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5608",
-  "https://t.me/aioftheday/5608",
-  "https://dev.ua/news/nova-poshta-pershoiu-v-ukraini-zareiestruvala-svii-firmovyi-chervonyi-kolir-iak-torhovelnu-marku-1796211388",
-  "https://dev.ua/news/nova-poshta-pershoiu-v-ukraini-zareiestruvala-svii-firmovyi-chervonyi-kolir-iak-torhovelnu-marku-1796211388",
   "https://www.theverge.com/?p=1048580",
   "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
   "https://www.theverge.com/?p=1048495",
@@ -1499,10 +1495,13 @@
   "https://openai.com/index/preserving-human-understanding",
   "https://openai.com/index/preserving-human-understanding",
   "https://techcrunch.com/?p=3198614",
-  "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+  "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+  "tg:aioftheday/5671",
+  "https://t.me/aioftheday/5671",
+  "https://dev.ua/news/openai-predstavyla-skydive",
+  "https://dev.ua/news/openai-predstavyla-skydive"
  ],
  "recent_titles": [
-  "🇺🇸 США хочуть знати, хто завантажує китайські ШІ-моделі",
   "👓 Google запустила у продаж розумні окуляри з Gemini",
   "🎥 OpenAI випустила модель GPT-6.3 Astra",
   "🚫 Nvidia триматиме нові чипи у власній власності",
@@ -1521,7 +1520,8 @@
   "🤖 Чому розробники не розуміють роботу ШІ",
   "🤖 Рої дрони тепер наступають самі",
   "🚀 Новий ШІ-агент Gemini від Google",
-  "📈 Оцінка Perplexity сягнула $35 млрд"
+  "📈 Оцінка Perplexity сягнула $35 млрд",
+  "⚡️ OpenAI випустила Skydive для macOS"
  ],
  "queue": [
   {
@@ -1687,6 +1687,8 @@
    "score": 5
   }
  ],
- "urgent_log": [],
+ "urgent_log": [
+  "2026-12-15T06:30:33.510383+00:00"
+ ],
  "last_regular": "2026-12-15T06:00:41.745949+00:00"
 }
