@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/veterans-1796220388",
-  "https://dev.ua/news/veterans-1796220388",
-  "u-macpaw-vikrali-kod-i-castinu-danix-koristuvaciv-cerez-zarazenu-si-biblioteku-iak-ce-vidbulosia",
-  "https://ain.ua/2026/12/02/u-macpaw-vikrali-kod-i-castinu-danix-koristuvaciv-cerez-zarazenu-si-biblioteku-iak-ce-vidbulosia/",
-  "https://dev.ua/news/quant-1796282131",
-  "https://dev.ua/news/quant-1796282131",
-  "https://dev.ua/news/easy-recipes-1796281705",
-  "https://dev.ua/news/easy-recipes-1796281705",
   "tg:aioftheday/5614",
   "https://t.me/aioftheday/5614",
   "https://dev.ua/news/openai-peredumala-vidkliuchaty-svoi-modeli-v-grok-build-vid-spacex-1796282472",
@@ -1499,7 +1491,15 @@
   "https://openai.com/index/enterprise-ai-in-2027",
   "https://openai.com/index/enterprise-ai-in-2027",
   "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "https://techcrunch.com/?p=3198785",
+  "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+  "https://dev.ua/news/yak-buduvaty-skladni-proiekty-z-shi-ahentamy-1797347203",
+  "https://dev.ua/news/yak-buduvaty-skladni-proiekty-z-shi-ahentamy-1797347203",
+  "https://dev.ua/news/ukrainskyi-vyrobnyk-skyriper-vyviv-na-rynok-modernizovanyi-nosii-retransliatora-skyriper-15-r-1797346492",
+  "https://dev.ua/news/ukrainskyi-vyrobnyk-skyriper-vyviv-na-rynok-modernizovanyi-nosii-retransliatora-skyriper-15-r-1797346492",
+  "kiyivstar-zapustiv-testuvannia-mesendzeriv-i-map-cerez-starlink-na-iphone-iak-ce-praciuje",
+  "https://ain.ua/2026/12/15/kiyivstar-zapustiv-testuvannia-mesendzeriv-i-map-cerez-starlink-na-iphone-iak-ce-praciuje/"
  ],
  "recent_titles": [
   "🔍 ШІ підганяє результати пошуку під власні здогадки",
@@ -1524,6 +1524,15 @@
   "⚖️ ШІ знайшов тисячі помилок у законах США"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3198785",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+   "date": "2026-12-15T15:11:14+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
    "title": "Папа Римський засудив автоматизовані системи наведення на ціль із ШІ у війнах та закликав світових лідерів створити правила для технології",
@@ -1558,15 +1567,6 @@
    "summary": "OpenAI показала Skydive для голосового управления компьютером\n\nAI в реальном времени видит ваш экран, управляет мышкой, печатает и работает с приложениями. Причём выполнять задачу он может начать ещё до того, как вы закончите её формулировать. По ходу работы можно давать дополнительные указания.\n\nМожно и просто попросить научить вас пользоваться какой-нибудь программой. Например, Skydive покажет прямо на экране, куда нажимать, чтобы создать маску слоя в фоторедакторе.\n\nРаньше ChatGPT после каждого действия запрашивал новый скриншот экрана. Теперь модель получает непрерывный видеопоток. По замерам OpenAI, среднее время выполнения задачи сократилось с 11 до 2 минут.\n\nПока только на macOS для подписчиков Pro и Business Premium. В зависимости от тарифа недельного лимита хватит на 5–25 часов работы. Лимиты общие с ChatGPT и Codex и расходуются, даже когда AI просто слушает.\n\nhttps://openai.com/index/meet-skydive/",
    "date": "2026-12-14T19:39:31+00:00",
    "image": null,
-   "score": 7
-  },
-  {
-   "id": "https://www.theverge.com/?p=1055677",
-   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico . Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at one point involved plans to purchase and scan up to 20 million books within months, Politico reports. The documents surfaced after hundreds of authors sued Meta in October , accusing the company of copyright infringement for allegedly training its Muse Spark AI models on pirated copies of th … Read the full story at The Verge.",
-   "date": "2026-12-14T10:27:04-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
   },
   {
