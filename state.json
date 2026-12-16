@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1047236",
-  "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-  "https://dev.ua/news/ukrainets-stvoryv-bezplatnu-utylitu-dlia-macos-iaka-pokazuie-zariad-stantsii-bluetti-v-riadku-meniu-1796309198",
-  "https://dev.ua/news/ukrainets-stvoryv-bezplatnu-utylitu-dlia-macos-iaka-pokazuie-zariad-stantsii-bluetti-v-riadku-meniu-1796309198",
-  "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
-  "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
-  "https://dev.ua/news/crm-1796305893",
-  "https://dev.ua/news/crm-1796305893",
   "https://techcrunch.com/?p=3194749",
   "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
   "https://www.theverge.com/?p=1049354",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/tramp-khuanh-1797413303",
   "https://dev.ua/news/tramp-khuanh-1797413303",
   "https://dev.ua/news/premier-brytanii-poperedyv-shcho-vzhe-za-kilka-tyzhniv-cherez-kiberataky-mozhe-nastaty-katastrofa-z-bankivskoiu-systemoiu-ale-poprosyv-ne-bihty-do-bankomativ-za-hotivkoiu-1797413303",
-  "https://dev.ua/news/premier-brytanii-poperedyv-shcho-vzhe-za-kilka-tyzhniv-cherez-kiberataky-mozhe-nastaty-katastrofa-z-bankivskoiu-systemoiu-ale-poprosyv-ne-bihty-do-bankomativ-za-hotivkoiu-1797413303"
+  "https://dev.ua/news/premier-brytanii-poperedyv-shcho-vzhe-za-kilka-tyzhniv-cherez-kiberataky-mozhe-nastaty-katastrofa-z-bankivskoiu-systemoiu-ale-poprosyv-ne-bihty-do-bankomativ-za-hotivkoiu-1797413303",
+  "https://dev.ua/news/binance-hotuietsia-otrymaty-litsenziiu-v-ukraini-ta-stvoryty-tut-lokalnu-kryptobirzhu-shcho-pro-tse-vidomo-1797415513",
+  "https://dev.ua/news/binance-hotuietsia-otrymaty-litsenziiu-v-ukraini-ta-stvoryty-tut-lokalnu-kryptobirzhu-shcho-pro-tse-vidomo-1797415513",
+  "https://dev.ua/news/nova-poshta-vodnyi-transport-1797415344",
+  "https://dev.ua/news/nova-poshta-vodnyi-transport-1797415344",
+  "kiyivstar-vidkriv-suputnikovii-internet-starlink-direct-to-cell-dlia-koristuvaciv-iphone",
+  "https://ain.ua/2026/12/15/kiyivstar-vidkriv-suputnikovii-internet-starlink-direct-to-cell-dlia-koristuvaciv-iphone/",
+  "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
  ],
  "recent_titles": [
   "⚖️ Експрацівники OpenAI та Anthropic закликають пригальмувати ШІ",
@@ -1603,6 +1603,15 @@
    "summary": "російська компанія-розробник програмного забезпечення Skala Technologies неправомірно використовувала моделі штучного інтелекту Anthropic, OpenAI і ‌Meta для заманювання чоловіків з Африки, Азії та Південної Америки на війну росії проти України на боці країни-агресора.",
    "date": "2026-12-16T06:35:00+00:00",
    "image": "https://dev.ua/storage/images/19/96/42/06/derived/bafba79968d5adea9fe0fdac0ee2c7f7.webp",
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "date": "2026-12-16T00:00:00+00:00",
+   "image": null,
    "score": 6
   },
   {
@@ -1711,15 +1720,6 @@
    "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store . Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September . (That Mac launch arrived a little over a week after it released Muse itself .) This new app is a full Windows app, not a Progressive Web App, and it supports both x64 and ARM64 machines, Windows Central reports . You can give the app permissions to use your PC, though they're optional. Muse is a hit for Meta , with the company saying in October that more … Read the full story at The Verge.",
    "date": "2026-12-15T13:46:25-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/ponad-62-ukrainskykh-frylanseriv-dorobliaiut-za-shi-1797328200",
-   "title": "Понад 62% українських IT-фрилансерів уже доопрацьовували рішення, створені клієнтами за допомогою ШІ",
-   "link": "https://dev.ua/news/ponad-62-ukrainskykh-frylanseriv-dorobliaiut-za-shi-1797328200",
-   "summary": "Більшість українських програмістів-фрилансерів стикається із запитами на аудит, виправлення та запуск продуктів, базові версії яких замовники попередньо згенерували самостійно. Водночас на тлі зменшення кількості IT-замовлень середні бюджети проєктів суттєво зросли.",
-   "date": "2026-12-15T10:13:00+00:00",
-   "image": "https://dev.ua/storage/images/22/02/48/06/derived/51ce773a04697bd18d82abbc914fe9cd.webp",
    "score": 5
   },
   {
