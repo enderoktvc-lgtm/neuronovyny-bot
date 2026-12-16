@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60511",
-  "https://t.me/itcua/60511",
-  "https://dev.ua/news/bitkoin-vpav-1796302961",
-  "https://dev.ua/news/bitkoin-vpav-1796302961",
   "https://dev.ua/news/luxaid-challenge-fund-1796305429",
   "https://dev.ua/news/luxaid-challenge-fund-1796305429",
   "https://dev.ua/news/headway-kse",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212",
   "https://dev.ua/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212",
   "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
-  "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967"
+  "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
+  "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
+  "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
+  "ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise",
+  "https://ain.ua/2026/12/15/ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise/"
  ],
  "recent_titles": [
   "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-15T15:11:14+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
+   "title": "Google випустила музичну ШІ-модель Lyria 4. На що вона здатна",
+   "link": "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
+   "summary": "Компанія Google представила ШІ-модель Lyria 4, призначену для створення музики.",
+   "date": "2026-12-16T07:02:00+00:00",
+   "image": "https://dev.ua/storage/images/74/71/23/20/derived/2ec64a49e2410b386989fb0f1a5ba448.webp",
+   "score": 7
   },
   {
    "id": "tg:aioftheday/5676",
