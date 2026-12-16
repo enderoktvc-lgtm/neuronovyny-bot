@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/shryft-proty-shi-1796369194",
-  "https://dev.ua/news/shryft-proty-shi-1796369194",
-  "https://dev.ua/news/linkedin-1796375065",
-  "https://dev.ua/news/linkedin-1796375065",
-  "tesla-ta-spacex-poki-ne-domovilisia-pro-zlittia-kompaniyi-ne-garantuiut-ugodi",
-  "https://ain.ua/2026/12/04/tesla-ta-spacex-poki-ne-domovilisia-pro-zlittia-kompaniyi-ne-garantuiut-ugodi/",
   "tg:aioftheday/5624",
   "https://t.me/aioftheday/5624",
   "https://dev.ua/news/prompt-injection-za-mezhamy-chatu-iak-ai-pentest-vyiavliaie-prykhovani-ataky-1796377461",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/shcho-vmiie-novenka-astra-1797432961",
   "https://dev.ua/news/shcho-vmiie-novenka-astra-1797432961",
   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-  "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+  "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "https://techcrunch.com/?p=3199710",
+  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "https://techcrunch.com/?p=3199719",
+  "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "jevropeiska-alternativa-starshield-shho-pro-ce-vidomo-ta-koli-planujetsia-zapusk",
+  "https://ain.ua/2026/12/16/jevropeiska-alternativa-starshield-shho-pro-ce-vidomo-ta-koli-planujetsia-zapusk/"
  ],
  "recent_titles": [
   "📖 IKEA випустила паперовий каталог з одного промпту",
@@ -1541,6 +1541,15 @@
    "date": "2026-12-16T08:13:06-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3199719",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "date": "2026-12-16T17:39:53+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
@@ -1694,6 +1703,15 @@
    "date": "2026-12-15T13:12:17-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3199710",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "date": "2026-12-16T18:00:00+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
