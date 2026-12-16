@@ -1,15 +1,5 @@
 {
  "seen": [
-  "google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor",
-  "https://ain.ua/2026/12/04/google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor/",
-  "https://dev.ua/news/cloudflare-pryskoriuie-povnyi-perekhid-na-postkvantove-shyfruvannia-1796372446",
-  "https://dev.ua/news/cloudflare-pryskoriuie-povnyi-perekhid-na-postkvantove-shyfruvannia-1796372446",
-  "https://dev.ua/news/visim-rokiv-bybit-vid-kryptobirzhi-do-novoi-finansovoi-platformy-1796371068",
-  "https://dev.ua/news/visim-rokiv-bybit-vid-kryptobirzhi-do-novoi-finansovoi-platformy-1796371068",
-  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-telegram-bota-dlia-zavantazhennia-video-z-sotsmerezh-1796373390",
-  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-telegram-bota-dlia-zavantazhennia-video-z-sotsmerezh-1796373390",
-  "https://dev.ua/news/korystuvachi-spotify-wrapped-2026-khvyliuiutsia-za-svoikh-audio-dviinykiv-z-ukrainy-1796372907",
-  "https://dev.ua/news/korystuvachi-spotify-wrapped-2026-khvyliuiutsia-za-svoikh-audio-dviinykiv-z-ukrainy-1796372907",
   "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259",
   "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259",
   "tg:aioftheday/5623",
@@ -1499,7 +1489,17 @@
   "https://www.theverge.com/?p=1057449",
   "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
   "https://dev.ua/news/navaibkodyv-hru-a-zamist-heroia-kubyk-1797340391",
-  "https://dev.ua/news/navaibkodyv-hru-a-zamist-heroia-kubyk-1797340391"
+  "https://dev.ua/news/navaibkodyv-hru-a-zamist-heroia-kubyk-1797340391",
+  "tg:aioftheday/5679",
+  "https://t.me/aioftheday/5679",
+  "tg:itcua/60541",
+  "https://t.me/itcua/60541",
+  "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
+  "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
+  "kyivstar-starlink-direct-to-cell",
+  "https://ain.ua/2026/12/16/kyivstar-starlink-direct-to-cell/",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
  ],
  "recent_titles": [
   "📖 IKEA випустила паперовий каталог з одного промпту",
@@ -1524,6 +1524,15 @@
   "💊 ШІ від Anthropic шукатиме ліки від рідкісних хвороб"
  ],
  "queue": [
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "summary": "Gemini Titanium logo on a metallic blue background",
+   "date": "2026-12-16T16:00:00+00:00",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+   "score": 8
+  },
   {
    "id": "https://www.theverge.com/?p=1057364",
    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
@@ -1615,6 +1624,15 @@
    "score": 7
   },
   {
+   "id": "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
+   "title": "Розробники створили відкриту ОС для ШІ-агентів, яка працює безпосередньо всередині відеокарти Nvidia",
+   "link": "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
+   "summary": "Дослідницька лабораторія Generated Computers випустила GCPU — операційну систему з відкритим вихідним кодом, створену спеціально для ШІ-агентів. Вона дозволяє виконувати код, керувати файлами та запускати інструменти розробки безпосередньо у відеопам’яті графічного процесора Nvidia, повністю відмовившись від постійного обміну даними із центральним процесором.",
+   "date": "2026-12-16T16:12:00+00:00",
+   "image": "https://dev.ua/storage/images/40/74/33/50/derived/5f6892a2ca6829542b82d1cf04d79354.webp",
+   "score": 6
+  },
+  {
    "id": "https://techcrunch.com/?p=3199471",
    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
    "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
@@ -1648,15 +1666,6 @@
    "summary": "🛡 ШІ-модель довела експлойт до виконання коду на NGINX у кожній спробі\n\nOpenAI розповіла про техніку dynamic weird machine programming: модель підлаштовує атаку під сервер просто під час роботи.\n\nУ тестах із вразливістю NGINX HTTP/2 GPT‑6 Cyber виконала код у кожному запуску, а звичайний експлойт за тих самих умов щоразу зупинявся.\n\nУразливість має номер CVE-2026-123007. F5 випустила виправлення у NGINX Open Source версій 1.31.9 і 1.30.7: якщо користуєтеся NGINX, оновіться.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
    "date": "2026-12-15T18:39:07+00:00",
    "image": "https://cdn4.telesco.pe/file/hnwq5VQOVKBS5nwPH03UTQobaLFHxw6tyDw22GYGvT50zP13aENxThW5BJ1db-kcZ_VOVQog0w3x2wWU3flXHB_cva7pzheiw4JGxwtf_7IYAjSaloHf-fbU0BF4gW6cm88PtnSlndJ0Vyc4lz2FALaDM_k08Aev34Lr_46lK2taGgLCvYXNNyEU5jRZz7sO90j4a5obJ594XXIlKBuyD7wrciHKx_sBl1RFwrbasJsQiFuBMowyes_tvUqIfHOW1-k3q8Lh8JIDGwwf3Cc5CrcoFks4tRNgYZFJMcKywwBzo7S91Sn3P8K6R4H1a-nLFH69G4OIBoWLIhs-RIosHQ.jpg",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
-   "title": "Вчені створили ШІ-пластир, який виявляє зіпсовані продукти",
-   "link": "https://dev.ua/news/vcheni-stvoryly-shi-plastyr-dlia-perevirky-produktiv-1797350462",
-   "summary": "Дослідники з південнокорейського Університету Сонгюнгван та Каліфорнійського технологічного інституту розробили «розумний» пластир FOOD на базі штучного інтелекту. Пристрій виявляє ранні ознаки псування їжі та напоїв при звичайному контакті з їхньою поверхнею, не покладаючись на дату на упаковці чи органи чуття людини.",
-   "date": "2026-12-15T16:10:00+00:00",
-   "image": "https://dev.ua/storage/images/26/18/26/45/derived/56f8edcb24adbab9cf9401c1af9ec0c2.webp",
    "score": 6
   },
   {
