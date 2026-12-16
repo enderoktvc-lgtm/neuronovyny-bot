@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1050110",
-  "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
   "nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm",
   "https://ain.ua/2026/12/04/nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm/",
   "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3186475",
   "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
   "https://techcrunch.com/?p=3199861",
-  "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+  "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+  "https://techcrunch.com/?p=3199841",
+  "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
  ],
  "recent_titles": [
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
@@ -1524,6 +1524,15 @@
   "🛑 Суд проти творців штучного інтелекту"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3199841",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "date": "2026-12-16T22:01:11+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3199892",
    "title": "State AGs say they don’t need new laws to rein in frontier AI",
