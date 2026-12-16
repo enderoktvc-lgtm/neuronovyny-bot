@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
-  "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
-  "https://dev.ua/news/nova-model-microsoft-mai-transcribe-25-1796380033",
-  "https://dev.ua/news/nova-model-microsoft-mai-transcribe-25-1796380033",
-  "https://dev.ua/news/ekrany-triskaiutsia-a-remontuvaty-nichym-1796382871",
-  "https://dev.ua/news/ekrany-triskaiutsia-a-remontuvaty-nichym-1796382871",
   "https://www.theverge.com/?p=1050110",
   "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
   "nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm",
@@ -1499,7 +1493,13 @@
   "https://www.theverge.com/?p=1057620",
   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
   "https://techcrunch.com/?p=3199744",
-  "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+  "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+  "https://techcrunch.com/?p=3199892",
+  "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "https://techcrunch.com/?p=3186475",
+  "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "https://techcrunch.com/?p=3199861",
+  "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
  ],
  "recent_titles": [
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
@@ -1524,6 +1524,15 @@
   "🛑 Суд проти творців штучного інтелекту"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3199892",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "date": "2026-12-16T20:48:54+00:00",
+   "image": null,
+   "score": 7
+  },
   {
    "id": "https://techcrunch.com/?p=3199744",
    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
