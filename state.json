@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/frylans-shi-1796301028",
-  "https://dev.ua/news/frylans-shi-1796301028",
-  "alians-droniv-jevrokomisiia-sukaje-novix-ucasnikiv-objednanoyi-ekosistemi-sered-virobnikiv-bpla",
-  "https://ain.ua/2026/12/03/alians-droniv-jevrokomisiia-sukaje-novix-ucasnikiv-objednanoyi-ekosistemi-sered-virobnikiv-bpla/",
   "tg:aioftheday/5617",
   "https://t.me/aioftheday/5617",
   "tg:itcua/60508",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3199070",
   "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
   "https://www.theverge.com/?p=1057060",
-  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "https://techcrunch.com/?p=3199338",
+  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+  "https://techcrunch.com/?p=3199281",
+  "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
  ],
  "recent_titles": [
   "📉 ШІ скорочує вакансії розробників і тестувальників",
@@ -1550,6 +1550,15 @@
    "date": "2026-12-15T15:11:14+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3199281",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "date": "2026-12-15T23:35:00+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://techcrunch.com/?p=3199070",
