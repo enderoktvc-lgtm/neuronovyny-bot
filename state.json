@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-  "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-  "https://openai.com/business/customer-stories/pillsbury",
-  "https://openai.com/business/customer-stories/pillsbury",
-  "https://techcrunch.com/?p=3194410",
-  "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-  "https://techcrunch.com/?p=3194858",
-  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-  "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-  "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
   "https://www.theverge.com/?p=1049817",
   "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
@@ -1499,7 +1487,19 @@
   "https://dev.ua/news/rosiiany-znyshchyly-ofis-it-kompanii-o-digital-v-kyievi-shcho-vidomo-pro-naslidky-ataky-1797424690",
   "https://dev.ua/news/rosiiany-znyshchyly-ofis-it-kompanii-o-digital-v-kyievi-shcho-vidomo-pro-naslidky-ataky-1797424690",
   "https://dev.ua/news/maizhe-bez-vtrat-enerhii-ta-z-rozumnym-upravlinniam-huawei-prezentuvala-domashniu-ustanovku-zberihannia-enerhii-luterra-s2-1797418785",
-  "https://dev.ua/news/maizhe-bez-vtrat-enerhii-ta-z-rozumnym-upravlinniam-huawei-prezentuvala-domashniu-ustanovku-zberihannia-enerhii-luterra-s2-1797418785"
+  "https://dev.ua/news/maizhe-bez-vtrat-enerhii-ta-z-rozumnym-upravlinniam-huawei-prezentuvala-domashniu-ustanovku-zberihannia-enerhii-luterra-s2-1797418785",
+  "tg:itcua/60539",
+  "https://t.me/itcua/60539",
+  "https://www.theverge.com/?p=1057364",
+  "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "https://www.technologyreview.com/?p=1148156",
+  "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "https://dev.ua/news/meta-muse-ziavyvsia-na-windows-11-1797424507",
+  "https://dev.ua/news/meta-muse-ziavyvsia-na-windows-11-1797424507",
+  "https://dev.ua/news/ne-lyshe-roboty-khto-zarobyt-na-nastupnii-khvyli-rozvytku-shtuchnoho-intelektu-1797425998",
+  "https://dev.ua/news/ne-lyshe-roboty-khto-zarobyt-na-nastupnii-khvyli-rozvytku-shtuchnoho-intelektu-1797425998",
+  "v-anthropic-odnocasno-praciuvali-43-000-si-agentiv-za-statu-5-300-liudei-shho-yim-dorucaiut",
+  "https://ain.ua/2026/12/16/v-anthropic-odnocasno-praciuvali-43-000-si-agentiv-za-statu-5-300-liudei-shho-yim-dorucaiut/"
  ],
  "recent_titles": [
   "📉 OpenAI зафіксувала значне сповільнення доходів",
@@ -1524,6 +1524,24 @@
   "🪖 Росіяни вербували найманців через ШІ: схему викрили"
  ],
  "queue": [
+  {
+   "id": "https://www.theverge.com/?p=1057364",
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times , comes amid mounting concerns that AI companies are racing to build tools they cannot reliably control and that regulation is moving too slowly to address the risks. The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in the US District Court for the District of Rhode Island on Wednesday, according to the Times . T … Read the full story at The Verge.",
+   "date": "2026-12-16T08:13:06-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/meta-muse-ziavyvsia-na-windows-11-1797424507",
+   "title": "Персональний ШІ-агент Meta Muse вийшов у вигляді повноцінного застосунку для Windows 11",
+   "link": "https://dev.ua/news/meta-muse-ziavyvsia-na-windows-11-1797424507",
+   "summary": "Компанія Meta випустила нативний застосунок свого персонального ШІ-агента Muse AI для Windows 11 — тепер він доступний для завантаження в Microsoft Store. Програма підтримує архітектури як x64, так і Arm64, тож працюватиме не лише на класичних ПК, а й на ноутбуках із чипами Snapdragon та системах NVIDIA RTX Spark.",
+   "date": "2026-12-16T13:07:00+00:00",
+   "image": "https://dev.ua/storage/images/98/80/85/06/derived/1f943b1c8df2c47021bb741610ff8b92.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/github-predstavyla-noodles-1797419069",
    "title": "GitHub представила Noodles — спільний робочий простір для розробників та їхніх ШІ-агентів",
@@ -1585,15 +1603,6 @@
    "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\" The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts for users over 18 in the US, India, Japan, and Kor … Read the full story at The Verge.",
    "date": "2026-12-15T16:45:14-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
-   "title": "Папа Римський засудив автоматизовані системи наведення на ціль із ШІ у війнах та закликав світових лідерів створити правила для технології",
-   "link": "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
-   "summary": "Папа Римський Лев засудив використання автоматизованих систем наведення на ціль на основі штучного інтелекту у військовій справі, попередивши, що такі технології можуть призвести до грубих порушень міжнародного права та спровокувати цикл нескінченних світових воєн. У своєму щорічному посланні до Всесвітнього дня миру (1 січня), оприлюдненому напередодні 2027 року, понтифік закликав світових лідерів створити глобальну систему регулювання ШІ.",
-   "date": "2026-12-15T13:06:00+00:00",
-   "image": "https://dev.ua/storage/images/15/71/63/26/derived/1e57077e84f3fb93fe590a1ca7894ae6.webp",
    "score": 7
   },
   {
