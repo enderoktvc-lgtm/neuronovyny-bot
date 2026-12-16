@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1148873",
-  "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-  "https://www.technologyreview.com/?p=1148908",
-  "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-  "https://dev.ua/news/v-ukraini-zapratsiuvala-partnerska-prohrama-youtube-pokupky-1796306667",
-  "https://dev.ua/news/v-ukraini-zapratsiuvala-partnerska-prohrama-youtube-pokupky-1796306667",
   "apple-brakuje-ekraniv-dlia-remontu-skladanogo-iphone-duo-castina-pokupciv-uze-cekaje-na-zaminu",
   "https://ain.ua/2026/12/03/apple-brakuje-ekraniv-dlia-remontu-skladanogo-iphone-duo-castina-pokupciv-uze-cekaje-na-zaminu/",
   "https://openai.com/business/customer-stories/intuit",
@@ -1499,10 +1493,15 @@
   "u-rf-zaproponuvali-vidbivatisia-vodometami-vid-droniv-dlia-zaxistu-naftobaz-ta-korabliv-iak-ce-maje-praciuvati",
   "https://ain.ua/2026/12/15/u-rf-zaproponuvali-vidbivatisia-vodometami-vid-droniv-dlia-zaxistu-naftobaz-ta-korabliv-iak-ce-maje-praciuvati/",
   "https://dev.ua/news/ukrainska-aitivytsia-zapustyla-internet-mahazyn-kavy-faina-dupa-tam-proponuiut-arabiku-enerhiinyi-tekhnar-ta-nevtomna-testuvalnytsia-1797327794",
-  "https://dev.ua/news/ukrainska-aitivytsia-zapustyla-internet-mahazyn-kavy-faina-dupa-tam-proponuiut-arabiku-enerhiinyi-tekhnar-ta-nevtomna-testuvalnytsia-1797327794"
+  "https://dev.ua/news/ukrainska-aitivytsia-zapustyla-internet-mahazyn-kavy-faina-dupa-tam-proponuiut-arabiku-enerhiinyi-tekhnar-ta-nevtomna-testuvalnytsia-1797327794",
+  "tg:aioftheday/5677",
+  "https://t.me/aioftheday/5677",
+  "https://dev.ua/news/lvivska-rozrobnytsia-stvoryla-rozumne-namysto-treker-postavy-dotsy-1797410574",
+  "https://dev.ua/news/lvivska-rozrobnytsia-stvoryla-rozumne-namysto-treker-postavy-dotsy-1797410574",
+  "https://dev.ua/news/honchark-1797409006",
+  "https://dev.ua/news/honchark-1797409006"
  ],
  "recent_titles": [
-  "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
   "⚖️ Експрацівники OpenAI та Anthropic закликають пригальмувати ШІ",
   "📉 OpenAI зафіксувала значне сповільнення доходів",
   "📖 IKEA випустила паперовий каталог з одного промпту",
@@ -1521,18 +1520,10 @@
   "🤖 ChatGPT об'єднав Chat та Work в один режим",
   "⚖️ ШІ знайшов тисячі помилок у законах США",
   "🤖 Тисячі ШІ-агентів працюють в Anthropic",
-  "🤝 Google домовився про ліцензію з The New York Times"
+  "🤝 Google домовився про ліцензію з The New York Times",
+  "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3198785",
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-   "date": "2026-12-15T15:11:14+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/gemini-na-mac-1797406135",
    "title": "Google зробила функцію «виконання рутинних завдань» у Gemini на Mac доступною для безплатних користувачів",
@@ -1678,6 +1669,15 @@
    "score": 6
   },
   {
+   "id": "tg:aioftheday/5677",
+   "title": "GPT-6.3 Astra может угадать пароль от вашего телефона по видео. ",
+   "link": "https://t.me/aioftheday/5677",
+   "summary": "GPT-6.3 Astra может угадать пароль от вашего телефона по видео. \n\nВ 4 из 5 видео, снятых при полностью закрытом экране телефона, 6.3 Astra, якобы, угадывала правильный пароль в течение первых 10 попыток.\n\nВ других тестах Astra угадывала, что пишет человек, наблюдая только за движением ручки в его руке.\n\nhttps://x.com/Intelligence_ai/status/2132995321836052915",
+   "date": "2026-12-16T09:19:02+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://techcrunch.com/?p=3197985",
    "title": "Will a cuter robot get physical AI into homes faster?",
    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
@@ -1733,5 +1733,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-16T06:00:28.963082+00:00"
+ "last_regular": "2026-12-16T09:30:23.819494+00:00"
 }
