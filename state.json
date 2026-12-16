@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/alterway-1796376029",
-  "https://dev.ua/news/alterway-1796376029",
-  "triika-buduje-droneck-perse-virtualne-misto-iake-roste-zavdiaki-donatam",
-  "https://ain.ua/2026/12/03/triika-buduje-droneck-perse-virtualne-misto-iake-roste-zavdiaki-donatam/",
   "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
   "https://dev.ua/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960",
   "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
@@ -1499,7 +1495,11 @@
   "tg:aioftheday/5680",
   "https://t.me/aioftheday/5680",
   "xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu",
-  "https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/"
+  "https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/",
+  "https://www.theverge.com/?p=1057612",
+  "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "https://www.theverge.com/?p=1057620",
+  "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
  ],
  "recent_titles": [
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
@@ -1669,15 +1669,6 @@
    "score": 6
   },
   {
-   "id": "tg:itcua/60536",
-   "title": "🛡 ШІ-модель довела експлойт до виконання коду на NGINX у кожній спробі",
-   "link": "https://t.me/itcua/60536",
-   "summary": "🛡 ШІ-модель довела експлойт до виконання коду на NGINX у кожній спробі\n\nOpenAI розповіла про техніку dynamic weird machine programming: модель підлаштовує атаку під сервер просто під час роботи.\n\nУ тестах із вразливістю NGINX HTTP/2 GPT‑6 Cyber виконала код у кожному запуску, а звичайний експлойт за тих самих умов щоразу зупинявся.\n\nУразливість має номер CVE-2026-123007. F5 випустила виправлення у NGINX Open Source версій 1.31.9 і 1.30.7: якщо користуєтеся NGINX, оновіться.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-15T18:39:07+00:00",
-   "image": "https://cdn4.telesco.pe/file/hnwq5VQOVKBS5nwPH03UTQobaLFHxw6tyDw22GYGvT50zP13aENxThW5BJ1db-kcZ_VOVQog0w3x2wWU3flXHB_cva7pzheiw4JGxwtf_7IYAjSaloHf-fbU0BF4gW6cm88PtnSlndJ0Vyc4lz2FALaDM_k08Aev34Lr_46lK2taGgLCvYXNNyEU5jRZz7sO90j4a5obJ594XXIlKBuyD7wrciHKx_sBl1RFwrbasJsQiFuBMowyes_tvUqIfHOW1-k3q8Lh8JIDGwwf3Cc5CrcoFks4tRNgYZFJMcKywwBzo7S91Sn3P8K6R4H1a-nLFH69G4OIBoWLIhs-RIosHQ.jpg",
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1056752",
    "title": "AI is getting smarter — and better at hiding what it’s up to",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
@@ -1702,6 +1693,15 @@
    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
    "date": "2026-12-16T18:00:00+00:00",
    "image": null,
+   "score": 5
+  },
+  {
+   "id": "https://www.theverge.com/?p=1057620",
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts. Google will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\" As par … Read the full story at The Verge.",
+   "date": "2026-12-16T13:20:59-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   },
   {
@@ -1765,15 +1765,6 @@
    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
    "date": "2026-12-15T19:48:51+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1056824",
-   "title": "Muse AI now has a Windows app",
-   "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store . Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September . (That Mac launch arrived a little over a week after it released Muse itself .) This new app is a full Windows app, not a Progressive Web App, and it supports both x64 and ARM64 machines, Windows Central reports . You can give the app permissions to use your PC, though they're optional. Muse is a hit for Meta , with the company saying in October that more … Read the full story at The Verge.",
-   "date": "2026-12-15T13:46:25-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   }
  ],
