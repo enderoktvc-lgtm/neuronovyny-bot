@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259",
-  "https://dev.ua/news/slukhannia-khuanha-v-senati-1796372259",
-  "tg:aioftheday/5623",
-  "https://t.me/aioftheday/5623",
   "https://dev.ua/news/macpaw-rozkryla-detali-intsydentu-z-bezpekoiu-1796376213",
   "https://dev.ua/news/macpaw-rozkryla-detali-intsydentu-z-bezpekoiu-1796376213",
   "https://dev.ua/news/shryft-proty-shi-1796369194",
@@ -1499,7 +1495,11 @@
   "kyivstar-starlink-direct-to-cell",
   "https://ain.ua/2026/12/16/kyivstar-starlink-direct-to-cell/",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "https://www.theverge.com/?p=1057321",
+  "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "https://dev.ua/news/shcho-vmiie-novenka-astra-1797432961",
+  "https://dev.ua/news/shcho-vmiie-novenka-astra-1797432961"
  ],
  "recent_titles": [
   "📖 IKEA випустила паперовий каталог з одного промпту",
@@ -1639,6 +1639,15 @@
    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
    "date": "2026-12-16T14:00:00+00:00",
    "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1057321",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom. In an interview with The Verge , Sottiaux says OpenAI … Read the full story at The Verge.",
+   "date": "2026-12-16T11:33:19-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
