@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1049434",
-  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-  "nbu-gotujetsia-pereiti-z-dolara-na-jevro-dlia-viznacennia-kursu-grivni",
-  "https://ain.ua/2026/12/03/nbu-gotujetsia-pereiti-z-dolara-na-jevro-dlia-viznacennia-kursu-grivni/",
-  "https://www.theverge.com/?p=1049633",
-  "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-  "tg:aioftheday/5619",
-  "https://t.me/aioftheday/5619",
   "https://techcrunch.com/?p=3194874",
   "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
   "https://www.theverge.com/?p=1049659",
@@ -1499,10 +1491,17 @@
   "https://dev.ua/news/broniuvannia-v-obmin-na-15-shtatu-1797420378",
   "https://dev.ua/news/broniuvannia-v-obmin-na-15-shtatu-1797420378",
   "https://dev.ua/news/github-predstavyla-noodles-1797419069",
-  "https://dev.ua/news/github-predstavyla-noodles-1797419069"
+  "https://dev.ua/news/github-predstavyla-noodles-1797419069",
+  "tg:itcua/60538",
+  "https://t.me/itcua/60538",
+  "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
+  "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
+  "https://dev.ua/news/v-ukraini-vypustyly-nastilni-hadzhety-z-mapoiu-tryvoh-yak-vony-vyhliadaiut-i-skilky-koshtuiut-1797420962",
+  "https://dev.ua/news/v-ukraini-vypustyly-nastilni-hadzhety-z-mapoiu-tryvoh-yak-vony-vyhliadaiut-i-skilky-koshtuiut-1797420962",
+  "rosiiani-vikoristovuvali-claude-i-chatgpt-dlia-verbuvannia-inozemciv-na-viinu-proti-ukrayini",
+  "https://ain.ua/2026/12/16/rosiiani-vikoristovuvali-claude-i-chatgpt-dlia-verbuvannia-inozemciv-na-viinu-proti-ukrayini/"
  ],
  "recent_titles": [
-  "⚖️ Експрацівники OpenAI та Anthropic закликають пригальмувати ШІ",
   "📉 OpenAI зафіксувала значне сповільнення доходів",
   "📖 IKEA випустила паперовий каталог з одного промпту",
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
@@ -1521,7 +1520,8 @@
   "⚖️ ШІ знайшов тисячі помилок у законах США",
   "🤖 Тисячі ШІ-агентів працюють в Anthropic",
   "🤝 Google домовився про ліцензію з The New York Times",
-  "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю"
+  "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю",
+  "🪖 Росіяни вербували найманців через ШІ: схему викрили"
  ],
  "queue": [
   {
@@ -1678,13 +1678,13 @@
    "score": 6
   },
   {
-   "id": "https://techcrunch.com/?p=3198723",
-   "title": "Claude now lets you create widgets on iOS and Android",
-   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-   "date": "2026-12-15T12:24:20+00:00",
-   "image": null,
-   "score": 6
+   "id": "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
+   "title": "Крихітна ШІ-модель генерує природне мовлення локально і запускається навіть на слабкому «залізі»",
+   "link": "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
+   "summary": "Французька ШІ-компанія Gradium випустила три надлегкі моделі для перетворення тексту на мовлення (text-to-speech) із сімейства Phonon. Найменша з них займає лише 11,5 МБ і здатна генерувати реалістичний голос локально без використання відеокарти (GPU).",
+   "date": "2026-12-16T12:18:00+00:00",
+   "image": "https://dev.ua/storage/images/39/71/04/58/derived/e12c9808817e3a5bf23a5d68312477bb.webp",
+   "score": 5
   },
   {
    "id": "tg:aioftheday/5678",
@@ -1751,5 +1751,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-16T09:30:23.819494+00:00"
+ "last_regular": "2026-12-16T12:30:29.472025+00:00"
 }
