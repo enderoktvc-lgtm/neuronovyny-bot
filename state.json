@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60508",
-  "https://t.me/itcua/60508",
-  "tg:itcua/60509",
-  "https://t.me/itcua/60509",
   "tg:itcua/60510",
   "https://t.me/itcua/60510",
   "tg:itcua/60511",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3199281",
   "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
   "https://techcrunch.com/?p=3198325",
-  "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+  "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+  "tg:aioftheday/5676",
+  "https://t.me/aioftheday/5676",
+  "https://dev.ua/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212",
+  "https://dev.ua/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212"
  ],
  "recent_titles": [
   "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-15T15:11:14+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "tg:aioftheday/5676",
+   "title": "Google выпустил Lyria 4. В компании её называют Nano Banana для музыки",
+   "link": "https://t.me/aioftheday/5676",
+   "summary": "Google выпустил Lyria 4. В компании её называют Nano Banana для музыки\n\nМодель генерирует песни длительностью до 5 минут. Для этого можно просто напеть ей свою мелодию.\n\nГлавное нововведение в возможности точечно редактировать музыку. Можно заменить отдельный инструмент, переписать припев, сменить жанр или перевести песню на другой язык, сохранив голос исполнителя.\n\nДоступ открыли в Google Flow Music, AI Studio и через API. В Gemini пока только для подписчиков Ultra. Через API генерация одной песни стоит 10 центов, каждый последующий запрос на редактирование ещё 10 центов.\n\nhttps://deepmind.google/models/lyria/",
+   "date": "2026-12-16T06:10:21+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://techcrunch.com/?p=3199281",
