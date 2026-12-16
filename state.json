@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3194874",
-  "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-  "https://www.theverge.com/?p=1049659",
-  "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-  "https://www.theverge.com/?p=1049640",
-  "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-  "https://openai.com/index/how-we-measure-alignment",
-  "https://openai.com/index/how-we-measure-alignment",
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/v-ukraini-vypustyly-nastilni-hadzhety-z-mapoiu-tryvoh-yak-vony-vyhliadaiut-i-skilky-koshtuiut-1797420962",
   "https://dev.ua/news/v-ukraini-vypustyly-nastilni-hadzhety-z-mapoiu-tryvoh-yak-vony-vyhliadaiut-i-skilky-koshtuiut-1797420962",
   "rosiiani-vikoristovuvali-claude-i-chatgpt-dlia-verbuvannia-inozemciv-na-viinu-proti-ukrayini",
-  "https://ain.ua/2026/12/16/rosiiani-vikoristovuvali-claude-i-chatgpt-dlia-verbuvannia-inozemciv-na-viinu-proti-ukrayini/"
+  "https://ain.ua/2026/12/16/rosiiani-vikoristovuvali-claude-i-chatgpt-dlia-verbuvannia-inozemciv-na-viinu-proti-ukrayini/",
+  "https://www.theverge.com/?p=1056919",
+  "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+  "https://dev.ua/news/pryvat24-shakhrai-1797423702",
+  "https://dev.ua/news/pryvat24-shakhrai-1797423702",
+  "https://dev.ua/news/rosiiany-znyshchyly-ofis-it-kompanii-o-digital-v-kyievi-shcho-vidomo-pro-naslidky-ataky-1797424690",
+  "https://dev.ua/news/rosiiany-znyshchyly-ofis-it-kompanii-o-digital-v-kyievi-shcho-vidomo-pro-naslidky-ataky-1797424690",
+  "https://dev.ua/news/maizhe-bez-vtrat-enerhii-ta-z-rozumnym-upravlinniam-huawei-prezentuvala-domashniu-ustanovku-zberihannia-enerhii-luterra-s2-1797418785",
+  "https://dev.ua/news/maizhe-bez-vtrat-enerhii-ta-z-rozumnym-upravlinniam-huawei-prezentuvala-domashniu-ustanovku-zberihannia-enerhii-luterra-s2-1797418785"
  ],
  "recent_titles": [
   "📉 OpenAI зафіксувала значне сповільнення доходів",
@@ -1594,15 +1594,6 @@
    "summary": "Папа Римський Лев засудив використання автоматизованих систем наведення на ціль на основі штучного інтелекту у військовій справі, попередивши, що такі технології можуть призвести до грубих порушень міжнародного права та спровокувати цикл нескінченних світових воєн. У своєму щорічному посланні до Всесвітнього дня миру (1 січня), оприлюдненому напередодні 2027 року, понтифік закликав світових лідерів створити глобальну систему регулювання ШІ.",
    "date": "2026-12-15T13:06:00+00:00",
    "image": "https://dev.ua/storage/images/15/71/63/26/derived/1e57077e84f3fb93fe590a1ca7894ae6.webp",
-   "score": 7
-  },
-  {
-   "id": "https://techcrunch.com/?p=3198726",
-   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-   "date": "2026-12-15T12:41:58+00:00",
-   "image": null,
    "score": 7
   },
   {
