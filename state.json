@@ -1502,7 +1502,6 @@
   "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
  ],
  "recent_titles": [
-  "📉 ШІ скорочує вакансії розробників і тестувальників",
   "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
   "⚖️ Експрацівники OpenAI та Anthropic закликають пригальмувати ШІ",
   "📉 OpenAI зафіксувала значне сповільнення доходів",
@@ -1521,27 +1520,10 @@
   "🤖 Контроль над суперінтелектом",
   "🤖 ChatGPT об'єднав Chat та Work в один режим",
   "⚖️ ШІ знайшов тисячі помилок у законах США",
-  "🤖 Тисячі ШІ-агентів працюють в Anthropic"
+  "🤖 Тисячі ШІ-агентів працюють в Anthropic",
+  "🤝 Google домовився про ліцензію з The New York Times"
  ],
  "queue": [
-  {
-   "id": "https://openai.com/index/dynamic-weird-machine-programming",
-   "title": "Dynamic Weird Machine Programming",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "date": "2026-12-15T18:00:00+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://www.theverge.com/?p=1056950",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday . Under the multiyear agreement, Google can train its AI models on the NYT 's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap . This marks the second AI licensing agreement for the NYT , which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft , Perplexity , and SpaceX , claiming the companies' AI models produce \"verbatim\" copies of the NYT 's work. In October, Google announced that its News AI pilot pr … Read the full story at The Verge.",
-   "date": "2026-12-15T16:09:49-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 8
-  },
   {
    "id": "https://techcrunch.com/?p=3198785",
    "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -1678,15 +1660,6 @@
    "score": 6
   },
   {
-   "id": "https://openai.com/index/enterprise-ai-in-2027",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "link": "https://openai.com/index/enterprise-ai-in-2027",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "date": "2026-12-15T06:00:00+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://techcrunch.com/?p=3197985",
    "title": "Will a cuter robot get physical AI into homes faster?",
    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
@@ -1744,5 +1717,5 @@
  "urgent_log": [
   "2026-12-15T06:30:33.510383+00:00"
  ],
- "last_regular": "2026-12-15T18:00:28.954705+00:00"
+ "last_regular": "2026-12-16T06:00:28.963082+00:00"
 }
