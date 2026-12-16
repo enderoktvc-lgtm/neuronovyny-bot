@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1050049",
-  "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-  "https://techcrunch.com/?p=3195185",
-  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-  "https://techcrunch.com/?p=3195196",
-  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-  "tg:aioftheday/5620",
-  "https://t.me/aioftheday/5620",
-  "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
-  "https://dev.ua/news/pillowfort-vid-google-labs-1796363401",
-  "tg:aioftheday/5621",
-  "https://t.me/aioftheday/5621",
   "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
   "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
   "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
@@ -1499,7 +1487,19 @@
   "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
   "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
   "https://dev.ua/news/anthropic-liky-1797427197",
-  "https://dev.ua/news/anthropic-liky-1797427197"
+  "https://dev.ua/news/anthropic-liky-1797427197",
+  "https://techcrunch.com/?p=3199471",
+  "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "https://www.technologyreview.com/?p=1153039",
+  "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "https://dev.ua/news/setanta-sports-prypyniaie-movlennia-ta-diialnist-v-ukraini-1797432324",
+  "https://dev.ua/news/setanta-sports-prypyniaie-movlennia-ta-diialnist-v-ukraini-1797432324",
+  "https://dev.ua/news/novyi-vyd-kieratak-na-shi-ahentiv-z-prohramuvannia-1797431129",
+  "https://dev.ua/news/novyi-vyd-kieratak-na-shi-ahentiv-z-prohramuvannia-1797431129",
+  "https://dev.ua/news/borniakov-sud-1797429111",
+  "https://dev.ua/news/borniakov-sud-1797429111",
+  "ukrayinskii-virobnik-droniv-skyfall-vidkrije-virobnictvo-v-daniyi",
+  "https://ain.ua/2026/12/16/ukrayinskii-virobnik-droniv-skyfall-vidkrije-virobnictvo-v-daniyi/"
  ],
  "recent_titles": [
   "📉 OpenAI зафіксувала значне сповільнення доходів",
@@ -1624,6 +1624,15 @@
    "score": 7
   },
   {
+   "id": "https://techcrunch.com/?p=3199471",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "date": "2026-12-16T14:00:00+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
    "title": "російська Skala Technologies використовувала ШІ-моделі Anthropic, OpenAI і ‌Meta для заманювання на війну в Україну «гарматного м’яса» з країн третього світу. Як це виявили",
    "link": "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
@@ -1657,15 +1666,6 @@
    "summary": "Дослідники з південнокорейського Університету Сонгюнгван та Каліфорнійського технологічного інституту розробили «розумний» пластир FOOD на базі штучного інтелекту. Пристрій виявляє ранні ознаки псування їжі та напоїв при звичайному контакті з їхньою поверхнею, не покладаючись на дату на упаковці чи органи чуття людини.",
    "date": "2026-12-15T16:10:00+00:00",
    "image": "https://dev.ua/storage/images/26/18/26/45/derived/56f8edcb24adbab9cf9401c1af9ec0c2.webp",
-   "score": 6
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "title": "How scientists really use AI, according to new data",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-   "date": "2026-12-15T15:00:00+00:00",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
    "score": 6
   },
   {
