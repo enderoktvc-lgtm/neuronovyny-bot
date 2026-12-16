@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/luxaid-challenge-fund-1796305429",
-  "https://dev.ua/news/luxaid-challenge-fund-1796305429",
-  "https://dev.ua/news/headway-kse",
-  "https://dev.ua/news/headway-kse",
   "https://dev.ua/news/amazon-i-blue-origin-uklaly-rekordnyi-v-istorii-kontrakt-1796303970",
   "https://dev.ua/news/amazon-i-blue-origin-uklaly-rekordnyi-v-istorii-kontrakt-1796303970",
   "https://dev.ua/news/linkedin-1796304805",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
   "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
   "ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise",
-  "https://ain.ua/2026/12/15/ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise/"
+  "https://ain.ua/2026/12/15/ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise/",
+  "https://dev.ua/news/dvi-iursoby-epam-pokazaly-diametralno-protylezhnu-vyruchku-pislia-deviaty-misiatsiv-2026-roku-pro-shcho-tse-mozhe-svidchyty-1797406950",
+  "https://dev.ua/news/dvi-iursoby-epam-pokazaly-diametralno-protylezhnu-vyruchku-pislia-deviaty-misiatsiv-2026-roku-pro-shcho-tse-mozhe-svidchyty-1797406950",
+  "https://dev.ua/news/gemini-na-mac-1797406135",
+  "https://dev.ua/news/gemini-na-mac-1797406135"
  ],
  "recent_titles": [
   "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-15T15:11:14+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/gemini-na-mac-1797406135",
+   "title": "Google зробила функцію «виконання рутинних завдань» у Gemini на Mac доступною для безплатних користувачів",
+   "link": "https://dev.ua/news/gemini-na-mac-1797406135",
+   "summary": "Тепер власники Mac можуть доручати ШІ багатоетапні задачі у фоновому режимі, не втрачаючи контролю над курсором і власним екраном.",
+   "date": "2026-12-16T07:38:00+00:00",
+   "image": "https://dev.ua/storage/images/47/86/60/17/derived/519176fb4623ae7be77fabebd42b8809.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
