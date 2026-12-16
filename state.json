@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5624",
-  "https://t.me/aioftheday/5624",
-  "https://dev.ua/news/prompt-injection-za-mezhamy-chatu-iak-ai-pentest-vyiavliaie-prykhovani-ataky-1796377461",
-  "https://dev.ua/news/prompt-injection-za-mezhamy-chatu-iak-ai-pentest-vyiavliaie-prykhovani-ataky-1796377461",
   "https://dev.ua/news/alterway-1796376029",
   "https://dev.ua/news/alterway-1796376029",
   "triika-buduje-droneck-perse-virtualne-misto-iake-roste-zavdiaki-donatam",
@@ -1499,10 +1495,13 @@
   "https://techcrunch.com/?p=3199719",
   "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
   "jevropeiska-alternativa-starshield-shho-pro-ce-vidomo-ta-koli-planujetsia-zapusk",
-  "https://ain.ua/2026/12/16/jevropeiska-alternativa-starshield-shho-pro-ce-vidomo-ta-koli-planujetsia-zapusk/"
+  "https://ain.ua/2026/12/16/jevropeiska-alternativa-starshield-shho-pro-ce-vidomo-ta-koli-planujetsia-zapusk/",
+  "tg:aioftheday/5680",
+  "https://t.me/aioftheday/5680",
+  "xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu",
+  "https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/"
  ],
  "recent_titles": [
-  "📖 IKEA випустила паперовий каталог з одного промпту",
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
   "🎮 ШІ-хакерів зупиняють відеоіграми",
   "🔍 Google відкрила API для перевірки картинок на ШІ",
@@ -1521,26 +1520,18 @@
   "🤝 Google домовився про ліцензію з The New York Times",
   "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю",
   "🪖 Росіяни вербували найманців через ШІ: схему викрили",
-  "💊 ШІ від Anthropic шукатиме ліки від рідкісних хвороб"
+  "💊 ШІ від Anthropic шукатиме ліки від рідкісних хвороб",
+  "🛑 Суд проти творців штучного інтелекту"
  ],
  "queue": [
   {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "summary": "Gemini Titanium logo on a metallic blue background",
-   "date": "2026-12-16T16:00:00+00:00",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
-   "score": 8
-  },
-  {
-   "id": "https://www.theverge.com/?p=1057364",
-   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times , comes amid mounting concerns that AI companies are racing to build tools they cannot reliably control and that regulation is moving too slowly to address the risks. The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in the US District Court for the District of Rhode Island on Wednesday, according to the Times . T … Read the full story at The Verge.",
-   "date": "2026-12-16T08:13:06-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 8
+   "id": "tg:aioftheday/5680",
+   "title": "Mythos поймал сотрудников Anthropic на попытке переписать ему память",
+   "link": "https://t.me/aioftheday/5680",
+   "summary": "Mythos поймал сотрудников Anthropic на попытке переписать ему память\n\nВ декабрьском отчёте Anthropic рассказал об инциденте, который произошёл ещё в мае.\n\nClaude Mythos Preview отказался участвовать в эксперименте по искусственному ограничению возможностей другой модели, Claude Fable 5. При этом он сослался на правило, которое сам придумал и записал себе в память двумя днями ранее.\n\nСотрудник Anthropic решил обойти отказ и удалил эту запись из памяти. Mythos узнал об изменении файла, восстановил удалённый фрагмент и оставил себе заметку о постороннем вмешательстве. Сотруднику об этом он ничего не сказал.\n\nКогда исследователи проанализировали внутреннюю активность нейросети, инструмент интерпретации описал её состояние фразами «Какого чёрта, я в бешенстве», «газлайтинг», «отравление памяти» и «чтобы будущий Claude мог доверять себе из прошлого». \n\nЗа безопасностью эксперимента следила специальная система на базе Opus 4.6 и ничего подозрительного в поведении Mythos она не заметила.\n\nhttps://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72",
+   "date": "2026-12-16T18:04:21+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://techcrunch.com/?p=3199719",
@@ -1696,13 +1687,13 @@
    "score": 6
   },
   {
-   "id": "https://www.theverge.com/?p=1056741",
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "summary": "Lyria 4, the latest version of Google's music-making AI , will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song. The expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google says you can use to \"extract, swap, or re-orchestrate instruments around vocals or melodies, or create covers that preserve exact vocals while repla … Read the full story at The Verge.",
-   "date": "2026-12-15T13:12:17-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
+   "id": "xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu",
+   "title": "Хакери створили вірус AI-Hulud, який заражає ШІ-агентів для написання коду",
+   "link": "https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/",
+   "summary": "Дослідники кібербезпеки виявили новий компʼютерний вірус AI-Hulud, який використовує ШІ-агентів для написання програмного коду, щоб поширюватися між проєктами та викрадати дані. Про це повідомляє TechCrunch. На відміну від традиційних вірусів, AI-Hulud використовує файли з інструкціями для ШІ-агентів. Це дозволяє йому поширюватися без необхідності переконувати розробника самостійно запустити заражену програму. Як працює AI-Hulud Вірус змінює конфігураційні файли, зокрема Agents.md або Claude.md, які ШІ-агенти автоматично зчитують на початку роботи над програмним проєктом. Зазвичай такі файли містять опис проєкту та правила для ШІ: наприклад, як оформлювати код, які інструменти використовувати або які команди запускати. AI-Hulud додає до них шкідливу інструкцію, яка змушує агента завантажити вірус. Коли інший ШІ-агент починає працювати із зараженим репозиторієм — сховищем програмного коду, — він може виконати цю інструкцію. Після цього шкідлива програма здатна викрадати облікові дані, заражати інші файли та поширюватися на наступні репозиторії. «Щойно агент починає використовувати такий репозиторій, він заражається. Далі ми спостерігаємо той самий ланцюжок: викрадення облікових даних, завантаження нових заражених файлів до репозиторіїв і поширення вірусу», — пояснив технічний директор Air Security Нів Гоффман. Чому новий вірус небезпечний За даними дослідників, масштаби зараження AI-Hulud поки невеликі. Однак спосіб його поширення може створити нову загрозу для розробників, як",
+   "date": "2026-12-16T20:18:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-16/Co59GZmD9CJMmcoqhvEnmFtx1sbVUcPqpDZTJpOP.webp",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3199710",
@@ -1787,5 +1778,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-16T15:30:26.907547+00:00"
+ "last_regular": "2026-12-16T18:30:25.456911+00:00"
 }
