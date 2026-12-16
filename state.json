@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5622",
-  "https://t.me/aioftheday/5622",
-  "https://dev.ua/news/kytaiski-modeli-z-vidkrytymy-vahamy-teper-vidstaiut-vid-lideriv-rynku-1796370365",
-  "https://dev.ua/news/kytaiski-modeli-z-vidkrytymy-vahamy-teper-vidstaiut-vid-lideriv-rynku-1796370365",
-  "https://dev.ua/news/12-i-ievropeiskyi-khakaton-cassini-hackathon-1796369650",
-  "https://dev.ua/news/12-i-ievropeiskyi-khakaton-cassini-hackathon-1796369650",
-  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-shi-skil-ukrainian-type-1796368655",
-  "https://dev.ua/news/ukrainskyi-rozrobnyk-stvoryv-shi-skil-ukrainian-type-1796368655",
   "google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor",
   "https://ain.ua/2026/12/04/google-zapustila-si-instrument-pillowfort-dlia-stvorennia-2d-ta-3d-igor/",
   "https://dev.ua/news/cloudflare-pryskoriuie-povnyi-perekhid-na-postkvantove-shyfruvannia-1796372446",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/novyi-rekord-ukrainskoi-rakety-fp-5-flamingo-1797433526",
   "https://dev.ua/news/novyi-rekord-ukrainskoi-rakety-fp-5-flamingo-1797433526",
   "belgiia-dolucilasia-do-koaliciyi-freyja-persii-test-ukrayinskoyi-raketi-perexopliuvaca-planuiut-na-2027-rik",
-  "https://ain.ua/2026/12/16/belgiia-dolucilasia-do-koaliciyi-freyja-persii-test-ukrayinskoyi-raketi-perexopliuvaca-planuiut-na-2027-rik/"
+  "https://ain.ua/2026/12/16/belgiia-dolucilasia-do-koaliciyi-freyja-persii-test-ukrayinskoyi-raketi-perexopliuvaca-planuiut-na-2027-rik/",
+  "https://techcrunch.com/?p=3199606",
+  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "https://techcrunch.com/?p=3199490",
+  "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+  "https://www.theverge.com/?p=1057449",
+  "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+  "https://dev.ua/news/navaibkodyv-hru-a-zamist-heroia-kubyk-1797340391",
+  "https://dev.ua/news/navaibkodyv-hru-a-zamist-heroia-kubyk-1797340391"
  ],
  "recent_titles": [
   "📖 IKEA випустила паперовий каталог з одного промпту",
@@ -1693,6 +1693,15 @@
    "summary": "Что предприниматели спрашивают у ИИ в два часа ночи?\n\nТочка Банк изучил 900 тысяч диалогов предпринимателей со своим AI-ассистентом за год. Результатами на конференции НИИ ИИ поделился Михаил Шатров, который отвечает в банке за работу со стартапами.\n\nПочти 70 тысяч диалогов начинались с полуночи до шести утра. В выходные и праздники доля ночных обращений почти вдвое выше, чем в будни.\n\nВ общей статистике после платежей и переводов самая популярная тема — финансовая аналитика. Каждый пятый запрос о том, сколько заработано, куда ушли деньги и кто кому сколько должен.\n\nОтдельно банк опросил 700 владельцев и руководителей компаний. Среди тех, кто уже пользуется ИИ-помощниками, 63% говорят, что нагрузка на сотрудников снизилась, 57% стали быстрее выполнять задачи, а 52% заметили, что ошибок стало меньше. За подписку или лицензию платят 54% пользователей, а 82% планируют шире применять нейросети.",
    "date": "2026-12-16T12:00:07+00:00",
    "image": "https://cdn4.telesco.pe/file/T_Mv8sSqfQeUUCMqGVDkPIl8fLIH1OMkXQih0Ar8MwXO8IpQRni_h6X8D06t6_2E0gUqSUMsXvNnH52k5oRl8PumDYCLImSX-yp3uWGbAGPKdPLewSOCuoN-J-70Wkzxbtw78Rx3wIUrQ4ooKLwLTc2ZpCk9v9oLeg_LcPZNFbPiwbyXAnGXQKhqmydkDLdTsGNSU9iQS9aB7xEXWfaIzgA2Q3gDJsTgjxwKQhdxpMAPrreAfouwK45X6AqnAgVZG4pLiPhcVgF6j5ESSk8P6lB0fHNQijdZB9zkMWocw46jJW1FpTZhlzEiVBoYhEJb-XGILsoDhOHgWd5WXVw8fw.jpg",
+   "score": 5
+  },
+  {
+   "id": "https://www.theverge.com/?p=1057449",
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely . The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work. The setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web). This update … Read the full story at The Verge.",
+   "date": "2026-12-16T10:45:27-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   },
   {
