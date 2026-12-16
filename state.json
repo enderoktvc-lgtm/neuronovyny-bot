@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
-  "https://dev.ua/news/anthropic-uviide-do-indeksu-nasdaq-100-1796364331",
-  "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
-  "https://dev.ua/news/amazon-zafiksuvala-iak-shi-ahent-zdiisnyv-sprobu-zlamu-z-94-dii-za-127-khvylyny-1796367528",
   "tg:aioftheday/5622",
   "https://t.me/aioftheday/5622",
   "https://dev.ua/news/kytaiski-modeli-z-vidkrytymy-vahamy-teper-vidstaiut-vid-lideriv-rynku-1796370365",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/borniakov-sud-1797429111",
   "https://dev.ua/news/borniakov-sud-1797429111",
   "ukrayinskii-virobnik-droniv-skyfall-vidkrije-virobnictvo-v-daniyi",
-  "https://ain.ua/2026/12/16/ukrayinskii-virobnik-droniv-skyfall-vidkrije-virobnictvo-v-daniyi/"
+  "https://ain.ua/2026/12/16/ukrayinskii-virobnik-droniv-skyfall-vidkrije-virobnictvo-v-daniyi/",
+  "https://dev.ua/news/novyi-rekord-ukrainskoi-rakety-fp-5-flamingo-1797433526",
+  "https://dev.ua/news/novyi-rekord-ukrainskoi-rakety-fp-5-flamingo-1797433526",
+  "belgiia-dolucilasia-do-koaliciyi-freyja-persii-test-ukrayinskoyi-raketi-perexopliuvaca-planuiut-na-2027-rik",
+  "https://ain.ua/2026/12/16/belgiia-dolucilasia-do-koaliciyi-freyja-persii-test-ukrayinskoyi-raketi-perexopliuvaca-planuiut-na-2027-rik/"
  ],
  "recent_titles": [
-  "📉 OpenAI зафіксувала значне сповільнення доходів",
   "📖 IKEA випустила паперовий каталог з одного промпту",
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
   "🎮 ШІ-хакерів зупиняють відеоіграми",
@@ -1521,18 +1520,10 @@
   "🤖 Тисячі ШІ-агентів працюють в Anthropic",
   "🤝 Google домовився про ліцензію з The New York Times",
   "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю",
-  "🪖 Росіяни вербували найманців через ШІ: схему викрили"
+  "🪖 Росіяни вербували найманців через ШІ: схему викрили",
+  "💊 ШІ від Anthropic шукатиме ліки від рідкісних хвороб"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/anthropic-liky-1797427197",
-   "title": "Anthropic планує за допомогою Claude знайти ліки проти хвороб, якими, за словами Амодея, невигідно займатися фармкомпаніям",
-   "link": "https://dev.ua/news/anthropic-liky-1797427197",
-   "summary": "За словами гендиректора Anthropic Даріо Амодея, фармацевтичним компаніям часто невигідно розробляти ліки проти генетичних захворювань, на які страждають лише кілька сотень людей у світі. Тож його компанія вже працює над проєктом, у межах якого Claude шукатиме способи лікування рідкісних генетичних захворювань, витрачаючи на це менше часу та грошей.",
-   "date": "2026-12-16T13:48:00+00:00",
-   "image": "https://dev.ua/storage/images/63/56/26/75/derived/2f6b3be5cb53421fe16a7e78313f60ed.webp",
-   "score": 8
-  },
   {
    "id": "https://www.theverge.com/?p=1057364",
    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
@@ -1751,5 +1742,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-16T12:30:29.472025+00:00"
+ "last_regular": "2026-12-16T15:30:26.907547+00:00"
 }
