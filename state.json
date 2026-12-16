@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60510",
-  "https://t.me/itcua/60510",
   "tg:itcua/60511",
   "https://t.me/itcua/60511",
   "https://dev.ua/news/bitkoin-vpav-1796302961",
@@ -1499,7 +1497,9 @@
   "tg:aioftheday/5676",
   "https://t.me/aioftheday/5676",
   "https://dev.ua/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212",
-  "https://dev.ua/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212"
+  "https://dev.ua/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212",
+  "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
+  "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967"
  ],
  "recent_titles": [
   "🇺🇸 Спосіб життя вчених заважає націоналізації ШІ в США",
@@ -1595,6 +1595,15 @@
    "date": "2026-12-15T08:28:00+00:00",
    "image": "https://dev.ua/storage/images/51/34/65/97/derived/53679dbb069d725ceca6ff8901b606db.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
+   "title": "російська Skala Technologies використовувала ШІ-моделі Anthropic, OpenAI і ‌Meta для заманювання на війну в Україну «гарматного м’яса» з країн третього світу. Як це виявили",
+   "link": "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
+   "summary": "російська компанія-розробник програмного забезпечення Skala Technologies неправомірно використовувала моделі штучного інтелекту Anthropic, OpenAI і ‌Meta для заманювання чоловіків з Африки, Азії та Південної Америки на війну росії проти України на боці країни-агресора.",
+   "date": "2026-12-16T06:35:00+00:00",
+   "image": "https://dev.ua/storage/images/19/96/42/06/derived/bafba79968d5adea9fe0fdac0ee2c7f7.webp",
+   "score": 6
   },
   {
    "id": "tg:itcua/60536",
@@ -1723,8 +1732,6 @@
    "score": 5
   }
  ],
- "urgent_log": [
-  "2026-12-15T06:30:33.510383+00:00"
- ],
+ "urgent_log": [],
  "last_regular": "2026-12-16T06:00:28.963082+00:00"
 }
