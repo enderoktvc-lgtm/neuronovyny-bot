@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1049817",
-  "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-  "https://techcrunch.com/?p=3194990",
-  "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-  "https://www.theverge.com/?p=1049852",
-  "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
   "https://www.theverge.com/?p=1050049",
   "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
   "https://techcrunch.com/?p=3195185",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/ne-lyshe-roboty-khto-zarobyt-na-nastupnii-khvyli-rozvytku-shtuchnoho-intelektu-1797425998",
   "https://dev.ua/news/ne-lyshe-roboty-khto-zarobyt-na-nastupnii-khvyli-rozvytku-shtuchnoho-intelektu-1797425998",
   "v-anthropic-odnocasno-praciuvali-43-000-si-agentiv-za-statu-5-300-liudei-shho-yim-dorucaiut",
-  "https://ain.ua/2026/12/16/v-anthropic-odnocasno-praciuvali-43-000-si-agentiv-za-statu-5-300-liudei-shho-yim-dorucaiut/"
+  "https://ain.ua/2026/12/16/v-anthropic-odnocasno-praciuvali-43-000-si-agentiv-za-statu-5-300-liudei-shho-yim-dorucaiut/",
+  "tg:itcua/60540",
+  "https://t.me/itcua/60540",
+  "https://www.technologyreview.com/?p=1148691",
+  "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
+  "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
+  "https://dev.ua/news/anthropic-liky-1797427197",
+  "https://dev.ua/news/anthropic-liky-1797427197"
  ],
  "recent_titles": [
   "📉 OpenAI зафіксувала значне сповільнення доходів",
@@ -1525,6 +1525,15 @@
  ],
  "queue": [
   {
+   "id": "https://dev.ua/news/anthropic-liky-1797427197",
+   "title": "Anthropic планує за допомогою Claude знайти ліки проти хвороб, якими, за словами Амодея, невигідно займатися фармкомпаніям",
+   "link": "https://dev.ua/news/anthropic-liky-1797427197",
+   "summary": "За словами гендиректора Anthropic Даріо Амодея, фармацевтичним компаніям часто невигідно розробляти ліки проти генетичних захворювань, на які страждають лише кілька сотень людей у світі. Тож його компанія вже працює над проєктом, у межах якого Claude шукатиме способи лікування рідкісних генетичних захворювань, витрачаючи на це менше часу та грошей.",
+   "date": "2026-12-16T13:48:00+00:00",
+   "image": "https://dev.ua/storage/images/63/56/26/75/derived/2f6b3be5cb53421fe16a7e78313f60ed.webp",
+   "score": 8
+  },
+  {
    "id": "https://www.theverge.com/?p=1057364",
    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
@@ -1532,6 +1541,15 @@
    "date": "2026-12-16T08:13:06-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
+   "title": "Інженер за допомогою ШІ-агента повністю пройшов навчання в коледжі та отримав диплом, «не вивчивши жодної речі»",
+   "link": "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
+   "summary": "Американський розробник програмного забезпечення Райлі Волз провів експеримент: він вступив на онлайн-програму в університет Newlane і доручив автономному ШІ-агенту повністю пройти весь курс замість нього — включно зі складанням усних іспитів по відеозв’язку.",
+   "date": "2026-12-16T13:51:00+00:00",
+   "image": "https://dev.ua/storage/images/45/94/21/53/derived/94ed795584af32fd102893b15b434991.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/meta-muse-ziavyvsia-na-windows-11-1797424507",
@@ -1729,15 +1747,6 @@
    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
    "date": "2026-12-15T19:48:51+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "title": "3 things we learned from 60 million AI interactions",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-   "date": "2026-12-15T14:00:00+00:00",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
    "score": 5
   },
   {
