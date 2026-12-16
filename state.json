@@ -1,15 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5618",
-  "https://t.me/aioftheday/5618",
-  "https://techcrunch.com/?p=3194863",
-  "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-  "https://dev.ua/news/pivnichnokoreiska-ferma-noutbukiv-1796314080",
-  "https://dev.ua/news/pivnichnokoreiska-ferma-noutbukiv-1796314080",
-  "cipi-nvidia-vikoristali-dlia-navcannia-si-kitaiskogo-suputnika-iakii-iran-zaluciv-do-atak-na-bazi-ssa",
-  "https://ain.ua/2026/12/03/cipi-nvidia-vikoristali-dlia-navcannia-si-kitaiskogo-suputnika-iakii-iran-zaluciv-do-atak-na-bazi-ssa/",
-  "https://techcrunch.com/?p=3194880",
-  "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
   "https://www.theverge.com/?p=1049434",
   "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
   "nbu-gotujetsia-pereiti-z-dolara-na-jevro-dlia-viznacennia-kursu-grivni",
@@ -1499,7 +1489,17 @@
   "tg:itcua/60537",
   "https://t.me/itcua/60537",
   "https://dev.ua/news/fediienko-proponuie-zarobliaty-na-nomerakh-1797417145",
-  "https://dev.ua/news/fediienko-proponuie-zarobliaty-na-nomerakh-1797417145"
+  "https://dev.ua/news/fediienko-proponuie-zarobliaty-na-nomerakh-1797417145",
+  "tg:aioftheday/5678",
+  "https://t.me/aioftheday/5678",
+  "https://www.theverge.com/?p=1054844",
+  "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+  "https://dev.ua/news/frogwares-pid-zahrozoiu-zakryttia",
+  "https://dev.ua/news/frogwares-pid-zahrozoiu-zakryttia",
+  "https://dev.ua/news/broniuvannia-v-obmin-na-15-shtatu-1797420378",
+  "https://dev.ua/news/broniuvannia-v-obmin-na-15-shtatu-1797420378",
+  "https://dev.ua/news/github-predstavyla-noodles-1797419069",
+  "https://dev.ua/news/github-predstavyla-noodles-1797419069"
  ],
  "recent_titles": [
   "⚖️ Експрацівники OpenAI та Anthropic закликають пригальмувати ШІ",
@@ -1524,6 +1524,15 @@
   "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/github-predstavyla-noodles-1797419069",
+   "title": "GitHub представила Noodles — спільний робочий простір для розробників та їхніх ШІ-агентів",
+   "link": "https://dev.ua/news/github-predstavyla-noodles-1797419069",
+   "summary": "Компанія GitHub анонсувала новий браузерний інструмент для командної співпраці під назвою GitHub Noodles. Він об’єднує планування проєктів, створення прототипів та фіксацію технічних рішень безпосередньо поруч із кодом, надаючи ШІ-агентам доступ до повного контексту розробки. Наразі сервіс доступний у режимі закритого попереднього перегляду за запрошеннями (відкрито лист очікування).",
+   "date": "2026-12-16T11:28:00+00:00",
+   "image": "https://dev.ua/storage/images/24/50/31/52/derived/901e5d61c15aaab5d5b3571e92430404.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/gemini-na-mac-1797406135",
    "title": "Google зробила функцію «виконання рутинних завдань» у Gemini на Mac доступною для безплатних користувачів",
@@ -1678,12 +1687,30 @@
    "score": 6
   },
   {
+   "id": "tg:aioftheday/5678",
+   "title": "Что предприниматели спрашивают у ИИ в два часа ночи?",
+   "link": "https://t.me/aioftheday/5678",
+   "summary": "Что предприниматели спрашивают у ИИ в два часа ночи?\n\nТочка Банк изучил 900 тысяч диалогов предпринимателей со своим AI-ассистентом за год. Результатами на конференции НИИ ИИ поделился Михаил Шатров, который отвечает в банке за работу со стартапами.\n\nПочти 70 тысяч диалогов начинались с полуночи до шести утра. В выходные и праздники доля ночных обращений почти вдвое выше, чем в будни.\n\nВ общей статистике после платежей и переводов самая популярная тема — финансовая аналитика. Каждый пятый запрос о том, сколько заработано, куда ушли деньги и кто кому сколько должен.\n\nОтдельно банк опросил 700 владельцев и руководителей компаний. Среди тех, кто уже пользуется ИИ-помощниками, 63% говорят, что нагрузка на сотрудников снизилась, 57% стали быстрее выполнять задачи, а 52% заметили, что ошибок стало меньше. За подписку или лицензию платят 54% пользователей, а 82% планируют шире применять нейросети.",
+   "date": "2026-12-16T12:00:07+00:00",
+   "image": "https://cdn4.telesco.pe/file/T_Mv8sSqfQeUUCMqGVDkPIl8fLIH1OMkXQih0Ar8MwXO8IpQRni_h6X8D06t6_2E0gUqSUMsXvNnH52k5oRl8PumDYCLImSX-yp3uWGbAGPKdPLewSOCuoN-J-70Wkzxbtw78Rx3wIUrQ4ooKLwLTc2ZpCk9v9oLeg_LcPZNFbPiwbyXAnGXQKhqmydkDLdTsGNSU9iQS9aB7xEXWfaIzgA2Q3gDJsTgjxwKQhdxpMAPrreAfouwK45X6AqnAgVZG4pLiPhcVgF6j5ESSk8P6lB0fHNQijdZB9zkMWocw46jJW1FpTZhlzEiVBoYhEJb-XGILsoDhOHgWd5WXVw8fw.jpg",
+   "score": 5
+  },
+  {
    "id": "tg:aioftheday/5677",
    "title": "GPT-6.3 Astra может угадать пароль от вашего телефона по видео. ",
    "link": "https://t.me/aioftheday/5677",
    "summary": "GPT-6.3 Astra может угадать пароль от вашего телефона по видео. \n\nВ 4 из 5 видео, снятых при полностью закрытом экране телефона, 6.3 Astra, якобы, угадывала правильный пароль в течение первых 10 попыток.\n\nВ других тестах Astra угадывала, что пишет человек, наблюдая только за движением ручки в его руке.\n\nhttps://x.com/Intelligence_ai/status/2132995321836052915",
    "date": "2026-12-16T09:19:02+00:00",
    "image": null,
+   "score": 5
+  },
+  {
+   "id": "https://www.theverge.com/?p=1054844",
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as we understand it was typically done by a store clerk, who did the actual collecting of grocery items on behalf of the customer. It seems obvious now, but at the time it was revolutionary. As Lisa C. Tolbert writes in the book Beyond Piggly Wiggly: Inventing the American Self-Service Grocery Store , the change from … Read the full story at The Verge.",
+   "date": "2026-12-16T07:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   },
   {
@@ -1720,15 +1747,6 @@
    "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store . Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September . (That Mac launch arrived a little over a week after it released Muse itself .) This new app is a full Windows app, not a Progressive Web App, and it supports both x64 and ARM64 machines, Windows Central reports . You can give the app permissions to use your PC, though they're optional. Muse is a hit for Meta , with the company saying in October that more … Read the full story at The Verge.",
    "date": "2026-12-15T13:46:25-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1049455",
-   "title": "In 2026, AI entertainment was still too sloppy for its own good",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of how the entertainment industry is changing. Few … Read the full story at The Verge.",
-   "date": "2026-12-15T07:00:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   }
  ],
