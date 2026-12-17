@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3195095",
-  "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-  "https://dev.ua/news/u-tabletkiua-imovirno-stavsia-vytik-danykh-cherez-zlam-sluzhby-pidtrymky-1796389640",
-  "https://dev.ua/news/u-tabletkiua-imovirno-stavsia-vytik-danykh-cherez-zlam-sluzhby-pidtrymky-1796389640",
   "https://dev.ua/news/findlyfy-1796386861",
   "https://dev.ua/news/findlyfy-1796386861",
   "https://dev.ua/news/tsyfrova-arkhitektura-doviry-1796388671",
@@ -1499,7 +1495,11 @@
   "tg:aioftheday/5681",
   "https://t.me/aioftheday/5681",
   "https://dev.ua/news/meta-vymknula-facebook-storinku-laureatky-nobelivskoi-premii-myru-oleksandry-matviichuk-1797486144",
-  "https://dev.ua/news/meta-vymknula-facebook-storinku-laureatky-nobelivskoi-premii-myru-oleksandry-matviichuk-1797486144"
+  "https://dev.ua/news/meta-vymknula-facebook-storinku-laureatky-nobelivskoi-premii-myru-oleksandry-matviichuk-1797486144",
+  "tg:aioftheday/5682",
+  "https://t.me/aioftheday/5682",
+  "https://dev.ua/news/16-richnyi-pidlitok-zi-ssha-ne-spav-usiu-nich-shchob-stvoryty-shi-servis-1797487130",
+  "https://dev.ua/news/16-richnyi-pidlitok-zi-ssha-ne-spav-usiu-nich-shchob-stvoryty-shi-servis-1797487130"
  ],
  "recent_titles": [
   "🎮 ШІ-хакерів зупиняють відеоіграми",
@@ -1657,15 +1657,6 @@
    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom. In an interview with The Verge , Sottiaux says OpenAI … Read the full story at The Verge.",
    "date": "2026-12-16T11:33:19-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
-   "title": "російська Skala Technologies використовувала ШІ-моделі Anthropic, OpenAI і ‌Meta для заманювання на війну в Україну «гарматного м’яса» з країн третього світу. Як це виявили",
-   "link": "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
-   "summary": "російська компанія-розробник програмного забезпечення Skala Technologies неправомірно використовувала моделі штучного інтелекту Anthropic, OpenAI і ‌Meta для заманювання чоловіків з Африки, Азії та Південної Америки на війну росії проти України на боці країни-агресора.",
-   "date": "2026-12-16T06:35:00+00:00",
-   "image": "https://dev.ua/storage/images/19/96/42/06/derived/bafba79968d5adea9fe0fdac0ee2c7f7.webp",
    "score": 6
   },
   {
