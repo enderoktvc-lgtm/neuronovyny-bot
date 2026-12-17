@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3195780",
-  "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-  "https://techcrunch.com/?p=3195784",
-  "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
   "https://techcrunch.com/?p=3195787",
   "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
   "tg:aioftheday/5632",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/suma-derzhkontraktiv-firepoint-1797521539",
   "https://dev.ua/news/suma-derzhkontraktiv-firepoint-1797521539",
   "https://dev.ua/news/govsatcom-1797521132",
-  "https://dev.ua/news/govsatcom-1797521132"
+  "https://dev.ua/news/govsatcom-1797521132",
+  "tg:aioftheday/5688",
+  "https://t.me/aioftheday/5688",
+  "jevrokomisiia-ostrafuvala-tiktok-na-maize-eur2-mlrd",
+  "https://ain.ua/2026/12/17/jevrokomisiia-ostrafuvala-tiktok-na-maize-eur2-mlrd/"
  ],
  "recent_titles": [
   "🤖 Якими будуть бойові роботи майбутнього",
@@ -1642,15 +1642,6 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
-   "title": "Розробники створили відкриту ОС для ШІ-агентів, яка працює безпосередньо всередині відеокарти Nvidia",
-   "link": "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
-   "summary": "Дослідницька лабораторія Generated Computers випустила GCPU — операційну систему з відкритим вихідним кодом, створену спеціально для ШІ-агентів. Вона дозволяє виконувати код, керувати файлами та запускати інструменти розробки безпосередньо у відеопам’яті графічного процесора Nvidia, повністю відмовившись від постійного обміну даними із центральним процесором.",
-   "date": "2026-12-16T16:12:00+00:00",
-   "image": "https://dev.ua/storage/images/40/74/33/50/derived/5f6892a2ca6829542b82d1cf04d79354.webp",
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1057321",
    "title": "OpenAI thinks AI agents need to get simpler",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
@@ -1658,6 +1649,15 @@
    "date": "2026-12-16T11:33:19-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "tg:aioftheday/5688",
+   "title": "В Lovable теперь можно вайбкодить нативные приложения для iOS и Android",
+   "link": "https://t.me/aioftheday/5688",
+   "summary": "В Lovable теперь можно вайбкодить нативные приложения для iOS и Android\n\nМожно переделать существующее веб-приложение в мобильное или сделать новое. После разработки AI подготовит его к публикации в App Store и Google Play. \n\nhttps://lovable.dev/mobile-apps",
+   "date": "2026-12-17T16:16:12+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://www.theverge.com/?p=1057810",
