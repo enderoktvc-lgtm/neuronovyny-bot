@@ -1,11 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5630",
-  "https://t.me/aioftheday/5630",
-  "https://openai.com/index/joint-statement-recent-advances-cryptography",
-  "https://openai.com/index/joint-statement-recent-advances-cryptography",
-  "https://techcrunch.com/?p=3195729",
-  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
   "https://www.theverge.com/?p=1050928",
   "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
   "https://techcrunch.com/?p=3195735",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/v-ukraini-provedut-khakaton-fiberclear-2026-1797512936",
   "https://dev.ua/news/v-ukraini-provedut-khakaton-fiberclear-2026-1797512936",
   "uriad-skasuvav-100-broniuvannia-dlia-vsix-pidprijemstv",
-  "https://ain.ua/2026/12/17/uriad-skasuvav-100-broniuvannia-dlia-vsix-pidprijemstv/"
+  "https://ain.ua/2026/12/17/uriad-skasuvav-100-broniuvannia-dlia-vsix-pidprijemstv/",
+  "https://dev.ua/news/sap-obmin-dronamy-1797514204",
+  "https://dev.ua/news/sap-obmin-dronamy-1797514204",
+  "https://dev.ua/news/tramp-kytai-chypy-1797513684",
+  "https://dev.ua/news/tramp-kytai-chypy-1797513684",
+  "https://dev.ua/news/kabinet-vodiia-zaznav-kiberataky-1797513855",
+  "https://dev.ua/news/kabinet-vodiia-zaznav-kiberataky-1797513855"
  ],
  "recent_titles": [
   "🛡 Користувачі Claude понад усе просять безпечний ШІ",
@@ -1597,15 +1597,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
-   "title": "Інженер за допомогою ШІ-агента повністю пройшов навчання в коледжі та отримав диплом, «не вивчивши жодної речі»",
-   "link": "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
-   "summary": "Американський розробник програмного забезпечення Райлі Волз провів експеримент: він вступив на онлайн-програму в університет Newlane і доручив автономному ШІ-агенту повністю пройти весь курс замість нього — включно зі складанням усних іспитів по відеозв’язку.",
-   "date": "2026-12-16T13:51:00+00:00",
-   "image": "https://dev.ua/storage/images/45/94/21/53/derived/94ed795584af32fd102893b15b434991.webp",
-   "score": 7
-  },
-  {
    "id": "https://www.technologyreview.com/?p=1153367",
    "title": "These 10 charts show what changed in AI in 2026",
    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -1657,15 +1648,6 @@
    "summary": "Дослідницька лабораторія Generated Computers випустила GCPU — операційну систему з відкритим вихідним кодом, створену спеціально для ШІ-агентів. Вона дозволяє виконувати код, керувати файлами та запускати інструменти розробки безпосередньо у відеопам’яті графічного процесора Nvidia, повністю відмовившись від постійного обміну даними із центральним процесором.",
    "date": "2026-12-16T16:12:00+00:00",
    "image": "https://dev.ua/storage/images/40/74/33/50/derived/5f6892a2ca6829542b82d1cf04d79354.webp",
-   "score": 6
-  },
-  {
-   "id": "https://techcrunch.com/?p=3199471",
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-   "date": "2026-12-16T14:00:00+00:00",
-   "image": null,
    "score": 6
   },
   {
