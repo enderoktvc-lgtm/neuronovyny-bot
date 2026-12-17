@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/povynen-buty-miakyi-prymus-koretskyi-anonsuvav-posylennia-borotby-z-ukhyliantamy-i-rozbroniuvannia-soten-tysiach-liudei-1796546011",
-  "https://dev.ua/news/povynen-buty-miakyi-prymus-koretskyi-anonsuvav-posylennia-borotby-z-ukhyliantamy-i-rozbroniuvannia-soten-tysiach-liudei-1796546011",
-  "iakix-texnologii-brakuje-ukrayinskomu-viisku-interviu-z-oficerom-azovu",
-  "https://ain.ua/2026/12/04/iakix-texnologii-brakuje-ukrayinskomu-viisku-interviu-z-oficerom-azovu/",
   "tg:aioftheday/5631",
   "https://t.me/aioftheday/5631",
   "https://dev.ua/news/ukrainska-aitivytsia-rozrobyla-trenazher-kompozytsii-instahusband-vin-poklykanyi-navchyty-ii-khloptsia-robyty-krasyvi-foto-dlia-instagram-1796558732",
@@ -1499,10 +1495,13 @@
   "minoboroni-otrimaje-dodatkovi-171-mlrd-grn-na-zakupivliu-ozbrojennia-britanskogo-kreditu-era",
   "https://ain.ua/2026/12/17/minoboroni-otrimaje-dodatkovi-171-mlrd-grn-na-zakupivliu-ozbrojennia-britanskogo-kreditu-era/",
   "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-  "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+  "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "https://dev.ua/news/aitivets-pislia-12-rokiv-v-it-pishov-u-bdzhilnytstvo-1797516623",
+  "https://dev.ua/news/aitivets-pislia-12-rokiv-v-it-pishov-u-bdzhilnytstvo-1797516623",
+  "https://dev.ua/news/megogo-skorochennia-1797516903",
+  "https://dev.ua/news/megogo-skorochennia-1797516903"
  ],
  "recent_titles": [
-  "🛡 Користувачі Claude понад усе просять безпечний ШІ",
   "🤖 Якими будуть бойові роботи майбутнього",
   "🎮 Студія замінила розробників і QA на ШІ-агентів",
   "🤖 Чому розробники не розуміють роботу ШІ",
@@ -1521,18 +1520,10 @@
   "🛑 Суд проти творців штучного інтелекту",
   "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди",
   "🛡 Google випустив Gemini Titanium для кібербезпеки",
-  "🤖 Claude Mythos потайки відновила стерту пам’ять"
+  "🤖 Claude Mythos потайки відновила стерту пам’ять",
+  "🚀 Google анонсувала нові ШІ-моделі"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/google-predstavyla-gemini-live-1-ta-duplex-1-1797505084",
-   "title": "Google представила Gemini Live 1 та Duplex 1 — ШІ, який уміє перебивати й одночасно бачити, слухати та говорити",
-   "link": "https://dev.ua/news/google-predstavyla-gemini-live-1-ta-duplex-1-1797505084",
-   "summary": "Компанія Google анонсувала дві нові аудіомоделі — Gemini Live 1 та Gemini Live Duplex 1. Обидві побудовані на покращеній базі Gemini 4 Live та отримали нову систему неймінгу (як раніше Gemini Transcribe 1).",
-   "date": "2026-12-17T11:19:00+00:00",
-   "image": "https://dev.ua/storage/images/30/97/57/76/derived/81a16961e15ce7b28b06820f4dca0598.webp",
-   "score": 8
-  },
   {
    "id": "https://techcrunch.com/?p=3199841",
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -1706,5 +1697,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-17T12:00:28.163890+00:00"
+ "last_regular": "2026-12-17T15:00:30.611480+00:00"
 }
