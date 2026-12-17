@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1050304",
-  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-  "https://dev.ua/news/shi-zbyraie-dosie-na-liudei-1796389851",
-  "https://dev.ua/news/shi-zbyraie-dosie-na-liudei-1796389851",
-  "tg:aioftheday/5625",
-  "https://t.me/aioftheday/5625",
   "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
   "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
   "https://dev.ua/news/vyprobuvannia-reaktyvnoho-perekhopliuvacha-sting-s-1796392529",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/shi-ahent-muse-vid-meta-navchyvsia-heneruvaty-foto-ta-video-1797487824",
   "https://dev.ua/news/shi-ahent-muse-vid-meta-navchyvsia-heneruvaty-foto-ta-video-1797487824",
   "https://dev.ua/news/weavelo-night-1797453092",
-  "https://dev.ua/news/weavelo-night-1797453092"
+  "https://dev.ua/news/weavelo-night-1797453092",
+  "https://dev.ua/news/eutelsat-oneweb-1797491623",
+  "https://dev.ua/news/eutelsat-oneweb-1797491623",
+  "https://dev.ua/news/google-predstavyla-titanium-1797488717",
+  "https://dev.ua/news/google-predstavyla-titanium-1797488717",
+  "inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom",
+  "https://ain.ua/2026/12/16/inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom/"
  ],
  "recent_titles": [
   "🎮 ШІ-хакерів зупиняють відеоіграми",
@@ -1550,6 +1550,15 @@
    "date": "2026-12-16T22:01:11+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/google-predstavyla-titanium-1797488717",
+   "title": "Google представила Titanium — свою першу спеціалізовану ШІ-модель для кібербезпеки",
+   "link": "https://dev.ua/news/google-predstavyla-titanium-1797488717",
+   "summary": "Компанія Google оголосила про запуск Titanium — своєї першої передової ШІ-моделі, створеної спеціально для завдань кібербезпеки. Наразі доступ до неї отримало обмежене коло партнерських організацій.",
+   "date": "2026-12-17T07:35:00+00:00",
+   "image": "https://dev.ua/storage/images/21/99/29/97/derived/5ac5ad3ab82d0b25048b2689b867929f.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/shi-ahent-muse-vid-meta-navchyvsia-heneruvaty-foto-ta-video-1797487824",
@@ -1624,13 +1633,13 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/gemini-na-mac-1797406135",
-   "title": "Google зробила функцію «виконання рутинних завдань» у Gemini на Mac доступною для безплатних користувачів",
-   "link": "https://dev.ua/news/gemini-na-mac-1797406135",
-   "summary": "Тепер власники Mac можуть доручати ШІ багатоетапні задачі у фоновому режимі, не втрачаючи контролю над курсором і власним екраном.",
-   "date": "2026-12-16T07:38:00+00:00",
-   "image": "https://dev.ua/storage/images/47/86/60/17/derived/519176fb4623ae7be77fabebd42b8809.webp",
-   "score": 7
+   "id": "inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom",
+   "title": "Інженер доручив ШІ навчатися замість нього й отримав диплом: як відреагували в університеті",
+   "link": "https://ain.ua/2026/12/16/inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom/",
+   "summary": "Програмний інженер Райлі Волз заявив, що отримав диплом онлайн-університету Newlane, доручивши ШІ-агенту виконувати навчальні завдання. Про свій експеримент Волз розповів New York Times. За його словами, він пройшов 22 курси без самостійного вивчення матеріалів, а під час обовʼязкових відеорозмов із викладачами зачитував відповіді, які генерував агент. Як відбувався експеримент та як на нього відреагували в університеті У травні 2025 року Волз вступив на програму associate of arts із загальних студій в акредитованому онлайн-університеті Newlane у штаті Юта. Програма дозволяє навчатися у власному темпі. Після вступу він створив ШІ-агента й надав йому доступ до університетського сайту, де студенти складають іспити та здають роботи. Щоб автоматизована робота менше привертала увагу, Волз обмежив активність агента денними годинами й додав випадкові перерви. Для письмових завдань він просив імітувати стиль посереднього студента: використовувати неформальну мову та іноді робити друкарські помилки. За словами автора, одну з таких робіт викладачка антропології схвалила, хоча й порадила писати менш розмовно. У відгуку вона також зазначила, що на тлі поширення ШІ-текстів їй було приємно зустріти «людський голос». Єдиною частиною навчання, яку агент не міг виконати сам, були приблизно 30-хвилинні відеорозмови наприкінці кожного курсу. Викладачі ставили запитання про матеріал і виконані роботи — університет використовує цей формат, зокрема, для протидії плагіату. Волз розповів, що підключ",
+   "date": "2026-12-17T09:31:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-16/bu5E3bEXPaHceOqh7aDPEpZE8HlzykO4EO4AyI0N.webp",
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3200114",
