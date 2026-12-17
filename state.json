@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/findlyfy-1796386861",
-  "https://dev.ua/news/findlyfy-1796386861",
-  "https://dev.ua/news/tsyfrova-arkhitektura-doviry-1796388671",
-  "https://dev.ua/news/tsyfrova-arkhitektura-doviry-1796388671",
-  "v-avstraliyi-stvorili-srift-iakii-zaxishhaje-teksti-vid-zcituvannia-si",
-  "https://ain.ua/2026/12/04/v-avstraliyi-stvorili-srift-iakii-zaxishhaje-teksti-vid-zcituvannia-si/",
   "https://www.theverge.com/?p=1050304",
   "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
   "https://dev.ua/news/shi-zbyraie-dosie-na-liudei-1796389851",
@@ -1499,7 +1493,13 @@
   "tg:aioftheday/5682",
   "https://t.me/aioftheday/5682",
   "https://dev.ua/news/16-richnyi-pidlitok-zi-ssha-ne-spav-usiu-nich-shchob-stvoryty-shi-servis-1797487130",
-  "https://dev.ua/news/16-richnyi-pidlitok-zi-ssha-ne-spav-usiu-nich-shchob-stvoryty-shi-servis-1797487130"
+  "https://dev.ua/news/16-richnyi-pidlitok-zi-ssha-ne-spav-usiu-nich-shchob-stvoryty-shi-servis-1797487130",
+  "tg:aioftheday/5683",
+  "https://t.me/aioftheday/5683",
+  "https://dev.ua/news/shi-ahent-muse-vid-meta-navchyvsia-heneruvaty-foto-ta-video-1797487824",
+  "https://dev.ua/news/shi-ahent-muse-vid-meta-navchyvsia-heneruvaty-foto-ta-video-1797487824",
+  "https://dev.ua/news/weavelo-night-1797453092",
+  "https://dev.ua/news/weavelo-night-1797453092"
  ],
  "recent_titles": [
   "🎮 ШІ-хакерів зупиняють відеоіграми",
@@ -1525,6 +1525,15 @@
  ],
  "queue": [
   {
+   "id": "tg:aioftheday/5683",
+   "title": "Google научил Gemini слушать и говорить одновременно",
+   "link": "https://t.me/aioftheday/5683",
+   "summary": "Google научил Gemini слушать и говорить одновременно\n\nНовая голосовая модель Gemini Live Duplex 1 может одновременно разговаривать с пользователем, слушать его и следить за происходящим на экране или перед камерой. В рейтинге голосовых моделей Artificial Analysis она заняла первое место.\n\nПоддерживается более 2000 голосов. Пока модель оптимизирована в основном под английский язык.\n\nДоступ открыли в Google AI Studio и через API. Минута разговора стоит 9 центов, с видео — 10.5 цента. Рассуждения и вызовы инструментов оплачиваются отдельно.\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "date": "2026-12-17T07:12:01+00:00",
+   "image": null,
+   "score": 8
+  },
+  {
    "id": "tg:aioftheday/5681",
    "title": "Google выпустил Gemini Titanium для кибербезопасности",
    "link": "https://t.me/aioftheday/5681",
@@ -1541,6 +1550,15 @@
    "date": "2026-12-16T22:01:11+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/shi-ahent-muse-vid-meta-navchyvsia-heneruvaty-foto-ta-video-1797487824",
+   "title": "ШІ-агент Muse від Meta навчився генерувати фото та відео — користувачам обіцяють «креативну студію»",
+   "link": "https://dev.ua/news/shi-ahent-muse-vid-meta-navchyvsia-heneruvaty-foto-ta-video-1797487824",
+   "summary": "Компанія Meta оголосила про запуск нових функцій генерації зображень і відео для свого споживчого ШІ-агента Muse.",
+   "date": "2026-12-17T07:15:00+00:00",
+   "image": "https://dev.ua/storage/images/15/02/84/97/derived/d7938680a569a919ef5dbfb7ae392eb2.webp",
+   "score": 7
   },
   {
    "id": "https://techcrunch.com/?p=3199892",
@@ -1612,15 +1630,6 @@
    "summary": "Тепер власники Mac можуть доручати ШІ багатоетапні задачі у фоновому режимі, не втрачаючи контролю над курсором і власним екраном.",
    "date": "2026-12-16T07:38:00+00:00",
    "image": "https://dev.ua/storage/images/47/86/60/17/derived/519176fb4623ae7be77fabebd42b8809.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
-   "title": "Google випустила музичну ШІ-модель Lyria 4. На що вона здатна",
-   "link": "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
-   "summary": "Компанія Google представила ШІ-модель Lyria 4, призначену для створення музики.",
-   "date": "2026-12-16T07:02:00+00:00",
-   "image": "https://dev.ua/storage/images/74/71/23/20/derived/2ec64a49e2410b386989fb0f1a5ba448.webp",
    "score": 7
   },
   {
