@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3195745",
-  "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-  "270-mln-godin-u-zoni-ta-ponad-13-mlrd-ubitix-mutantiv-gsc-podililasia-statistikoiu-stalker-2-za-dva-roki",
-  "https://ain.ua/2026/12/05/270-mln-godin-u-zoni-ta-ponad-13-mlrd-ubitix-mutantiv-gsc-podililasia-statistikoiu-stalker-2-za-dva-roki/",
-  "https://www.theverge.com/?p=1051081",
-  "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
   "https://techcrunch.com/?p=3195780",
   "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
   "https://techcrunch.com/?p=3195784",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/unitcity-zminiuie-kerivnoho-partnera-1797519170",
   "https://dev.ua/news/unitcity-zminiuie-kerivnoho-partnera-1797519170",
   "iak-pidprijemciu-vitracati-mense-casu-na-platezi-ta-podatki-tri-risennia-v-sense-superapp",
-  "https://ain.ua/2026/12/16/iak-pidprijemciu-vitracati-mense-casu-na-platezi-ta-podatki-tri-risennia-v-sense-superapp/"
+  "https://ain.ua/2026/12/16/iak-pidprijemciu-vitracati-mense-casu-na-platezi-ta-podatki-tri-risennia-v-sense-superapp/",
+  "tg:aioftheday/5687",
+  "https://t.me/aioftheday/5687",
+  "https://dev.ua/news/suma-derzhkontraktiv-firepoint-1797521539",
+  "https://dev.ua/news/suma-derzhkontraktiv-firepoint-1797521539",
+  "https://dev.ua/news/govsatcom-1797521132",
+  "https://dev.ua/news/govsatcom-1797521132"
  ],
  "recent_titles": [
   "🤖 Якими будуть бойові роботи майбутнього",
@@ -1586,6 +1586,15 @@
    "date": "2026-12-16T17:39:53+00:00",
    "image": null,
    "score": 7
+  },
+  {
+   "id": "tg:aioftheday/5687",
+   "title": "Claude развел бюрократию в Anthropic",
+   "link": "https://t.me/aioftheday/5687",
+   "summary": "Claude развел бюрократию в Anthropic\n\nОдин из инженеров Anthropic заметил, что внутренняя команда AI-агентов стала тратить подозрительно много времени на выполнение рутинных задач.\n\nОн стал искать причину и выяснил, что агенты самостоятельно ввели правило, по которому для каждой даже самой простой операции требовались отдельный скрипт, номер версии, план работ, тестовый запуск и итоговый отчёт.\n\nЗа один день команда 61435 раз запросила разрешение на свои действия у другого агента.\n\nА чтобы справиться со всей этой тягомотиной, агенты привлекли ещё 11 агентов и заодно разработали собственную систему выпуска обновлений ПО.\n\nhttps://www.anthropic.com/institute/scaling-agents",
+   "date": "2026-12-17T15:45:36+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://www.technologyreview.com/?p=1153367",
@@ -1684,15 +1693,6 @@
    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts. Google will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\" As par … Read the full story at The Verge.",
    "date": "2026-12-16T13:20:59-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1057449",
-   "title": "Photoshop and Lightroom will let you disable generative AI",
-   "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely . The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work. The setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web). This update … Read the full story at The Verge.",
-   "date": "2026-12-16T10:45:27-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   }
  ],
