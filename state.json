@@ -1,9 +1,5 @@
 {
  "seen": [
-  "spacex-planuje-zvesti-z-orbiti-blizko-1000-suputnikiv-starlink-cerez-novi-vimogi-bezpeki-shho-ce-oznacaje",
-  "https://ain.ua/2026/12/07/spacex-planuje-zvesti-z-orbiti-blizko-1000-suputnikiv-starlink-cerez-novi-vimogi-bezpeki-shho-ce-oznacaje/",
-  "https://dev.ua/news/strimke-zrostannia-shi-prohramuvannia-zmusylo-anthropic-vidmovytysia-vid-git-1796637690",
-  "https://dev.ua/news/strimke-zrostannia-shi-prohramuvannia-zmusylo-anthropic-vidmovytysia-vid-git-1796637690",
   "https://dev.ua/news/vakansii-forward-deployed-engineers-v-epam-1796637843",
   "https://dev.ua/news/vakansii-forward-deployed-engineers-v-epam-1796637843",
   "https://dev.ua/news/alternatyva-starlink-1796637514",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3200578",
   "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
   "https://techcrunch.com/?p=3199724",
-  "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
+  "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "https://techcrunch.com/?p=3200773",
+  "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "https://techcrunch.com/?p=3200603",
+  "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
  ],
  "recent_titles": [
   "🎮 Студія замінила розробників і QA на ШІ-агентів",
@@ -1549,15 +1549,6 @@
    "summary": "Компанія Meta оголосила про запуск нових функцій генерації зображень і відео для свого споживчого ШІ-агента Muse.",
    "date": "2026-12-17T07:15:00+00:00",
    "image": "https://dev.ua/storage/images/15/02/84/97/derived/d7938680a569a919ef5dbfb7ae392eb2.webp",
-   "score": 7
-  },
-  {
-   "id": "https://techcrunch.com/?p=3199892",
-   "title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-   "date": "2026-12-16T20:48:54+00:00",
-   "image": null,
    "score": 7
   },
   {
