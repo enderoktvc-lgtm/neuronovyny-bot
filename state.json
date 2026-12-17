@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/kitsoft-zavershyv-rozrobku-druhoi-cherhy-dsom-dlia-playcity-shcho-bude-dali-1796454327",
-  "https://dev.ua/news/kitsoft-zavershyv-rozrobku-druhoi-cherhy-dsom-dlia-playcity-shcho-bude-dali-1796454327",
-  "tg:aioftheday/5627",
-  "https://t.me/aioftheday/5627",
   "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895",
   "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895",
   "tg:aioftheday/5628",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/inzhenery-navchylysia-vyluchaty-95-zolota-zi-staroi-elektroniky-1797502070",
   "https://dev.ua/news/inzhenery-navchylysia-vyluchaty-95-zolota-zi-staroi-elektroniky-1797502070",
   "finliandiia-buduje-sistemu-protidiyi-dronam-na-sxidnomu-kordoni-ta-uzberezzi-na-persii-etap-vidilili-eur76-mln",
-  "https://ain.ua/2026/12/17/finliandiia-buduje-sistemu-protidiyi-dronam-na-sxidnomu-kordoni-ta-uzberezzi-na-persii-etap-vidilili-eur76-mln/"
+  "https://ain.ua/2026/12/17/finliandiia-buduje-sistemu-protidiyi-dronam-na-sxidnomu-kordoni-ta-uzberezzi-na-persii-etap-vidilili-eur76-mln/",
+  "https://dev.ua/news/google-predstavyla-gemini-live-1-ta-duplex-1-1797505084",
+  "https://dev.ua/news/google-predstavyla-gemini-live-1-ta-duplex-1-1797505084",
+  "bezsumna-kompaktna-ta-z-si-huawei-pokazala-novu-domasniu-ustanovku-zberigannia-energiyi-luterra-s2",
+  "https://ain.ua/2026/12/16/bezsumna-kompaktna-ta-z-si-huawei-pokazala-novu-domasniu-ustanovku-zberigannia-energiyi-luterra-s2/"
  ],
  "recent_titles": [
   "🔍 Google відкрила API для перевірки картинок на ШІ",
@@ -1524,6 +1524,15 @@
   "🛡 Google випустив Gemini Titanium для кібербезпеки"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/google-predstavyla-gemini-live-1-ta-duplex-1-1797505084",
+   "title": "Google представила Gemini Live 1 та Duplex 1 — ШІ, який уміє перебивати й одночасно бачити, слухати та говорити",
+   "link": "https://dev.ua/news/google-predstavyla-gemini-live-1-ta-duplex-1-1797505084",
+   "summary": "Компанія Google анонсувала дві нові аудіомоделі — Gemini Live 1 та Gemini Live Duplex 1. Обидві побудовані на покращеній базі Gemini 4 Live та отримали нову систему неймінгу (як раніше Gemini Transcribe 1).",
+   "date": "2026-12-17T11:19:00+00:00",
+   "image": "https://dev.ua/storage/images/30/97/57/76/derived/81a16961e15ce7b28b06820f4dca0598.webp",
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3199841",
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -1603,15 +1612,6 @@
    "summary": "Компанія Meta випустила нативний застосунок свого персонального ШІ-агента Muse AI для Windows 11 — тепер він доступний для завантаження в Microsoft Store. Програма підтримує архітектури як x64, так і Arm64, тож працюватиме не лише на класичних ПК, а й на ноутбуках із чипами Snapdragon та системах NVIDIA RTX Spark.",
    "date": "2026-12-16T13:07:00+00:00",
    "image": "https://dev.ua/storage/images/98/80/85/06/derived/1f943b1c8df2c47021bb741610ff8b92.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/github-predstavyla-noodles-1797419069",
-   "title": "GitHub представила Noodles — спільний робочий простір для розробників та їхніх ШІ-агентів",
-   "link": "https://dev.ua/news/github-predstavyla-noodles-1797419069",
-   "summary": "Компанія GitHub анонсувала новий браузерний інструмент для командної співпраці під назвою GitHub Noodles. Він об’єднує планування проєктів, створення прототипів та фіксацію технічних рішень безпосередньо поруч із кодом, надаючи ШІ-агентам доступ до повного контексту розробки. Наразі сервіс доступний у режимі закритого попереднього перегляду за запрошеннями (відкрито лист очікування).",
-   "date": "2026-12-16T11:28:00+00:00",
-   "image": "https://dev.ua/storage/images/24/50/31/52/derived/901e5d61c15aaab5d5b3571e92430404.webp",
    "score": 7
   },
   {
