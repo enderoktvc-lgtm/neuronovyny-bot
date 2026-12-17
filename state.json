@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/vid-raku-pomer-fotohraf-iakyi-stvoryv-lehendarne-zobrazhennia-dlia-zastavky-windows-xp-1796472191",
-  "https://dev.ua/news/vid-raku-pomer-fotohraf-iakyi-stvoryv-lehendarne-zobrazhennia-dlia-zastavky-windows-xp-1796472191",
-  "https://dev.ua/news/spivvlasnyky-novoi-poshty-vyishly-z-biznesu-kurierskoi-dostavky-ipost-u-chomu-prychyna-1796476207",
-  "https://dev.ua/news/spivvlasnyky-novoi-poshty-vyishly-z-biznesu-kurierskoi-dostavky-ipost-u-chomu-prychyna-1796476207",
-  "u-litvi-vidkrili-texnokampus-na-misci-tekstilnoyi-fabriki-iogo-planuiut-zrobiti-naibilsim-u-jevropi",
-  "https://ain.ua/2026/12/04/u-litvi-vidkrili-texnokampus-na-misci-tekstilnoyi-fabriki-iogo-planuiut-zrobiti-naibilsim-u-jevropi/",
-  "https://www.theverge.com/?p=1049436",
-  "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-  "https://techcrunch.com/?p=3195721",
-  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
   "tg:aioftheday/5630",
   "https://t.me/aioftheday/5630",
   "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -1499,7 +1489,17 @@
   "https://dev.ua/news/yutuber-peretvoryv-ridkisnu-medychnu-videokartu-barco-mxrt-6700-za-80-na-ihrovyi-gpu",
   "https://dev.ua/news/yutuber-peretvoryv-ridkisnu-medychnu-videokartu-barco-mxrt-6700-za-80-na-ihrovyi-gpu",
   "https://dev.ua/news/nibulon-modulna-pontonna-systema-1797510743",
-  "https://dev.ua/news/nibulon-modulna-pontonna-systema-1797510743"
+  "https://dev.ua/news/nibulon-modulna-pontonna-systema-1797510743",
+  "tg:aioftheday/5686",
+  "https://t.me/aioftheday/5686",
+  "tg:itcua/60544",
+  "https://t.me/itcua/60544",
+  "https://www.theverge.com/?p=1057810",
+  "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+  "https://dev.ua/news/v-ukraini-provedut-khakaton-fiberclear-2026-1797512936",
+  "https://dev.ua/news/v-ukraini-provedut-khakaton-fiberclear-2026-1797512936",
+  "uriad-skasuvav-100-broniuvannia-dlia-vsix-pidprijemstv",
+  "https://ain.ua/2026/12/17/uriad-skasuvav-100-broniuvannia-dlia-vsix-pidprijemstv/"
  ],
  "recent_titles": [
   "🛡 Користувачі Claude понад усе просять безпечний ШІ",
@@ -1606,15 +1606,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/meta-muse-ziavyvsia-na-windows-11-1797424507",
-   "title": "Персональний ШІ-агент Meta Muse вийшов у вигляді повноцінного застосунку для Windows 11",
-   "link": "https://dev.ua/news/meta-muse-ziavyvsia-na-windows-11-1797424507",
-   "summary": "Компанія Meta випустила нативний застосунок свого персонального ШІ-агента Muse AI для Windows 11 — тепер він доступний для завантаження в Microsoft Store. Програма підтримує архітектури як x64, так і Arm64, тож працюватиме не лише на класичних ПК, а й на ноутбуках із чипами Snapdragon та системах NVIDIA RTX Spark.",
-   "date": "2026-12-16T13:07:00+00:00",
-   "image": "https://dev.ua/storage/images/98/80/85/06/derived/1f943b1c8df2c47021bb741610ff8b92.webp",
-   "score": 7
-  },
-  {
    "id": "https://www.technologyreview.com/?p=1153367",
    "title": "These 10 charts show what changed in AI in 2026",
    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -1685,6 +1676,15 @@
    "date": "2026-12-16T11:33:19-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1057810",
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates … Read the full story at The Verge.",
+   "date": "2026-12-17T08:30:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 5
   },
   {
    "id": "xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu",
