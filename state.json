@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3195787",
-  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-  "tg:aioftheday/5632",
-  "https://t.me/aioftheday/5632",
-  "https://dev.ua/news/chypy-nvidia-v-rosii-1796622788",
-  "https://dev.ua/news/chypy-nvidia-v-rosii-1796622788",
   "https://dev.ua/news/bahatyi-tato-zliakavsia-shcho-stane-bidnym-bo-ai-vkrade-kryptu",
   "https://dev.ua/news/bahatyi-tato-zliakavsia-shcho-stane-bidnym-bo-ai-vkrade-kryptu",
   "https://dev.ua/news/yak-ne-zablukaty-v-limi-koly-pratsiuiut-reby-ukraintsi-stvoryly-shchonaimenshe-5-navihatoriv-iaki-pratsiuiut-bez-gps-chym-vony-vidrizniaiutsia-i-iakyi-ikh-funktsional-1796554322",
@@ -1499,7 +1493,13 @@
   "tg:aioftheday/5688",
   "https://t.me/aioftheday/5688",
   "jevrokomisiia-ostrafuvala-tiktok-na-maize-eur2-mlrd",
-  "https://ain.ua/2026/12/17/jevrokomisiia-ostrafuvala-tiktok-na-maize-eur2-mlrd/"
+  "https://ain.ua/2026/12/17/jevrokomisiia-ostrafuvala-tiktok-na-maize-eur2-mlrd/",
+  "https://techcrunch.com/?p=3200252",
+  "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "https://dev.ua/news/bosch-i-microsoft-intehruiut-shi-asystenta-v-avto-1797526126",
+  "https://dev.ua/news/bosch-i-microsoft-intehruiut-shi-asystenta-v-avto-1797526126",
+  "https://dev.ua/news/korven-systems-rozrobyv-vlasni-rakety-1797524752",
+  "https://dev.ua/news/korven-systems-rozrobyv-vlasni-rakety-1797524752"
  ],
  "recent_titles": [
   "🤖 Якими будуть бойові роботи майбутнього",
@@ -1639,15 +1639,6 @@
    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
    "date": "2026-12-17T01:09:22+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://www.theverge.com/?p=1057321",
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom. In an interview with The Verge , Sottiaux says OpenAI … Read the full story at The Verge.",
-   "date": "2026-12-16T11:33:19-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
