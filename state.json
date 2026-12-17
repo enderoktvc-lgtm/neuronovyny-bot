@@ -1,19 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/yak-ne-zablukaty-v-limi-koly-pratsiuiut-reby-ukraintsi-stvoryly-shchonaimenshe-5-navihatoriv-iaki-pratsiuiut-bez-gps-chym-vony-vidrizniaiutsia-i-iakyi-ikh-funktsional-1796554322",
-  "https://dev.ua/news/yak-ne-zablukaty-v-limi-koly-pratsiuiut-reby-ukraintsi-stvoryly-shchonaimenshe-5-navihatoriv-iaki-pratsiuiut-bez-gps-chym-vony-vidrizniaiutsia-i-iakyi-ikh-funktsional-1796554322",
-  "tg:aioftheday/5633",
-  "https://t.me/aioftheday/5633",
-  "https://dev.ua/news/gamedev-toolkit-1796627477",
-  "https://dev.ua/news/gamedev-toolkit-1796627477",
-  "https://dev.ua/news/app-store-dlia-shi-ahentiv-1796628498",
-  "https://dev.ua/news/app-store-dlia-shi-ahentiv-1796628498",
-  "eksoperaciinii-direktor-iandeksa-imovirno-investuje-v-ukrayinskii-defense-tech-cerez-britanskii-grenadyr-diznavsia-ain",
-  "https://ain.ua/2026/12/02/eksoperaciinii-direktor-iandeksa-imovirno-investuje-v-ukrayinskii-defense-tech-cerez-britanskii-grenadyr-diznavsia-ain/",
-  "https://dev.ua/news/claude-diahnostuvav-mashynku-1796630776",
-  "https://dev.ua/news/claude-diahnostuvav-mashynku-1796630776",
-  "https://dev.ua/news/5g-u-vsi-raiony-kyieva-1796630279",
-  "https://dev.ua/news/5g-u-vsi-raiony-kyieva-1796630279",
   "https://dev.ua/news/9-iz-202-naibilshykh-pryvatnykh-kompanii-ukrainy-za-versiieiu-forbes-z-it-haluzi-1796632750",
   "https://dev.ua/news/9-iz-202-naibilshykh-pryvatnykh-kompanii-ukrainy-za-versiieiu-forbes-z-it-haluzi-1796632750",
   "rosiia-zakupila-komponenti-nvidia-na-ponad-eur100-mln-popri-sankciyi",
@@ -1499,10 +1485,23 @@
   "https://dev.ua/news/korven-systems-rozrobyv-vlasni-rakety-1797524752",
   "https://dev.ua/news/korven-systems-rozrobyv-vlasni-rakety-1797524752",
   "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "https://techcrunch.com/?p=3200570",
+  "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "https://techcrunch.com/?p=3200560",
+  "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "https://techcrunch.com/?p=3200536",
+  "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "https://dev.ua/news/kryterii-1797529331",
+  "https://dev.ua/news/kryterii-1797529331",
+  "amerikanskii-oboronnii-startap-1au-vperse-pokazav-nad-cim-praciuje-325-mln-investicii-ta-derzavni-kontrakti-ssa",
+  "https://ain.ua/2026/12/17/amerikanskii-oboronnii-startap-1au-vperse-pokazav-nad-cim-praciuje-325-mln-investicii-ta-derzavni-kontrakti-ssa/",
+  "https://openai.com/index/global-post-election-report",
+  "https://openai.com/index/global-post-election-report",
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
  ],
  "recent_titles": [
-  "🤖 Якими будуть бойові роботи майбутнього",
   "🎮 Студія замінила розробників і QA на ШІ-агентів",
   "🤖 Чому розробники не розуміють роботу ШІ",
   "🤖 Рої дрони тепер наступають самі",
@@ -1521,18 +1520,10 @@
   "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди",
   "🛡 Google випустив Gemini Titanium для кібербезпеки",
   "🤖 Claude Mythos потайки відновила стерту пам’ять",
-  "🚀 Google анонсувала нові ШІ-моделі"
+  "🚀 Google анонсувала нові ШІ-моделі",
+  "🎙 ШІ-помічник Claude навчився розмовляти голосом"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3199841",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-   "date": "2026-12-16T22:01:11+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/google-predstavyla-titanium-1797488717",
    "title": "Google представила Titanium — свою першу спеціалізовану ШІ-модель для кібербезпеки",
@@ -1579,13 +1570,13 @@
    "score": 7
   },
   {
-   "id": "https://techcrunch.com/?p=3199719",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-   "date": "2026-12-16T17:39:53+00:00",
+   "id": "https://techcrunch.com/?p=3200536",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+   "date": "2026-12-17T17:42:57+00:00",
    "image": null,
-   "score": 7
+   "score": 6
   },
   {
    "id": "tg:aioftheday/5687",
@@ -1642,6 +1633,15 @@
    "score": 6
   },
   {
+   "id": "https://techcrunch.com/?p=3200570",
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "summary": "The same model powering Muse's voice interactions is now available to developers.",
+   "date": "2026-12-17T18:00:31+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "tg:aioftheday/5688",
    "title": "В Lovable теперь можно вайбкодить нативные приложения для iOS и Android",
    "link": "https://t.me/aioftheday/5688",
@@ -1669,15 +1669,6 @@
    "score": 5
   },
   {
-   "id": "https://techcrunch.com/?p=3199710",
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-   "date": "2026-12-16T18:00:00+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
    "id": "https://www.theverge.com/?p=1057620",
    "title": "Google scraps plan to force schools to allow AI summaries to use search",
    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
@@ -1688,5 +1679,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-17T15:00:30.611480+00:00"
+ "last_regular": "2026-12-17T18:00:35.187470+00:00"
 }
