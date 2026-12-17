@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/skilky-stalkeriv-vypyly-enerhetyky-1796395242",
-  "https://dev.ua/news/skilky-stalkeriv-vypyly-enerhetyky-1796395242",
-  "tg:itcua/60512",
-  "https://t.me/itcua/60512",
-  "tg:itcua/60513",
-  "https://t.me/itcua/60513",
   "biometriia-zamist-kliuciv-iak-ukrayinska-urc-modernizuje-seifi-konstrukciia-iakix-ne-zminiuvalasia-ponad-200-rokiv",
   "https://ain.ua/2026/12/02/biometriia-zamist-kliuciv-iak-ukrayinska-urc-modernizuje-seifi-konstrukciia-iakix-ne-zminiuvalasia-ponad-200-rokiv/",
   "tg:aioftheday/5626",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/binance-zapuskaie-bezplatni-sotsialni-khaby-v-kyievi-ta-odesi-1797490816",
   "https://dev.ua/news/binance-zapuskaie-bezplatni-sotsialni-khaby-v-kyievi-ta-odesi-1797490816",
   "https://dev.ua/news/voithos-ai-1797332379",
-  "https://dev.ua/news/voithos-ai-1797332379"
+  "https://dev.ua/news/voithos-ai-1797332379",
+  "https://dev.ua/news/8-digits-team-1797495565",
+  "https://dev.ua/news/8-digits-team-1797495565",
+  "https://dev.ua/news/ukrainskyi-aitivets-stvoryv-zastosunok-dlia-televizoriv-samsung-1797493634",
+  "https://dev.ua/news/ukrainskyi-aitivets-stvoryv-zastosunok-dlia-televizoriv-samsung-1797493634",
+  "meta-obmezit-gortannia-facebook-ta-instagram-dlia-pidlitkiv-dvoma-godinami-na-den-spersu-ce-protestuiut-u",
+  "https://ain.ua/2026/12/16/meta-obmezit-gortannia-facebook-ta-instagram-dlia-pidlitkiv-dvoma-godinami-na-den-spersu-ce-protestuiut-u/"
  ],
  "recent_titles": [
-  "🎮 ШІ-хакерів зупиняють відеоіграми",
   "🔍 Google відкрила API для перевірки картинок на ШІ",
   "🛡 Користувачі Claude понад усе просять безпечний ШІ",
   "🤖 Якими будуть бойові роботи майбутнього",
@@ -1521,27 +1520,10 @@
   "🪖 Росіяни вербували найманців через ШІ: схему викрили",
   "💊 ШІ від Anthropic шукатиме ліки від рідкісних хвороб",
   "🛑 Суд проти творців штучного інтелекту",
-  "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди"
+  "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди",
+  "🛡 Google випустив Gemini Titanium для кібербезпеки"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5683",
-   "title": "Google научил Gemini слушать и говорить одновременно",
-   "link": "https://t.me/aioftheday/5683",
-   "summary": "Google научил Gemini слушать и говорить одновременно\n\nНовая голосовая модель Gemini Live Duplex 1 может одновременно разговаривать с пользователем, слушать его и следить за происходящим на экране или перед камерой. В рейтинге голосовых моделей Artificial Analysis она заняла первое место.\n\nПоддерживается более 2000 голосов. Пока модель оптимизирована в основном под английский язык.\n\nДоступ открыли в Google AI Studio и через API. Минута разговора стоит 9 центов, с видео — 10.5 цента. Рассуждения и вызовы инструментов оплачиваются отдельно.\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "date": "2026-12-17T07:12:01+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "tg:aioftheday/5681",
-   "title": "Google выпустил Gemini Titanium для кибербезопасности",
-   "link": "https://t.me/aioftheday/5681",
-   "summary": "Google выпустил Gemini Titanium для кибербезопасности\n\nМодель умеет искать и исправлять уязвимости и самостоятельно проводить тесты на проникновение.\n\nВ Google говорят, что Titanium обнаружил 140 ранее неизвестных уязвимостей в коде Chromium. Всего модель нашла в пять раз больше подтверждённых уязвимостей, чем конкуренты.\n\nА на одном из тестов компании Wiz модели хватило 15 минут, чтобы получить доступ к облаку. До этого другие агенты потратили на взлом той же системы больше 370 часов и не нашли ни одной критической уязвимости.\n\nДоступ пока дают только проверенным партнёрам. Миллион входных токенов стоит 6 долларов, выходных — 30.\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "date": "2026-12-17T06:04:01+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://techcrunch.com/?p=3199841",
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -1760,5 +1742,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-17T06:00:27.854236+00:00"
+ "last_regular": "2026-12-17T09:00:33.978620+00:00"
 }
