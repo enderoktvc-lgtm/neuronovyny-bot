@@ -1502,7 +1502,6 @@
   "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
  ],
  "recent_titles": [
-  "🧮 OpenAI заявила про доведення гіпотези Рімана",
   "🎮 ШІ-хакерів зупиняють відеоіграми",
   "🔍 Google відкрила API для перевірки картинок на ШІ",
   "🛡 Користувачі Claude понад усе просять безпечний ШІ",
@@ -1521,18 +1520,10 @@
   "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю",
   "🪖 Росіяни вербували найманців через ШІ: схему викрили",
   "💊 ШІ від Anthropic шукатиме ліки від рідкісних хвороб",
-  "🛑 Суд проти творців штучного інтелекту"
+  "🛑 Суд проти творців штучного інтелекту",
+  "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3200117",
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-   "date": "2026-12-17T00:21:58+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://techcrunch.com/?p=3199841",
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -1751,5 +1742,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-16T18:30:25.456911+00:00"
+ "last_regular": "2026-12-17T06:00:27.854236+00:00"
 }
