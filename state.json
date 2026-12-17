@@ -1,7 +1,5 @@
 {
  "seen": [
-  "nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm",
-  "https://ain.ua/2026/12/04/nimeccina-peredast-ukrayini-dodatkovi-raketi-iris-t-slm/",
   "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv",
   "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv",
   "https://dev.ua/news/v-ukraini-zapustyly-e-corporation-systemu-otsiniuvannia-enerhoefektyvnosti-biznesu-1796388520",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3199861",
   "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
   "https://techcrunch.com/?p=3199841",
-  "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+  "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "https://techcrunch.com/?p=3200117",
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
  ],
  "recent_titles": [
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
@@ -1524,6 +1524,15 @@
   "🛑 Суд проти творців штучного інтелекту"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3200117",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "date": "2026-12-17T00:21:58+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3199841",
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
