@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895",
-  "https://dev.ua/news/dp-diia-shukaie-cto-yaki-vymohy-do-kandydativ-1796456895",
   "tg:aioftheday/5628",
   "https://t.me/aioftheday/5628",
   "https://dev.ua/news/bitkoin-prodovzhuie-letity-v-prirvu-shcho-vidbuvaietsia-z-naividomishoiu-kryptovaliutoiu-1796463266",
@@ -1499,10 +1497,11 @@
   "https://dev.ua/news/google-predstavyla-gemini-live-1-ta-duplex-1-1797505084",
   "https://dev.ua/news/google-predstavyla-gemini-live-1-ta-duplex-1-1797505084",
   "bezsumna-kompaktna-ta-z-si-huawei-pokazala-novu-domasniu-ustanovku-zberigannia-energiyi-luterra-s2",
-  "https://ain.ua/2026/12/16/bezsumna-kompaktna-ta-z-si-huawei-pokazala-novu-domasniu-ustanovku-zberigannia-energiyi-luterra-s2/"
+  "https://ain.ua/2026/12/16/bezsumna-kompaktna-ta-z-si-huawei-pokazala-novu-domasniu-ustanovku-zberigannia-energiyi-luterra-s2/",
+  "https://dev.ua/news/claude-mythos-preview-vidnovliuie-spohady-1797506556",
+  "https://dev.ua/news/claude-mythos-preview-vidnovliuie-spohady-1797506556"
  ],
  "recent_titles": [
-  "🔍 Google відкрила API для перевірки картинок на ШІ",
   "🛡 Користувачі Claude понад усе просять безпечний ШІ",
   "🤖 Якими будуть бойові роботи майбутнього",
   "🎮 Студія замінила розробників і QA на ШІ-агентів",
@@ -1521,7 +1520,8 @@
   "💊 ШІ від Anthropic шукатиме ліки від рідкісних хвороб",
   "🛑 Суд проти творців штучного інтелекту",
   "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди",
-  "🛡 Google випустив Gemini Titanium для кібербезпеки"
+  "🛡 Google випустив Gemini Titanium для кібербезпеки",
+  "🤖 Claude Mythos потайки відновила стерту пам’ять"
  ],
  "queue": [
   {
@@ -1723,15 +1723,6 @@
    "score": 5
   },
   {
-   "id": "tg:aioftheday/5678",
-   "title": "Что предприниматели спрашивают у ИИ в два часа ночи?",
-   "link": "https://t.me/aioftheday/5678",
-   "summary": "Что предприниматели спрашивают у ИИ в два часа ночи?\n\nТочка Банк изучил 900 тысяч диалогов предпринимателей со своим AI-ассистентом за год. Результатами на конференции НИИ ИИ поделился Михаил Шатров, который отвечает в банке за работу со стартапами.\n\nПочти 70 тысяч диалогов начинались с полуночи до шести утра. В выходные и праздники доля ночных обращений почти вдвое выше, чем в будни.\n\nВ общей статистике после платежей и переводов самая популярная тема — финансовая аналитика. Каждый пятый запрос о том, сколько заработано, куда ушли деньги и кто кому сколько должен.\n\nОтдельно банк опросил 700 владельцев и руководителей компаний. Среди тех, кто уже пользуется ИИ-помощниками, 63% говорят, что нагрузка на сотрудников снизилась, 57% стали быстрее выполнять задачи, а 52% заметили, что ошибок стало меньше. За подписку или лицензию платят 54% пользователей, а 82% планируют шире применять нейросети.",
-   "date": "2026-12-16T12:00:07+00:00",
-   "image": "https://cdn4.telesco.pe/file/T_Mv8sSqfQeUUCMqGVDkPIl8fLIH1OMkXQih0Ar8MwXO8IpQRni_h6X8D06t6_2E0gUqSUMsXvNnH52k5oRl8PumDYCLImSX-yp3uWGbAGPKdPLewSOCuoN-J-70Wkzxbtw78Rx3wIUrQ4ooKLwLTc2ZpCk9v9oLeg_LcPZNFbPiwbyXAnGXQKhqmydkDLdTsGNSU9iQS9aB7xEXWfaIzgA2Q3gDJsTgjxwKQhdxpMAPrreAfouwK45X6AqnAgVZG4pLiPhcVgF6j5ESSk8P6lB0fHNQijdZB9zkMWocw46jJW1FpTZhlzEiVBoYhEJb-XGILsoDhOHgWd5WXVw8fw.jpg",
-   "score": 5
-  },
-  {
    "id": "https://www.theverge.com/?p=1057449",
    "title": "Photoshop and Lightroom will let you disable generative AI",
    "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
@@ -1739,17 +1730,8 @@
    "date": "2026-12-16T10:45:27-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1054844",
-   "title": "AI shopping is glitchy, messy, and maybe great for business",
-   "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as we understand it was typically done by a store clerk, who did the actual collecting of grocery items on behalf of the customer. It seems obvious now, but at the time it was revolutionary. As Lisa C. Tolbert writes in the book Beyond Piggly Wiggly: Inventing the American Self-Service Grocery Store , the change from … Read the full story at The Verge.",
-   "date": "2026-12-16T07:00:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-17T09:00:33.978620+00:00"
+ "last_regular": "2026-12-17T12:00:28.163890+00:00"
 }
