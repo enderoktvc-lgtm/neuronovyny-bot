@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv",
-  "https://dev.ua/news/ilon-mask-zaiavyv-shcho-potrebuie-shche-bilshe-inzheneriv-prohramistiv",
   "https://dev.ua/news/v-ukraini-zapustyly-e-corporation-systemu-otsiniuvannia-enerhoefektyvnosti-biznesu-1796388520",
   "https://dev.ua/news/v-ukraini-zapustyly-e-corporation-systemu-otsiniuvannia-enerhoefektyvnosti-biznesu-1796388520",
   "https://dev.ua/news/nastroi-pratsivnykiv-nvidia-1796386284",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3199841",
   "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
   "https://techcrunch.com/?p=3200117",
-  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+  "https://techcrunch.com/?p=3200114",
+  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
  ],
  "recent_titles": [
   "🧮 OpenAI заявила про доведення гіпотези Рімана",
@@ -1631,6 +1631,15 @@
    "date": "2026-12-16T06:10:21+00:00",
    "image": null,
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3200114",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "date": "2026-12-17T01:09:22+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
