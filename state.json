@@ -1624,15 +1624,6 @@
    "score": 7
   },
   {
-   "id": "https://techcrunch.com/?p=3199281",
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "date": "2026-12-15T23:35:00+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
    "id": "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
    "title": "Розробники створили відкриту ОС для ШІ-агентів, яка працює безпосередньо всередині відеокарти Nvidia",
    "link": "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
@@ -1666,15 +1657,6 @@
    "summary": "російська компанія-розробник програмного забезпечення Skala Technologies неправомірно використовувала моделі штучного інтелекту Anthropic, OpenAI і ‌Meta для заманювання чоловіків з Африки, Азії та Південної Америки на війну росії проти України на боці країни-агресора.",
    "date": "2026-12-16T06:35:00+00:00",
    "image": "https://dev.ua/storage/images/19/96/42/06/derived/bafba79968d5adea9fe0fdac0ee2c7f7.webp",
-   "score": 6
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "date": "2026-12-16T00:00:00+00:00",
-   "image": null,
    "score": 6
   },
   {
