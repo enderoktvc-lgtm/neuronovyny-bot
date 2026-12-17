@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/nastroi-pratsivnykiv-nvidia-1796386284",
-  "https://dev.ua/news/nastroi-pratsivnykiv-nvidia-1796386284",
-  "andrii-brodeckii-zalisaje-horizon-capital-i-perexodit-u-defense-tech",
-  "https://ain.ua/2026/12/04/andrii-brodeckii-zalisaje-horizon-capital-i-perexodit-u-defense-tech/",
   "https://techcrunch.com/?p=3195095",
   "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
   "https://dev.ua/news/u-tabletkiua-imovirno-stavsia-vytik-danykh-cherez-zlam-sluzhby-pidtrymky-1796389640",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3200114",
   "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
   "https://techcrunch.com/?p=3199837",
-  "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+  "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+  "tg:aioftheday/5681",
+  "https://t.me/aioftheday/5681",
+  "https://dev.ua/news/meta-vymknula-facebook-storinku-laureatky-nobelivskoi-premii-myru-oleksandry-matviichuk-1797486144",
+  "https://dev.ua/news/meta-vymknula-facebook-storinku-laureatky-nobelivskoi-premii-myru-oleksandry-matviichuk-1797486144"
  ],
  "recent_titles": [
   "🎮 ШІ-хакерів зупиняють відеоіграми",
@@ -1524,6 +1524,15 @@
   "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5681",
+   "title": "Google выпустил Gemini Titanium для кибербезопасности",
+   "link": "https://t.me/aioftheday/5681",
+   "summary": "Google выпустил Gemini Titanium для кибербезопасности\n\nМодель умеет искать и исправлять уязвимости и самостоятельно проводить тесты на проникновение.\n\nВ Google говорят, что Titanium обнаружил 140 ранее неизвестных уязвимостей в коде Chromium. Всего модель нашла в пять раз больше подтверждённых уязвимостей, чем конкуренты.\n\nА на одном из тестов компании Wiz модели хватило 15 минут, чтобы получить доступ к облаку. До этого другие агенты потратили на взлом той же системы больше 370 часов и не нашли ни одной критической уязвимости.\n\nДоступ пока дают только проверенным партнёрам. Миллион входных токенов стоит 6 долларов, выходных — 30.\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-17T06:04:01+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3199841",
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -1612,15 +1621,6 @@
    "summary": "Компанія Google представила ШІ-модель Lyria 4, призначену для створення музики.",
    "date": "2026-12-16T07:02:00+00:00",
    "image": "https://dev.ua/storage/images/74/71/23/20/derived/2ec64a49e2410b386989fb0f1a5ba448.webp",
-   "score": 7
-  },
-  {
-   "id": "tg:aioftheday/5676",
-   "title": "Google выпустил Lyria 4. В компании её называют Nano Banana для музыки",
-   "link": "https://t.me/aioftheday/5676",
-   "summary": "Google выпустил Lyria 4. В компании её называют Nano Banana для музыки\n\nМодель генерирует песни длительностью до 5 минут. Для этого можно просто напеть ей свою мелодию.\n\nГлавное нововведение в возможности точечно редактировать музыку. Можно заменить отдельный инструмент, переписать припев, сменить жанр или перевести песню на другой язык, сохранив голос исполнителя.\n\nДоступ открыли в Google Flow Music, AI Studio и через API. В Gemini пока только для подписчиков Ultra. Через API генерация одной песни стоит 10 центов, каждый последующий запрос на редактирование ещё 10 центов.\n\nhttps://deepmind.google/models/lyria/",
-   "date": "2026-12-16T06:10:21+00:00",
-   "image": null,
    "score": 7
   },
   {
