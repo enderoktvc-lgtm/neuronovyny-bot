@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
-  "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
-  "https://dev.ua/news/vyprobuvannia-reaktyvnoho-perekhopliuvacha-sting-s-1796392529",
-  "https://dev.ua/news/vyprobuvannia-reaktyvnoho-perekhopliuvacha-sting-s-1796392529",
-  "u-rosiiskomu-centri-rozrobki-iadernoyi-zbroyi-zaginuli-piatero-pracivnikiv-shho-vidomo-pro-incident-u-sarovi",
-  "https://ain.ua/2026/12/04/u-rosiiskomu-centri-rozrobki-iadernoyi-zbroyi-zaginuli-piatero-pracivnikiv-shho-vidomo-pro-incident-u-sarovi/",
-  "https://dev.ua/news/operatsiia-kyt-1796394618",
-  "https://dev.ua/news/operatsiia-kyt-1796394618",
   "https://dev.ua/news/skilky-stalkeriv-vypyly-enerhetyky-1796395242",
   "https://dev.ua/news/skilky-stalkeriv-vypyly-enerhetyky-1796395242",
   "tg:itcua/60512",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/google-predstavyla-titanium-1797488717",
   "https://dev.ua/news/google-predstavyla-titanium-1797488717",
   "inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom",
-  "https://ain.ua/2026/12/16/inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom/"
+  "https://ain.ua/2026/12/16/inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom/",
+  "tg:itcua/60542",
+  "https://t.me/itcua/60542",
+  "https://dev.ua/news/vchasno-zapustyla-okremyi-servis-vchasno-arkhiv-1797492706",
+  "https://dev.ua/news/vchasno-zapustyla-okremyi-servis-vchasno-arkhiv-1797492706",
+  "https://dev.ua/news/binance-zapuskaie-bezplatni-sotsialni-khaby-v-kyievi-ta-odesi-1797490816",
+  "https://dev.ua/news/binance-zapuskaie-bezplatni-sotsialni-khaby-v-kyievi-ta-odesi-1797490816",
+  "https://dev.ua/news/voithos-ai-1797332379",
+  "https://dev.ua/news/voithos-ai-1797332379"
  ],
  "recent_titles": [
   "🎮 ШІ-хакерів зупиняють відеоіграми",
@@ -1639,6 +1639,15 @@
    "summary": "Програмний інженер Райлі Волз заявив, що отримав диплом онлайн-університету Newlane, доручивши ШІ-агенту виконувати навчальні завдання. Про свій експеримент Волз розповів New York Times. За його словами, він пройшов 22 курси без самостійного вивчення матеріалів, а під час обовʼязкових відеорозмов із викладачами зачитував відповіді, які генерував агент. Як відбувався експеримент та як на нього відреагували в університеті У травні 2025 року Волз вступив на програму associate of arts із загальних студій в акредитованому онлайн-університеті Newlane у штаті Юта. Програма дозволяє навчатися у власному темпі. Після вступу він створив ШІ-агента й надав йому доступ до університетського сайту, де студенти складають іспити та здають роботи. Щоб автоматизована робота менше привертала увагу, Волз обмежив активність агента денними годинами й додав випадкові перерви. Для письмових завдань він просив імітувати стиль посереднього студента: використовувати неформальну мову та іноді робити друкарські помилки. За словами автора, одну з таких робіт викладачка антропології схвалила, хоча й порадила писати менш розмовно. У відгуку вона також зазначила, що на тлі поширення ШІ-текстів їй було приємно зустріти «людський голос». Єдиною частиною навчання, яку агент не міг виконати сам, були приблизно 30-хвилинні відеорозмови наприкінці кожного курсу. Викладачі ставили запитання про матеріал і виконані роботи — університет використовує цей формат, зокрема, для протидії плагіату. Волз розповів, що підключ",
    "date": "2026-12-17T09:31:00+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-16/bu5E3bEXPaHceOqh7aDPEpZE8HlzykO4EO4AyI0N.webp",
+   "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/voithos-ai-1797332379",
+   "title": "АІ-асистент для зустрічей, який пам'ятає домовленості: що вміє український Voithos AI",
+   "link": "https://dev.ua/news/voithos-ai-1797332379",
+   "summary": "Ми проводимо десятки онлайн-мітингів на місяць. Що з них залишається? — Що запамʼятали учасники. Купа ідей, домовленостей, знань втрачається повністю або втрачає важливі деталі. Тут може і має допомагати гарний ШІ-асистент.",
+   "date": "2026-12-17T08:00:00+00:00",
+   "image": "https://dev.ua/storage/images/27/25/57/71/derived/0bcd068e2f07a7d4c5bf13ca3e60edba.webp",
    "score": 6
   },
   {
