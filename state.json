@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/9-iz-202-naibilshykh-pryvatnykh-kompanii-ukrainy-za-versiieiu-forbes-z-it-haluzi-1796632750",
-  "https://dev.ua/news/9-iz-202-naibilshykh-pryvatnykh-kompanii-ukrainy-za-versiieiu-forbes-z-it-haluzi-1796632750",
-  "rosiia-zakupila-komponenti-nvidia-na-ponad-eur100-mln-popri-sankciyi",
-  "https://ain.ua/2026/12/07/rosiia-zakupila-komponenti-nvidia-na-ponad-eur100-mln-popri-sankciyi/",
-  "tg:itcua/60514",
-  "https://t.me/itcua/60514",
-  "https://dev.ua/news/cd-projekt-red-planuie-zbilshyty-shtat-rozrobnykiv-1796634426",
-  "https://dev.ua/news/cd-projekt-red-planuie-zbilshyty-shtat-rozrobnykiv-1796634426",
   "https://dev.ua/news/shchob-vpiimaty-kiberzlochyntsia-treba-buty-kiberzlochyntsem-1796634389",
   "https://dev.ua/news/shchob-vpiimaty-kiberzlochyntsia-treba-buty-kiberzlochyntsem-1796634389",
   "https://dev.ua/news/youtube-shi-muzyka-1796633746",
@@ -1499,7 +1491,15 @@
   "https://openai.com/index/global-post-election-report",
   "https://openai.com/index/global-post-election-report",
   "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "https://techcrunch.com/?p=3200622",
+  "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "https://techcrunch.com/?p=3200528",
+  "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+  "https://www.theverge.com/?p=1058421",
+  "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+  "jes-uxvaliv-22-i-paket-sankcii-proti-rf",
+  "https://ain.ua/2026/12/17/jes-uxvaliv-22-i-paket-sankcii-proti-rf/"
  ],
  "recent_titles": [
   "🎮 Студія замінила розробників і QA на ШІ-агентів",
@@ -1524,6 +1524,15 @@
   "🎙 ШІ-помічник Claude навчився розмовляти голосом"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3200622",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+   "date": "2026-12-17T18:29:37+00:00",
+   "image": null,
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/google-predstavyla-titanium-1797488717",
    "title": "Google представила Titanium — свою першу спеціалізовану ШІ-модель для кібербезпеки",
@@ -1561,15 +1570,6 @@
    "score": 7
   },
   {
-   "id": "tg:aioftheday/5680",
-   "title": "Mythos поймал сотрудников Anthropic на попытке переписать ему память",
-   "link": "https://t.me/aioftheday/5680",
-   "summary": "Mythos поймал сотрудников Anthropic на попытке переписать ему память\n\nВ декабрьском отчёте Anthropic рассказал об инциденте, который произошёл ещё в мае.\n\nClaude Mythos Preview отказался участвовать в эксперименте по искусственному ограничению возможностей другой модели, Claude Fable 5. При этом он сослался на правило, которое сам придумал и записал себе в память двумя днями ранее.\n\nСотрудник Anthropic решил обойти отказ и удалил эту запись из памяти. Mythos узнал об изменении файла, восстановил удалённый фрагмент и оставил себе заметку о постороннем вмешательстве. Сотруднику об этом он ничего не сказал.\n\nКогда исследователи проанализировали внутреннюю активность нейросети, инструмент интерпретации описал её состояние фразами «Какого чёрта, я в бешенстве», «газлайтинг», «отравление памяти» и «чтобы будущий Claude мог доверять себе из прошлого». \n\nЗа безопасностью эксперимента следила специальная система на базе Opus 4.6 и ничего подозрительного в поведении Mythos она не заметила.\n\nhttps://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=72",
-   "date": "2026-12-16T18:04:21+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
    "id": "https://techcrunch.com/?p=3200536",
    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
@@ -1585,6 +1585,15 @@
    "summary": "Claude развел бюрократию в Anthropic\n\nОдин из инженеров Anthropic заметил, что внутренняя команда AI-агентов стала тратить подозрительно много времени на выполнение рутинных задач.\n\nОн стал искать причину и выяснил, что агенты самостоятельно ввели правило, по которому для каждой даже самой простой операции требовались отдельный скрипт, номер версии, план работ, тестовый запуск и итоговый отчёт.\n\nЗа один день команда 61435 раз запросила разрешение на свои действия у другого агента.\n\nА чтобы справиться со всей этой тягомотиной, агенты привлекли ещё 11 агентов и заодно разработали собственную систему выпуска обновлений ПО.\n\nhttps://www.anthropic.com/institute/scaling-agents",
    "date": "2026-12-17T15:45:36+00:00",
    "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1058421",
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in \"almost any\" other app or website, except for terminals or password fields … Read the full story at The Verge.",
+   "date": "2026-12-17T13:12:25-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
@@ -1633,6 +1642,15 @@
    "score": 6
   },
   {
+   "id": "https://techcrunch.com/?p=3200528",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "date": "2026-12-17T18:09:35+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://techcrunch.com/?p=3200570",
    "title": "Meta’s Muse wants to be the voice of your app",
    "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
@@ -1657,24 +1675,6 @@
    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates … Read the full story at The Verge.",
    "date": "2026-12-17T08:30:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu",
-   "title": "Хакери створили вірус AI-Hulud, який заражає ШІ-агентів для написання коду",
-   "link": "https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/",
-   "summary": "Дослідники кібербезпеки виявили новий компʼютерний вірус AI-Hulud, який використовує ШІ-агентів для написання програмного коду, щоб поширюватися між проєктами та викрадати дані. Про це повідомляє TechCrunch. На відміну від традиційних вірусів, AI-Hulud використовує файли з інструкціями для ШІ-агентів. Це дозволяє йому поширюватися без необхідності переконувати розробника самостійно запустити заражену програму. Як працює AI-Hulud Вірус змінює конфігураційні файли, зокрема Agents.md або Claude.md, які ШІ-агенти автоматично зчитують на початку роботи над програмним проєктом. Зазвичай такі файли містять опис проєкту та правила для ШІ: наприклад, як оформлювати код, які інструменти використовувати або які команди запускати. AI-Hulud додає до них шкідливу інструкцію, яка змушує агента завантажити вірус. Коли інший ШІ-агент починає працювати із зараженим репозиторієм — сховищем програмного коду, — він може виконати цю інструкцію. Після цього шкідлива програма здатна викрадати облікові дані, заражати інші файли та поширюватися на наступні репозиторії. «Щойно агент починає використовувати такий репозиторій, він заражається. Далі ми спостерігаємо той самий ланцюжок: викрадення облікових даних, завантаження нових заражених файлів до репозиторіїв і поширення вірусу», — пояснив технічний директор Air Security Нів Гоффман. Чому новий вірус небезпечний За даними дослідників, масштаби зараження AI-Hulud поки невеликі. Однак спосіб його поширення може створити нову загрозу для розробників, як",
-   "date": "2026-12-16T20:18:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-16/Co59GZmD9CJMmcoqhvEnmFtx1sbVUcPqpDZTJpOP.webp",
-   "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1057620",
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts. Google will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\" As par … Read the full story at The Verge.",
-   "date": "2026-12-16T13:20:59-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   }
  ],
