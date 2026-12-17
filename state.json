@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/alternatyva-starlink-1796637514",
-  "https://dev.ua/news/alternatyva-starlink-1796637514",
   "https://dev.ua/news/ukrainskyi-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlia-zniattia-stresu-1796639644",
   "https://dev.ua/news/ukrainskyi-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlia-zniattia-stresu-1796639644",
   "tg:aioftheday/5634",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3200603",
   "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
   "https://www.theverge.com/?p=1058656",
-  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "https://techcrunch.com/?p=3200768",
+  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
  ],
  "recent_titles": [
   "🎮 Студія замінила розробників і QA на ШІ-агентів",
@@ -1524,6 +1524,15 @@
   "🎙 ШІ-помічник Claude навчився розмовляти голосом"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3200768",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "date": "2026-12-17T22:16:36+00:00",
+   "image": null,
+   "score": 7
+  },
   {
    "id": "https://techcrunch.com/?p=3200622",
    "title": "Mistral takes aim at China’s open AI dominance with two new models",
