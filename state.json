@@ -1,17 +1,5 @@
 {
  "seen": [
-  "biometriia-zamist-kliuciv-iak-ukrayinska-urc-modernizuje-seifi-konstrukciia-iakix-ne-zminiuvalasia-ponad-200-rokiv",
-  "https://ain.ua/2026/12/02/biometriia-zamist-kliuciv-iak-ukrayinska-urc-modernizuje-seifi-konstrukciia-iakix-ne-zminiuvalasia-ponad-200-rokiv/",
-  "tg:aioftheday/5626",
-  "https://t.me/aioftheday/5626",
-  "https://dev.ua/news/iedynoroh-fedorova-1796398388",
-  "https://dev.ua/news/iedynoroh-fedorova-1796398388",
-  "https://openai.com/index/expanding-ai-access-california-government",
-  "https://openai.com/index/expanding-ai-access-california-government",
-  "jes-vidiliv-ukrayini-eur18-mlrd-na-droni-bojepripasi-ta-ppo",
-  "https://ain.ua/2026/12/04/jes-vidiliv-ukrayini-eur18-mlrd-na-droni-bojepripasi-ta-ppo/",
-  "26-mlrd-jevro-na-zbroiu-ukrayina-otrimala-za-danskoiu-modelliu-naibilse-kostiv-vitratili-na-bezpilotniki",
-  "https://ain.ua/2026/12/04/26-mlrd-jevro-na-zbroiu-ukrayina-otrimala-za-danskoiu-modelliu-naibilse-kostiv-vitratili-na-bezpilotniki/",
   "nasi-virobi-i-tak-kupuiut-oficer-azovu-pro-rozriv-miz-potrebami-frontu-i-interesami-virobnikiv-brak-texnologii-ta-inozemnix-partneriv-interviu",
   "https://ain.ua/2026/12/04/nasi-virobi-i-tak-kupuiut-oficer-azovu-pro-rozriv-miz-potrebami-frontu-i-interesami-virobnikiv-brak-texnologii-ta-inozemnix-partneriv-interviu/",
   "https://www.theverge.com/?p=1050553",
@@ -1499,7 +1487,19 @@
   "https://dev.ua/news/ukrainskyi-aitivets-stvoryv-zastosunok-dlia-televizoriv-samsung-1797493634",
   "https://dev.ua/news/ukrainskyi-aitivets-stvoryv-zastosunok-dlia-televizoriv-samsung-1797493634",
   "meta-obmezit-gortannia-facebook-ta-instagram-dlia-pidlitkiv-dvoma-godinami-na-den-spersu-ce-protestuiut-u",
-  "https://ain.ua/2026/12/16/meta-obmezit-gortannia-facebook-ta-instagram-dlia-pidlitkiv-dvoma-godinami-na-den-spersu-ce-protestuiut-u/"
+  "https://ain.ua/2026/12/16/meta-obmezit-gortannia-facebook-ta-instagram-dlia-pidlitkiv-dvoma-godinami-na-den-spersu-ce-protestuiut-u/",
+  "tg:aioftheday/5684",
+  "https://t.me/aioftheday/5684",
+  "https://dev.ua/news/chomu-tekhnolohichni-startapy-pislia-khoroshoho-startu-vykhodiat-na-plato-i-pochynaiut-padaty-i-chomu-marketynh-tut-ne-riatuie-1797498807",
+  "https://dev.ua/news/chomu-tekhnolohichni-startapy-pislia-khoroshoho-startu-vykhodiat-na-plato-i-pochynaiut-padaty-i-chomu-marketynh-tut-ne-riatuie-1797498807",
+  "https://dev.ua/news/khakery-za-dopomohoiu-shi-zlamaly-systemu-opovishchennia-miniustu-ssha-1797496915",
+  "https://dev.ua/news/khakery-za-dopomohoiu-shi-zlamaly-systemu-opovishchennia-miniustu-ssha-1797496915",
+  "https://dev.ua/news/piratska-aleksandriiska-biblioteka-1797495922",
+  "https://dev.ua/news/piratska-aleksandriiska-biblioteka-1797495922",
+  "stmicroelectronics-ta-amazon-pidpisali-bagatomiliardnu-ugodu-na-postacannia-lazernix-cipiv",
+  "https://ain.ua/2026/12/17/stmicroelectronics-ta-amazon-pidpisali-bagatomiliardnu-ugodu-na-postacannia-lazernix-cipiv/",
+  "https://openai.com/business/customer-stories/perfectted",
+  "https://openai.com/business/customer-stories/perfectted"
  ],
  "recent_titles": [
   "🔍 Google відкрила API для перевірки картинок на ШІ",
@@ -1624,6 +1624,15 @@
    "score": 6
   },
   {
+   "id": "https://dev.ua/news/khakery-za-dopomohoiu-shi-zlamaly-systemu-opovishchennia-miniustu-ssha-1797496915",
+   "title": "Хакери за допомогою ШІ зламали систему оповіщення Мін’юсту США: під загрозою телефони та листування працівників",
+   "link": "https://dev.ua/news/khakery-za-dopomohoiu-shi-zlamaly-systemu-opovishchennia-miniustu-ssha-1797496915",
+   "summary": "Хакери зламали систему екстреного оповіщення Міністерства юстиції США, яку використовують для розсилки повідомлень федеральному персоналу. Для атаки зловмисники застосували інструмент ARTEX, що поєднує кілька моделей штучного інтелекту для автоматизованого проведення кібератак.",
+   "date": "2026-12-17T09:10:00+00:00",
+   "image": "https://dev.ua/storage/images/23/27/95/39/derived/48ad546f84b417e546373dd8bba075e0.webp",
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/voithos-ai-1797332379",
    "title": "АІ-асистент для зустрічей, який пам'ятає домовленості: що вміє український Voithos AI",
    "link": "https://dev.ua/news/voithos-ai-1797332379",
@@ -1720,15 +1729,6 @@
    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely . The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work. The setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web). This update … Read the full story at The Verge.",
    "date": "2026-12-16T10:45:27-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "tg:aioftheday/5677",
-   "title": "GPT-6.3 Astra может угадать пароль от вашего телефона по видео. ",
-   "link": "https://t.me/aioftheday/5677",
-   "summary": "GPT-6.3 Astra может угадать пароль от вашего телефона по видео. \n\nВ 4 из 5 видео, снятых при полностью закрытом экране телефона, 6.3 Astra, якобы, угадывала правильный пароль в течение первых 10 попыток.\n\nВ других тестах Astra угадывала, что пишет человек, наблюдая только за движением ручки в его руке.\n\nhttps://x.com/Intelligence_ai/status/2132995321836052915",
-   "date": "2026-12-16T09:19:02+00:00",
-   "image": null,
    "score": 5
   },
   {
