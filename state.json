@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5628",
-  "https://t.me/aioftheday/5628",
-  "https://dev.ua/news/bitkoin-prodovzhuie-letity-v-prirvu-shcho-vidbuvaietsia-z-naividomishoiu-kryptovaliutoiu-1796463266",
-  "https://dev.ua/news/bitkoin-prodovzhuie-letity-v-prirvu-shcho-vidbuvaietsia-z-naividomishoiu-kryptovaliutoiu-1796463266",
   "ukrayina-dosi-maje-nizku-obiznanist-pro-letalnu-zbroiu-1-na-fronti-interviu-z-pai-defence-shho-zalucila-5-mln-na-svoyi-radiosistemi-viiavlennia-droniv",
   "https://ain.ua/2026/12/04/ukrayina-dosi-maje-nizku-obiznanist-pro-letalnu-zbroiu-1-na-fronti-interviu-z-pai-defence-shho-zalucila-5-mln-na-svoyi-radiosistemi-viiavlennia-droniv/",
   "tg:aioftheday/5629",
@@ -1499,7 +1495,11 @@
   "bezsumna-kompaktna-ta-z-si-huawei-pokazala-novu-domasniu-ustanovku-zberigannia-energiyi-luterra-s2",
   "https://ain.ua/2026/12/16/bezsumna-kompaktna-ta-z-si-huawei-pokazala-novu-domasniu-ustanovku-zberigannia-energiyi-luterra-s2/",
   "https://dev.ua/news/claude-mythos-preview-vidnovliuie-spohady-1797506556",
-  "https://dev.ua/news/claude-mythos-preview-vidnovliuie-spohady-1797506556"
+  "https://dev.ua/news/claude-mythos-preview-vidnovliuie-spohady-1797506556",
+  "https://dev.ua/news/mask-dovydieluvavsia-zi-starshildom-1797507360",
+  "https://dev.ua/news/mask-dovydieluvavsia-zi-starshildom-1797507360",
+  "apple-i-micron-uklali-ugodi-na-85-mlrd-dlia-virobnictva-pamiati",
+  "https://ain.ua/2026/12/17/apple-i-micron-uklali-ugodi-na-85-mlrd-dlia-virobnictva-pamiati/"
  ],
  "recent_titles": [
   "🛡 Користувачі Claude понад усе просять безпечний ШІ",
@@ -1711,15 +1711,6 @@
    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts. Google will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\" As par … Read the full story at The Verge.",
    "date": "2026-12-16T13:20:59-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
-   "title": "Крихітна ШІ-модель генерує природне мовлення локально і запускається навіть на слабкому «залізі»",
-   "link": "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
-   "summary": "Французька ШІ-компанія Gradium випустила три надлегкі моделі для перетворення тексту на мовлення (text-to-speech) із сімейства Phonon. Найменша з них займає лише 11,5 МБ і здатна генерувати реалістичний голос локально без використання відеокарти (GPU).",
-   "date": "2026-12-16T12:18:00+00:00",
-   "image": "https://dev.ua/storage/images/39/71/04/58/derived/e12c9808817e3a5bf23a5d68312477bb.webp",
    "score": 5
   },
   {
