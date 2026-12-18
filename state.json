@@ -1,7 +1,5 @@
 {
  "seen": [
-  "azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu",
-  "https://ain.ua/2026/12/04/azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu/",
   "tg:aioftheday/5638",
   "https://t.me/aioftheday/5638",
   "https://dev.ua/news/mcp-novoi-poshty-1796719901",
@@ -1499,7 +1497,9 @@
   "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
   "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
   "https://openai.com/index/human-oversight-of-ai-research",
-  "https://openai.com/index/human-oversight-of-ai-research"
+  "https://openai.com/index/human-oversight-of-ai-research",
+  "https://techcrunch.com/?p=3201329",
+  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
  ],
  "recent_titles": [
   "🤖 Контроль над суперінтелектом",
@@ -1524,6 +1524,15 @@
   "⚡️ Вийшла нова ШІ-модель Gemini Helium"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3201329",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "date": "2026-12-18T20:48:26+00:00",
+   "image": null,
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
    "title": "Шепіт, черги в кабінки та підслуховування промптів: як розмови з ШІ-агентами змінюють сучасні офіси",
