@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60516",
-  "https://t.me/itcua/60516",
   "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
   "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
   "https://dev.ua/news/zaboronyty-shi-pisni-petytsiia-1796640556",
@@ -1499,10 +1497,11 @@
   "https://techcrunch.com/?p=3200852",
   "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
   "https://www.theverge.com/?p=1058774",
-  "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+  "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "https://dev.ua/news/kiberataka-rosiian-na-orlen-1797572664",
+  "https://dev.ua/news/kiberataka-rosiian-na-orlen-1797572664"
  ],
  "recent_titles": [
-  "🎮 Студія замінила розробників і QA на ШІ-агентів",
   "🤖 Чому розробники не розуміють роботу ШІ",
   "🤖 Рої дрони тепер наступають самі",
   "🚀 Новий ШІ-агент Gemini від Google",
@@ -1521,18 +1520,10 @@
   "🛡 Google випустив Gemini Titanium для кібербезпеки",
   "🤖 Claude Mythos потайки відновила стерту пам’ять",
   "🚀 Google анонсувала нові ШІ-моделі",
-  "🎙 ШІ-помічник Claude навчився розмовляти голосом"
+  "🎙 ШІ-помічник Claude навчився розмовляти голосом",
+  "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3200852",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-   "date": "2026-12-18T01:32:25+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://techcrunch.com/?p=3200768",
    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -1688,5 +1679,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-17T18:00:35.187470+00:00"
+ "last_regular": "2026-12-18T06:00:33.417068+00:00"
 }
