@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/farsight-vision-kod-polia-boiu-1796656221",
-  "https://dev.ua/news/farsight-vision-kod-polia-boiu-1796656221",
-  "ukrayinsko-amerikanskii-startap-sky-spy-zaluciv-67-mln",
-  "https://ain.ua/2026/12/07/ukrayinsko-amerikanskii-startap-sky-spy-zaluciv-67-mln/",
-  "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345",
-  "https://dev.ua/news/startapy-z-trokh-zasnovnykiv-i-flotu-shi-ahentiv-daiut-uiavlennia-pro-ekonomiku-maibutnoho-1796659345",
   "https://dev.ua/news/derzhavni-reiestry-pochnut-avtomatychno-onovliuvaty-dani-pro-ukraintsiv-pry-zmini-imeni-chy-pasporta-1796661390",
   "https://dev.ua/news/derzhavni-reiestry-pochnut-avtomatychno-onovliuvaty-dani-pro-ukraintsiv-pry-zmini-imeni-chy-pasporta-1796661390",
   "anthropic-vidmovilasia-vid-git-cerez-zrostannia-obsiagiv-si-kodu",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/shi-claude-vyiavyv-sotni-potentsiinykh-biolohichnykh-vidkryttiv-1797591105",
   "https://dev.ua/news/shi-claude-vyiavyv-sotni-potentsiinykh-biolohichnykh-vidkryttiv-1797591105",
   "anduril-moze-zaluciti-investiciyi-z-ocinkoiu-do-120-mlrd",
-  "https://ain.ua/2026/12/18/anduril-moze-zaluciti-investiciyi-z-ocinkoiu-do-120-mlrd/"
+  "https://ain.ua/2026/12/18/anduril-moze-zaluciti-investiciyi-z-ocinkoiu-do-120-mlrd/",
+  "https://dev.ua/news/yes-zaprovadyv-sanktsii-proty-servisiv-iaki-dopomahaly-rosiianam-oplachuvaty-chatgpt-claude-ta-inshi-zakordonni-pidpysky",
+  "https://dev.ua/news/yes-zaprovadyv-sanktsii-proty-servisiv-iaki-dopomahaly-rosiianam-oplachuvaty-chatgpt-claude-ta-inshi-zakordonni-pidpysky",
+  "https://dev.ua/news/muse-realtime-voice",
+  "https://dev.ua/news/muse-realtime-voice",
+  "https://dev.ua/news/fpv-teams-1797597005",
+  "https://dev.ua/news/fpv-teams-1797597005"
  ],
  "recent_titles": [
   "🚀 Новий ШІ-агент Gemini від Google",
@@ -1524,6 +1524,15 @@
   "🤖 ШІ виявив нові способи використання ДНК"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/muse-realtime-voice",
+   "title": "Meta відкрила доступ розробникам до голосової моделі Muse Realtime Voice: вона дешевша за Gemini Live від Google",
+   "link": "https://dev.ua/news/muse-realtime-voice",
+   "summary": "Компанія Meta у четвер відкрила розробникам доступ до Muse Realtime Voice — моделі мовлення, яка працює в основі її ШІ-агента Muse. Модель доступна через Meta Model API, а також на платформах LiveKit і Pipecat.",
+   "date": "2026-12-18T12:45:00+00:00",
+   "image": "https://dev.ua/storage/images/32/54/44/90/derived/86b8b54a3a192d74a40d92ce20c78d02.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
    "title": "Студент Стенфорду використав GPT-6.3 Astra, щоб відновити майже 9000 шматочків подрібнених документів зі справи Епштейна",
@@ -1604,6 +1613,15 @@
    "date": "2026-12-17T13:12:25-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/yes-zaprovadyv-sanktsii-proty-servisiv-iaki-dopomahaly-rosiianam-oplachuvaty-chatgpt-claude-ta-inshi-zakordonni-pidpysky",
+   "title": "ЄС запровадив санкції проти сервісів, які допомагали росіянам оплачувати ChatGPT, Claude та інші закордонні підписки",
+   "link": "https://dev.ua/news/yes-zaprovadyv-sanktsii-proty-servisiv-iaki-dopomahaly-rosiianam-oplachuvaty-chatgpt-claude-ta-inshi-zakordonni-pidpysky",
+   "summary": "Росіянам може стати складніше оплачувати підписки на закордонні ШІ-сервіси, стримінгові платформи чи інші онлайн-сервіси. Під нові санкції ЄС потрапили платіжні сервіси, через які росіяни могли придбати доступ до популярних цифрових продуктів.",
+   "date": "2026-12-18T12:52:00+00:00",
+   "image": "https://dev.ua/storage/images/48/27/30/62/derived/c1bddf7441d6e8a7b007b110503227d5.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/lovable-dozvolyla-stvoriuvaty-natyvni-zastosunky-dlia-ios-ta-android-za-dopomohoiu-promptiv-1797585323",
