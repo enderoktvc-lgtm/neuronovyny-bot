@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/internet-i-telefon-za-rakhunok-derzhavy-1796721030",
-  "https://dev.ua/news/internet-i-telefon-za-rakhunok-derzhavy-1796721030",
   "nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv",
   "https://ain.ua/2026/12/08/nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv/",
   "https://dev.ua/news/spivpratsia-saab-ta-noctis-1796724679",
@@ -1499,7 +1497,9 @@
   "https://www.theverge.com/?p=1059671",
   "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
   "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-  "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+  "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+  "https://www.theverge.com/?p=1059712",
+  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
  ],
  "recent_titles": [
   "🤖 Контроль над суперінтелектом",
@@ -1612,6 +1612,15 @@
    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
    "date": "2026-12-18T22:19:44+00:00",
    "image": null,
+   "score": 5
+  },
+  {
+   "id": "https://www.theverge.com/?p=1059712",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week. Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed . … Read the full story at The Verge.",
+   "date": "2026-12-18T18:04:08-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   },
   {
