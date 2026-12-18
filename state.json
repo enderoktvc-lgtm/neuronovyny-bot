@@ -1,11 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5637",
-  "https://t.me/aioftheday/5637",
-  "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
-  "https://dev.ua/news/microsoft-vypustyla-lokalnu-shi-model-sico-gui-1796713995",
-  "https://dev.ua/news/telehram-povernennia-akauntu-1796719722",
-  "https://dev.ua/news/telehram-povernennia-akauntu-1796719722",
   "https://dev.ua/news/rosiia-posila-pershe-mistse-u-sviti-za-kilkistiu-poshukovykh-zapytiv-shchodo-chytiv-dlia-videoihor-1796715621",
   "https://dev.ua/news/rosiia-posila-pershe-mistse-u-sviti-za-kilkistiu-poshukovykh-zapytiv-shchodo-chytiv-dlia-videoihor-1796715621",
   "https://dev.ua/news/zasnovnyk-epam-arkadii-dobkin-zalyshyt-radu-dyrektoriv-kompanii-pislia-ponad-33-rokiv-roboty-1796718422",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/trukha-perereiestrovuie-svoi-media-na-novu-iurosobu-1797611371",
   "https://dev.ua/news/trukha-perereiestrovuie-svoi-media-na-novu-iurosobu-1797611371",
   "nimecka-kompaniia-helsing-otrimala-zamovlennia-na-6000-bezpilotnikiv-dlia-ukrayini-shho-pro-ce-vidomo",
-  "https://ain.ua/2026/12/18/nimecka-kompaniia-helsing-otrimala-zamovlennia-na-6000-bezpilotnikiv-dlia-ukrayini-shho-pro-ce-vidomo/"
+  "https://ain.ua/2026/12/18/nimecka-kompaniia-helsing-otrimala-zamovlennia-na-6000-bezpilotnikiv-dlia-ukrayini-shho-pro-ce-vidomo/",
+  "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+  "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+  "https://openai.com/index/how-we-built-intelligent-ui",
+  "https://openai.com/index/how-we-built-intelligent-ui",
+  "https://openai.com/index/market-beyond-your-means",
+  "https://openai.com/index/market-beyond-your-means"
  ],
  "recent_titles": [
   "⚡️ OpenAI випустила Skydive для macOS",
@@ -1657,6 +1657,15 @@
    "summary": "No-code ШІ-платформа Lovable у четвер оголосила, що тепер користувачі можуть створювати та запускати нативні мобільні застосунки для iOS та Android, а не лише вебпродукти. Нова функція доступна на всіх тарифних планах сервісу і дозволяє готувати софт для публікації в магазинах застосунків за допомогою того самого інтерфейсу на основі текстових запитів.",
    "date": "2026-12-18T09:40:00+00:00",
    "image": "https://dev.ua/storage/images/72/04/59/62/derived/3bc7bf6872bfbeb332f839e00794fbbe.webp",
+   "score": 5
+  },
+  {
+   "id": "https://openai.com/index/how-we-built-intelligent-ui",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "date": "2026-12-18T08:00:00+00:00",
+   "image": null,
    "score": 5
   },
   {
