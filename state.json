@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ukrainski-piloty-vytyskaiut-maksymum-z-f-16-dlia-zbyttia-droniv-1796647474",
-  "https://dev.ua/news/ukrainski-piloty-vytyskaiut-maksymum-z-f-16-dlia-zbyttia-droniv-1796647474",
   "https://dev.ua/news/microsoft-pochala-testuvaty-copilot-code-u-windows-11-1796646833",
   "https://dev.ua/news/microsoft-pochala-testuvaty-copilot-code-u-windows-11-1796646833",
   "nimecka-rozvidka-gotujetsia-peredavati-ukrayini-koordinati-cilei-u-rosiyi",
@@ -1499,7 +1497,9 @@
   "tg:itcua/60548",
   "https://t.me/itcua/60548",
   "https://dev.ua/news/fasttelecom-pozbavyly-krytychnosti-1797580330",
-  "https://dev.ua/news/fasttelecom-pozbavyly-krytychnosti-1797580330"
+  "https://dev.ua/news/fasttelecom-pozbavyly-krytychnosti-1797580330",
+  "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243",
+  "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243"
  ],
  "recent_titles": [
   "🤖 Чому розробники не розуміють роботу ШІ",
@@ -1524,6 +1524,15 @@
   "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243",
+   "title": "Mistral кидає виклик домінуванню Китаю у відкритому ШІ: компанія випустила дві нові моделі Nano та Flash 5",
+   "link": "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243",
+   "summary": "Французький ШІ-стартап Mistral у четвер представив дві нові моделі з відкритими вагами — Mistral Nano та Mistral Flash 5. У компанії стверджують, що друга модель не поступається найновішій моделі китайського гіганта DeepSeek, яка вийшла раніше цього тижня.",
+   "date": "2026-12-18T08:32:00+00:00",
+   "image": "https://dev.ua/storage/images/12/64/46/80/derived/4a2364e4fb72a4ad8b2eae37ea65f870.webp",
+   "score": 7
+  },
   {
    "id": "https://techcrunch.com/?p=3200768",
    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
