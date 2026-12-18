@@ -1,9 +1,5 @@
 {
  "seen": [
-  "nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv",
-  "https://ain.ua/2026/12/08/nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv/",
-  "https://dev.ua/news/spivpratsia-saab-ta-noctis-1796724679",
-  "https://dev.ua/news/spivpratsia-saab-ta-noctis-1796724679",
   "https://dev.ua/news/kvantovyi-almaznyi-mikroskop-1796722857",
   "https://dev.ua/news/kvantovyi-almaznyi-mikroskop-1796722857",
   "https://dev.ua/news/zbyly-heran-5-1796725393",
@@ -1499,7 +1495,11 @@
   "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
   "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
   "https://www.theverge.com/?p=1059712",
-  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "https://techcrunch.com/?p=3201166",
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "https://openai.com/business/customer-stories/qodo",
+  "https://openai.com/business/customer-stories/qodo"
  ],
  "recent_titles": [
   "🤖 Контроль над суперінтелектом",
@@ -1524,6 +1524,15 @@
   "⚡️ Вийшла нова ШІ-модель Gemini Helium"
  ],
  "queue": [
+  {
+   "id": "https://openai.com/business/customer-stories/qodo",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "date": "2026-12-18T00:00:00+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://techcrunch.com/?p=3201329",
    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
