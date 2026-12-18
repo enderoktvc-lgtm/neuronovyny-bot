@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/microsoft-pochala-testuvaty-copilot-code-u-windows-11-1796646833",
-  "https://dev.ua/news/microsoft-pochala-testuvaty-copilot-code-u-windows-11-1796646833",
-  "nimecka-rozvidka-gotujetsia-peredavati-ukrayini-koordinati-cilei-u-rosiyi",
-  "https://ain.ua/2026/12/07/nimecka-rozvidka-gotujetsia-peredavati-ukrayini-koordinati-cilei-u-rosiyi/",
-  "https://www.theverge.com/?p=1049105",
-  "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
   "https://dev.ua/news/samsung-electronics-pryznachyla-novoho-prezydenta-ukrainskoho-ofisu-1796648325",
   "https://dev.ua/news/samsung-electronics-pryznachyla-novoho-prezydenta-ukrainskoho-ofisu-1796648325",
   "https://dev.ua/news/uklon-zapustyv-servis-vyklyku-avto-v-albanii-1796651316",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/fasttelecom-pozbavyly-krytychnosti-1797580330",
   "https://dev.ua/news/fasttelecom-pozbavyly-krytychnosti-1797580330",
   "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243",
-  "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243"
+  "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243",
+  "https://dev.ua/news/kholodni-hamantsi-mpc-i-proof-of-reserves-iak-kryptobirzha-coinw-zakhyshchaie-koshty-korystuvachiv-1797583600",
+  "https://dev.ua/news/kholodni-hamantsi-mpc-i-proof-of-reserves-iak-kryptobirzha-coinw-zakhyshchaie-koshty-korystuvachiv-1797583600",
+  "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
+  "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
+  "https://dev.ua/news/teoretychno-bezbolisne-samohubstvo-by-grok-1797582337",
+  "https://dev.ua/news/teoretychno-bezbolisne-samohubstvo-by-grok-1797582337"
  ],
  "recent_titles": [
-  "🤖 Чому розробники не розуміють роботу ШІ",
   "🤖 Рої дрони тепер наступають самі",
   "🚀 Новий ШІ-агент Gemini від Google",
   "📈 Оцінка Perplexity сягнула $35 млрд",
@@ -1521,9 +1520,19 @@
   "🤖 Claude Mythos потайки відновила стерту пам’ять",
   "🚀 Google анонсувала нові ШІ-моделі",
   "🎙 ШІ-помічник Claude навчився розмовляти голосом",
-  "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі"
+  "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі",
+  "⚖️ На SpaceXAI подали до суду через чатбот Grok"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
+   "title": "Студент Стенфорду використав GPT-6.3 Astra, щоб відновити майже 9000 шматочків подрібнених документів зі справи Епштейна",
+   "link": "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
+   "summary": "20-річний студент Стенфордського університету Тейс Сімоніан використав нову GPT-6.3 Astra, щоб зібрати докупи тисячі шматочків паперу, знайдених ФБР на приватному острові Джеффрі Епштейна. За кілька годин йому вдалося відновити 182 документи: деякі повністю, а деякі — частково.",
+   "date": "2026-12-18T08:44:00+00:00",
+   "image": "https://dev.ua/storage/images/63/86/00/54/derived/711993905a37b079212c5c0844df6c12.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243",
    "title": "Mistral кидає виклик домінуванню Китаю у відкритому ШІ: компанія випустила дві нові моделі Nano та Flash 5",
@@ -1661,5 +1670,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-18T06:00:33.417068+00:00"
+ "last_regular": "2026-12-18T09:00:35.891452+00:00"
 }
