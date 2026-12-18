@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60515",
-  "https://t.me/itcua/60515",
   "tg:itcua/60516",
   "https://t.me/itcua/60516",
   "https://dev.ua/news/ievropeiska-alternatyva-google-workspace-1796641659",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3200444",
   "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
   "https://techcrunch.com/?p=3200852",
-  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "https://www.theverge.com/?p=1058774",
+  "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
  ],
  "recent_titles": [
   "🎮 Студія замінила розробників і QA на ШІ-агентів",
@@ -1631,6 +1631,15 @@
    "date": "2026-12-17T08:00:00+00:00",
    "image": "https://dev.ua/storage/images/27/25/57/71/derived/0bcd068e2f07a7d4c5bf13ca3e60edba.webp",
    "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1058774",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … Read the full story at The Verge.",
+   "date": "2026-12-17T21:01:55-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3199724",
