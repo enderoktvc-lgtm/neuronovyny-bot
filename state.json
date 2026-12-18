@@ -1502,7 +1502,6 @@
   "https://t.me/aioftheday/5692"
  ],
  "recent_titles": [
-  "⚡️ OpenAI випустила Skydive для macOS",
   "🤖 Контроль над суперінтелектом",
   "🤖 ChatGPT об'єднав Chat та Work в один режим",
   "⚖️ ШІ знайшов тисячі помилок у законах США",
@@ -1521,27 +1520,10 @@
   "⚖️ На SpaceXAI подали до суду через чатбот Grok",
   "🤖 ШІ виявив нові способи використання ДНК",
   "🎤 Meta відкрила доступ до голосової моделі Muse",
-  "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео"
+  "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео",
+  "⚡️ Вийшла нова ШІ-модель Gemini Helium"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3201021",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "summary": "The feature is powered by a new model called GPT-Live-1.2",
-   "date": "2026-12-18T16:00:00+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "tg:aioftheday/5692",
-   "title": "Вышел Gemini Helium",
-   "link": "https://t.me/aioftheday/5692",
-   "summary": "Вышел Gemini Helium\n\nНовая модель для разработки, обработки больших объёмов данных и параллельной работы агентов. По внутренним тестам расходует почти в 2 раза меньше токенов, чем Hydrogen при том же качестве выполнения задач.\n\nМиллион входных токенов стоит 1.5 доллара, выходных – 7.5 доллара.\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "date": "2026-12-18T17:32:29+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
    "title": "Шепіт, черги в кабінки та підслуховування промптів: як розмови з ШІ-агентами змінюють сучасні офіси",
@@ -1579,15 +1561,6 @@
    "score": 7
   },
   {
-   "id": "https://techcrunch.com/?p=3200622",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "date": "2026-12-17T18:29:37+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
    "id": "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
    "title": "ШІ допоміг науковцям відновити втрачені рядки 3000-річного епосу. Твір могли використовувати як політичну пропаганду",
    "link": "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
@@ -1621,15 +1594,6 @@
    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
    "date": "2026-12-18T08:00:03-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
-   "id": "https://www.theverge.com/?p=1058421",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in \"almost any\" other app or website, except for terminals or password fields … Read the full story at The Verge.",
-   "date": "2026-12-17T13:12:25-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
@@ -1694,19 +1658,10 @@
    "date": "2026-12-17T19:30:32+00:00",
    "image": null,
    "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3200528",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "date": "2026-12-17T18:09:35+00:00",
-   "image": null,
-   "score": 5
   }
  ],
  "urgent_log": [
   "2026-12-18T16:30:29.344929+00:00"
  ],
- "last_regular": "2026-12-18T15:30:31.339603+00:00"
+ "last_regular": "2026-12-18T18:30:30.258590+00:00"
 }
