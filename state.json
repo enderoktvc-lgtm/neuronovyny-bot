@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/rosiia-posila-pershe-mistse-u-sviti-za-kilkistiu-poshukovykh-zapytiv-shchodo-chytiv-dlia-videoihor-1796715621",
-  "https://dev.ua/news/rosiia-posila-pershe-mistse-u-sviti-za-kilkistiu-poshukovykh-zapytiv-shchodo-chytiv-dlia-videoihor-1796715621",
   "https://dev.ua/news/zasnovnyk-epam-arkadii-dobkin-zalyshyt-radu-dyrektoriv-kompanii-pislia-ponad-33-rokiv-roboty-1796718422",
   "https://dev.ua/news/zasnovnyk-epam-arkadii-dobkin-zalyshyt-radu-dyrektoriv-kompanii-pislia-ponad-33-rokiv-roboty-1796718422",
   "https://dev.ua/news/amodei-spovilnyty-shi-1796717511",
@@ -1499,7 +1497,9 @@
   "https://openai.com/index/how-we-built-intelligent-ui",
   "https://openai.com/index/how-we-built-intelligent-ui",
   "https://openai.com/index/market-beyond-your-means",
-  "https://openai.com/index/market-beyond-your-means"
+  "https://openai.com/index/market-beyond-your-means",
+  "tg:aioftheday/5692",
+  "https://t.me/aioftheday/5692"
  ],
  "recent_titles": [
   "⚡️ OpenAI випустила Skydive для macOS",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-18T16:00:00+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "tg:aioftheday/5692",
+   "title": "Вышел Gemini Helium",
+   "link": "https://t.me/aioftheday/5692",
+   "summary": "Вышел Gemini Helium\n\nНовая модель для разработки, обработки больших объёмов данных и параллельной работы агентов. По внутренним тестам расходует почти в 2 раза меньше токенов, чем Hydrogen при том же качестве выполнения задач.\n\nМиллион входных токенов стоит 1.5 доллара, выходных – 7.5 доллара.\n\nhttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "date": "2026-12-18T17:32:29+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
@@ -1615,15 +1624,6 @@
    "score": 6
   },
   {
-   "id": "https://techcrunch.com/?p=3200536",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-   "date": "2026-12-17T17:42:57+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1058421",
    "title": "You can use Claude to dictate text in other apps and websites now",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
@@ -1701,15 +1701,6 @@
    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
    "date": "2026-12-17T18:09:35+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3200570",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "summary": "The same model powering Muse's voice interactions is now available to developers.",
-   "date": "2026-12-17T18:00:31+00:00",
    "image": null,
    "score": 5
   }
