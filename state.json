@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/amodei-spovilnyty-shi-1796717511",
-  "https://dev.ua/news/amodei-spovilnyty-shi-1796717511",
   "azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu",
   "https://ain.ua/2026/12/04/azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu/",
   "tg:aioftheday/5638",
@@ -1499,7 +1497,9 @@
   "tg:aioftheday/5692",
   "https://t.me/aioftheday/5692",
   "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "https://openai.com/index/human-oversight-of-ai-research",
+  "https://openai.com/index/human-oversight-of-ai-research"
  ],
  "recent_titles": [
   "🤖 Контроль над суперінтелектом",
@@ -1612,6 +1612,15 @@
    "summary": "Росіянам може стати складніше оплачувати підписки на закордонні ШІ-сервіси, стримінгові платформи чи інші онлайн-сервіси. Під нові санкції ЄС потрапили платіжні сервіси, через які росіяни могли придбати доступ до популярних цифрових продуктів.",
    "date": "2026-12-18T12:52:00+00:00",
    "image": "https://dev.ua/storage/images/48/27/30/62/derived/c1bddf7441d6e8a7b007b110503227d5.webp",
+   "score": 5
+  },
+  {
+   "id": "https://openai.com/index/human-oversight-of-ai-research",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "date": "2026-12-18T11:30:00+00:00",
+   "image": null,
    "score": 5
   },
   {
