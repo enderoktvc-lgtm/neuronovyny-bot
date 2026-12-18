@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/bip-pdr-1796720798",
-  "https://dev.ua/news/bip-pdr-1796720798",
-  "https://dev.ua/news/mintsyfry-zapustylo-pilot-derzhavnoho-portalu-yak-vdoma-1796721367",
-  "https://dev.ua/news/mintsyfry-zapustylo-pilot-derzhavnoho-portalu-yak-vdoma-1796721367",
   "https://dev.ua/news/internet-i-telefon-za-rakhunok-derzhavy-1796721030",
   "https://dev.ua/news/internet-i-telefon-za-rakhunok-derzhavy-1796721030",
   "nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3201173",
   "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
   "https://openai.com/index/faster-inference-with-etched",
-  "https://openai.com/index/faster-inference-with-etched"
+  "https://openai.com/index/faster-inference-with-etched",
+  "https://www.theverge.com/?p=1059671",
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+  "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
  ],
  "recent_titles": [
   "🤖 Контроль над суперінтелектом",
@@ -1612,6 +1612,15 @@
    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
    "date": "2026-12-18T22:19:44+00:00",
    "image": null,
+   "score": 5
+  },
+  {
+   "id": "https://www.theverge.com/?p=1059671",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg , and that failing to do so could result in legal action against them. That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its … Read the full story at The Verge.",
+   "date": "2026-12-18T17:37:33-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   },
   {
