@@ -1,15 +1,5 @@
 {
  "seen": [
-  "vitorg-desiati-naibilsix-riteileriv-ukrayini-zris-na-17-ale-polovina-kompanii-otrimala-zbitki",
-  "https://ain.ua/2026/12/07/vitorg-desiati-naibilsix-riteileriv-ukrayini-zris-na-17-ale-polovina-kompanii-otrimala-zbitki/",
-  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-  "https://techcrunch.com/?p=3196015",
-  "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-  "https://techcrunch.com/?p=3196131",
-  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-  "https://techcrunch.com/?p=3196240",
-  "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
   "tg:aioftheday/5636",
   "https://t.me/aioftheday/5636",
   "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419",
@@ -1499,7 +1489,17 @@
   "https://dev.ua/news/pleisiti-hraty-v-kazyno-za-svoi-koshty-1797600132",
   "https://dev.ua/news/pleisiti-hraty-v-kazyno-za-svoi-koshty-1797600132",
   "https://dev.ua/news/shi-vytisniaie-avtoriv-kontentu-dlia-doroslykh-1797600716",
-  "https://dev.ua/news/shi-vytisniaie-avtoriv-kontentu-dlia-doroslykh-1797600716"
+  "https://dev.ua/news/shi-vytisniaie-avtoriv-kontentu-dlia-doroslykh-1797600716",
+  "tg:aioftheday/5691",
+  "https://t.me/aioftheday/5691",
+  "https://dev.ua/news/neofitsiinyi-pk-port-gta-vi-zapustyly-na-10-richnii-geforce-gtx-1060-1797602979",
+  "https://dev.ua/news/neofitsiinyi-pk-port-gta-vi-zapustyly-na-10-richnii-geforce-gtx-1060-1797602979",
+  "https://dev.ua/news/linkedin-zapustyv-u-profiliakh-rozdil-vplyvy-1797604168",
+  "https://dev.ua/news/linkedin-zapustyv-u-profiliakh-rozdil-vplyvy-1797604168",
+  "https://dev.ua/news/petytsiia-pro-semydennu-vidstrochku-vid-mobilizatsii-1797602972",
+  "https://dev.ua/news/petytsiia-pro-semydennu-vidstrochku-vid-mobilizatsii-1797602972",
+  "sveciia-nadast-ukrayini-dodatkovi-maize-68-mln-na-ozbrojennia-ta-bojepripasi",
+  "https://ain.ua/2026/12/18/sveciia-nadast-ukrayini-dodatkovi-maize-68-mln-na-ozbrojennia-ta-bojepripasi/"
  ],
  "recent_titles": [
   "🚀 Новий ШІ-агент Gemini від Google",
@@ -1622,6 +1622,15 @@
    "date": "2026-12-17T13:12:25-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "tg:aioftheday/5691",
+   "title": "Свежие рекомендации по работе с Claude Code от Anthropic",
+   "link": "https://t.me/aioftheday/5691",
+   "summary": "Свежие рекомендации по работе с Claude Code от Anthropic\n\nРаньше основное внимание уделяли промптам. Теперь модели научились часами работать самостоятельно, и гораздо важнее правильно настроить среду, в которой они работают.\n\nВот что рекомендуют сами разработчики Claude Code.\n\n1. Сократите CLAUDE.md. Уберите описание структуры проекта, технологического стека, пошаговые инструкции и устаревшие правила. Оставьте только то, что Claude не может узнать из кода.\n\n2. Забудьте про IMPORTANT, MUST и «думай тщательнее». Новые модели могут слишком буквально воспринимать такие инструкции. Для глубины рассуждений есть настройка effort.\n\n3. После каждой смены модели запускайте /doctor prompt-audit. Claude сам найдёт устаревшие инструкции и предложит, что убрать.\n\n4. Используйте Auto Mode. В эксперименте Anthropic люди заметили лишь 14% специально подставленных опасных команд. Автоматическая проверка заблокировала 89%.\n\n5. Запретите потенциально необратимые действия на уровне настроек. Запускайте код в песочнице с ограниченным доступом к файлам, сети и ключам.\n\n6. Сначала попросите Claude написать тесты, проверьте их и запретите ему их редактировать. Только после этого поручайте писать сам код.\n\n7. Заставляйте Claude запускать приложение и проверять его глазами пользователя. Для этого есть /verify.\n\n8. Настройте автоматический запуск тестов перед завершением задачи. Если они не проходят, Claude должен вернуться к работе и исправить ошибки.\n\n9. Поручайте проверку кода другому AI-агенту, кото",
+   "date": "2026-12-18T14:47:52+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/yes-zaprovadyv-sanktsii-proty-servisiv-iaki-dopomahaly-rosiianam-oplachuvaty-chatgpt-claude-ta-inshi-zakordonni-pidpysky",
