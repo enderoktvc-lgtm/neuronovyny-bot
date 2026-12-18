@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3195834",
-  "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-  "https://dev.ua/news/shi-trenazher-anhliiskoi-enpractice-1796652749",
-  "https://dev.ua/news/shi-trenazher-anhliiskoi-enpractice-1796652749",
-  "https://dev.ua/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652189",
-  "https://dev.ua/news/ukrainets-navchyv-shi-claude-keruvaty-dronom-za-100-bez-sensoriv-ta-karty-prymishchennia-1796652189",
   "pidzemellia-kijeva-ta-ucast-u-metro-2039-iak-kolis-nisevii-super-sus-zibrav-milionnu-auditoriiu-na-youtube-ta-na-comu-zarobliaje",
   "https://ain.ua/2026/12/07/pidzemellia-kijeva-ta-ucast-u-metro-2039-iak-kolis-nisevii-super-sus-zibrav-milionnu-auditoriiu-na-youtube-ta-na-comu-zarobliaje/",
   "https://techcrunch.com/?p=3195839",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/lovable-dozvolyla-stvoriuvaty-natyvni-zastosunky-dlia-ios-ta-android-za-dopomohoiu-promptiv-1797585323",
   "https://dev.ua/news/lovable-dozvolyla-stvoriuvaty-natyvni-zastosunky-dlia-ios-ta-android-za-dopomohoiu-promptiv-1797585323",
   "https://dev.ua/news/lidery-zavantazhen-v-ukraini-1797585514",
-  "https://dev.ua/news/lidery-zavantazhen-v-ukraini-1797585514"
+  "https://dev.ua/news/lidery-zavantazhen-v-ukraini-1797585514",
+  "https://dev.ua/news/chatgpt-na-apple-watch-nadaie-dostup-do-personalnykh-shi-ahentiv-dots-1797587899",
+  "https://dev.ua/news/chatgpt-na-apple-watch-nadaie-dostup-do-personalnykh-shi-ahentiv-dots-1797587899",
+  "https://dev.ua/news/chomu-chat-boty-pomyliaiutsia-v-rozkladakh-avtobusiv-i-shcho-pokazaly-8-hrudnevykh-korydoriv-na-polshchu-1797588001",
+  "https://dev.ua/news/chomu-chat-boty-pomyliaiutsia-v-rozkladakh-avtobusiv-i-shcho-pokazaly-8-hrudnevykh-korydoriv-na-polshchu-1797588001",
+  "viiskovi-castini-teper-mozut-obminiuvatisia-dronami-iak-praciuje-sistema-sap",
+  "https://ain.ua/2026/12/18/viiskovi-castini-teper-mozut-obminiuvatisia-dronami-iak-praciuje-sistema-sap/"
  ],
  "recent_titles": [
   "🤖 Рої дрони тепер наступають самі",
@@ -1559,6 +1559,15 @@
    "date": "2026-12-17T18:29:37+00:00",
    "image": null,
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/chatgpt-na-apple-watch-nadaie-dostup-do-personalnykh-shi-ahentiv-dots-1797587899",
+   "title": "ChatGPT на Apple Watch надає доступ до персональних ШІ-агентів Dots",
+   "link": "https://dev.ua/news/chatgpt-na-apple-watch-nadaie-dostup-do-personalnykh-shi-ahentiv-dots-1797587899",
+   "summary": "OpenAI випустила свій перший застосунок для Apple Watch, який переносить персональних ШІ-агентів Dots просто на зап’ястя користувача. Для роботи новинки знадобиться годинник із операційною системою watchOS 26 або новішої версії.",
+   "date": "2026-12-18T10:14:00+00:00",
+   "image": "https://dev.ua/storage/images/11/18/06/33/derived/d47d42f4bd24208bc9671891579105f8.webp",
+   "score": 6
   },
   {
    "id": "tg:itcua/60549",
