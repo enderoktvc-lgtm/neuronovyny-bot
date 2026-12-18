@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/gainers-1796708418",
-  "https://dev.ua/news/gainers-1796708418",
-  "https://dev.ua/news/whatsapp-zapuskaie-funktsiiu-scam-alert-dlia-vyiavlennia-shakhraiskykh-povidomlen-1796707344",
-  "https://dev.ua/news/whatsapp-zapuskaie-funktsiiu-scam-alert-dlia-vyiavlennia-shakhraiskykh-povidomlen-1796707344",
-  "https://dev.ua/news/v-xbox-ziavylasia-mozhlyvist-vkhodu-cherez-akaunty-google-ta-apple-1796708267",
-  "https://dev.ua/news/v-xbox-ziavylasia-mozhlyvist-vkhodu-cherez-akaunty-google-ta-apple-1796708267",
   "https://dev.ua/news/meta-rozrobliaie-zastosunok-irl-1796712882",
   "https://dev.ua/news/meta-rozrobliaie-zastosunok-irl-1796712882",
   "https://dev.ua/news/zupynyty-ne-mozhna-zalyshyty-iak-provesty-audyt-marketynhovykh-kanaliv-i-ne-zlyty-biudzhet-u-2027-rotsi-1796715861",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/sprostyty-poshuk-ridnykh-u-ttsk-1797605457",
   "https://dev.ua/news/sprostyty-poshuk-ridnykh-u-ttsk-1797605457",
   "https://dev.ua/news/vytik-danykh-v-1password-stavsia-cherez-feikovu-spivbesidu-1797605292",
-  "https://dev.ua/news/vytik-danykh-v-1password-stavsia-cherez-feikovu-spivbesidu-1797605292"
+  "https://dev.ua/news/vytik-danykh-v-1password-stavsia-cherez-feikovu-spivbesidu-1797605292",
+  "https://techcrunch.com/?p=3201021",
+  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
+  "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
+  "bolt-food-vprovadit-verifikaciiu-cerez-diiu-iak-ce-praciuvatime",
+  "https://ain.ua/2026/12/17/bolt-food-vprovadit-verifikaciiu-cerez-diiu-iak-ce-praciuvatime/"
  ],
  "recent_titles": [
   "📈 Оцінка Perplexity сягнула $35 млрд",
@@ -1524,6 +1524,15 @@
   "🎤 Meta відкрила доступ до голосової моделі Muse"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3201021",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "summary": "The feature is powered by a new model called GPT-Live-1.2",
+   "date": "2026-12-18T16:00:00+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
    "title": "Студент Стенфорду використав GPT-6.3 Astra, щоб відновити майже 9000 шматочків подрібнених документів зі справи Епштейна",
@@ -1561,6 +1570,15 @@
    "score": 7
   },
   {
+   "id": "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
+   "title": "ШІ допоміг науковцям відновити втрачені рядки 3000-річного епосу. Твір могли використовувати як політичну пропаганду",
+   "link": "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
+   "summary": "ШІ допоміг дослідниками відновити втрачені уривки стародавнього «Епосу про Ерру». Як виявилося, тисячі років тому цей твір могли використовувати для виправдання знищення Вавилонії.",
+   "date": "2026-12-18T15:56:00+00:00",
+   "image": "https://dev.ua/storage/images/23/82/87/14/derived/deac101960c2b3be4178b6e3b394eb5c.webp",
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/chatgpt-na-apple-watch-nadaie-dostup-do-personalnykh-shi-ahentiv-dots-1797587899",
    "title": "ChatGPT на Apple Watch надає доступ до персональних ШІ-агентів Dots",
    "link": "https://dev.ua/news/chatgpt-na-apple-watch-nadaie-dostup-do-personalnykh-shi-ahentiv-dots-1797587899",
@@ -1593,15 +1611,6 @@
    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
    "date": "2026-12-17T17:42:57+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
-   "id": "tg:aioftheday/5687",
-   "title": "Claude развел бюрократию в Anthropic",
-   "link": "https://t.me/aioftheday/5687",
-   "summary": "Claude развел бюрократию в Anthropic\n\nОдин из инженеров Anthropic заметил, что внутренняя команда AI-агентов стала тратить подозрительно много времени на выполнение рутинных задач.\n\nОн стал искать причину и выяснил, что агенты самостоятельно ввели правило, по которому для каждой даже самой простой операции требовались отдельный скрипт, номер версии, план работ, тестовый запуск и итоговый отчёт.\n\nЗа один день команда 61435 раз запросила разрешение на свои действия у другого агента.\n\nА чтобы справиться со всей этой тягомотиной, агенты привлекли ещё 11 агентов и заодно разработали собственную систему выпуска обновлений ПО.\n\nhttps://www.anthropic.com/institute/scaling-agents",
-   "date": "2026-12-17T15:45:36+00:00",
    "image": null,
    "score": 6
   },
