@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1151253",
-  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-  "https://dev.ua/news/gta-6-na-hoverli-1796642538",
-  "https://dev.ua/news/gta-6-na-hoverli-1796642538",
-  "udari-po-ges-avtovokzalu-i-trc-shhonaimense-21-zagiblii-u-kijevi-naslidki-rosiiskix-atak-30-listopada-6-grudnia-zvit-minos",
-  "https://ain.ua/2026/12/07/udari-po-ges-avtovokzalu-i-trc-shhonaimense-21-zagiblii-u-kijevi-naslidki-rosiiskix-atak-30-listopada-6-grudnia-zvit-minos/",
   "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-tinder-dlia-vykladachiv-vyshu-1796643721",
   "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-tinder-dlia-vykladachiv-vyshu-1796643721",
   "https://techcrunch.com/?p=3195535",
@@ -1499,7 +1493,13 @@
   "tg:itcua/60546",
   "https://t.me/itcua/60546",
   "https://dev.ua/news/paradox-interactive-zoboviazuie-vsikh-pratsivnykiv-vykorystovuvaty-shi-1797577741",
-  "https://dev.ua/news/paradox-interactive-zoboviazuie-vsikh-pratsivnykiv-vykorystovuvaty-shi-1797577741"
+  "https://dev.ua/news/paradox-interactive-zoboviazuie-vsikh-pratsivnykiv-vykorystovuvaty-shi-1797577741",
+  "tg:itcua/60547",
+  "https://t.me/itcua/60547",
+  "https://dev.ua/news/zasudyly-rusniavoho-khakera-1797577941",
+  "https://dev.ua/news/zasudyly-rusniavoho-khakera-1797577941",
+  "anthropic-zapustila-novi-golosovi-funkciyi-u-claude",
+  "https://ain.ua/2026/12/18/anthropic-zapustila-novi-golosovi-funkciyi-u-claude/"
  ],
  "recent_titles": [
   "🤖 Чому розробники не розуміють роботу ШІ",
@@ -1543,15 +1543,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/google-predstavyla-titanium-1797488717",
-   "title": "Google представила Titanium — свою першу спеціалізовану ШІ-модель для кібербезпеки",
-   "link": "https://dev.ua/news/google-predstavyla-titanium-1797488717",
-   "summary": "Компанія Google оголосила про запуск Titanium — своєї першої передової ШІ-моделі, створеної спеціально для завдань кібербезпеки. Наразі доступ до неї отримало обмежене коло партнерських організацій.",
-   "date": "2026-12-17T07:35:00+00:00",
-   "image": "https://dev.ua/storage/images/21/99/29/97/derived/5ac5ad3ab82d0b25048b2689b867929f.webp",
-   "score": 7
-  },
-  {
    "id": "https://techcrunch.com/?p=3200536",
    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
@@ -1588,30 +1579,12 @@
    "score": 6
   },
   {
-   "id": "inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom",
-   "title": "Інженер доручив ШІ навчатися замість нього й отримав диплом: як відреагували в університеті",
-   "link": "https://ain.ua/2026/12/16/inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom/",
-   "summary": "Програмний інженер Райлі Волз заявив, що отримав диплом онлайн-університету Newlane, доручивши ШІ-агенту виконувати навчальні завдання. Про свій експеримент Волз розповів New York Times. За його словами, він пройшов 22 курси без самостійного вивчення матеріалів, а під час обовʼязкових відеорозмов із викладачами зачитував відповіді, які генерував агент. Як відбувався експеримент та як на нього відреагували в університеті У травні 2025 року Волз вступив на програму associate of arts із загальних студій в акредитованому онлайн-університеті Newlane у штаті Юта. Програма дозволяє навчатися у власному темпі. Після вступу він створив ШІ-агента й надав йому доступ до університетського сайту, де студенти складають іспити та здають роботи. Щоб автоматизована робота менше привертала увагу, Волз обмежив активність агента денними годинами й додав випадкові перерви. Для письмових завдань він просив імітувати стиль посереднього студента: використовувати неформальну мову та іноді робити друкарські помилки. За словами автора, одну з таких робіт викладачка антропології схвалила, хоча й порадила писати менш розмовно. У відгуку вона також зазначила, що на тлі поширення ШІ-текстів їй було приємно зустріти «людський голос». Єдиною частиною навчання, яку агент не міг виконати сам, були приблизно 30-хвилинні відеорозмови наприкінці кожного курсу. Викладачі ставили запитання про матеріал і виконані роботи — університет використовує цей формат, зокрема, для протидії плагіату. Волз розповів, що підключ",
-   "date": "2026-12-17T09:31:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-16/bu5E3bEXPaHceOqh7aDPEpZE8HlzykO4EO4AyI0N.webp",
-   "score": 6
-  },
-  {
    "id": "https://dev.ua/news/khakery-za-dopomohoiu-shi-zlamaly-systemu-opovishchennia-miniustu-ssha-1797496915",
    "title": "Хакери за допомогою ШІ зламали систему оповіщення Мін’юсту США: під загрозою телефони та листування працівників",
    "link": "https://dev.ua/news/khakery-za-dopomohoiu-shi-zlamaly-systemu-opovishchennia-miniustu-ssha-1797496915",
    "summary": "Хакери зламали систему екстреного оповіщення Міністерства юстиції США, яку використовують для розсилки повідомлень федеральному персоналу. Для атаки зловмисники застосували інструмент ARTEX, що поєднує кілька моделей штучного інтелекту для автоматизованого проведення кібератак.",
    "date": "2026-12-17T09:10:00+00:00",
    "image": "https://dev.ua/storage/images/23/27/95/39/derived/48ad546f84b417e546373dd8bba075e0.webp",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/voithos-ai-1797332379",
-   "title": "АІ-асистент для зустрічей, який пам'ятає домовленості: що вміє український Voithos AI",
-   "link": "https://dev.ua/news/voithos-ai-1797332379",
-   "summary": "Ми проводимо десятки онлайн-мітингів на місяць. Що з них залишається? — Що запамʼятали учасники. Купа ідей, домовленостей, знань втрачається повністю або втрачає важливі деталі. Тут може і має допомагати гарний ШІ-асистент.",
-   "date": "2026-12-17T08:00:00+00:00",
-   "image": "https://dev.ua/storage/images/27/25/57/71/derived/0bcd068e2f07a7d4c5bf13ca3e60edba.webp",
    "score": 6
   },
   {
