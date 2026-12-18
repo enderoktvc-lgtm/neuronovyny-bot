@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/meta-rozrobliaie-zastosunok-irl-1796712882",
-  "https://dev.ua/news/meta-rozrobliaie-zastosunok-irl-1796712882",
-  "https://dev.ua/news/zupynyty-ne-mozhna-zalyshyty-iak-provesty-audyt-marketynhovykh-kanaliv-i-ne-zlyty-biudzhet-u-2027-rotsi-1796715861",
-  "https://dev.ua/news/zupynyty-ne-mozhna-zalyshyty-iak-provesty-audyt-marketynhovykh-kanaliv-i-ne-zlyty-biudzhet-u-2027-rotsi-1796715861",
-  "https://dev.ua/news/suno-khoche-poseivyty-svoikh-korystuvachiv-1796715121",
-  "https://dev.ua/news/suno-khoche-poseivyty-svoikh-korystuvachiv-1796715121",
   "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
   "https://dev.ua/news/funktsiia-composer-predictions-vid-openai-1796711138",
   "iak-azov-rozvivaje-mobilnii-zastosunok-dlia-viiskovix-i-ci-mozna-na-nyomu-zarobliati",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
   "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
   "bolt-food-vprovadit-verifikaciiu-cerez-diiu-iak-ce-praciuvatime",
-  "https://ain.ua/2026/12/17/bolt-food-vprovadit-verifikaciiu-cerez-diiu-iak-ce-praciuvatime/"
+  "https://ain.ua/2026/12/17/bolt-food-vprovadit-verifikaciiu-cerez-diiu-iak-ce-praciuvatime/",
+  "https://dev.ua/news/twist-robotics-predstavyla-masshtabne-onovlennia-symuliatora-bpla-obrii-1797610528",
+  "https://dev.ua/news/twist-robotics-predstavyla-masshtabne-onovlennia-symuliatora-bpla-obrii-1797610528",
+  "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
+  "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
+  "https://openai.com/index/introducing-gpt-live-1-2",
+  "https://openai.com/index/introducing-gpt-live-1-2"
  ],
  "recent_titles": [
-  "📈 Оцінка Perplexity сягнула $35 млрд",
   "⚡️ OpenAI випустила Skydive для macOS",
   "🤖 Контроль над суперінтелектом",
   "🤖 ChatGPT об'єднав Chat та Work в один режим",
@@ -1521,7 +1520,8 @@
   "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі",
   "⚖️ На SpaceXAI подали до суду через чатбот Grok",
   "🤖 ШІ виявив нові способи використання ДНК",
-  "🎤 Meta відкрила доступ до голосової моделі Muse"
+  "🎤 Meta відкрила доступ до голосової моделі Muse",
+  "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео"
  ],
  "queue": [
   {
@@ -1532,6 +1532,15 @@
    "date": "2026-12-18T16:00:00+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
+   "title": "Шепіт, черги в кабінки та підслуховування промптів: як розмови з ШІ-агентами змінюють сучасні офіси",
+   "link": "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
+   "summary": "По всьому світу стукіт клавіш поступово поступається іншому фоновому шуму. Використовуючи голосові інструменти на кшталт Wispr Flow та нещодавно запущеного OpenAI Skydive, одні працівники надиктовують нотатки замість того, щоб друкувати, а інші ставлять запитання, роздають завдання й влаштовують мозкові штурми вголос із цифровими асистентами. Подібно до появи відеодзвінків, ця звичка випробовує на міцність формат open space та ускладнює політику повернення співробітників в офіси.",
+   "date": "2026-12-18T16:00:00+00:00",
+   "image": "https://dev.ua/storage/images/24/05/97/39/derived/fccc36f891cc7e7698003d5f388c18ac.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
@@ -1694,17 +1703,10 @@
    "date": "2026-12-17T18:00:31+00:00",
    "image": null,
    "score": 5
-  },
-  {
-   "id": "tg:aioftheday/5688",
-   "title": "В Lovable теперь можно вайбкодить нативные приложения для iOS и Android",
-   "link": "https://t.me/aioftheday/5688",
-   "summary": "В Lovable теперь можно вайбкодить нативные приложения для iOS и Android\n\nМожно переделать существующее веб-приложение в мобильное или сделать новое. После разработки AI подготовит его к публикации в App Store и Google Play. \n\nhttps://lovable.dev/mobile-apps",
-   "date": "2026-12-17T16:16:12+00:00",
-   "image": null,
-   "score": 5
   }
  ],
- "urgent_log": [],
+ "urgent_log": [
+  "2026-12-18T16:30:29.344929+00:00"
+ ],
  "last_regular": "2026-12-18T15:30:31.339603+00:00"
 }
