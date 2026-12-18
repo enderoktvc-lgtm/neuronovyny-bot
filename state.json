@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/derzhavni-reiestry-pochnut-avtomatychno-onovliuvaty-dani-pro-ukraintsiv-pry-zmini-imeni-chy-pasporta-1796661390",
-  "https://dev.ua/news/derzhavni-reiestry-pochnut-avtomatychno-onovliuvaty-dani-pro-ukraintsiv-pry-zmini-imeni-chy-pasporta-1796661390",
-  "anthropic-vidmovilasia-vid-git-cerez-zrostannia-obsiagiv-si-kodu",
-  "https://ain.ua/2026/12/07/anthropic-vidmovilasia-vid-git-cerez-zrostannia-obsiagiv-si-kodu/",
-  "zavodi-z-virobnictva-vibuxivki-aerodromi-ta-porti-iak-ukrayina-atakuvala-rf-za-30-listopada-6-grudnia-dani-minos",
-  "https://ain.ua/2026/12/07/zavodi-z-virobnictva-vibuxivki-aerodromi-ta-porti-iak-ukrayina-atakuvala-rf-za-30-listopada-6-grudnia-dani-minos/",
   "https://www.theverge.com/?p=1051371",
   "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
   "raketi-shho-sami-obiraiut-cil-i-reb-iakim-keruje-kod-shho-pokazali-na-zakritii-konferenciyi-kite-2026",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/muse-realtime-voice",
   "https://dev.ua/news/muse-realtime-voice",
   "https://dev.ua/news/fpv-teams-1797597005",
-  "https://dev.ua/news/fpv-teams-1797597005"
+  "https://dev.ua/news/fpv-teams-1797597005",
+  "tg:aioftheday/5690",
+  "https://t.me/aioftheday/5690",
+  "https://www.theverge.com/?p=1059029",
+  "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+  "u-kongresi-ssa-xocut-obmeziti-derzkontrakti-spacex-cerez-obmezennia-starshield-v-ukrayini",
+  "https://ain.ua/2026/12/18/u-kongresi-ssa-xocut-obmeziti-derzkontrakti-spacex-cerez-obmezennia-starshield-v-ukrayini/"
  ],
  "recent_titles": [
   "🚀 Новий ШІ-агент Gemini від Google",
@@ -1585,6 +1585,15 @@
    "summary": "🎬 ШІ-копія Кларка Гейбла зіграє головну роль у новому серіалі\n\nАктор, який помер 1960 року, знову з'явиться на екрані: його цифрову копію створили за допомогою ШІ для короткого серіалу The King of Hollywood, розповідає редакція.\n\nПраво на образ Гейбла належить його синові Джону Кларку Гейблу та невістці Дебрі Хартселл Гейбл, вони й дали дозвіл. За їхніми словами, багато клієнтів хотіли ліцензувати образ актора, але родина відмовляє тим, хто не відповідає її вимогам.\n\nТож відповідь на питання «хто вирішує»: у цьому випадку спадкоємці. Живим акторам доведеться конкурувати ще й з тими, хто давно пішов.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
    "date": "2026-12-18T10:00:08+00:00",
    "image": "https://cdn4.telesco.pe/file/J4c2MjaDumQtjyGhJtSRaaFXahzthyujXB69LMS1Tj4Fvgh3MU8Wypr4ifgDuwRS-0w0ZjtGHJwAkIM3bfWR4DY8xfYTbF-nZFsaqZHBRaK6sOKvNcEgdZYXi8upregsj_pkrxlbAHm1iUlTPMoc_c_AvTyVUQpBJ24DQQ6EsGdBAXPRggmUoXWWEbRjOAfjq9ES6nlY1LkhmL5uVqtkSpOxDIztmsFOIyQjqUWgNgBUtf9SzdktIk9pl5VaBdHOpQ_EYS3lQ0FvHmkPmRYrOgHJ0ywjVEntfS9aa6kCDR0PZrP2OIK1kXbZDI5vXZrf4W3sDbOpBVdXs-Ozs-MIxw.jpg",
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1059029",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
+   "date": "2026-12-18T08:00:03-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
@@ -1684,15 +1693,6 @@
    "summary": "В Lovable теперь можно вайбкодить нативные приложения для iOS и Android\n\nМожно переделать существующее веб-приложение в мобильное или сделать новое. После разработки AI подготовит его к публикации в App Store и Google Play. \n\nhttps://lovable.dev/mobile-apps",
    "date": "2026-12-17T16:16:12+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1057810",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates … Read the full story at The Verge.",
-   "date": "2026-12-17T08:30:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   }
  ],
