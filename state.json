@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5636",
-  "https://t.me/aioftheday/5636",
-  "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419",
-  "https://dev.ua/news/google-podvoila-tsiny-na-api-dlia-modelei-prohramuvannia-gemini-1796709419",
   "https://dev.ua/news/gainers-1796708418",
   "https://dev.ua/news/gainers-1796708418",
   "https://dev.ua/news/whatsapp-zapuskaie-funktsiiu-scam-alert-dlia-vyiavlennia-shakhraiskykh-povidomlen-1796707344",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/petytsiia-pro-semydennu-vidstrochku-vid-mobilizatsii-1797602972",
   "https://dev.ua/news/petytsiia-pro-semydennu-vidstrochku-vid-mobilizatsii-1797602972",
   "sveciia-nadast-ukrayini-dodatkovi-maize-68-mln-na-ozbrojennia-ta-bojepripasi",
-  "https://ain.ua/2026/12/18/sveciia-nadast-ukrayini-dodatkovi-maize-68-mln-na-ozbrojennia-ta-bojepripasi/"
+  "https://ain.ua/2026/12/18/sveciia-nadast-ukrayini-dodatkovi-maize-68-mln-na-ozbrojennia-ta-bojepripasi/",
+  "https://dev.ua/news/sprostyty-poshuk-ridnykh-u-ttsk-1797605457",
+  "https://dev.ua/news/sprostyty-poshuk-ridnykh-u-ttsk-1797605457",
+  "https://dev.ua/news/vytik-danykh-v-1password-stavsia-cherez-feikovu-spivbesidu-1797605292",
+  "https://dev.ua/news/vytik-danykh-v-1password-stavsia-cherez-feikovu-spivbesidu-1797605292"
  ],
  "recent_titles": [
-  "🚀 Новий ШІ-агент Gemini від Google",
   "📈 Оцінка Perplexity сягнула $35 млрд",
   "⚡️ OpenAI випустила Skydive для macOS",
   "🤖 Контроль над суперінтелектом",
@@ -1521,18 +1520,10 @@
   "🎙 ШІ-помічник Claude навчився розмовляти голосом",
   "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі",
   "⚖️ На SpaceXAI подали до суду через чатбот Grok",
-  "🤖 ШІ виявив нові способи використання ДНК"
+  "🤖 ШІ виявив нові способи використання ДНК",
+  "🎤 Meta відкрила доступ до голосової моделі Muse"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/muse-realtime-voice",
-   "title": "Meta відкрила доступ розробникам до голосової моделі Muse Realtime Voice: вона дешевша за Gemini Live від Google",
-   "link": "https://dev.ua/news/muse-realtime-voice",
-   "summary": "Компанія Meta у четвер відкрила розробникам доступ до Muse Realtime Voice — моделі мовлення, яка працює в основі її ШІ-агента Muse. Модель доступна через Meta Model API, а також на платформах LiveKit і Pipecat.",
-   "date": "2026-12-18T12:45:00+00:00",
-   "image": "https://dev.ua/storage/images/32/54/44/90/derived/86b8b54a3a192d74a40d92ce20c78d02.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
    "title": "Студент Стенфорду використав GPT-6.3 Astra, щоб відновити майже 9000 шматочків подрібнених документів зі справи Епштейна",
@@ -1706,5 +1697,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-18T12:00:49.552477+00:00"
+ "last_regular": "2026-12-18T15:30:31.339603+00:00"
 }
