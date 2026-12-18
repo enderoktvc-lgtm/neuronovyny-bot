@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ukrainskyi-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlia-zniattia-stresu-1796639644",
-  "https://dev.ua/news/ukrainskyi-rozrobnyk-zapustyv-virtualne-kotokafe-murko-dlia-zniattia-stresu-1796639644",
   "tg:aioftheday/5634",
   "https://t.me/aioftheday/5634",
   "tg:itcua/60515",
@@ -1499,7 +1497,9 @@
   "https://www.theverge.com/?p=1058656",
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
   "https://techcrunch.com/?p=3200768",
-  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "https://techcrunch.com/?p=3200444",
+  "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
  ],
  "recent_titles": [
   "🎮 Студія замінила розробників і QA на ШІ-агентів",
@@ -1621,15 +1621,6 @@
    "summary": "Ми проводимо десятки онлайн-мітингів на місяць. Що з них залишається? — Що запамʼятали учасники. Купа ідей, домовленостей, знань втрачається повністю або втрачає важливі деталі. Тут може і має допомагати гарний ШІ-асистент.",
    "date": "2026-12-17T08:00:00+00:00",
    "image": "https://dev.ua/storage/images/27/25/57/71/derived/0bcd068e2f07a7d4c5bf13ca3e60edba.webp",
-   "score": 6
-  },
-  {
-   "id": "https://techcrunch.com/?p=3200114",
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-   "date": "2026-12-17T01:09:22+00:00",
-   "image": null,
    "score": 6
   },
   {
