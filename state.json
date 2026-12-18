@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5638",
-  "https://t.me/aioftheday/5638",
-  "https://dev.ua/news/mcp-novoi-poshty-1796719901",
-  "https://dev.ua/news/mcp-novoi-poshty-1796719901",
   "https://dev.ua/news/bip-pdr-1796720798",
   "https://dev.ua/news/bip-pdr-1796720798",
   "https://dev.ua/news/mintsyfry-zapustylo-pilot-derzhavnoho-portalu-yak-vdoma-1796721367",
@@ -1499,7 +1495,11 @@
   "https://openai.com/index/human-oversight-of-ai-research",
   "https://openai.com/index/human-oversight-of-ai-research",
   "https://techcrunch.com/?p=3201329",
-  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "https://techcrunch.com/?p=3201173",
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "https://openai.com/index/faster-inference-with-etched",
+  "https://openai.com/index/faster-inference-with-etched"
  ],
  "recent_titles": [
   "🤖 Контроль над суперінтелектом",
@@ -1561,15 +1561,6 @@
    "score": 7
   },
   {
-   "id": "https://techcrunch.com/?p=3200768",
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-   "date": "2026-12-17T22:16:36+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
    "id": "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
    "title": "ШІ допоміг науковцям відновити втрачені рядки 3000-річного епосу. Твір могли використовувати як політичну пропаганду",
    "link": "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
@@ -1604,6 +1595,24 @@
    "date": "2026-12-18T08:00:03-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://openai.com/index/faster-inference-with-etched",
+   "title": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "date": "2026-12-18T00:00:00+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3201173",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "date": "2026-12-18T22:19:44+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "tg:aioftheday/5691",
