@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/zasnovnyk-epam-arkadii-dobkin-zalyshyt-radu-dyrektoriv-kompanii-pislia-ponad-33-rokiv-roboty-1796718422",
-  "https://dev.ua/news/zasnovnyk-epam-arkadii-dobkin-zalyshyt-radu-dyrektoriv-kompanii-pislia-ponad-33-rokiv-roboty-1796718422",
   "https://dev.ua/news/amodei-spovilnyty-shi-1796717511",
   "https://dev.ua/news/amodei-spovilnyty-shi-1796717511",
   "azov-otrimuje-blizko-10-propozicii-vid-inozemnix-virobnikiv-shhotiznia-rozpoviv-ain-oficer-korpusu",
@@ -1499,7 +1497,9 @@
   "https://openai.com/index/market-beyond-your-means",
   "https://openai.com/index/market-beyond-your-means",
   "tg:aioftheday/5692",
-  "https://t.me/aioftheday/5692"
+  "https://t.me/aioftheday/5692",
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
  ],
  "recent_titles": [
   "🤖 Контроль над суперінтелектом",
@@ -1648,15 +1648,6 @@
    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … Read the full story at The Verge.",
    "date": "2026-12-17T21:01:55-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3199724",
-   "title": "Small pipes could be a big business—if Autofac can automate it",
-   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-   "date": "2026-12-17T19:30:32+00:00",
-   "image": null,
    "score": 5
   }
  ],
