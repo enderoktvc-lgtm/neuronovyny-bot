@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/kvantovyi-almaznyi-mikroskop-1796722857",
-  "https://dev.ua/news/kvantovyi-almaznyi-mikroskop-1796722857",
   "https://dev.ua/news/zbyly-heran-5-1796725393",
   "https://dev.ua/news/zbyly-heran-5-1796725393",
   "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3201166",
   "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
   "https://openai.com/business/customer-stories/qodo",
-  "https://openai.com/business/customer-stories/qodo"
+  "https://openai.com/business/customer-stories/qodo",
+  "tg:aioftheday/5693",
+  "https://t.me/aioftheday/5693"
  ],
  "recent_titles": [
   "🤖 ChatGPT об'єднав Chat та Work в один режим",
@@ -1524,6 +1524,15 @@
   "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5693",
+   "title": "Anthropic опубликовал 270 научных гипотез Claude в биологии",
+   "link": "https://t.me/aioftheday/5693",
+   "summary": "Anthropic опубликовал 270 научных гипотез Claude в биологии\n\nЗа два месяца тысячи AI-агентов проанализировали открытые биологические данные и выдвинули десятки тысяч гипотез. Anthropic отобрал 270 наиболее перспективных.\n\nНесколько примеров:\n\n— Лечение рака. Claude проверил 126 исследований и обнаружил, что лаборатории, тестирующие противоопухолевые препараты на мышах, под видом одной и той же опухоли могут изучать как минимум четыре разных. Это может объяснить расхождения в результатах экспериментов.\n\n— Аутоиммунные заболевания. Claude обнаружил возможный механизм, объясняющий, почему после некоторых вирусных инфекций иммунная система начинает атаковать собственный организм.\n\n— Генная терапия. Claude нашел признаки того, что некоторые бактерии умеют точечно менять отдельные «буквы» в ДНК насекомых. Подобного эффекта учёные добиваются с помощью модифицированной технологии CRISPR при лечении наследственных заболеваний.\n\nAnthropic выделит до 100 миллионов долларов в деньгах и токенах на гранты учёным, которые будут проверять эти гипотезы. Все результаты исследований останутся у учёных.\n\nhttps://conjectures.claude.com/",
+   "date": "2026-12-19T07:15:26+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
    "title": "Шепіт, черги в кабінки та підслуховування промптів: як розмови з ШІ-агентами змінюють сучасні офіси",
@@ -1657,15 +1666,6 @@
    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
    "date": "2026-12-18T08:00:00+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/paradox-interactive-zoboviazuie-vsikh-pratsivnykiv-vykorystovuvaty-shi-1797577741",
-   "title": "«Ми не дозволимо нікому відмовитися». Студія Paradox Interactive зобов’язує всіх працівників використовувати ШІ та погрожує наслідками",
-   "link": "https://dev.ua/news/paradox-interactive-zoboviazuie-vsikh-pratsivnykiv-vykorystovuvaty-shi-1797577741",
-   "summary": "Компанія Paradox Interactive, відома за глобальними стратегіями Crusader Kings, Europa Universalis, Hearts of Iron та Stellaris, запроваджує обов’язкове використання штучного інтелекту для всіх своїх співробітників. Про нову директиву працівникам повідомили під час загальних зборів, попередивши, що тих, хто не підкориться вимозі, чекають наслідки.",
-   "date": "2026-12-18T07:17:00+00:00",
-   "image": "https://dev.ua/storage/images/43/20/64/92/derived/5ff983a3b097354d41abd6fdafed9c97.webp",
    "score": 5
   }
  ],
