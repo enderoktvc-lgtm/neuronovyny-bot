@@ -1,7 +1,5 @@
 {
  "seen": [
-  "saab-ta-ukrayinska-noctis-vivcatimut-spilni-risennia-proti-droniv-zokrema-perexopliuvac-zirka",
-  "https://ain.ua/2026/12/08/saab-ta-ukrayinska-noctis-vivcatimut-spilni-risennia-proti-droniv-zokrema-perexopliuvac-zirka/",
   "https://dev.ua/news/grok-university-1796732016",
   "https://dev.ua/news/grok-university-1796732016",
   "https://dev.ua/news/divchyna-stvoryla-zastosunok-u-styli-gta-6-shchob-vidpravliaty-khloptsia-na-pobutovi-misii-1796731996",
@@ -1499,7 +1497,9 @@
   "tg:aioftheday/5695",
   "https://t.me/aioftheday/5695",
   "https://techcrunch.com/?p=3201736",
-  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "https://techcrunch.com/?p=3201744",
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
  ],
  "recent_titles": [
   "🪖 Росіяни вербували найманців через ШІ: схему викрили",
@@ -1524,6 +1524,15 @@
   "💾 Qwen запустили з флешки без операційної системи"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3201744",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "date": "2026-12-19T20:43:28+00:00",
+   "image": null,
+   "score": 6
+  },
   {
    "id": "https://techcrunch.com/?p=3201736",
    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
