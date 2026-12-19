@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/hendyrektor-microsoft-ai-zaiavyv-shcho-vidstavannia-ikhnikh-modelei-vid-openai-ta-anthropic-ie-svidomoiu-stratehiieiu-1796727941",
-  "https://dev.ua/news/hendyrektor-microsoft-ai-zaiavyv-shcho-vidstavannia-ikhnikh-modelei-vid-openai-ta-anthropic-ie-svidomoiu-stratehiieiu-1796727941",
   "https://dev.ua/news/tukoni-forest-keepers-stala-naiuspishnishoiu-ukrainskoiu-indi-hroiu-2026-roku-1796731490",
   "https://dev.ua/news/tukoni-forest-keepers-stala-naiuspishnishoiu-ukrainskoiu-indi-hroiu-2026-roku-1796731490",
   "saab-ta-ukrayinska-noctis-vivcatimut-spilni-risennia-proti-droniv-zokrema-perexopliuvac-zirka",
@@ -1499,7 +1497,9 @@
   "https://www.theverge.com/?p=1059453",
   "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
   "https://www.theverge.com/?p=1059120",
-  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "tg:aioftheday/5695",
+  "https://t.me/aioftheday/5695"
  ],
  "recent_titles": [
   "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю",
@@ -1525,6 +1525,15 @@
  ],
  "queue": [
   {
+   "id": "tg:aioftheday/5695",
+   "title": "Qwen запустили с флешки на компьютере без операционной системы",
+   "link": "https://t.me/aioftheday/5695",
+   "summary": "Qwen запустили с флешки на компьютере без операционной системы\n\nРазработчик запустил Qwen3.5-9B на компьютере прямо из BIOS. Без Windows, Linux и виртуальных машин.\n\nДля этого он написал на ассемблере программу, которая загружает модель в память и напрямую взаимодействует с видеокартой через её прошивку.\n\nНа 16-гигабайтную флешку поместились сама программа и квантованный Qwen весом 5.3 гигабайта. Система выдаёт 105 токенов в секунду, контекстное окно — 64 тысячи токенов.\n\nКод: https://github.com/alesha-pro/llm.asm",
+   "date": "2026-12-19T16:15:11+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://www.theverge.com/?p=1059671",
    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
@@ -1535,7 +1544,6 @@
   }
  ],
  "urgent_log": [
-  "2026-12-18T16:30:29.344929+00:00",
   "2026-12-19T09:00:31.917819+00:00"
  ],
  "last_regular": "2026-12-19T15:00:31.971013+00:00"
