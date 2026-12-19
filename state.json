@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/zbyly-heran-5-1796725393",
-  "https://dev.ua/news/zbyly-heran-5-1796725393",
   "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849",
   "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849",
   "https://techcrunch.com/?p=3195971",
@@ -1499,7 +1497,9 @@
   "https://openai.com/business/customer-stories/qodo",
   "https://openai.com/business/customer-stories/qodo",
   "tg:aioftheday/5693",
-  "https://t.me/aioftheday/5693"
+  "https://t.me/aioftheday/5693",
+  "https://dev.ua/news/it-takes-another-two-stane-pershoiu-hroiu-ea-z-ofitsiinoiu-ukrainskoiu-lokalizatsiieiu-1797666158",
+  "https://dev.ua/news/it-takes-another-two-stane-pershoiu-hroiu-ea-z-ofitsiinoiu-ukrainskoiu-lokalizatsiieiu-1797666158"
  ],
  "recent_titles": [
   "🤖 ChatGPT об'єднав Chat та Work в один режим",
@@ -1657,15 +1657,6 @@
    "summary": "No-code ШІ-платформа Lovable у четвер оголосила, що тепер користувачі можуть створювати та запускати нативні мобільні застосунки для iOS та Android, а не лише вебпродукти. Нова функція доступна на всіх тарифних планах сервісу і дозволяє готувати софт для публікації в магазинах застосунків за допомогою того самого інтерфейсу на основі текстових запитів.",
    "date": "2026-12-18T09:40:00+00:00",
    "image": "https://dev.ua/storage/images/72/04/59/62/derived/3bc7bf6872bfbeb332f839e00794fbbe.webp",
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/index/how-we-built-intelligent-ui",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "link": "https://openai.com/index/how-we-built-intelligent-ui",
-   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "date": "2026-12-18T08:00:00+00:00",
-   "image": null,
    "score": 5
   }
  ],
