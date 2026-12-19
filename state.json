@@ -1502,7 +1502,6 @@
   "https://openai.com/business/customer-stories/qodo"
  ],
  "recent_titles": [
-  "🤖 Контроль над суперінтелектом",
   "🤖 ChatGPT об'єднав Chat та Work в один режим",
   "⚖️ ШІ знайшов тисячі помилок у законах США",
   "🤖 Тисячі ШІ-агентів працюють в Anthropic",
@@ -1521,18 +1520,10 @@
   "🤖 ШІ виявив нові способи використання ДНК",
   "🎤 Meta відкрила доступ до голосової моделі Muse",
   "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео",
-  "⚡️ Вийшла нова ШІ-модель Gemini Helium"
+  "⚡️ Вийшла нова ШІ-модель Gemini Helium",
+  "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3201329",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "date": "2026-12-18T20:48:26+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
    "title": "Шепіт, черги в кабінки та підслуховування промптів: як розмови з ШІ-агентами змінюють сучасні офіси",
@@ -1681,5 +1672,5 @@
  "urgent_log": [
   "2026-12-18T16:30:29.344929+00:00"
  ],
- "last_regular": "2026-12-18T18:30:30.258590+00:00"
+ "last_regular": "2026-12-19T06:00:32.042548+00:00"
 }
