@@ -1502,7 +1502,6 @@
   "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
  ],
  "recent_titles": [
-  "🤝 Google домовився про ліцензію з The New York Times",
   "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю",
   "🪖 Росіяни вербували найманців через ШІ: схему викрили",
   "💊 ШІ від Anthropic шукатиме ліки від рідкісних хвороб",
@@ -1521,27 +1520,10 @@
   "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic",
   "🎙 OpenAI представила Skydive для керування ПК голосом",
   "🧬 ШІ-агенти від Anthropic створили наукові гіпотези",
-  "📜 ШІ відновив втрачені рядки 3000-річного епосу"
+  "📜 ШІ відновив втрачені рядки 3000-річного епосу",
+  "🪟 Skydive від OpenAI став доступним на Windows"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3201173",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-   "date": "2026-12-18T22:19:44+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1059712",
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week. Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed . … Read the full story at The Verge.",
-   "date": "2026-12-18T18:04:08-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 5
-  },
   {
    "id": "https://www.theverge.com/?p=1059671",
    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -1550,20 +1532,11 @@
    "date": "2026-12-18T17:37:33-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
-  },
-  {
-   "id": "tg:aioftheday/5691",
-   "title": "Свежие рекомендации по работе с Claude Code от Anthropic",
-   "link": "https://t.me/aioftheday/5691",
-   "summary": "Свежие рекомендации по работе с Claude Code от Anthropic\n\nРаньше основное внимание уделяли промптам. Теперь модели научились часами работать самостоятельно, и гораздо важнее правильно настроить среду, в которой они работают.\n\nВот что рекомендуют сами разработчики Claude Code.\n\n1. Сократите CLAUDE.md. Уберите описание структуры проекта, технологического стека, пошаговые инструкции и устаревшие правила. Оставьте только то, что Claude не может узнать из кода.\n\n2. Забудьте про IMPORTANT, MUST и «думай тщательнее». Новые модели могут слишком буквально воспринимать такие инструкции. Для глубины рассуждений есть настройка effort.\n\n3. После каждой смены модели запускайте /doctor prompt-audit. Claude сам найдёт устаревшие инструкции и предложит, что убрать.\n\n4. Используйте Auto Mode. В эксперименте Anthropic люди заметили лишь 14% специально подставленных опасных команд. Автоматическая проверка заблокировала 89%.\n\n5. Запретите потенциально необратимые действия на уровне настроек. Запускайте код в песочнице с ограниченным доступом к файлам, сети и ключам.\n\n6. Сначала попросите Claude написать тесты, проверьте их и запретите ему их редактировать. Только после этого поручайте писать сам код.\n\n7. Заставляйте Claude запускать приложение и проверять его глазами пользователя. Для этого есть /verify.\n\n8. Настройте автоматический запуск тестов перед завершением задачи. Если они не проходят, Claude должен вернуться к работе и исправить ошибки.\n\n9. Поручайте проверку кода другому AI-агенту, кото",
-   "date": "2026-12-18T14:47:52+00:00",
-   "image": null,
-   "score": 5
   }
  ],
  "urgent_log": [
   "2026-12-18T16:30:29.344929+00:00",
   "2026-12-19T09:00:31.917819+00:00"
  ],
- "last_regular": "2026-12-19T12:00:33.868397+00:00"
+ "last_regular": "2026-12-19T15:00:31.971013+00:00"
 }
