@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3195971",
-  "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
   "https://dev.ua/news/binance-perekynuv-15-mlrd-bitkiv-1796727807",
   "https://dev.ua/news/binance-perekynuv-15-mlrd-bitkiv-1796727807",
   "https://dev.ua/news/rezerv-nova-vidmitka-1796727710",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/it-takes-another-two-stane-pershoiu-hroiu-ea-z-ofitsiinoiu-ukrainskoiu-lokalizatsiieiu-1797666158",
   "https://dev.ua/news/it-takes-another-two-stane-pershoiu-hroiu-ea-z-ofitsiinoiu-ukrainskoiu-lokalizatsiieiu-1797666158",
   "tg:aioftheday/5694",
-  "https://t.me/aioftheday/5694"
+  "https://t.me/aioftheday/5694",
+  "https://dev.ua/news/heohrafichnyi-batlroial-1797672114",
+  "https://dev.ua/news/heohrafichnyi-batlroial-1797672114"
  ],
  "recent_titles": [
   "🤖 Тисячі ШІ-агентів працюють в Anthropic",
@@ -1549,15 +1549,6 @@
    "summary": "OpenAI випустила свій перший застосунок для Apple Watch, який переносить персональних ШІ-агентів Dots просто на зап’ястя користувача. Для роботи новинки знадобиться годинник із операційною системою watchOS 26 або новішої версії.",
    "date": "2026-12-18T10:14:00+00:00",
    "image": "https://dev.ua/storage/images/11/18/06/33/derived/d47d42f4bd24208bc9671891579105f8.webp",
-   "score": 6
-  },
-  {
-   "id": "tg:itcua/60549",
-   "title": "🎬 ШІ-копія Кларка Гейбла зіграє головну роль у новому серіалі",
-   "link": "https://t.me/itcua/60549",
-   "summary": "🎬 ШІ-копія Кларка Гейбла зіграє головну роль у новому серіалі\n\nАктор, який помер 1960 року, знову з'явиться на екрані: його цифрову копію створили за допомогою ШІ для короткого серіалу The King of Hollywood, розповідає редакція.\n\nПраво на образ Гейбла належить його синові Джону Кларку Гейблу та невістці Дебрі Хартселл Гейбл, вони й дали дозвіл. За їхніми словами, багато клієнтів хотіли ліцензувати образ актора, але родина відмовляє тим, хто не відповідає її вимогам.\n\nТож відповідь на питання «хто вирішує»: у цьому випадку спадкоємці. Живим акторам доведеться конкурувати ще й з тими, хто давно пішов.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-18T10:00:08+00:00",
-   "image": "https://cdn4.telesco.pe/file/J4c2MjaDumQtjyGhJtSRaaFXahzthyujXB69LMS1Tj4Fvgh3MU8Wypr4ifgDuwRS-0w0ZjtGHJwAkIM3bfWR4DY8xfYTbF-nZFsaqZHBRaK6sOKvNcEgdZYXi8upregsj_pkrxlbAHm1iUlTPMoc_c_AvTyVUQpBJ24DQQ6EsGdBAXPRggmUoXWWEbRjOAfjq9ES6nlY1LkhmL5uVqtkSpOxDIztmsFOIyQjqUWgNgBUtf9SzdktIk9pl5VaBdHOpQ_EYS3lQ0FvHmkPmRYrOgHJ0ywjVEntfS9aa6kCDR0PZrP2OIK1kXbZDI5vXZrf4W3sDbOpBVdXs-Ozs-MIxw.jpg",
    "score": 6
   },
   {
@@ -1621,15 +1612,6 @@
    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "date": "2026-12-18T11:30:00+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/lovable-dozvolyla-stvoriuvaty-natyvni-zastosunky-dlia-ios-ta-android-za-dopomohoiu-promptiv-1797585323",
-   "title": "Lovable дозволила створювати нативні застосунки для iOS та Android за допомогою промптів",
-   "link": "https://dev.ua/news/lovable-dozvolyla-stvoriuvaty-natyvni-zastosunky-dlia-ios-ta-android-za-dopomohoiu-promptiv-1797585323",
-   "summary": "No-code ШІ-платформа Lovable у четвер оголосила, що тепер користувачі можуть створювати та запускати нативні мобільні застосунки для iOS та Android, а не лише вебпродукти. Нова функція доступна на всіх тарифних планах сервісу і дозволяє готувати софт для публікації в магазинах застосунків за допомогою того самого інтерфейсу на основі текстових запитів.",
-   "date": "2026-12-18T09:40:00+00:00",
-   "image": "https://dev.ua/storage/images/72/04/59/62/derived/3bc7bf6872bfbeb332f839e00794fbbe.webp",
    "score": 5
   }
  ],
