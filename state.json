@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849",
-  "https://dev.ua/news/aktsioner-nvidia-podav-do-sudu-na-radu-dyrektoriv-cherez-povernennia-dzhensena-khuanha-na-posadu-ceo-1796724849",
   "https://techcrunch.com/?p=3195971",
   "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
   "https://dev.ua/news/binance-perekynuv-15-mlrd-bitkiv-1796727807",
@@ -1499,11 +1497,11 @@
   "tg:aioftheday/5693",
   "https://t.me/aioftheday/5693",
   "https://dev.ua/news/it-takes-another-two-stane-pershoiu-hroiu-ea-z-ofitsiinoiu-ukrainskoiu-lokalizatsiieiu-1797666158",
-  "https://dev.ua/news/it-takes-another-two-stane-pershoiu-hroiu-ea-z-ofitsiinoiu-ukrainskoiu-lokalizatsiieiu-1797666158"
+  "https://dev.ua/news/it-takes-another-two-stane-pershoiu-hroiu-ea-z-ofitsiinoiu-ukrainskoiu-lokalizatsiieiu-1797666158",
+  "tg:aioftheday/5694",
+  "https://t.me/aioftheday/5694"
  ],
  "recent_titles": [
-  "🤖 ChatGPT об'єднав Chat та Work в один режим",
-  "⚖️ ШІ знайшов тисячі помилок у законах США",
   "🤖 Тисячі ШІ-агентів працюють в Anthropic",
   "🤝 Google домовився про ліцензію з The New York Times",
   "🛑 Nvidia призупиняє постачання ШІ-чипів до Китаю",
@@ -1521,18 +1519,11 @@
   "🎤 Meta відкрила доступ до голосової моделі Muse",
   "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео",
   "⚡️ Вийшла нова ШІ-модель Gemini Helium",
-  "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic"
+  "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic",
+  "🎙 OpenAI представила Skydive для керування ПК голосом",
+  "🧬 ШІ-агенти від Anthropic створили наукові гіпотези"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5693",
-   "title": "Anthropic опубликовал 270 научных гипотез Claude в биологии",
-   "link": "https://t.me/aioftheday/5693",
-   "summary": "Anthropic опубликовал 270 научных гипотез Claude в биологии\n\nЗа два месяца тысячи AI-агентов проанализировали открытые биологические данные и выдвинули десятки тысяч гипотез. Anthropic отобрал 270 наиболее перспективных.\n\nНесколько примеров:\n\n— Лечение рака. Claude проверил 126 исследований и обнаружил, что лаборатории, тестирующие противоопухолевые препараты на мышах, под видом одной и той же опухоли могут изучать как минимум четыре разных. Это может объяснить расхождения в результатах экспериментов.\n\n— Аутоиммунные заболевания. Claude обнаружил возможный механизм, объясняющий, почему после некоторых вирусных инфекций иммунная система начинает атаковать собственный организм.\n\n— Генная терапия. Claude нашел признаки того, что некоторые бактерии умеют точечно менять отдельные «буквы» в ДНК насекомых. Подобного эффекта учёные добиваются с помощью модифицированной технологии CRISPR при лечении наследственных заболеваний.\n\nAnthropic выделит до 100 миллионов долларов в деньгах и токенах на гранты учёным, которые будут проверять эти гипотезы. Все результаты исследований останутся у учёных.\n\nhttps://conjectures.claude.com/",
-   "date": "2026-12-19T07:15:26+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
    "title": "Шепіт, черги в кабінки та підслуховування промптів: як розмови з ШІ-агентами змінюють сучасні офіси",
@@ -1540,24 +1531,6 @@
    "summary": "По всьому світу стукіт клавіш поступово поступається іншому фоновому шуму. Використовуючи голосові інструменти на кшталт Wispr Flow та нещодавно запущеного OpenAI Skydive, одні працівники надиктовують нотатки замість того, щоб друкувати, а інші ставлять запитання, роздають завдання й влаштовують мозкові штурми вголос із цифровими асистентами. Подібно до появи відеодзвінків, ця звичка випробовує на міцність формат open space та ускладнює політику повернення співробітників в офіси.",
    "date": "2026-12-18T16:00:00+00:00",
    "image": "https://dev.ua/storage/images/24/05/97/39/derived/fccc36f891cc7e7698003d5f388c18ac.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
-   "title": "Студент Стенфорду використав GPT-6.3 Astra, щоб відновити майже 9000 шматочків подрібнених документів зі справи Епштейна",
-   "link": "https://dev.ua/news/novenka-astra-vidnovyla-porvani-faily-epshteina-1797581773",
-   "summary": "20-річний студент Стенфордського університету Тейс Сімоніан використав нову GPT-6.3 Astra, щоб зібрати докупи тисячі шматочків паперу, знайдених ФБР на приватному острові Джеффрі Епштейна. За кілька годин йому вдалося відновити 182 документи: деякі повністю, а деякі — частково.",
-   "date": "2026-12-18T08:44:00+00:00",
-   "image": "https://dev.ua/storage/images/63/86/00/54/derived/711993905a37b079212c5c0844df6c12.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243",
-   "title": "Mistral кидає виклик домінуванню Китаю у відкритому ШІ: компанія випустила дві нові моделі Nano та Flash 5",
-   "link": "https://dev.ua/news/mistral-kydaie-vyklyk-dominuvanniu-kytaiu-u-sferi-vidkrytoho-shi-1797581243",
-   "summary": "Французький ШІ-стартап Mistral у четвер представив дві нові моделі з відкритими вагами — Mistral Nano та Mistral Flash 5. У компанії стверджують, що друга модель не поступається найновішій моделі китайського гіганта DeepSeek, яка вийшла раніше цього тижня.",
-   "date": "2026-12-18T08:32:00+00:00",
-   "image": "https://dev.ua/storage/images/12/64/46/80/derived/4a2364e4fb72a4ad8b2eae37ea65f870.webp",
    "score": 7
   },
   {
@@ -1661,7 +1634,8 @@
   }
  ],
  "urgent_log": [
-  "2026-12-18T16:30:29.344929+00:00"
+  "2026-12-18T16:30:29.344929+00:00",
+  "2026-12-19T09:00:31.917819+00:00"
  ],
- "last_regular": "2026-12-19T06:00:32.042548+00:00"
+ "last_regular": "2026-12-19T09:00:31.917819+00:00"
 }
