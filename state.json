@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/rezerv-nova-vidmitka-1796727710",
-  "https://dev.ua/news/rezerv-nova-vidmitka-1796727710",
-  "vid-data-centru-do-xmarnix-risen-dlia-biznesu-i-derzavi-datacentr-parkovii-staje-datapark",
-  "https://ain.ua/2026/11/25/vid-data-centru-do-xmarnix-risen-dlia-biznesu-i-derzavi-datacentr-parkovii-staje-datapark/",
   "tg:aioftheday/5639",
   "https://t.me/aioftheday/5639",
   "tg:itcua/60518",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/heohrafichnyi-batlroial-1797672114",
   "https://dev.ua/news/heohrafichnyi-batlroial-1797672114",
   "https://dev.ua/news/tsyfrovizatsiia-invoisiv-1797678848",
-  "https://dev.ua/news/tsyfrovizatsiia-invoisiv-1797678848"
+  "https://dev.ua/news/tsyfrovizatsiia-invoisiv-1797678848",
+  "https://www.theverge.com/?p=1059462",
+  "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+  "https://dev.ua/news/google-zaminyla-hidrohen-na-helii-v-gemini-1797682840",
+  "https://dev.ua/news/google-zaminyla-hidrohen-na-helii-v-gemini-1797682840"
  ],
  "recent_titles": [
   "🤝 Google домовився про ліцензію з The New York Times",
@@ -1524,15 +1524,6 @@
   "📜 ШІ відновив втрачені рядки 3000-річного епосу"
  ],
  "queue": [
-  {
-   "id": "https://www.theverge.com/?p=1059029",
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
-   "date": "2026-12-18T08:00:03-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
   {
    "id": "https://techcrunch.com/?p=3201173",
    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -1567,15 +1558,6 @@
    "summary": "Свежие рекомендации по работе с Claude Code от Anthropic\n\nРаньше основное внимание уделяли промптам. Теперь модели научились часами работать самостоятельно, и гораздо важнее правильно настроить среду, в которой они работают.\n\nВот что рекомендуют сами разработчики Claude Code.\n\n1. Сократите CLAUDE.md. Уберите описание структуры проекта, технологического стека, пошаговые инструкции и устаревшие правила. Оставьте только то, что Claude не может узнать из кода.\n\n2. Забудьте про IMPORTANT, MUST и «думай тщательнее». Новые модели могут слишком буквально воспринимать такие инструкции. Для глубины рассуждений есть настройка effort.\n\n3. После каждой смены модели запускайте /doctor prompt-audit. Claude сам найдёт устаревшие инструкции и предложит, что убрать.\n\n4. Используйте Auto Mode. В эксперименте Anthropic люди заметили лишь 14% специально подставленных опасных команд. Автоматическая проверка заблокировала 89%.\n\n5. Запретите потенциально необратимые действия на уровне настроек. Запускайте код в песочнице с ограниченным доступом к файлам, сети и ключам.\n\n6. Сначала попросите Claude написать тесты, проверьте их и запретите ему их редактировать. Только после этого поручайте писать сам код.\n\n7. Заставляйте Claude запускать приложение и проверять его глазами пользователя. Для этого есть /verify.\n\n8. Настройте автоматический запуск тестов перед завершением задачи. Если они не проходят, Claude должен вернуться к работе и исправить ошибки.\n\n9. Поручайте проверку кода другому AI-агенту, кото",
    "date": "2026-12-18T14:47:52+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/yes-zaprovadyv-sanktsii-proty-servisiv-iaki-dopomahaly-rosiianam-oplachuvaty-chatgpt-claude-ta-inshi-zakordonni-pidpysky",
-   "title": "ЄС запровадив санкції проти сервісів, які допомагали росіянам оплачувати ChatGPT, Claude та інші закордонні підписки",
-   "link": "https://dev.ua/news/yes-zaprovadyv-sanktsii-proty-servisiv-iaki-dopomahaly-rosiianam-oplachuvaty-chatgpt-claude-ta-inshi-zakordonni-pidpysky",
-   "summary": "Росіянам може стати складніше оплачувати підписки на закордонні ШІ-сервіси, стримінгові платформи чи інші онлайн-сервіси. Під нові санкції ЄС потрапили платіжні сервіси, через які росіяни могли придбати доступ до популярних цифрових продуктів.",
-   "date": "2026-12-18T12:52:00+00:00",
-   "image": "https://dev.ua/storage/images/48/27/30/62/derived/c1bddf7441d6e8a7b007b110503227d5.webp",
    "score": 5
   }
  ],
