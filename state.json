@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?post_type=vm_package&p=1051634",
-  "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
   "https://dev.ua/news/code-nodes-1796735921",
   "https://dev.ua/news/code-nodes-1796735921",
   "https://dev.ua/news/gemini-76-000-kanadskykh-dolariv-1796735773",
@@ -1499,10 +1497,11 @@
   "https://dev.ua/news/rosiiski-khakery-polamaly-sait-impuls-1797751344",
   "https://dev.ua/news/rosiiski-khakery-polamaly-sait-impuls-1797751344",
   "iak-svidki-spasa-bombliat-rf-z-aerostativ-i-dolaiut-ponad-800-km",
-  "https://ain.ua/2026/11/20/iak-svidki-spasa-bombliat-rf-z-aerostativ-i-dolaiut-ponad-800-km/"
+  "https://ain.ua/2026/11/20/iak-svidki-spasa-bombliat-rf-z-aerostativ-i-dolaiut-ponad-800-km/",
+  "https://dev.ua/news/ai-doomsday-is-near-1797755874",
+  "https://dev.ua/news/ai-doomsday-is-near-1797755874"
  ],
  "recent_titles": [
-  "🪖 Росіяни вербували найманців через ШІ: схему викрили",
   "💊 ШІ від Anthropic шукатиме ліки від рідкісних хвороб",
   "🛑 Суд проти творців штучного інтелекту",
   "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди",
@@ -1521,11 +1520,10 @@
   "🧬 ШІ-агенти від Anthropic створили наукові гіпотези",
   "📜 ШІ відновив втрачені рядки 3000-річного епосу",
   "🪟 Skydive від OpenAI став доступним на Windows",
-  "💾 Qwen запустили з флешки без операційної системи"
+  "💾 Qwen запустили з флешки без операційної системи",
+  "🚨 Експерт Google попереджає про неконтрольований ШІ"
  ],
  "queue": [],
- "urgent_log": [
-  "2026-12-19T09:00:31.917819+00:00"
- ],
- "last_regular": "2026-12-19T18:00:33.405682+00:00"
+ "urgent_log": [],
+ "last_regular": "2026-12-20T09:30:41.439024+00:00"
 }
