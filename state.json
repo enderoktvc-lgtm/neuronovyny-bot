@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3196135",
-  "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
   "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540",
   "https://dev.ua/news/student-lvivskoi-politekhniky-stvoryv-holosovyi-shi-prystrii-dlia-liudei-iz-porushenniamy-zoru-1796737540",
   "tg:aioftheday/5641",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/skydive-na-windows-1797769361",
   "https://dev.ua/news/skydive-na-windows-1797769361",
   "https://dev.ua/news/gta-6-tse-kharam-1797772817",
-  "https://dev.ua/news/gta-6-tse-kharam-1797772817"
+  "https://dev.ua/news/gta-6-tse-kharam-1797772817",
+  "tg:aioftheday/5697",
+  "https://t.me/aioftheday/5697"
  ],
  "recent_titles": [
   "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди",
@@ -1523,7 +1523,17 @@
   "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
   "⚔️ ШІ аналізуватиме досвід України для армії Британії"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "tg:aioftheday/5697",
+   "title": "Anthropic представил собственный язык программирования Rattle",
+   "link": "https://t.me/aioftheday/5697",
+   "summary": "Anthropic представил собственный язык программирования Rattle\n\nВ компании считают, что когда AI будет писать большую часть кода, понадобятся инструменты, позволяющие математически доказать, что программа работает именно так, как задумано.\n\nДля этого Anthropic разработал похожий на Rust язык Rattle. На нём можно описать, что должна делать программа, и проверить соответствие этим требованиям вплоть до машинного кода, который исполняет процессор.\n\nКод открыт. Rattle пока в статусе research preview, и сам Anthropic не рекомендует его для применения в продакшене. \n\nhttps://github.com/anthropics/rattle",
+   "date": "2026-12-20T14:47:03+00:00",
+   "image": null,
+   "score": 8
+  }
+ ],
  "urgent_log": [
   "2026-12-20T12:00:33.700758+00:00"
  ],
