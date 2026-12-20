@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60520",
-  "https://t.me/itcua/60520",
   "https://dev.ua/news/grok-ta-gemini-hotovi-do-dzhykhadu-1796739681",
   "https://dev.ua/news/grok-ta-gemini-hotovi-do-dzhykhadu-1796739681",
   "https://techcrunch.com/?p=3196352",
@@ -1499,7 +1497,9 @@
   "tg:aioftheday/5698",
   "https://t.me/aioftheday/5698",
   "https://techcrunch.com/?p=3201781",
-  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+  "https://techcrunch.com/?p=3201807",
+  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
  ],
  "recent_titles": [
   "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди",
@@ -1523,7 +1523,17 @@
   "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
   "⚔️ ШІ аналізуватиме досвід України для армії Британії"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3201807",
+   "title": "US Senate passes new chip export controls",
+   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "summary": "The House could take up the bill on Monday.",
+   "date": "2026-12-20T21:05:06+00:00",
+   "image": null,
+   "score": 5
+  }
+ ],
  "urgent_log": [
   "2026-12-20T12:00:33.700758+00:00"
  ],
