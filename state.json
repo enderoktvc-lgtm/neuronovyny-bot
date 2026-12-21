@@ -1523,17 +1523,7 @@
   "⚔️ ШІ аналізуватиме досвід України для армії Британії",
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі"
  ],
- "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3201807",
-   "title": "US Senate passes new chip export controls",
-   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "summary": "The House could take up the bill on Monday.",
-   "date": "2026-12-20T21:05:06+00:00",
-   "image": null,
-   "score": 5
-  }
- ],
+ "queue": [],
  "urgent_log": [
   "2026-12-20T12:00:33.700758+00:00",
   "2026-12-21T02:30:33.270782+00:00"
