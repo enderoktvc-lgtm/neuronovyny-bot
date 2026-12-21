@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/google-vykotyla-nano-banana-3-na-shcho-zdatna-onovlena-model-1796752898",
-  "https://dev.ua/news/google-vykotyla-nano-banana-3-na-shcho-zdatna-onovlena-model-1796752898",
-  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-  "kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex",
-  "https://ain.ua/2026/12/08/kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex/",
-  "https://www.theverge.com/?p=1052234",
-  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
   "https://techcrunch.com/?p=3196540",
   "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
   "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/ukraintsiam-ne-varto-chekaty-novyi-starlink-mini-2-chomu-vin-ne-rozviazuie-problemu-blekautiv-i-iak-zabezpechyty-zviazok-uzhe-zaraz-1797851163",
   "https://dev.ua/news/ukraintsiam-ne-varto-chekaty-novyi-starlink-mini-2-chomu-vin-ne-rozviazuie-problemu-blekautiv-i-iak-zabezpechyty-zviazok-uzhe-zaraz-1797851163",
   "perekaz-za-10-sekund-navit-u-nic-proti-suboti-iak-oplatiti-terminovii-raxunok-koli-banki-ne-praciuiut",
-  "https://ain.ua/2026/12/18/perekaz-za-10-sekund-navit-u-nic-proti-suboti-iak-oplatiti-terminovii-raxunok-koli-banki-ne-praciuiut/"
+  "https://ain.ua/2026/12/18/perekaz-za-10-sekund-navit-u-nic-proti-suboti-iak-oplatiti-terminovii-raxunok-koli-banki-ne-praciuiut/",
+  "https://www.theverge.com/?p=1056947",
+  "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+  "https://dev.ua/news/hosti-premii-pidpryiemets-roku-2026-vid-forbes-ukraine-zibraly-ponad-5-mln-hrn-dlia-fondu-dity-heroiv-hran-pri-otrymaly-spivzasnovnyky-uforce-1797853847",
+  "https://dev.ua/news/hosti-premii-pidpryiemets-roku-2026-vid-forbes-ukraine-zibraly-ponad-5-mln-hrn-dlia-fondu-dity-heroiv-hran-pri-otrymaly-spivzasnovnyky-uforce-1797853847",
+  "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
+  "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
+  "https://dev.ua/news/spanner-graph-1797850877",
+  "https://dev.ua/news/spanner-graph-1797850877"
  ],
  "recent_titles": [
   "🚀 Google анонсувала нові ШІ-моделі",
@@ -1534,6 +1534,15 @@
    "score": 8
   },
   {
+   "id": "https://dev.ua/news/spanner-graph-1797850877",
+   "title": "Google представила SpannerCG — інструмент, який має допомагати ШІ-агентам економити до 50% токенів",
+   "link": "https://dev.ua/news/spanner-graph-1797850877",
+   "summary": "Google представила SpannerCG — інструмент із відкритим кодом, який може допомогти ШІ-агентам швидше орієнтуватися у великих кодових базах. Як зазначають у компанії, значну частину токенів ШІ-агенти для програмування витрачають на пошук потрібних файлів. Тож цей інструмент має дати агентам готову карту проєкту та зв’язків між його компонентами, і таким чином зменшити використання токенів.",
+   "date": "2026-12-21T11:35:00+00:00",
+   "image": "https://dev.ua/storage/images/12/92/65/27/derived/397cb327fc113b0fd67125394f29833b.webp",
+   "score": 7
+  },
+  {
    "id": "https://dev.ua/news/podatok-na-google-1797848178",
    "title": "«Податок на Google» приніс Україні 18,1 млрд грн. У топі — OpenAI та Anthropic",
    "link": "https://dev.ua/news/podatok-na-google-1797848178",
@@ -1541,6 +1550,15 @@
    "date": "2026-12-21T10:28:00+00:00",
    "image": "https://dev.ua/storage/images/13/52/58/28/derived/285543323e3564653e26854b51ced0c1.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
+   "title": "CEO Microsoft закликав до дешевого доступу до ШІ для кіберзахисників",
+   "link": "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
+   "summary": "Генеральний директор Microsoft Сатья Наделла закликав надати фахівцям із кібербезпеки ранній доступ до найпередовіших можливостей штучного інтелекту та здешевити їх використання. На його думку, технології виявляють уразливості в програмному забезпеченні швидше, ніж компанії встигають їх усувати.",
+   "date": "2026-12-21T11:52:00+00:00",
+   "image": "https://dev.ua/storage/images/28/62/84/86/derived/4e46fa43007a54e58537abff8791f8fc.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
@@ -1562,7 +1580,6 @@
   }
  ],
  "urgent_log": [
-  "2026-12-20T12:00:33.700758+00:00",
   "2026-12-21T02:30:33.270782+00:00"
  ],
  "last_regular": "2026-12-21T09:30:28.531787+00:00"
