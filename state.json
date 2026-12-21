@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-  "https://techcrunch.com/?p=3195843",
-  "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
   "https://www.theverge.com/?p=1052003",
   "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
   "nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/mono-1797845328",
   "https://dev.ua/news/mono-1797845328",
   "si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku",
-  "https://ain.ua/2026/12/21/si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku/"
+  "https://ain.ua/2026/12/21/si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku/",
+  "https://dev.ua/news/kyivstar-tb-zapuskaie-dva-sportyvni-kanaly-1797849549",
+  "https://dev.ua/news/kyivstar-tb-zapuskaie-dva-sportyvni-kanaly-1797849549",
+  "https://dev.ua/news/podatok-na-google-1797848178",
+  "https://dev.ua/news/podatok-na-google-1797848178"
  ],
  "recent_titles": [
   "🚀 Google анонсувала нові ШІ-моделі",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-21T12:08:00+02:00",
    "image": "https://cdn.ain.ua/ua/articles/2026-12-21/uK3dGYtsEcH8wRXqvWbtCmSpxc5OpmLRLhO6jv2A.webp",
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/podatok-na-google-1797848178",
+   "title": "«Податок на Google» приніс Україні 18,1 млрд грн. У топі — OpenAI та Anthropic",
+   "link": "https://dev.ua/news/podatok-na-google-1797848178",
+   "summary": "Розробники ChatGPT та Claude опинилися серед найбільших платників «податку на Google» в Україні нарівні з Apple, Meta, Valve та Netflix. Загалом за 11 місяців 2026-го року надходження від цього податку зросли приблизно на 27% порівняно з аналогічним періодом торік.",
+   "date": "2026-12-21T10:28:00+00:00",
+   "image": "https://dev.ua/storage/images/13/52/58/28/derived/285543323e3564653e26854b51ced0c1.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
