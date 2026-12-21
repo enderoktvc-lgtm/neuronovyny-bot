@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3196306",
-  "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-  "https://www.theverge.com/?p=1051620",
-  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
   "buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain",
   "https://ain.ua/2026/12/08/buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain/",
   "tg:aioftheday/5642",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/3d-prynter-zakhopyly-1797841003",
   "https://dev.ua/news/3d-prynter-zakhopyly-1797841003",
   "mbda-rozrobliaje-scalp-mk2-shho-vidomo-pro-novu-dalekobiinu-raketu",
-  "https://ain.ua/2026/12/18/mbda-rozrobliaje-scalp-mk2-shho-vidomo-pro-novu-dalekobiinu-raketu/"
+  "https://ain.ua/2026/12/18/mbda-rozrobliaje-scalp-mk2-shho-vidomo-pro-novu-dalekobiinu-raketu/",
+  "tg:aioftheday/5699",
+  "https://t.me/aioftheday/5699",
+  "tg:itcua/60553",
+  "https://t.me/itcua/60553"
  ],
  "recent_titles": [
-  "🤖 Claude Mythos потайки відновила стерту пам’ять",
   "🚀 Google анонсувала нові ШІ-моделі",
   "🎙 ШІ-помічник Claude навчився розмовляти голосом",
   "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі",
@@ -1521,22 +1520,13 @@
   "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
   "⚔️ ШІ аналізуватиме досвід України для армії Британії",
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
-  "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic"
+  "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
+  "🛡 Claude більше не нав'язуватиме нові LLM"
  ],
- "queue": [
-  {
-   "id": "https://dev.ua/news/claude-bilshe-ne-dopomahatyme-navchaty-novi-llm-anthropic-poboiuietsia-shcho-shi-pryskoryt-stvorennia-modelei-iaki-liudy-ne-zmozhut-kontroliuvaty-1797829941",
-   "title": "Claude більше не допомагатиме навчати нові LLM. Anthropic побоюється, що ШІ прискорить створення моделей, які люди не зможуть контролювати",
-   "link": "https://dev.ua/news/claude-bilshe-ne-dopomahatyme-navchaty-novi-llm-anthropic-poboiuietsia-shcho-shi-pryskoryt-stvorennia-modelei-iaki-liudy-ne-zmozhut-kontroliuvaty-1797829941",
-   "summary": "Anthropic посилює обмеження на використання Claude для досліджень у сфері штучного інтелекту. Починаючи з наступної моделі Opus, чатбот блокуватиме частину запитів, пов’язаних зі створенням і навчанням великих мовних моделей (LLM). У компанії побоюються, що ШІ може прискорити розробку ще потужніших моделей, поширення яких люди вже не зможуть контролювати. Водночас внутрішні дослідницькі моделі Anthropic цих обмежень не матимуть.",
-   "date": "2026-12-21T07:46:00+00:00",
-   "image": "https://dev.ua/storage/images/19/09/06/04/derived/8d3df2aa98e7a195abe4d51a00165c5f.webp",
-   "score": 8
-  }
- ],
+ "queue": [],
  "urgent_log": [
   "2026-12-20T12:00:33.700758+00:00",
   "2026-12-21T02:30:33.270782+00:00"
  ],
- "last_regular": "2026-12-21T06:30:28.849245+00:00"
+ "last_regular": "2026-12-21T09:30:28.531787+00:00"
 }
