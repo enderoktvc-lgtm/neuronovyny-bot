@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/myska-1796800918",
-  "https://dev.ua/news/myska-1796800918",
   "https://dev.ua/news/buntar-1796817890",
   "https://dev.ua/news/buntar-1796817890",
   "https://dev.ua/news/zbilshennia-vyplat-viiskovym-1796816311",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3201977",
   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
   "https://techcrunch.com/?p=3202086",
-  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "https://www.theverge.com/?p=1060680",
+  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
  ],
  "recent_titles": [
   "🎤 Meta відкрила доступ до голосової моделі Muse",
@@ -1612,6 +1612,15 @@
    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
    "date": "2026-12-21T18:13:37+00:00",
    "image": null,
+   "score": 7
+  },
+  {
+   "id": "https://www.theverge.com/?p=1060680",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to. Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to mak … Read the full story at The Verge.",
+   "date": "2026-12-21T18:05:26-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
   },
   {
