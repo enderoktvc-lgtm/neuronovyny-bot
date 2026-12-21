@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/zlamaty-liudynu-a-ne-kod-iak-protydiiaty-sotsialnii-inzhenerii-v-okhoroni-zdorovia-1796803903",
-  "https://dev.ua/news/zlamaty-liudynu-a-ne-kod-iak-protydiiaty-sotsialnii-inzhenerii-v-okhoroni-zdorovia-1796803903",
-  "tg:itcua/60521",
-  "https://t.me/itcua/60521",
   "https://dev.ua/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
   "https://dev.ua/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
   "u-nas-poslidovnist-taka-zakrivajemo-front-v-ukrayini-majemo-mexanizm-vixodu-na-miznarodni-rinki-gotovi-iti-za-popitom-interviu-z-seo-defence-pai",
@@ -1499,10 +1495,13 @@
   "https://techcrunch.com/?p=3201834",
   "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
   "https://www.theverge.com/?p=1059554",
-  "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+  "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+  "tg:aioftheday/5702",
+  "https://t.me/aioftheday/5702",
+  "https://dev.ua/news/u-2026-rotsi-ukraina-zaluchyla-ponad-32-mln-ievro-na-kiberbezpeku-1797863686",
+  "https://dev.ua/news/u-2026-rotsi-ukraina-zaluchyla-ponad-32-mln-ievro-na-kiberbezpeku-1797863686"
  ],
  "recent_titles": [
-  "🎙 ШІ-помічник Claude навчився розмовляти голосом",
   "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі",
   "⚖️ На SpaceXAI подали до суду через чатбот Grok",
   "🤖 ШІ виявив нові способи використання ДНК",
@@ -1521,27 +1520,10 @@
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
   "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
   "🛡 Claude більше не нав'язуватиме нові LLM",
-  "🔗 Google створила інструмент для економії токенів ШІ"
+  "🔗 Google створила інструмент для економії токенів ШІ",
+  "🎬 Нова модель Seedance 2.6 від ByteDance"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5701",
-   "title": "В интернете отменяют Claude",
-   "link": "https://t.me/aioftheday/5701",
-   "summary": "В интернете отменяют Claude\n\nAnthropic объявил, что следующая версия Opus будет отказываться помогать в создании и предобучении новых языковых моделей.\n\nВ компании объясняют это опасениями, что AI начнёт слишком быстро совершенствовать сам себя. На собственные модели Anthropic ограничения, конечно, не распространяются.\n\nВ ответ в X запустили движение #declaude. К отказу от Claude призвали лауреат премии Тьюринга Ян Лекун и основатель Stability AI Эмад Мостак. Решение Anthropic раскритиковали даже в NVIDIA, одном из её инвесторов.\n\nА на GitHub появилась лицензия MIT + NO CLAUDE, которая разрешает свободно использовать, модифицировать и продавать код всем, кроме Anthropic. Репозиторий уже набрал 18 тысяч звёзд.\n\nhttps://github.com/the-shop/mitnc",
-   "date": "2026-12-21T14:45:47+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "tg:aioftheday/5700",
-   "title": "ByteDance выпустил Seedance 2.6",
-   "link": "https://t.me/aioftheday/5700",
-   "summary": "ByteDance выпустил Seedance 2.6\n\nГенерирует видео со звуком длительностью до 30 секунд в нативном 4K, 24 кадра в секунду.\n\nВ один запрос можно загрузить до 50 референсов, включая 30 картинок, 10 видео и 10 аудио.\n\nПолминуты видео в 4K обойдутся примерно в 30 долларов по ценам API.\n\nhttps://ai.byteplus.com/en/activity/seedance2-6",
-   "date": "2026-12-21T14:04:47+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://openai.com/index/voyager",
    "title": "Introducing OpenAI Voyager",
@@ -1645,5 +1627,5 @@
  "urgent_log": [
   "2026-12-21T02:30:33.270782+00:00"
  ],
- "last_regular": "2026-12-21T12:30:30.042661+00:00"
+ "last_regular": "2026-12-21T15:30:29.213039+00:00"
 }
