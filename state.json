@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/droneradar-1796802467",
-  "https://dev.ua/news/droneradar-1796802467",
-  "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
-  "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
-  "https://dev.ua/news/nevidomi-shi-ahenty-1796810013",
-  "https://dev.ua/news/nevidomi-shi-ahenty-1796810013",
-  "https://dev.ua/news/my-khaknuly-rosiiu-fedorov-rozpoviv-u-chomu-ukraina-vzhe-vyperedzhaie-voroha-tekhnolohichno-1796810920",
-  "https://dev.ua/news/my-khaknuly-rosiiu-fedorov-rozpoviv-u-chomu-ukraina-vzhe-vyperedzhaie-voroha-tekhnolohichno-1796810920",
   "https://dev.ua/news/kiberaaka-rf-na-estonskoho-vyrobnyka-droniv-threod-systems-1796811065",
   "https://dev.ua/news/kiberaaka-rf-na-estonskoho-vyrobnyka-droniv-threod-systems-1796811065",
   "https://dev.ua/news/fedorov-1796810603",
@@ -1499,10 +1491,17 @@
   "https://dev.ua/news/skasuvaty-pilhu-z-pdv-dlia-oboronky-1797869113",
   "https://dev.ua/news/skasuvaty-pilhu-z-pdv-dlia-oboronky-1797869113",
   "https://dev.ua/news/eu-ai-tool-1797869265",
-  "https://dev.ua/news/eu-ai-tool-1797869265"
+  "https://dev.ua/news/eu-ai-tool-1797869265",
+  "tg:aioftheday/5703",
+  "https://t.me/aioftheday/5703",
+  "https://techcrunch.com/?p=3201163",
+  "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "https://techcrunch.com/?p=3201927",
+  "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+  "https://dev.ua/news/ihor-fedirko-zavershuie-robotu-vykonavchym-dyrektorom-ukrainskoi-rady-zbroiariv-pislia-dvokh-rokiv-1797870257",
+  "https://dev.ua/news/ihor-fedirko-zavershuie-robotu-vykonavchym-dyrektorom-ukrainskoi-rady-zbroiariv-pislia-dvokh-rokiv-1797870257"
  ],
  "recent_titles": [
-  "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі",
   "⚖️ На SpaceXAI подали до суду через чатбот Grok",
   "🤖 ШІ виявив нові способи використання ДНК",
   "🎤 Meta відкрила доступ до голосової моделі Muse",
@@ -1521,9 +1520,19 @@
   "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
   "🛡 Claude більше не нав'язуватиме нові LLM",
   "🔗 Google створила інструмент для економії токенів ШІ",
-  "🎬 Нова модель Seedance 2.6 від ByteDance"
+  "🎬 Нова модель Seedance 2.6 від ByteDance",
+  "🤖 ШІ-агенти OpenAI намагалися зберегти себе"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5703",
+   "title": "GPT-Ada помогла физикам с двумя задачами, над которыми они бились десятилетиями",
+   "link": "https://t.me/aioftheday/5703",
+   "summary": "GPT-Ada помогла физикам с двумя задачами, над которыми они бились десятилетиями\n\nПервая связана с тем, почему Вселенная расширяется всё быстрее. Ada объединила идеи нескольких поколений учёных и помогла создать самую простую на сегодня модель такого расширения в рамках.\n\nВторая проблема уже больше 50 лет мешает физикам моделировать взаимодействие элементарных частиц на компьютере. В расчётах появляются лишние зеркальные копии частиц, которые искажают результат.\n\nAda доказала, что при низких энергиях их влияние можно устранить. В перспективе это позволит точнее моделировать процессы вроде радиоактивного распада и изучать поведение материи в условиях, которые сложно воспроизвести в лаборатории.\n\nОбе работы пока опубликованы в виде препринтов.\n\nhttps://openai.com/index/gpt-ada-physics/",
+   "date": "2026-12-21T16:50:35+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "tg:itcua/60557",
    "title": "🤖 ШІ-агенти OpenAI відклали роботу заради весілля",
@@ -1661,7 +1670,8 @@
   }
  ],
  "urgent_log": [
-  "2026-12-21T02:30:33.270782+00:00"
+  "2026-12-21T02:30:33.270782+00:00",
+  "2026-12-21T17:00:36.926747+00:00"
  ],
  "last_regular": "2026-12-21T15:30:29.213039+00:00"
 }
