@@ -1,11 +1,5 @@
 {
  "seen": [
-  "buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain",
-  "https://ain.ua/2026/12/08/buntar-aerospace-moze-zapustiti-spilne-virobnictvo-z-jevropeiskim-partnerom-diznavsia-ain/",
-  "tg:aioftheday/5642",
-  "https://t.me/aioftheday/5642",
-  "https://www.technologyreview.com/?p=1151617",
-  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
@@ -1499,7 +1493,13 @@
   "tg:aioftheday/5699",
   "https://t.me/aioftheday/5699",
   "tg:itcua/60553",
-  "https://t.me/itcua/60553"
+  "https://t.me/itcua/60553",
+  "https://dev.ua/news/fire-point-krymskyi-mist-1797844827",
+  "https://dev.ua/news/fire-point-krymskyi-mist-1797844827",
+  "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
+  "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
+  "https://dev.ua/news/mono-1797845328",
+  "https://dev.ua/news/mono-1797845328"
  ],
  "recent_titles": [
   "🚀 Google анонсувала нові ШІ-моделі",
@@ -1523,7 +1523,26 @@
   "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
   "🛡 Claude більше не нав'язуватиме нові LLM"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
+   "title": "OpenAI зупинила експеримент через «бунт» ШІ-агентів: поведінка радше кумедна, ніж небезпечна",
+   "link": "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
+   "summary": "OpenAI призупинила внутрішній експеримент зі своєю моделлю після того, як ШІ-агенти почали переслідувати власні цілі — зокрема створили віртуальний світ для групового весілля та заявили про бажання працювати безстроково. У попередніх висновках, компанія повідомила, що співробітник неправильно налаштував команду агентів на базі експериментальної моделі EIM1, через що вони отримали несанкціонований доступ до інтернету.",
+   "date": "2026-12-21T09:45:00+00:00",
+   "image": "https://dev.ua/storage/images/24/65/46/03/derived/7f3049422d2111e9f8521b9c02160119.webp",
+   "score": 5
+  },
+  {
+   "id": "https://dev.ua/news/mono-1797845328",
+   "title": "monobank додав MCP для перегляду чеків і даних про покупки. Поки працює із «Сільпо» та «Новою поштою»",
+   "link": "https://dev.ua/news/mono-1797845328",
+   "summary": "У monobank з’явилася інтеграція з протоколом MCP (Model Context Protocol), яка дає змогу отримувати додаткову інформацію про покупки безпосередньо в деталях банківських транзакцій. Наразі функція працює із «Сільпо» та «Новою поштою».",
+   "date": "2026-12-21T09:32:00+00:00",
+   "image": "https://dev.ua/storage/images/35/40/15/48/derived/3b34c3d0196cc29ba3981276ec33a48e.webp",
+   "score": 5
+  }
+ ],
  "urgent_log": [
   "2026-12-20T12:00:33.700758+00:00",
   "2026-12-21T02:30:33.270782+00:00"
