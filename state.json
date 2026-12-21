@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/kiberaaka-rf-na-estonskoho-vyrobnyka-droniv-threod-systems-1796811065",
-  "https://dev.ua/news/kiberaaka-rf-na-estonskoho-vyrobnyka-droniv-threod-systems-1796811065",
-  "https://dev.ua/news/fedorov-1796810603",
-  "https://dev.ua/news/fedorov-1796810603",
   "andrii-kirik-ocoliv-coobx-v-ukrayini",
   "https://ain.ua/2026/12/07/andrii-kirik-ocoliv-coobx-v-ukrayini/",
   "https://dev.ua/news/microsoft-zapustyla-khmarnyi-stryminh-gta-vi-na-televizorakh-samsung-smart-tv-1796812504",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3201927",
   "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
   "https://dev.ua/news/ihor-fedirko-zavershuie-robotu-vykonavchym-dyrektorom-ukrainskoi-rady-zbroiariv-pislia-dvokh-rokiv-1797870257",
-  "https://dev.ua/news/ihor-fedirko-zavershuie-robotu-vykonavchym-dyrektorom-ukrainskoi-rady-zbroiariv-pislia-dvokh-rokiv-1797870257"
+  "https://dev.ua/news/ihor-fedirko-zavershuie-robotu-vykonavchym-dyrektorom-ukrainskoi-rady-zbroiariv-pislia-dvokh-rokiv-1797870257",
+  "tg:aioftheday/5704",
+  "https://t.me/aioftheday/5704",
+  "https://dev.ua/news/ukrainska-ekspertka-z-hibrydnykh-zahroz-povidomyla-pro-samohubstvo-13-richnoi-donky-1797871680",
+  "https://dev.ua/news/ukrainska-ekspertka-z-hibrydnykh-zahroz-povidomyla-pro-samohubstvo-13-richnoi-donky-1797871680"
  ],
  "recent_titles": [
   "⚖️ На SpaceXAI подали до суду через чатбот Grok",
@@ -1577,6 +1577,15 @@
    "date": "2026-12-21T05:44:00+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "tg:aioftheday/5704",
+   "title": "Чат-бот DeepSeek станет платным",
+   "link": "https://t.me/aioftheday/5704",
+   "summary": "Чат-бот DeepSeek станет платным\n\nПри этом платную подписку вводить не будут. После исчерпания бесплатного лимита пользователям чат-бота и приложения предложат платить за фактическое использование модели по тарифам API.\n\nВ ноябре DeepSeek уже ввёл лимиты на количество запросов и длину сообщений.\n\nВ следующем году компания планирует выйти на биржу в Шанхае с оценкой в 250 миллиардов долларов.\n\nhttps://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+   "date": "2026-12-21T17:03:31+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/eu-ai-tool-1797869265",
