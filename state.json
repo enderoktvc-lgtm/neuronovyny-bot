@@ -1,9 +1,5 @@
 {
  "seen": [
-  "zastosunok-azovu-4308-zavantazili-blizko-12-tisiac-raziv-ci-planuiut-na-nyomu-zarobliati",
-  "https://ain.ua/2026/12/09/zastosunok-azovu-4308-zavantazili-blizko-12-tisiac-raziv-ci-planuiut-na-nyomu-zarobliati/",
-  "https://techcrunch.com/?p=3196547",
-  "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
   "https://www.theverge.com/?p=1052708",
   "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
   "https://dev.ua/news/shi-vymahaiut-u-kozhnii-chetvertii-vakansii-na-djinni-1796817984",
@@ -1499,7 +1495,11 @@
   "https://www.technologyreview.com/?p=1154381",
   "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
   "https://techcrunch.com/?p=3202041",
-  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
  ],
  "recent_titles": [
   "🎤 Meta відкрила доступ до голосової моделі Muse",
@@ -1530,6 +1530,15 @@
    "link": "https://t.me/aioftheday/5705",
    "summary": "Вышли Opus 5.6 и Sonnet 5.6\n\nOpus тоже научили делать визуализации. Видео в посте собрал он.\n\nВ Anthropic говорят, что кроме значительных улучшений, моделям с запасом настроили защитные механизмы. Позже защиту могут постепенно ослабить. \n\nДали бесплатный сброс и двойные лимиты до 3 января.\n\nhttps://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "date": "2026-12-21T19:52:28+00:00",
+   "image": null,
+   "score": 9
+  },
+  {
+   "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "date": "2026-12-21T00:00:00+00:00",
    "image": null,
    "score": 9
   },
