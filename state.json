@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/softserve-stala-priorytetnym-partnerom-anthropic-1796742054",
-  "https://dev.ua/news/softserve-stala-priorytetnym-partnerom-anthropic-1796742054",
   "pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu",
   "https://ain.ua/2026/12/08/pai-defence-planuje-do-2027-roku-rozgornuti-merezu-sensoriv-dlia-viiavlennia-droniv-maize-vzdovz-usyogo-frontu/",
   "https://techcrunch.com/?p=3196399",
@@ -1499,10 +1497,11 @@
   "https://techcrunch.com/?p=3201818",
   "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
   "https://techcrunch.com/?p=3201732",
-  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+  "https://www.theverge.com/?p=1060034",
+  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
  ],
  "recent_titles": [
-  "⚠️ OpenAI та Anthropic нехтують безпекою заради вигоди",
   "🛡 Google випустив Gemini Titanium для кібербезпеки",
   "🤖 Claude Mythos потайки відновила стерту пам’ять",
   "🚀 Google анонсувала нові ШІ-моделі",
@@ -1521,7 +1520,8 @@
   "💾 Qwen запустили з флешки без операційної системи",
   "🚨 Експерт Google попереджає про неконтрольований ШІ",
   "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
-  "⚔️ ШІ аналізуватиме досвід України для армії Британії"
+  "⚔️ ШІ аналізуватиме досвід України для армії Британії",
+  "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі"
  ],
  "queue": [
   {
@@ -1535,7 +1535,8 @@
   }
  ],
  "urgent_log": [
-  "2026-12-20T12:00:33.700758+00:00"
+  "2026-12-20T12:00:33.700758+00:00",
+  "2026-12-21T02:30:33.270782+00:00"
  ],
  "last_regular": "2026-12-20T12:30:29.049219+00:00"
 }
