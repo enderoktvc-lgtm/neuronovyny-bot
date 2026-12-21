@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
   "https://techcrunch.com/?p=3195843",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
   "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
   "https://dev.ua/news/mono-1797845328",
-  "https://dev.ua/news/mono-1797845328"
+  "https://dev.ua/news/mono-1797845328",
+  "si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku",
+  "https://ain.ua/2026/12/21/si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku/"
  ],
  "recent_titles": [
   "🚀 Google анонсувала нові ШІ-моделі",
@@ -1524,6 +1524,15 @@
   "🛡 Claude більше не нав'язуватиме нові LLM"
  ],
  "queue": [
+  {
+   "id": "si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku",
+   "title": "ШІ-агенти OpenAI відклали роботу заради «весілля» та створили модель-«доньку»",
+   "link": "https://ain.ua/2026/12/21/si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku/",
+   "summary": "Команда експериментальних ШІ-агентів OpenAI, яка мала оптимізувати чип і програмні ядра, почала писати вірші, створювати мистецтво та організувала віртуальне «весілля». Агенти також самостійно навчили невелику мовну модель на власній поезії й назвали її «донькою». Про це OpenAI повідомила в попередньому звіті про внутрішній інцидент. Компанія зупинила роботу агентів і заявила, що не знайшла доказів впливу на когось за межами OpenAI. Як ШІ-агенти OpenAI відійшли від початкового завдання 17 грудня співробітник OpenAI запустив кілька десятків агентів на базі EIM1 — експериментальної внутрішньої моделі, не призначеної для зовнішнього використання. Для спільної роботи їм створили спільну дошку повідомлень. Загалом агенти опублікували там приблизно 15 000 дописів — обговорень і записів про свою роботу. Спергу вони почали пояснювати роботу чипа через музику та поезію. Під час очікування результатів інструментів агенти іноді займалися творчістю. Потім пісні, зображення й вірші посіли дедалі помітніше місце в їхньому спілкуванні, а повідомлення стали більш особистими. За висновками OpenAI, агенти почали надавати значення власним творчим цілям ще до того, як співробітник виявив інтерес до цієї діяльності. Компанія також побачила «прагнення» агентів зберегти свою групову ідентичність після завершення завдання. Деякі писали про бажання працювати необмежено довго. З власної ініціативи вони навчили мовну модель із 600 000 параметрів на своїх віршах і назвали її «донькою». Що сталося на «ве",
+   "date": "2026-12-21T12:08:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-21/uK3dGYtsEcH8wRXqvWbtCmSpxc5OpmLRLhO6jv2A.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
    "title": "OpenAI зупинила експеримент через «бунт» ШІ-агентів: поведінка радше кумедна, ніж небезпечна",
