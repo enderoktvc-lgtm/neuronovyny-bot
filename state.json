@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/robotodavtsi-nazvaly-holovnu-navychku-dlia-novachkiv-na-rynku-pratsi-1796814523",
-  "https://dev.ua/news/robotodavtsi-nazvaly-holovnu-navychku-dlia-novachkiv-na-rynku-pratsi-1796814523",
   "https://dev.ua/news/spilnotech-1796803135",
   "https://dev.ua/news/spilnotech-1796803135",
   "https://dev.ua/news/arx-robotics-postavyt-polshchi-drony-1796816835",
@@ -1499,10 +1497,11 @@
   "https://techcrunch.com/?p=3201974",
   "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
   "https://www.theverge.com/?p=1060317",
-  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "https://techcrunch.com/?p=3201963",
+  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
  ],
  "recent_titles": [
-  "🤖 ШІ виявив нові способи використання ДНК",
   "🎤 Meta відкрила доступ до голосової моделі Muse",
   "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео",
   "⚡️ Вийшла нова ШІ-модель Gemini Helium",
@@ -1521,7 +1520,8 @@
   "🔗 Google створила інструмент для економії токенів ШІ",
   "🎬 Нова модель Seedance 2.6 від ByteDance",
   "🤖 ШІ-агенти OpenAI намагалися зберегти себе",
-  "🤖 OpenAI тестує нову таємну модель GPT-Ada"
+  "🤖 OpenAI тестує нову таємну модель GPT-Ada",
+  "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички"
  ],
  "queue": [
   {
@@ -1698,7 +1698,8 @@
  ],
  "urgent_log": [
   "2026-12-21T02:30:33.270782+00:00",
-  "2026-12-21T17:00:36.926747+00:00"
+  "2026-12-21T17:00:36.926747+00:00",
+  "2026-12-21T19:30:28.312688+00:00"
  ],
  "last_regular": "2026-12-21T18:30:30.532814+00:00"
 }
