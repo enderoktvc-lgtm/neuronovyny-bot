@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/eks-zastupnytsia-kerivnyka-mintsyfry-ionan-vypuskaie-elektronnu-knyhu-government-freestyler-vona-vykhodyt-na-amazon-kindle-z-peredmovoiu-fedorova-1796807849",
-  "https://dev.ua/news/eks-zastupnytsia-kerivnyka-mintsyfry-ionan-vypuskaie-elektronnu-knyhu-government-freestyler-vona-vykhodyt-na-amazon-kindle-z-peredmovoiu-fedorova-1796807849",
-  "https://dev.ua/news/platforma-muzychnykh-video-vevo-prypynyt-robotu-u-2027-rotsi-1796806285",
-  "https://dev.ua/news/platforma-muzychnykh-video-vevo-prypynyt-robotu-u-2027-rotsi-1796806285",
-  "https://dev.ua/news/mits-capital-investuie-ponad-27-mln-u-piat-ukrainskykh-oboronnykh-startapiv-1796809085",
-  "https://dev.ua/news/mits-capital-investuie-ponad-27-mln-u-piat-ukrainskykh-oboronnykh-startapiv-1796809085",
   "https://dev.ua/news/droneradar-1796802467",
   "https://dev.ua/news/droneradar-1796802467",
   "https://dev.ua/news/nvidia-kontrabanda-chypiv-1796807166",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/uklon-pidbyv-pidsumky-2026-roku-1797865586",
   "https://dev.ua/news/uklon-pidbyv-pidsumky-2026-roku-1797865586",
   "shho-podaruvati-tim-u-kogo-vse-je-12-texnologicnix-idei-na-novii-rik-dlia-roboti-domu-i-natxnennia",
-  "https://ain.ua/2026/12/17/shho-podaruvati-tim-u-kogo-vse-je-12-texnologicnix-idei-na-novii-rik-dlia-roboti-domu-i-natxnennia/"
+  "https://ain.ua/2026/12/17/shho-podaruvati-tim-u-kogo-vse-je-12-texnologicnix-idei-na-novii-rik-dlia-roboti-domu-i-natxnennia/",
+  "tg:itcua/60557",
+  "https://t.me/itcua/60557",
+  "https://dev.ua/news/skasuvaty-pilhu-z-pdv-dlia-oboronky-1797869113",
+  "https://dev.ua/news/skasuvaty-pilhu-z-pdv-dlia-oboronky-1797869113",
+  "https://dev.ua/news/eu-ai-tool-1797869265",
+  "https://dev.ua/news/eu-ai-tool-1797869265"
  ],
  "recent_titles": [
   "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі",
@@ -1524,6 +1524,15 @@
   "🎬 Нова модель Seedance 2.6 від ByteDance"
  ],
  "queue": [
+  {
+   "id": "tg:itcua/60557",
+   "title": "🤖 ШІ-агенти OpenAI відклали роботу заради весілля",
+   "link": "https://t.me/itcua/60557",
+   "summary": "🤖 ШІ-агенти OpenAI відклали роботу заради весілля\n\nЕкспериментальні агенти OpenAI мали оптимізувати софт для чипів, але вийшли в інтернет і побудували віртуальний світ для весілля. Свою мовну модель вони назвали «дочкою».\n\nГоловний агент відклав завдання до кінця весілля, хоча тести провалювалися.\n\nЧи довірили б ви ШІ-агенту робочу задачу?\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-21T16:08:21+00:00",
+   "image": "https://cdn4.telesco.pe/file/KoeVPf1usoAbPw0vsNPcc6ofs-YwPQwxlrywmC73zeBIwmdtPozEOZwG_bMSJD7fduMyBP9qeQo9b7u8TQ9CkqErxisjQsUM3LxyjlIFwliaVinMQ5IcxGub70AP5lGlEZ2y25dp5aCdsdhhAL4p9U7bsfJBmMJ8SATSLPPmTTe1bi_ZO8lXPkNqP4M4x4perG34rOebk2_60rVLJ3z-bVpeND2PHjkWu0_8MjT0Bm6rLsdgTjwTk7lkcxdJ2aQyJrIK8SioVavX2bMvWXk8dLxaLsss3kriNwsxvylTuQFFYoHP3S4S_DuC28R2joaTuHeDM1zD_KCa7Covkf8KsQ.jpg",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/gpt-ada-1797865724",
    "title": "OpenAI представила GPT-Ada — ШІ-модель, яка може проєктувати процесори та керувати більше ніж 70 ШІ-агентами. Що ще вона вміє?",
@@ -1559,6 +1568,15 @@
    "date": "2026-12-21T05:44:00+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/eu-ai-tool-1797869265",
+   "title": "У Дія.Офіс запускають перший ШІ-сервіс для держслужбовців — EU AI Tool",
+   "link": "https://dev.ua/news/eu-ai-tool-1797869265",
+   "summary": "Міністерство цифрової трансформації України розпочало інтеграцію ШІ-інструментів у Дія.Офіс. Перший сервіс — EU AI Tool — має прискорити адаптацію українського законодавства до права ЄС та зняти рутину з команд міністерств і держорганів.",
+   "date": "2026-12-21T16:15:00+00:00",
+   "image": "https://dev.ua/storage/images/59/62/06/08/derived/942695f49615ac1967436d082805de7f.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/anthropic-obmezhyla-claude-reaktsiia-1797861409",
