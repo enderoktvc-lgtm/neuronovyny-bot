@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3196300",
-  "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
   "https://techcrunch.com/?p=3196361",
   "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
   "https://dev.ua/news/teamviewer-krytychna-vrazlyvist-1796746168",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/drony-politsii-1797837553",
   "https://dev.ua/news/drony-politsii-1797837553",
   "https://dev.ua/news/muza-ai-1797831765",
-  "https://dev.ua/news/muza-ai-1797831765"
+  "https://dev.ua/news/muza-ai-1797831765",
+  "https://dev.ua/news/claude-bilshe-ne-dopomahatyme-navchaty-novi-llm-anthropic-poboiuietsia-shcho-shi-pryskoryt-stvorennia-modelei-iaki-liudy-ne-zmozhut-kontroliuvaty-1797829941",
+  "https://dev.ua/news/claude-bilshe-ne-dopomahatyme-navchaty-novi-llm-anthropic-poboiuietsia-shcho-shi-pryskoryt-stvorennia-modelei-iaki-liudy-ne-zmozhut-kontroliuvaty-1797829941"
  ],
  "recent_titles": [
   "🤖 Claude Mythos потайки відновила стерту пам’ять",
@@ -1523,7 +1523,17 @@
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
   "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://dev.ua/news/claude-bilshe-ne-dopomahatyme-navchaty-novi-llm-anthropic-poboiuietsia-shcho-shi-pryskoryt-stvorennia-modelei-iaki-liudy-ne-zmozhut-kontroliuvaty-1797829941",
+   "title": "Claude більше не допомагатиме навчати нові LLM. Anthropic побоюється, що ШІ прискорить створення моделей, які люди не зможуть контролювати",
+   "link": "https://dev.ua/news/claude-bilshe-ne-dopomahatyme-navchaty-novi-llm-anthropic-poboiuietsia-shcho-shi-pryskoryt-stvorennia-modelei-iaki-liudy-ne-zmozhut-kontroliuvaty-1797829941",
+   "summary": "Anthropic посилює обмеження на використання Claude для досліджень у сфері штучного інтелекту. Починаючи з наступної моделі Opus, чатбот блокуватиме частину запитів, пов’язаних зі створенням і навчанням великих мовних моделей (LLM). У компанії побоюються, що ШІ може прискорити розробку ще потужніших моделей, поширення яких люди вже не зможуть контролювати. Водночас внутрішні дослідницькі моделі Anthropic цих обмежень не матимуть.",
+   "date": "2026-12-21T07:46:00+00:00",
+   "image": "https://dev.ua/storage/images/19/09/06/04/derived/8d3df2aa98e7a195abe4d51a00165c5f.webp",
+   "score": 8
+  }
+ ],
  "urgent_log": [
   "2026-12-20T12:00:33.700758+00:00",
   "2026-12-21T02:30:33.270782+00:00"
