@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
-  "https://dev.ua/news/ukrainets-stvoryv-brauzernu-stantsiiu-keruvannia-dlia-symuliatsii-drona-1796803967",
-  "u-nas-poslidovnist-taka-zakrivajemo-front-v-ukrayini-majemo-mexanizm-vixodu-na-miznarodni-rinki-gotovi-iti-za-popitom-interviu-z-seo-defence-pai",
-  "https://ain.ua/2026/12/08/u-nas-poslidovnist-taka-zakrivajemo-front-v-ukrayini-majemo-mexanizm-vixodu-na-miznarodni-rinki-gotovi-iti-za-popitom-interviu-z-seo-defence-pai/",
-  "tg:aioftheday/5644",
-  "https://t.me/aioftheday/5644",
-  "https://dev.ua/news/u-spotify-zvilnennia-1796807676",
-  "https://dev.ua/news/u-spotify-zvilnennia-1796807676",
   "https://dev.ua/news/eks-zastupnytsia-kerivnyka-mintsyfry-ionan-vypuskaie-elektronnu-knyhu-government-freestyler-vona-vykhodyt-na-amazon-kindle-z-peredmovoiu-fedorova-1796807849",
   "https://dev.ua/news/eks-zastupnytsia-kerivnyka-mintsyfry-ionan-vypuskaie-elektronnu-knyhu-government-freestyler-vona-vykhodyt-na-amazon-kindle-z-peredmovoiu-fedorova-1796807849",
   "https://dev.ua/news/platforma-muzychnykh-video-vevo-prypynyt-robotu-u-2027-rotsi-1796806285",
@@ -1499,7 +1491,15 @@
   "tg:aioftheday/5702",
   "https://t.me/aioftheday/5702",
   "https://dev.ua/news/u-2026-rotsi-ukraina-zaluchyla-ponad-32-mln-ievro-na-kiberbezpeku-1797863686",
-  "https://dev.ua/news/u-2026-rotsi-ukraina-zaluchyla-ponad-32-mln-ievro-na-kiberbezpeku-1797863686"
+  "https://dev.ua/news/u-2026-rotsi-ukraina-zaluchyla-ponad-32-mln-ievro-na-kiberbezpeku-1797863686",
+  "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
+  "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
+  "https://dev.ua/news/gpt-ada-1797865724",
+  "https://dev.ua/news/gpt-ada-1797865724",
+  "https://dev.ua/news/uklon-pidbyv-pidsumky-2026-roku-1797865586",
+  "https://dev.ua/news/uklon-pidbyv-pidsumky-2026-roku-1797865586",
+  "shho-podaruvati-tim-u-kogo-vse-je-12-texnologicnix-idei-na-novii-rik-dlia-roboti-domu-i-natxnennia",
+  "https://ain.ua/2026/12/17/shho-podaruvati-tim-u-kogo-vse-je-12-texnologicnix-idei-na-novii-rik-dlia-roboti-domu-i-natxnennia/"
  ],
  "recent_titles": [
   "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі",
@@ -1524,6 +1524,15 @@
   "🎬 Нова модель Seedance 2.6 від ByteDance"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/gpt-ada-1797865724",
+   "title": "OpenAI представила GPT-Ada — ШІ-модель, яка може проєктувати процесори та керувати більше ніж 70 ШІ-агентами. Що ще вона вміє?",
+   "link": "https://dev.ua/news/gpt-ada-1797865724",
+   "summary": "OpenAI представила нову ШІ-модель GPT-Ada, яка краще справляється зі складними інженерними завданнями, може координувати роботу десятків ШІ-агентів одночасно, створювати тривимірні світи та навіть керувати роботами. Першими доступ до моделі отримають окремі компанії та дослідницькі організації в межах нової програми Voyager. Утім, згодом OpenAI планує інтегрувати значну частину можливостей новинки у свої загальнодоступні моделі.",
+   "date": "2026-12-21T15:39:00+00:00",
+   "image": "https://dev.ua/storage/images/40/17/28/28/derived/b955f3c296abd55f99418fb8af60bff5.webp",
+   "score": 8
+  },
   {
    "id": "https://openai.com/index/voyager",
    "title": "Introducing OpenAI Voyager",
@@ -1577,6 +1586,15 @@
    "date": "2026-12-21T10:28:00+00:00",
    "image": "https://dev.ua/storage/images/13/52/58/28/derived/285543323e3564653e26854b51ced0c1.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
+   "title": "Epic Games заборонила навчати ШІ-моделі на своїх іграх — попри «all in» на штучний інтелект",
+   "link": "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
+   "summary": "Epic Games оновила умови використання та прямо заборонила використовувати свої ігри й контент як навчальні дані для генеративного ШІ. Рішення контрастує з публічною про-ШІ позицією компанії — від експериментів із vibe-coded лаунчером до заяв керівництва про повний розворот у бік автоматизації.",
+   "date": "2026-12-21T15:58:00+00:00",
+   "image": "https://dev.ua/storage/images/52/87/98/93/derived/82b0714799105248856d8ef780954b08.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
