@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1052360",
-  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-  "https://techcrunch.com/?p=3196616",
-  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-  "https://techcrunch.com/?p=3196011",
-  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
   "tg:aioftheday/5643",
   "https://t.me/aioftheday/5643",
   "https://dev.ua/news/dotmail-1796795939",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/ihrovyi-pk-iz-kondytsionera-1797856504",
   "https://dev.ua/news/ihrovyi-pk-iz-kondytsionera-1797856504",
   "udari-po-npz-viiskovix-aerodromax-permskomu-poroxovomu-zavodu-ta-rostvertolu-ataki-po-rf-14-20-grudnia",
-  "https://ain.ua/2026/12/21/udari-po-npz-viiskovix-aerodromax-permskomu-poroxovomu-zavodu-ta-rostvertolu-ataki-po-rf-14-20-grudnia/"
+  "https://ain.ua/2026/12/21/udari-po-npz-viiskovix-aerodromax-permskomu-poroxovomu-zavodu-ta-rostvertolu-ataki-po-rf-14-20-grudnia/",
+  "https://dev.ua/news/fatieiev-1797859945",
+  "https://dev.ua/news/fatieiev-1797859945",
+  "https://dev.ua/news/shi-peretvoriuie-rozrobku-pz-na-fabrychnu-pratsiu-1797858510",
+  "https://dev.ua/news/shi-peretvoriuie-rozrobku-pz-na-fabrychnu-pratsiu-1797858510",
+  "igor-fedirko-zalisaje-posadu-vikonavcogo-direktora-ukrayinskoyi-radi-zbroiariv",
+  "https://ain.ua/2026/12/21/igor-fedirko-zalisaje-posadu-vikonavcogo-direktora-ukrayinskoyi-radi-zbroiariv/"
  ],
  "recent_titles": [
   "🎙 ШІ-помічник Claude навчився розмовляти голосом",
@@ -1524,6 +1524,15 @@
   "🔗 Google створила інструмент для економії токенів ШІ"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/shi-peretvoriuie-rozrobku-pz-na-fabrychnu-pratsiu-1797858510",
+   "title": "ШІ перетворює розробку ПЗ на «фабричну працю»: в ІТ-індустрії розгортається суперечка",
+   "link": "https://dev.ua/news/shi-peretvoriuie-rozrobku-pz-na-fabrychnu-pratsiu-1797858510",
+   "summary": "В ІТ-індустрії набирає обертів дискусія навколо концепції «програмних фабрик» (software factories), де значну частину коду генерує ШІ, а люди проєктують, запускають і підтримують цифрові конвеєри. Цей підхід викликає спротив у частини інженерів, які звикли до автономності та творчої свободи.",
+   "date": "2026-12-21T13:30:00+00:00",
+   "image": "https://dev.ua/storage/images/29/05/14/81/derived/ea260932d580223c26e282fef88eec43.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/podatok-na-google-1797848178",
    "title": "«Податок на Google» приніс Україні 18,1 млрд грн. У топі — OpenAI та Anthropic",
