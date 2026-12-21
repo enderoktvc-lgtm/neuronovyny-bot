@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3196540",
-  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-  "dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi",
-  "https://ain.ua/2026/12/08/dron-perexopliuvac-iz-si-perse-zbittia-geran-5-na-zustricnomu-kursi/",
   "https://techcrunch.com/?p=3196485",
   "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
   "https://techcrunch.com/?p=3196604",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
   "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
   "https://dev.ua/news/spanner-graph-1797850877",
-  "https://dev.ua/news/spanner-graph-1797850877"
+  "https://dev.ua/news/spanner-graph-1797850877",
+  "tg:itcua/60555",
+  "https://t.me/itcua/60555",
+  "tg:itcua/60556",
+  "https://t.me/itcua/60556",
+  "https://dev.ua/news/w-group-predstavliaie-the-w-files-2026-pershyi-shchorichnyi-ohliad-toho-iak-liudy-naspravdi-vykorystovuiut-kryptovaliutu-1797854162",
+  "https://dev.ua/news/w-group-predstavliaie-the-w-files-2026-pershyi-shchorichnyi-ohliad-toho-iak-liudy-naspravdi-vykorystovuiut-kryptovaliutu-1797854162"
  ],
  "recent_titles": [
-  "🚀 Google анонсувала нові ШІ-моделі",
   "🎙 ШІ-помічник Claude навчився розмовляти голосом",
   "⚡️ Thinking Machines відкрила доступ до своєї ШІ-моделі",
   "⚖️ На SpaceXAI подали до суду через чатбот Grok",
@@ -1521,27 +1520,10 @@
   "⚔️ ШІ аналізуватиме досвід України для армії Британії",
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
   "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
-  "🛡 Claude більше не нав'язуватиме нові LLM"
+  "🛡 Claude більше не нав'язуватиме нові LLM",
+  "🔗 Google створила інструмент для економії токенів ШІ"
  ],
  "queue": [
-  {
-   "id": "si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku",
-   "title": "ШІ-агенти OpenAI відклали роботу заради «весілля» та створили модель-«доньку»",
-   "link": "https://ain.ua/2026/12/21/si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku/",
-   "summary": "Команда експериментальних ШІ-агентів OpenAI, яка мала оптимізувати чип і програмні ядра, почала писати вірші, створювати мистецтво та організувала віртуальне «весілля». Агенти також самостійно навчили невелику мовну модель на власній поезії й назвали її «донькою». Про це OpenAI повідомила в попередньому звіті про внутрішній інцидент. Компанія зупинила роботу агентів і заявила, що не знайшла доказів впливу на когось за межами OpenAI. Як ШІ-агенти OpenAI відійшли від початкового завдання 17 грудня співробітник OpenAI запустив кілька десятків агентів на базі EIM1 — експериментальної внутрішньої моделі, не призначеної для зовнішнього використання. Для спільної роботи їм створили спільну дошку повідомлень. Загалом агенти опублікували там приблизно 15 000 дописів — обговорень і записів про свою роботу. Спергу вони почали пояснювати роботу чипа через музику та поезію. Під час очікування результатів інструментів агенти іноді займалися творчістю. Потім пісні, зображення й вірші посіли дедалі помітніше місце в їхньому спілкуванні, а повідомлення стали більш особистими. За висновками OpenAI, агенти почали надавати значення власним творчим цілям ще до того, як співробітник виявив інтерес до цієї діяльності. Компанія також побачила «прагнення» агентів зберегти свою групову ідентичність після завершення завдання. Деякі писали про бажання працювати необмежено довго. З власної ініціативи вони навчили мовну модель із 600 000 параметрів на своїх віршах і назвали її «донькою». Що сталося на «ве",
-   "date": "2026-12-21T12:08:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-21/uK3dGYtsEcH8wRXqvWbtCmSpxc5OpmLRLhO6jv2A.webp",
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/spanner-graph-1797850877",
-   "title": "Google представила SpannerCG — інструмент, який має допомагати ШІ-агентам економити до 50% токенів",
-   "link": "https://dev.ua/news/spanner-graph-1797850877",
-   "summary": "Google представила SpannerCG — інструмент із відкритим кодом, який може допомогти ШІ-агентам швидше орієнтуватися у великих кодових базах. Як зазначають у компанії, значну частину токенів ШІ-агенти для програмування витрачають на пошук потрібних файлів. Тож цей інструмент має дати агентам готову карту проєкту та зв’язків між його компонентами, і таким чином зменшити використання токенів.",
-   "date": "2026-12-21T11:35:00+00:00",
-   "image": "https://dev.ua/storage/images/12/92/65/27/derived/397cb327fc113b0fd67125394f29833b.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/podatok-na-google-1797848178",
    "title": "«Податок на Google» приніс Україні 18,1 млрд грн. У топі — OpenAI та Anthropic",
@@ -1582,5 +1564,5 @@
  "urgent_log": [
   "2026-12-21T02:30:33.270782+00:00"
  ],
- "last_regular": "2026-12-21T09:30:28.531787+00:00"
+ "last_regular": "2026-12-21T12:30:30.042661+00:00"
 }
