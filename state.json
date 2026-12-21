@@ -1,7 +1,5 @@
 {
  "seen": [
-  "andrii-kirik-ocoliv-coobx-v-ukrayini",
-  "https://ain.ua/2026/12/07/andrii-kirik-ocoliv-coobx-v-ukrayini/",
   "https://dev.ua/news/microsoft-zapustyla-khmarnyi-stryminh-gta-vi-na-televizorakh-samsung-smart-tv-1796812504",
   "https://dev.ua/news/microsoft-zapustyla-khmarnyi-stryminh-gta-vi-na-televizorakh-samsung-smart-tv-1796812504",
   "claude-vid-dopomig-viiaviti-novu-karlikovu-planetu",
@@ -1499,7 +1497,9 @@
   "tg:aioftheday/5704",
   "https://t.me/aioftheday/5704",
   "https://dev.ua/news/ukrainska-ekspertka-z-hibrydnykh-zahroz-povidomyla-pro-samohubstvo-13-richnoi-donky-1797871680",
-  "https://dev.ua/news/ukrainska-ekspertka-z-hibrydnykh-zahroz-povidomyla-pro-samohubstvo-13-richnoi-donky-1797871680"
+  "https://dev.ua/news/ukrainska-ekspertka-z-hibrydnykh-zahroz-povidomyla-pro-samohubstvo-13-richnoi-donky-1797871680",
+  "https://techcrunch.com/?p=3201973",
+  "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
  ],
  "recent_titles": [
   "⚖️ На SpaceXAI подали до суду через чатбот Grok",
@@ -1640,6 +1640,15 @@
    "date": "2026-12-21T11:52:00+00:00",
    "image": "https://dev.ua/storage/images/28/62/84/86/derived/4e46fa43007a54e58537abff8791f8fc.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3201973",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "date": "2026-12-21T17:42:29+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3201831",
