@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/microsoft-zapustyla-khmarnyi-stryminh-gta-vi-na-televizorakh-samsung-smart-tv-1796812504",
-  "https://dev.ua/news/microsoft-zapustyla-khmarnyi-stryminh-gta-vi-na-televizorakh-samsung-smart-tv-1796812504",
-  "claude-vid-dopomig-viiaviti-novu-karlikovu-planetu",
-  "https://ain.ua/2026/12/09/claude-vid-dopomig-viiaviti-novu-karlikovu-planetu/",
   "https://dev.ua/news/rf-kupuie-kytaiskykh-hlbyokovodnykh-robotiv-1796813455",
   "https://dev.ua/news/rf-kupuie-kytaiskykh-hlbyokovodnykh-robotiv-1796813455",
   "https://dev.ua/news/robotodavtsi-nazvaly-holovnu-navychku-dlia-novachkiv-na-rynku-pratsi-1796814523",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/ukrainska-ekspertka-z-hibrydnykh-zahroz-povidomyla-pro-samohubstvo-13-richnoi-donky-1797871680",
   "https://dev.ua/news/ukrainska-ekspertka-z-hibrydnykh-zahroz-povidomyla-pro-samohubstvo-13-richnoi-donky-1797871680",
   "https://techcrunch.com/?p=3201973",
-  "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+  "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+  "https://techcrunch.com/?p=3202001",
+  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "https://techcrunch.com/?p=3201974",
+  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
  ],
  "recent_titles": [
-  "⚖️ На SpaceXAI подали до суду через чатбот Grok",
   "🤖 ШІ виявив нові способи використання ДНК",
   "🎤 Meta відкрила доступ до голосової моделі Muse",
   "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео",
@@ -1521,7 +1520,8 @@
   "🛡 Claude більше не нав'язуватиме нові LLM",
   "🔗 Google створила інструмент для економії токенів ШІ",
   "🎬 Нова модель Seedance 2.6 від ByteDance",
-  "🤖 ШІ-агенти OpenAI намагалися зберегти себе"
+  "🤖 ШІ-агенти OpenAI намагалися зберегти себе",
+  "🤖 OpenAI тестує нову таємну модель GPT-Ada"
  ],
  "queue": [
   {
@@ -1577,6 +1577,15 @@
    "date": "2026-12-21T05:44:00+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3202001",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "date": "2026-12-21T18:13:37+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "tg:aioftheday/5704",
@@ -1691,5 +1700,5 @@
   "2026-12-21T02:30:33.270782+00:00",
   "2026-12-21T17:00:36.926747+00:00"
  ],
- "last_regular": "2026-12-21T15:30:29.213039+00:00"
+ "last_regular": "2026-12-21T18:30:30.532814+00:00"
 }
