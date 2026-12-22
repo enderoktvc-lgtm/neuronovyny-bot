@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3196813",
-  "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
   "https://dev.ua/news/robolab-1796826489",
   "https://dev.ua/news/robolab-1796826489",
   "https://dev.ua/news/trekinh-shvydkosti-futbolistiv-tempo-metrics-zhytomyorskykh-studentiv-1796825066",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/olimpiady-z-shi-kolomyia-1797932038",
   "https://dev.ua/news/olimpiady-z-shi-kolomyia-1797932038",
   "nato-peredalo-rumuniyi-rebi-i-perexopliuvaci-dlia-protidiyi-rosiiskim-dronam",
-  "https://ain.ua/2026/12/22/nato-peredalo-rumuniyi-rebi-i-perexopliuvaci-dlia-protidiyi-rosiiskim-dronam/"
+  "https://ain.ua/2026/12/22/nato-peredalo-rumuniyi-rebi-i-perexopliuvaci-dlia-protidiyi-rosiiskim-dronam/",
+  "https://www.technologyreview.com/?p=1151371",
+  "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
  ],
  "recent_titles": [
   "⚡️ Вийшла нова ШІ-модель Gemini Helium",
@@ -1597,15 +1597,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/podatok-na-google-1797848178",
-   "title": "«Податок на Google» приніс Україні 18,1 млрд грн. У топі — OpenAI та Anthropic",
-   "link": "https://dev.ua/news/podatok-na-google-1797848178",
-   "summary": "Розробники ChatGPT та Claude опинилися серед найбільших платників «податку на Google» в Україні нарівні з Apple, Meta, Valve та Netflix. Загалом за 11 місяців 2026-го року надходження від цього податку зросли приблизно на 27% порівняно з аналогічним періодом торік.",
-   "date": "2026-12-21T10:28:00+00:00",
-   "image": "https://dev.ua/storage/images/13/52/58/28/derived/285543323e3564653e26854b51ced0c1.webp",
-   "score": 7
-  },
-  {
    "id": "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
    "title": "Epic Games заборонила навчати ШІ-моделі на своїх іграх — попри «all in» на штучний інтелект",
    "link": "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
@@ -1622,6 +1613,15 @@
    "date": "2026-12-21T11:52:00+00:00",
    "image": "https://dev.ua/storage/images/28/62/84/86/derived/4e46fa43007a54e58537abff8791f8fc.webp",
    "score": 6
+  },
+  {
+   "id": "https://www.technologyreview.com/?p=1151371",
+   "title": "AI in science: 5 existential questions, answered",
+   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries. Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. But every headline about a grand math challenge solved or a predictive model made more precise also anticipates a time when machines have advanced so far that even the smartest human beings can’t hope to keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” As for top-shelf research? “AIs are not there yet,” says Ross King, the Cambridge University professor who created Adam. “They don’t understand the big picture well enough. Not yet.” But he’s paving the way. King co-organizes the Nobel Turing Challenge , an effort to program an AI that could produce science at the level of a Nobel laureate. The idea had an initial target date of 2050. King now predicts that Nobel Turing will be solved before 2040. A (human) generation may separate us from that future. But the shifts are already underway, and they’re rai",
+   "date": "2026-12-22T10:00:00+00:00",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/pershokursnyky-elektroenerhiia-1797927486",
