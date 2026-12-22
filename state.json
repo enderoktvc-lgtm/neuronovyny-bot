@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-  "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-  "https://techcrunch.com/?p=3197301",
-  "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-  "https://techcrunch.com/?p=3197286",
-  "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
   "https://openai.com/index/violence-interventions-in-chatgpt",
   "https://openai.com/index/violence-interventions-in-chatgpt",
   "https://techcrunch.com/?p=3197200",
@@ -1499,7 +1493,13 @@
   "https://techcrunch.com/?p=3202466",
   "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
   "https://dev.ua/news/u-kyievi-zatrymaly-dvokh-retsydyvistiv-pid-chas-sproby-pohrabuvaty-kvartyru-aitivtsia-1797944644",
-  "https://dev.ua/news/u-kyievi-zatrymaly-dvokh-retsydyvistiv-pid-chas-sproby-pohrabuvaty-kvartyru-aitivtsia-1797944644"
+  "https://dev.ua/news/u-kyievi-zatrymaly-dvokh-retsydyvistiv-pid-chas-sproby-pohrabuvaty-kvartyru-aitivtsia-1797944644",
+  "https://dev.ua/news/modder-perenis-6x-fsr-4-multi-frame-generation-na-try-pokolinnia-radeon-ranishe-za-amd-1797947202",
+  "https://dev.ua/news/modder-perenis-6x-fsr-4-multi-frame-generation-na-try-pokolinnia-radeon-ranishe-za-amd-1797947202",
+  "https://dev.ua/news/zaluzhnyi-durov-1797946970",
+  "https://dev.ua/news/zaluzhnyi-durov-1797946970",
+  "ocinka-quantum-systems-siagnula-11-mlrd-pid-cas-rozsirennia-raundu-series-d",
+  "https://ain.ua/2026/12/22/ocinka-quantum-systems-siagnula-11-mlrd-pid-cas-rozsirennia-raundu-series-d/"
  ],
  "recent_titles": [
   "🎙 OpenAI представила Skydive для керування ПК голосом",
@@ -1585,15 +1585,6 @@
    "summary": "Міністерство цифрової трансформації України розпочало інтеграцію ШІ-інструментів у Дія.Офіс. Перший сервіс — EU AI Tool — має прискорити адаптацію українського законодавства до права ЄС та зняти рутину з команд міністерств і держорганів.",
    "date": "2026-12-21T16:15:00+00:00",
    "image": "https://dev.ua/storage/images/59/62/06/08/derived/942695f49615ac1967436d082805de7f.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/anthropic-obmezhyla-claude-reaktsiia-1797861409",
-   "title": "Nvidia та Hugging Face розкритикували Anthropic за обмеження можливостей Claude, а розробники створили ліцензію «MIT без Anthropic»",
-   "link": "https://dev.ua/news/anthropic-obmezhyla-claude-reaktsiia-1797861409",
-   "summary": "Рішення Anthropic обмежити використання Claude для навчання нових ШІ-моделей викликало хвилю обурення у технологічній спільноті. Компанію звинувачують у спробі обмежити конкуренцію. До того ж, на GitHub уже з’явилася програмна ліцензія, яка дозволяє використовувати код будь-кому, окрім Anthropic.",
-   "date": "2026-12-21T14:22:00+00:00",
-   "image": "https://dev.ua/storage/images/43/34/21/24/derived/c951c074a379dd48ba7d90db8ac7ed60.webp",
    "score": 7
   },
   {
@@ -1702,15 +1693,6 @@
    "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
    "date": "2026-12-21T14:52:36+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/mcp-server-dlia-olxua-1797860895",
-   "title": "Українець виклав відкритий MCP-сервер для OLX.ua: можна шукати оголошення й моніторити їх через ШІ-агентів",
-   "link": "https://dev.ua/news/mcp-server-dlia-olxua-1797860895",
-   "summary": "Користувач Reddit під ніком Dunge0nMaster_ розповів про власний відкритий проєкт olx-ua-mcp на GitHub — MCP-сервер для OLX.ua. Розробник зробив інструмент для власних потреб, але вирішив поділитися ним для сценаріїв автоматизації.",
-   "date": "2026-12-21T14:18:00+00:00",
-   "image": "https://dev.ua/storage/images/48/39/35/12/derived/03f8a2a48fe03d8be24b86c3f9928188.webp",
    "score": 5
   }
  ],
