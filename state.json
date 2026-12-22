@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/robolab-1796826489",
-  "https://dev.ua/news/robolab-1796826489",
-  "https://dev.ua/news/trekinh-shvydkosti-futbolistiv-tempo-metrics-zhytomyorskykh-studentiv-1796825066",
-  "https://dev.ua/news/trekinh-shvydkosti-futbolistiv-tempo-metrics-zhytomyorskykh-studentiv-1796825066",
-  "mits-capital-investuvala-ponad-27-mln-u-piat-kompanii-tretyogo-naboru-svogo-akseleratora",
-  "https://ain.ua/2026/12/09/mits-capital-investuvala-ponad-27-mln-u-piat-kompanii-tretyogo-naboru-svogo-akseleratora/",
-  "https://techcrunch.com/?p=3197099",
-  "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
   "https://www.technologyreview.com/?p=1151901",
   "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
   "https://dev.ua/news/aitivets-stvoryv-lego-model-tsentru-sheptytskoho-dlia-uku-1796827134",
@@ -1499,7 +1491,15 @@
   "nato-peredalo-rumuniyi-rebi-i-perexopliuvaci-dlia-protidiyi-rosiiskim-dronam",
   "https://ain.ua/2026/12/22/nato-peredalo-rumuniyi-rebi-i-perexopliuvaci-dlia-protidiyi-rosiiskim-dronam/",
   "https://www.technologyreview.com/?p=1151371",
-  "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+  "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+  "tg:aioftheday/5707",
+  "https://t.me/aioftheday/5707",
+  "tg:aioftheday/5708",
+  "https://t.me/aioftheday/5708",
+  "https://dev.ua/news/vyrobnyk-droniv-quantum-systems-dosiah-otsinky-v-11-mlrd-shcho-vtrychi-bilshe-nizh-torik-1797935791",
+  "https://dev.ua/news/vyrobnyk-droniv-quantum-systems-dosiah-otsinky-v-11-mlrd-shcho-vtrychi-bilshe-nizh-torik-1797935791",
+  "zbilsennia-obsiagiv-kontraktuvannia-bpla-prioriteti-zakupivel-droniv-u-2026-roci",
+  "https://ain.ua/2026/12/22/zbilsennia-obsiagiv-kontraktuvannia-bpla-prioriteti-zakupivel-droniv-u-2026-roci/"
  ],
  "recent_titles": [
   "⚡️ Вийшла нова ШІ-модель Gemini Helium",
@@ -1595,6 +1595,24 @@
    "date": "2026-12-21T13:30:00+00:00",
    "image": "https://dev.ua/storage/images/29/05/14/81/derived/ea260932d580223c26e282fef88eec43.webp",
    "score": 7
+  },
+  {
+   "id": "tg:aioftheday/5708",
+   "title": "Вышла Kimi K3.2 Flash",
+   "link": "https://t.me/aioftheday/5708",
+   "summary": "Вышла Kimi K3.2 Flash\n\nЗаявлена как быстрая модель для программирования и агентов. Контекст на 1 миллион токенов, поддерживает изображения и видео на входе.\n\nОптимизирована в том числе под китайские чипы Huawei Ascend 950DT и Alibaba T-Head Zhenwu M890.\n\nВ API миллион входных токенов стоит 0.3 доллара, выходных 1.2 доллара.\n\nУже доступна в приложениях Kimi. Открыть API и выложить веса обещают в ближайшие недели.\n\nhttps://www.kimi.ai/ru/resources/kimi-k3-2-flash-pricing",
+   "date": "2026-12-22T10:39:53+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
+   "id": "tg:aioftheday/5707",
+   "title": "Google написал, что его AI лишает сайты трафика, а потом удалил публикацию",
+   "link": "https://t.me/aioftheday/5707",
+   "summary": "Google написал, что его AI лишает сайты трафика, а потом удалил публикацию\n\nВ блоге Google Cloud вышла статья о том, что пользователи стали намного реже переходить на сайты из поиска, потому что им хватает AI-обзоров.\n\nКогда публикацию начали обсуждать в SEO-сообществе, её быстро удалили. В Googlе объяснили, что это «редакторская ошибка», а сама статья рекламировала сервисы для работы с ботами, которые парсят контент с сайтов.\n\nhttps://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "date": "2026-12-22T10:29:31+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
