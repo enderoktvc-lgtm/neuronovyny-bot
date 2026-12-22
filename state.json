@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ponad-polovyna-ukrainskykh-startapiv-zoseredylysia-v-dvokh-oblastiakh-shche-12-maiut-holovni-ofisy-za-mezhamy-ukrainy-pro-shcho-svidchat-dani-novoho-opytuvannia-1796841384",
-  "https://dev.ua/news/ponad-polovyna-ukrainskykh-startapiv-zoseredylysia-v-dvokh-oblastiakh-shche-12-maiut-holovni-ofisy-za-mezhamy-ukrainy-pro-shcho-svidchat-dani-novoho-opytuvannia-1796841384",
   "tg:aioftheday/5649",
   "https://t.me/aioftheday/5649",
   "https://dev.ua/news/cert-ua-poperedzhaie-pro-krytychnu-vrazlyvist-u-microsoft-net-framework-iaku-vzhe-vykorystovuiut-khakery-1796886643",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3202558",
   "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
   "https://dev.ua/news/iak-zminyvsia-it-rynok-za-10-rokiv-1797954896",
-  "https://dev.ua/news/iak-zminyvsia-it-rynok-za-10-rokiv-1797954896"
+  "https://dev.ua/news/iak-zminyvsia-it-rynok-za-10-rokiv-1797954896",
+  "disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti",
+  "https://ain.ua/2026/12/22/disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti/"
  ],
  "recent_titles": [
   "🧬 ШІ-агенти від Anthropic створили наукові гіпотези",
@@ -1561,13 +1561,13 @@
    "score": 7
   },
   {
-   "id": "tg:aioftheday/5704",
-   "title": "Чат-бот DeepSeek станет платным",
-   "link": "https://t.me/aioftheday/5704",
-   "summary": "Чат-бот DeepSeek станет платным\n\nПри этом платную подписку вводить не будут. После исчерпания бесплатного лимита пользователям чат-бота и приложения предложат платить за фактическое использование модели по тарифам API.\n\nВ ноябре DeepSeek уже ввёл лимиты на количество запросов и длину сообщений.\n\nВ следующем году компания планирует выйти на биржу в Шанхае с оценкой в 250 миллиардов долларов.\n\nhttps://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
-   "date": "2026-12-21T17:03:31+00:00",
-   "image": null,
-   "score": 7
+   "id": "disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti",
+   "title": "Disney робить ставку на ШІ та перебудовує Disney+ для конкуренції з YouTube: як компанія планує це робити",
+   "link": "https://ain.ua/2026/12/22/disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti/",
+   "summary": "Генеральний директор Disney Джош ДʼАмаро хоче посилити технологічний напрям компанії. Disney наймає колишніх керівників YouTube, залучає команду ШІ-стартапу Character.AI і додає нові функції до Disney+. Про це пише Business Insider, журналісти якого ознайомилися з аудіозаписом зустрічі ДʼАмаро зі співробітниками на початку грудня 2026 року. На зустрічі ДʼАмаро закликав команду експериментувати, відкрито обговорювати незгоду та швидше ухвалювати рішення. Що змінюють у Disney+ Disney хоче зробити Disney+ центральним цифровим продуктом компанії. До сервісу додають короткі вертикальні відео — зокрема, цього місяця там з’явилася добірка роликів із TikTok. Раніше Disney планувала розміщувати в сервісі згенеровані ШІ-кліпи в межах угоди з OpenAI, яку уклали в грудні 2025 року. Але в березні OpenAI припинила цю домовленість. Водночас Disney уже представила дитяче шоу «Ozzy Fox», яке частково створювали за допомогою ШІ-інструментів. Компанія також наймає фахівців із YouTube та Google. Стримінговий напрям Disney очолює колишній віцепрезидент YouTube із продукту Адам Сміт, який приєднався до компанії у вересні 2024 року. За оцінкою аналітика Lightshed Partners Річа Грінфілда, ці призначення показують, що Disney готується конкурувати передусім із YouTube. Як ШІ використовують усередині Disney і для чого залучили команду Character.AI Компанія рекомендує працівникам застосовувати чатботи для щоденних завдань. Деякі співробітники створили внутрішню панель, яка відстежує використання ШІ та з",
+   "date": "2026-12-22T19:15:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-22/Yr9jCIeXaY5sM8kHTWzDqh1kPTgFdwGSVwyLrAf9.webp",
+   "score": 6
   },
   {
    "id": "tg:aioftheday/5709",
