@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/cert-ua-poperedzhaie-pro-krytychnu-vrazlyvist-u-microsoft-net-framework-iaku-vzhe-vykorystovuiut-khakery-1796886643",
-  "https://dev.ua/news/cert-ua-poperedzhaie-pro-krytychnu-vrazlyvist-u-microsoft-net-framework-iaku-vzhe-vykorystovuiut-khakery-1796886643",
-  "https://dev.ua/news/khuanh-otrymuvatyme-zarplatu-1-ta-ne-pretenduvatyme-na-zhodni-premii-do-kintsia-2028-roku-tym-chasom-nvidia-podala-svii-zvit-z-faktoramy-ryzyku-1796887045",
-  "https://dev.ua/news/khuanh-otrymuvatyme-zarplatu-1-ta-ne-pretenduvatyme-na-zhodni-premii-do-kintsia-2028-roku-tym-chasom-nvidia-podala-svii-zvit-z-faktoramy-ryzyku-1796887045",
   "https://dev.ua/news/my-buly-v-shotsi-flesh-rozpoviv-iak-ukrainski-viiskovi-masovo-vstanovyly-sobi-virusnyi-soft-cherez-iakyi-vykraly-lohiny-ta-paroli-do-delty-1796883547",
   "https://dev.ua/news/my-buly-v-shotsi-flesh-rozpoviv-iak-ukrainski-viiskovi-masovo-vstanovyly-sobi-virusnyi-soft-cherez-iakyi-vykraly-lohiny-ta-paroli-do-delty-1796883547",
   "shho-guglili-ukrayinci-u-2026-roci",
@@ -1499,7 +1495,11 @@
   "disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti",
   "https://ain.ua/2026/12/22/disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti/",
   "xto-vkrav-personalni-dani-pokupciv-v-ikea-shho-vidomo-pro-kiberataku",
-  "https://ain.ua/2026/12/22/xto-vkrav-personalni-dani-pokupciv-v-ikea-shho-vidomo-pro-kiberataku/"
+  "https://ain.ua/2026/12/22/xto-vkrav-personalni-dani-pokupciv-v-ikea-shho-vidomo-pro-kiberataku/",
+  "https://openai.com/index/chatgpt-financial-services-updates",
+  "https://openai.com/index/chatgpt-financial-services-updates",
+  "https://openai.com/index/openai-safety-cases-update",
+  "https://openai.com/index/openai-safety-cases-update"
  ],
  "recent_titles": [
   "📜 ШІ відновив втрачені рядки 3000-річного епосу",
@@ -1524,15 +1524,6 @@
   "📉 ШІ-пошук Google скорочує трафік на сайти"
  ],
  "queue": [
-  {
-   "id": "https://www.technologyreview.com/?p=1154381",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X. But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me. He felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still live here? Is this still my house or or am I going to get pushed out?” Anthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters—",
-   "date": "2026-12-21T19:26:41+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://www.theverge.com/?p=1060680",
    "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -1606,6 +1597,15 @@
    "score": 5
   },
   {
+   "id": "https://openai.com/index/openai-safety-cases-update",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "date": "2026-12-22T12:00:00+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
    "title": "Економісти припускають, що компанії можуть прикривати реальні причини скорочень впровадженням ШІ, щоб не розчаровувати інвесторів",
    "link": "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
@@ -1643,7 +1643,6 @@
   }
  ],
  "urgent_log": [
-  "2026-12-21T19:30:28.312688+00:00",
   "2026-12-22T13:00:36.426131+00:00"
  ],
  "last_regular": "2026-12-22T18:00:39.090496+00:00"
