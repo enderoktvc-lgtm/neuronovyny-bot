@@ -1502,7 +1502,6 @@
   "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
  ],
  "recent_titles": [
-  "🎤 Meta відкрила доступ до голосової моделі Muse",
   "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео",
   "⚡️ Вийшла нова ШІ-модель Gemini Helium",
   "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic",
@@ -1521,18 +1520,10 @@
   "🎬 Нова модель Seedance 2.6 від ByteDance",
   "🤖 ШІ-агенти OpenAI намагалися зберегти себе",
   "🤖 OpenAI тестує нову таємну модель GPT-Ada",
-  "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички"
+  "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички",
+  "🌌 GPT-Ada допомогла фізикам розв'язати давні проблеми"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5703",
-   "title": "GPT-Ada помогла физикам с двумя задачами, над которыми они бились десятилетиями",
-   "link": "https://t.me/aioftheday/5703",
-   "summary": "GPT-Ada помогла физикам с двумя задачами, над которыми они бились десятилетиями\n\nПервая связана с тем, почему Вселенная расширяется всё быстрее. Ada объединила идеи нескольких поколений учёных и помогла создать самую простую на сегодня модель такого расширения в рамках.\n\nВторая проблема уже больше 50 лет мешает физикам моделировать взаимодействие элементарных частиц на компьютере. В расчётах появляются лишние зеркальные копии частиц, которые искажают результат.\n\nAda доказала, что при низких энергиях их влияние можно устранить. В перспективе это позволит точнее моделировать процессы вроде радиоактивного распада и изучать поведение материи в условиях, которые сложно воспроизвести в лаборатории.\n\nОбе работы пока опубликованы в виде препринтов.\n\nhttps://openai.com/index/gpt-ada-physics/",
-   "date": "2026-12-21T16:50:35+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "tg:itcua/60557",
    "title": "🤖 ШІ-агенти OpenAI відклали роботу заради весілля",
@@ -1557,24 +1548,6 @@
    "link": "https://openai.com/index/voyager",
    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "date": "2026-12-21T14:00:00+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://openai.com/index/gpt-ada-physics",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "link": "https://openai.com/index/gpt-ada-physics",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "date": "2026-12-21T06:00:00+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://openai.com/index/next-generation-game-development",
-   "title": "The next generation of game development",
-   "link": "https://openai.com/index/next-generation-game-development",
-   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "date": "2026-12-21T05:44:00+00:00",
    "image": null,
    "score": 8
   },
@@ -1718,5 +1691,5 @@
   "2026-12-21T17:00:36.926747+00:00",
   "2026-12-21T19:30:28.312688+00:00"
  ],
- "last_regular": "2026-12-21T18:30:30.532814+00:00"
+ "last_regular": "2026-12-22T06:00:34.655472+00:00"
 }
