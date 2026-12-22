@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5648",
-  "https://t.me/aioftheday/5648",
-  "https://dev.ua/news/stellarion-drones",
-  "https://dev.ua/news/stellarion-drones",
   "https://dev.ua/news/ponad-polovyna-ukrainskykh-startapiv-zoseredylysia-v-dvokh-oblastiakh-shche-12-maiut-holovni-ofisy-za-mezhamy-ukrainy-pro-shcho-svidchat-dani-novoho-opytuvannia-1796841384",
   "https://dev.ua/news/ponad-polovyna-ukrainskykh-startapiv-zoseredylysia-v-dvokh-oblastiakh-shche-12-maiut-holovni-ofisy-za-mezhamy-ukrainy-pro-shcho-svidchat-dani-novoho-opytuvannia-1796841384",
   "tg:aioftheday/5649",
@@ -1499,7 +1495,11 @@
   "tg:itcua/60564",
   "https://t.me/itcua/60564",
   "rada-pidtrimala-vidstavku-pisnogo-oboviazki-golovi-nbu-vikonuvatime-dmitro-oliinik",
-  "https://ain.ua/2026/12/22/rada-pidtrimala-vidstavku-pisnogo-oboviazki-golovi-nbu-vikonuvatime-dmitro-oliinik/"
+  "https://ain.ua/2026/12/22/rada-pidtrimala-vidstavku-pisnogo-oboviazki-golovi-nbu-vikonuvatime-dmitro-oliinik/",
+  "https://techcrunch.com/?p=3202558",
+  "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "https://dev.ua/news/iak-zminyvsia-it-rynok-za-10-rokiv-1797954896",
+  "https://dev.ua/news/iak-zminyvsia-it-rynok-za-10-rokiv-1797954896"
  ],
  "recent_titles": [
   "🧬 ШІ-агенти від Anthropic створили наукові гіпотези",
@@ -1670,7 +1670,6 @@
   }
  ],
  "urgent_log": [
-  "2026-12-21T17:00:36.926747+00:00",
   "2026-12-21T19:30:28.312688+00:00",
   "2026-12-22T13:00:36.426131+00:00"
  ],
