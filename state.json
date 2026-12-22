@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1052926",
-  "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-  "https://techcrunch.com/?p=3197251",
-  "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
   "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
   "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
   "https://techcrunch.com/?p=3197301",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/yak-pratsiuie-kryptovaliutnyi-rynok-i-vid-choho-zalezhyt-tsina-aktyviv-1797944304",
   "https://dev.ua/news/yak-pratsiuie-kryptovaliutnyi-rynok-i-vid-choho-zalezhyt-tsina-aktyviv-1797944304",
   "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841",
-  "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841"
+  "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841",
+  "https://techcrunch.com/?p=3202466",
+  "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "https://dev.ua/news/u-kyievi-zatrymaly-dvokh-retsydyvistiv-pid-chas-sproby-pohrabuvaty-kvartyru-aitivtsia-1797944644",
+  "https://dev.ua/news/u-kyievi-zatrymaly-dvokh-retsydyvistiv-pid-chas-sproby-pohrabuvaty-kvartyru-aitivtsia-1797944644"
  ],
  "recent_titles": [
   "🎙 OpenAI представила Skydive для керування ПК голосом",
@@ -1640,6 +1640,15 @@
    "date": "2026-12-21T15:58:00+00:00",
    "image": "https://dev.ua/storage/images/52/87/98/93/derived/82b0714799105248856d8ef780954b08.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3202466",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "date": "2026-12-22T13:33:18+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841",
