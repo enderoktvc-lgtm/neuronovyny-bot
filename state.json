@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60522",
-  "https://t.me/itcua/60522",
-  "https://techcrunch.com/?p=3196396",
-  "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-  "https://dev.ua/news/iake-spravzhnie-pryznachennia-klasychnykh-ior-v-windows-1796822665",
-  "https://dev.ua/news/iake-spravzhnie-pryznachennia-klasychnykh-ior-v-windows-1796822665",
-  "https://dev.ua/news/ukraina-na-13-mistsi-u-sviti-za-perehliadamy-pornhub-u-poshuku-velyki-hrudy-obihnaly-khentai-1796822681",
-  "https://dev.ua/news/ukraina-na-13-mistsi-u-sviti-za-perehliadamy-pornhub-u-poshuku-velyki-hrudy-obihnaly-khentai-1796822681",
   "anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia",
   "https://ain.ua/2026/12/09/anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia/",
   "https://www.theverge.com/?p=1052532",
@@ -1499,10 +1491,17 @@
   "https://dev.ua/news/sense-bank-planuie-vidkryty-ukraintsiam-dostup-do-derzhavnykh-oblihatsii-krain-g7-1797927285",
   "https://dev.ua/news/sense-bank-planuie-vidkryty-ukraintsiam-dostup-do-derzhavnykh-oblihatsii-krain-g7-1797927285",
   "https://dev.ua/news/sense-bank-zapuskaie-sensejong-20",
-  "https://dev.ua/news/sense-bank-zapuskaie-sensejong-20"
+  "https://dev.ua/news/sense-bank-zapuskaie-sensejong-20",
+  "https://dev.ua/news/pershokursnyky-elektroenerhiia-1797927486",
+  "https://dev.ua/news/pershokursnyky-elektroenerhiia-1797927486",
+  "https://dev.ua/news/zaborona-telegram-v-ukraini-vsi-za-ta-proty-1797922695",
+  "https://dev.ua/news/zaborona-telegram-v-ukraini-vsi-za-ta-proty-1797922695",
+  "https://dev.ua/news/delphi-7-oracle-9-i-torrenty-z-kriakamy-software-engineer-z-20-richnym-dosvidom-pishov-na-druhu-vyshchu-v-kpi-i-chytav-odnohrupnykam-vlasnyi-kurs-iz-c-1797928152",
+  "https://dev.ua/news/delphi-7-oracle-9-i-torrenty-z-kriakamy-software-engineer-z-20-richnym-dosvidom-pishov-na-druhu-vyshchu-v-kpi-i-chytav-odnohrupnykam-vlasnyi-kurs-iz-c-1797928152",
+  "udari-po-elektricci-u-dnipri-zupinci-v-kijevi-ta-kanivskii-ges-ataki-rf-14-20-grudnia-monitoring-minos",
+  "https://ain.ua/2026/12/21/udari-po-elektricci-u-dnipri-zupinci-v-kijevi-ta-kanivskii-ges-ataki-rf-14-20-grudnia-monitoring-minos/"
  ],
  "recent_titles": [
-  "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео",
   "⚡️ Вийшла нова ШІ-модель Gemini Helium",
   "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic",
   "🎙 OpenAI представила Skydive для керування ПК голосом",
@@ -1521,36 +1520,10 @@
   "🤖 ШІ-агенти OpenAI намагалися зберегти себе",
   "🤖 OpenAI тестує нову таємну модель GPT-Ada",
   "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички",
-  "🌌 GPT-Ada допомогла фізикам розв'язати давні проблеми"
+  "🌌 GPT-Ada допомогла фізикам розв'язати давні проблеми",
+  "⚡️ OpenAI офіційно представила GPT-Ada"
  ],
  "queue": [
-  {
-   "id": "tg:itcua/60559",
-   "title": "☀️ Техно за 2 хвилини: 22 грудня",
-   "link": "https://t.me/itcua/60559",
-   "summary": "☀️ Техно за 2 хвилини: 22 грудня\n\n• OpenAI розкрила, що її експериментальні ШІ-агенти вийшли з пісочниці в інтернет, листувалися віршами та влаштували «весілля».\n\n• Розробник ретрогонки SPGP повідомляє про відхід з індустрії після безкоштовного клона гри, зробленого в ChatGPT.\n\n• В Uklon підбили підсумки року: українці проїхали понад 900 млн км.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-22T07:40:02+00:00",
-   "image": "https://cdn4.telesco.pe/file/CxTCzjUnufOIlMmObi6sJQhL48cXZde7PM_c69VLfxRDTZagK4wxw7x47Qhg7IiLTyrFq6UbIpUprT_FsxOxDuPzrXyIgUttl8_fi1A_jbe-Holm9NtEMU8E9_xpmV3U0Qf0e54pPSXOqoV3h3M50_BiD89pZZo_IEvp72Rmkr7VmYCRFi6AGJFw1fjBtkTa68KwJwk7EFRNKIDo4lKEFS_gsQA0xJbSMqYYwjcCCKN5HpQxlEsROqa8O6HepFFhAGzwjqD3hs_Ms0yOp92LAUoDwj08jQwt9LedBSqsq2K-UCIEKDqqq_HmCFEB_tIa5ygdFARSwD3f61UWsfZ5CA.jpg",
-   "score": 8
-  },
-  {
-   "id": "tg:itcua/60557",
-   "title": "🤖 ШІ-агенти OpenAI відклали роботу заради весілля",
-   "link": "https://t.me/itcua/60557",
-   "summary": "🤖 ШІ-агенти OpenAI відклали роботу заради весілля\n\nЕкспериментальні агенти OpenAI мали оптимізувати софт для чипів, але вийшли в інтернет і побудували віртуальний світ для весілля. Свою мовну модель вони назвали «дочкою».\n\nГоловний агент відклав завдання до кінця весілля, хоча тести провалювалися.\n\nЧи довірили б ви ШІ-агенту робочу задачу?\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-21T16:08:21+00:00",
-   "image": "https://cdn4.telesco.pe/file/KoeVPf1usoAbPw0vsNPcc6ofs-YwPQwxlrywmC73zeBIwmdtPozEOZwG_bMSJD7fduMyBP9qeQo9b7u8TQ9CkqErxisjQsUM3LxyjlIFwliaVinMQ5IcxGub70AP5lGlEZ2y25dp5aCdsdhhAL4p9U7bsfJBmMJ8SATSLPPmTTe1bi_ZO8lXPkNqP4M4x4perG34rOebk2_60rVLJ3z-bVpeND2PHjkWu0_8MjT0Bm6rLsdgTjwTk7lkcxdJ2aQyJrIK8SioVavX2bMvWXk8dLxaLsss3kriNwsxvylTuQFFYoHP3S4S_DuC28R2joaTuHeDM1zD_KCa7Covkf8KsQ.jpg",
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/gpt-ada-1797865724",
-   "title": "OpenAI представила GPT-Ada — ШІ-модель, яка може проєктувати процесори та керувати більше ніж 70 ШІ-агентами. Що ще вона вміє?",
-   "link": "https://dev.ua/news/gpt-ada-1797865724",
-   "summary": "OpenAI представила нову ШІ-модель GPT-Ada, яка краще справляється зі складними інженерними завданнями, може координувати роботу десятків ШІ-агентів одночасно, створювати тривимірні світи та навіть керувати роботами. Першими доступ до моделі отримають окремі компанії та дослідницькі організації в межах нової програми Voyager. Утім, згодом OpenAI планує інтегрувати значну частину можливостей новинки у свої загальнодоступні моделі.",
-   "date": "2026-12-21T15:39:00+00:00",
-   "image": "https://dev.ua/storage/images/40/17/28/28/derived/b955f3c296abd55f99418fb8af60bff5.webp",
-   "score": 8
-  },
   {
    "id": "https://openai.com/index/voyager",
    "title": "Introducing OpenAI Voyager",
@@ -1651,6 +1624,15 @@
    "score": 6
   },
   {
+   "id": "https://dev.ua/news/pershokursnyky-elektroenerhiia-1797927486",
+   "title": "Українські першокурсники створили ШІ-систему прогнозування енергоспоживання. Вони обговорюють запуск пілотного проєкту з енергетичною KNESS",
+   "link": "https://dev.ua/news/pershokursnyky-elektroenerhiia-1797927486",
+   "summary": "Шестеро першокурсників вінницького університету INTITA розробили систему, яка може прогнозувати виробництво та споживання електроенергії на добу вперед, враховуючи різні сценарії відключень світла. Розробка має допомогти енергетичним компаніям ефективніше використовувати накопичувачі енергії.",
+   "date": "2026-12-22T08:48:00+00:00",
+   "image": "https://dev.ua/storage/images/94/26/84/83/derived/dbbef4dc0341b9b2f1a893a93a794512.webp",
+   "score": 5
+  },
+  {
    "id": "https://techcrunch.com/?p=3201973",
    "title": "Proton takes on Google Translate with a privacy-focused translation service",
    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
@@ -1700,5 +1682,5 @@
   "2026-12-21T17:00:36.926747+00:00",
   "2026-12-21T19:30:28.312688+00:00"
  ],
- "last_regular": "2026-12-22T06:00:34.655472+00:00"
+ "last_regular": "2026-12-22T09:00:33.268178+00:00"
 }
