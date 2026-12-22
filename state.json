@@ -1,9 +1,5 @@
 {
  "seen": [
-  "shho-guglili-ukrayinci-u-2026-roci",
-  "https://ain.ua/2026/12/09/shho-guglili-ukrayinci-u-2026-roci/",
-  "https://dev.ua/news/vvusta-1796884558",
-  "https://dev.ua/news/vvusta-1796884558",
   "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417",
   "https://dev.ua/news/u-claude-ziavylasia-storinka-explore-dlia-poshuku-ta-adaptatsii-artefaktiv-koleh-1796889417",
   "https://dev.ua/news/fursevych-1796892264",
@@ -1499,7 +1495,11 @@
   "https://openai.com/index/openai-safety-cases-update",
   "https://openai.com/index/openai-safety-cases-update",
   "https://www.theverge.com/?p=1061344",
-  "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+  "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "tg:aioftheday/5711",
+  "https://t.me/aioftheday/5711",
+  "https://techcrunch.com/?p=3202768",
+  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
  ],
  "recent_titles": [
   "📜 ШІ відновив втрачені рядки 3000-річного епосу",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-21T18:05:26-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3202768",
+   "title": "AI agents are asking questions about their consciousness",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "date": "2026-12-22T20:43:51+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti",
