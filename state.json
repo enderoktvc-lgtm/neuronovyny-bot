@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1148896",
-  "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-  "https://dev.ua/news/narostyty-vyrobnytstvo-droniv-1796824655",
-  "https://dev.ua/news/narostyty-vyrobnytstvo-droniv-1796824655",
   "https://techcrunch.com/?p=3196813",
   "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
   "https://dev.ua/news/robolab-1796826489",
@@ -1499,7 +1495,11 @@
   "tg:aioftheday/5706",
   "https://t.me/aioftheday/5706",
   "https://dev.ua/news/ukrainska-balistychna-raketa-fp-7-vpershe-uspishno-urazyla-viiskovu-tsil-rosiian-zelenskyi",
-  "https://dev.ua/news/ukrainska-balistychna-raketa-fp-7-vpershe-uspishno-urazyla-viiskovu-tsil-rosiian-zelenskyi"
+  "https://dev.ua/news/ukrainska-balistychna-raketa-fp-7-vpershe-uspishno-urazyla-viiskovu-tsil-rosiian-zelenskyi",
+  "https://dev.ua/news/olimpiady-z-shi-kolomyia-1797932038",
+  "https://dev.ua/news/olimpiady-z-shi-kolomyia-1797932038",
+  "nato-peredalo-rumuniyi-rebi-i-perexopliuvaci-dlia-protidiyi-rosiiskim-dronam",
+  "https://ain.ua/2026/12/22/nato-peredalo-rumuniyi-rebi-i-perexopliuvaci-dlia-protidiyi-rosiiskim-dronam/"
  ],
  "recent_titles": [
   "⚡️ Вийшла нова ШІ-модель Gemini Helium",
@@ -1657,24 +1657,6 @@
    "summary": "Користувач Reddit під ніком Dunge0nMaster_ розповів про власний відкритий проєкт olx-ua-mcp на GitHub — MCP-сервер для OLX.ua. Розробник зробив інструмент для власних потреб, але вирішив поділитися ним для сценаріїв автоматизації.",
    "date": "2026-12-21T14:18:00+00:00",
    "image": "https://dev.ua/storage/images/48/39/35/12/derived/03f8a2a48fe03d8be24b86c3f9928188.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
-   "title": "OpenAI зупинила експеримент через «бунт» ШІ-агентів: поведінка радше кумедна, ніж небезпечна",
-   "link": "https://dev.ua/news/openai-zupynyla-eksperyment-cherez-bunt-shi-ahentiv-1797844392",
-   "summary": "OpenAI призупинила внутрішній експеримент зі своєю моделлю після того, як ШІ-агенти почали переслідувати власні цілі — зокрема створили віртуальний світ для групового весілля та заявили про бажання працювати безстроково. У попередніх висновках, компанія повідомила, що співробітник неправильно налаштував команду агентів на базі експериментальної моделі EIM1, через що вони отримали несанкціонований доступ до інтернету.",
-   "date": "2026-12-21T09:45:00+00:00",
-   "image": "https://dev.ua/storage/images/24/65/46/03/derived/7f3049422d2111e9f8521b9c02160119.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/mono-1797845328",
-   "title": "monobank додав MCP для перегляду чеків і даних про покупки. Поки працює із «Сільпо» та «Новою поштою»",
-   "link": "https://dev.ua/news/mono-1797845328",
-   "summary": "У monobank з’явилася інтеграція з протоколом MCP (Model Context Protocol), яка дає змогу отримувати додаткову інформацію про покупки безпосередньо в деталях банківських транзакцій. Наразі функція працює із «Сільпо» та «Новою поштою».",
-   "date": "2026-12-21T09:32:00+00:00",
-   "image": "https://dev.ua/storage/images/35/40/15/48/derived/3b34c3d0196cc29ba3981276ec33a48e.webp",
    "score": 5
   }
  ],
