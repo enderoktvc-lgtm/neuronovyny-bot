@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3197217",
-  "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-  "https://techcrunch.com/?p=3197210",
-  "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-  "https://www.theverge.com/?p=1052977",
-  "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-  "vevo-pripiniaje-robotu-pislia-17-rokiv-muzicni-klipi-zalisatsia-na-youtube",
-  "https://ain.ua/2026/12/09/vevo-pripiniaje-robotu-pislia-17-rokiv-muzicni-klipi-zalisatsia-na-youtube/",
   "https://www.theverge.com/?p=1052926",
   "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
   "https://techcrunch.com/?p=3197251",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/navi-uviishly-do-top-10-naipopuliarnishykh-kibersportyvnykh-komand-svitu-1797942376",
   "https://dev.ua/news/navi-uviishly-do-top-10-naipopuliarnishykh-kibersportyvnykh-komand-svitu-1797942376",
   "anthropic-vipustila-opus-56-i-sonnet-56-novi-modeli-claude-krashhe-praciuiut-iz-kodom-dokumentami-ta-3d",
-  "https://ain.ua/2026/12/22/anthropic-vipustila-opus-56-i-sonnet-56-novi-modeli-claude-krashhe-praciuiut-iz-kodom-dokumentami-ta-3d/"
+  "https://ain.ua/2026/12/22/anthropic-vipustila-opus-56-i-sonnet-56-novi-modeli-claude-krashhe-praciuiut-iz-kodom-dokumentami-ta-3d/",
+  "tg:itcua/60562",
+  "https://t.me/itcua/60562",
+  "https://www.theverge.com/?p=1060907",
+  "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "https://dev.ua/news/yak-pratsiuie-kryptovaliutnyi-rynok-i-vid-choho-zalezhyt-tsina-aktyviv-1797944304",
+  "https://dev.ua/news/yak-pratsiuie-kryptovaliutnyi-rynok-i-vid-choho-zalezhyt-tsina-aktyviv-1797944304",
+  "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841",
+  "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841"
  ],
  "recent_titles": [
   "🎙 OpenAI представила Skydive для керування ПК голосом",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-22T12:32:00+00:00",
    "image": "https://dev.ua/storage/images/20/37/43/95/derived/8714aca79af385570baa9ba8cdc0f4cf.webp",
    "score": 9
+  },
+  {
+   "id": "https://www.theverge.com/?p=1060907",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario. Here's what it said: For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu … Read the full story at The Verge.",
+   "date": "2026-12-22T08:27:18-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 7
   },
   {
    "id": "https://www.technologyreview.com/?p=1154381",
@@ -1588,15 +1597,6 @@
    "score": 7
   },
   {
-   "id": "https://dev.ua/news/shi-peretvoriuie-rozrobku-pz-na-fabrychnu-pratsiu-1797858510",
-   "title": "ШІ перетворює розробку ПЗ на «фабричну працю»: в ІТ-індустрії розгортається суперечка",
-   "link": "https://dev.ua/news/shi-peretvoriuie-rozrobku-pz-na-fabrychnu-pratsiu-1797858510",
-   "summary": "В ІТ-індустрії набирає обертів дискусія навколо концепції «програмних фабрик» (software factories), де значну частину коду генерує ШІ, а люди проєктують, запускають і підтримують цифрові конвеєри. Цей підхід викликає спротив у частини інженерів, які звикли до автономності та творчої свободи.",
-   "date": "2026-12-21T13:30:00+00:00",
-   "image": "https://dev.ua/storage/images/29/05/14/81/derived/ea260932d580223c26e282fef88eec43.webp",
-   "score": 7
-  },
-  {
    "id": "tg:aioftheday/5709",
    "title": "Создатель Claude Code заявил о начале программной сингулярности",
    "link": "https://t.me/aioftheday/5709",
@@ -1640,6 +1640,15 @@
    "date": "2026-12-21T15:58:00+00:00",
    "image": "https://dev.ua/storage/images/52/87/98/93/derived/82b0714799105248856d8ef780954b08.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841",
+   "title": "Чому універсального чек-листа для AI-продуктів не існує",
+   "link": "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841",
+   "summary": "Чи можна скласти універсальний юридичний чек-лист, за яким власник AI-продукту зможе самостійно перевірити його готовність до виходу на ринки ЄС та США? Особливо зараз, коли за допомогою того ж Claude наче можна проаналізувати законодавство, сформувати перелік вимог та навіть підготувати юридичні документи для запуску. На перший погляд, це цілком реальний спосіб заощадити на юридичних витратах. Та для того, щоб правильно визначити перелік вимог законодавства до конкретного продукту, потрібно врахувати значно більше інформації, ніж його загальний функціонал та країну запуску.",
+   "date": "2026-12-22T13:01:00+00:00",
+   "image": "https://dev.ua/storage/images/23/63/36/95/derived/b44d0c2d623d734458a6820f73d80f28.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
