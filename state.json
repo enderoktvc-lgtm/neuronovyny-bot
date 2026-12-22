@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1151901",
-  "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-  "https://dev.ua/news/aitivets-stvoryv-lego-model-tsentru-sheptytskoho-dlia-uku-1796827134",
-  "https://dev.ua/news/aitivets-stvoryv-lego-model-tsentru-sheptytskoho-dlia-uku-1796827134",
-  "https://dev.ua/news/46-mlrd-hrn-u-chatakh-za-rik-iak-pratsiuiut-perekazy-ta-zapyty-na-otrymannia-koshtiv-u-sense-superapp-1796828260",
-  "https://dev.ua/news/46-mlrd-hrn-u-chatakh-za-rik-iak-pratsiuiut-perekazy-ta-zapyty-na-otrymannia-koshtiv-u-sense-superapp-1796828260",
   "https://dev.ua/news/heneral-chereshnia-kodyfikuvala-ta-zapustyla-prodazhi-svoho-pershoho-kryla-kamikadze-khmarynka-1796830509",
   "https://dev.ua/news/heneral-chereshnia-kodyfikuvala-ta-zapustyla-prodazhi-svoho-pershoho-kryla-kamikadze-khmarynka-1796830509",
   "https://dev.ua/news/claude-mozhlyvo-znaishov-karlykovu-planetu-1796830223",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/vyrobnyk-droniv-quantum-systems-dosiah-otsinky-v-11-mlrd-shcho-vtrychi-bilshe-nizh-torik-1797935791",
   "https://dev.ua/news/vyrobnyk-droniv-quantum-systems-dosiah-otsinky-v-11-mlrd-shcho-vtrychi-bilshe-nizh-torik-1797935791",
   "zbilsennia-obsiagiv-kontraktuvannia-bpla-prioriteti-zakupivel-droniv-u-2026-roci",
-  "https://ain.ua/2026/12/22/zbilsennia-obsiagiv-kontraktuvannia-bpla-prioriteti-zakupivel-droniv-u-2026-roci/"
+  "https://ain.ua/2026/12/22/zbilsennia-obsiagiv-kontraktuvannia-bpla-prioriteti-zakupivel-droniv-u-2026-roci/",
+  "https://www.theverge.com/?p=1060822",
+  "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "https://dev.ua/news/quantum-odyssey-1797935501",
+  "https://dev.ua/news/quantum-odyssey-1797935501",
+  "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
+  "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208"
  ],
  "recent_titles": [
   "⚡️ Вийшла нова ШІ-модель Gemini Helium",
@@ -1615,6 +1615,15 @@
    "score": 6
   },
   {
+   "id": "https://www.theverge.com/?p=1060822",
+   "title": "Meta Muses can now talk to each other",
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks. Some of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participan … Read the full story at The Verge.",
+   "date": "2026-12-22T05:41:22-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
    "title": "Epic Games заборонила навчати ШІ-моделі на своїх іграх — попри «all in» на штучний інтелект",
    "link": "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
@@ -1631,6 +1640,15 @@
    "date": "2026-12-21T11:52:00+00:00",
    "image": "https://dev.ua/storage/images/28/62/84/86/derived/4e46fa43007a54e58537abff8791f8fc.webp",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
+   "title": "Економісти припускають, що компанії можуть прикривати реальні причини скорочень впровадженням ШІ, щоб не розчаровувати інвесторів",
+   "link": "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
+   "summary": "Дедалі більше компаній пояснюють скорочення штату впровадженням ШІ. Утім, економісти припускають, що за частиною таких заяв ховаються значно менш привабливі для інвесторів причини — наприклад, надмірний найм у попередні роки чи падіння попиту на їхню продукцію.",
+   "date": "2026-12-22T11:01:00+00:00",
+   "image": "https://dev.ua/storage/images/71/12/35/95/derived/aa63c4ae74e0837aaf9d94a5c193f7a8.webp",
+   "score": 5
   },
   {
    "id": "https://www.technologyreview.com/?p=1151371",
