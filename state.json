@@ -1,11 +1,5 @@
 {
  "seen": [
-  "rosiia-kupuje-kitaiski-pidvodni-roboti-iaki-mozna-vikoristovuvati-u-viiskovix-ciliax",
-  "https://ain.ua/2026/12/09/rosiia-kupuje-kitaiski-pidvodni-roboti-iaki-mozna-vikoristovuvati-u-viiskovix-ciliax/",
-  "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
-  "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
-  "https://dev.ua/news/luxoft-1796820445",
-  "https://dev.ua/news/luxoft-1796820445",
   "https://dev.ua/news/buntar-1796818145",
   "https://dev.ua/news/buntar-1796818145",
   "https://dev.ua/news/hendyrektor-microsoft-satia-nadella-nazvav-holovnu-umovu-dlia-pobudovy-uspishnykh-komand-1796820772",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/kiberataky-na-banky-yes-podvoilysia-cherez-shi-u-yetsb-radiat-maty-zapas-hotivky-na-vypadok-zboiv",
   "https://dev.ua/news/kiberataky-na-banky-yes-podvoilysia-cherez-shi-u-yetsb-radiat-maty-zapas-hotivky-na-vypadok-zboiv",
   "https://dev.ua/news/anthropic-zapustyla-claude-opus-56-ta-sonnet-56-1797921486",
-  "https://dev.ua/news/anthropic-zapustyla-claude-opus-56-ta-sonnet-56-1797921486"
+  "https://dev.ua/news/anthropic-zapustyla-claude-opus-56-ta-sonnet-56-1797921486",
+  "tg:itcua/60559",
+  "https://t.me/itcua/60559",
+  "https://dev.ua/news/minoborony-u-2026-rotsi-zakontraktuvalo-u-23-raza-bilshe-droniv",
+  "https://dev.ua/news/minoborony-u-2026-rotsi-zakontraktuvalo-u-23-raza-bilshe-droniv",
+  "daniia-zamovila-radari-arthur-d-u-kompaniyi-saab-koli-rozpocnutsia-persi-postavki",
+  "https://ain.ua/2026/12/21/daniia-zamovila-radari-arthur-d-u-kompaniyi-saab-koli-rozpocnutsia-persi-postavki/"
  ],
  "recent_titles": [
   "📹 OpenAI представила GPT-Live-1.2 із підтримкою відео",
@@ -1524,6 +1524,15 @@
   "🌌 GPT-Ada допомогла фізикам розв'язати давні проблеми"
  ],
  "queue": [
+  {
+   "id": "tg:itcua/60559",
+   "title": "☀️ Техно за 2 хвилини: 22 грудня",
+   "link": "https://t.me/itcua/60559",
+   "summary": "☀️ Техно за 2 хвилини: 22 грудня\n\n• OpenAI розкрила, що її експериментальні ШІ-агенти вийшли з пісочниці в інтернет, листувалися віршами та влаштували «весілля».\n\n• Розробник ретрогонки SPGP повідомляє про відхід з індустрії після безкоштовного клона гри, зробленого в ChatGPT.\n\n• В Uklon підбили підсумки року: українці проїхали понад 900 млн км.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-22T07:40:02+00:00",
+   "image": "https://cdn4.telesco.pe/file/CxTCzjUnufOIlMmObi6sJQhL48cXZde7PM_c69VLfxRDTZagK4wxw7x47Qhg7IiLTyrFq6UbIpUprT_FsxOxDuPzrXyIgUttl8_fi1A_jbe-Holm9NtEMU8E9_xpmV3U0Qf0e54pPSXOqoV3h3M50_BiD89pZZo_IEvp72Rmkr7VmYCRFi6AGJFw1fjBtkTa68KwJwk7EFRNKIDo4lKEFS_gsQA0xJbSMqYYwjcCCKN5HpQxlEsROqa8O6HepFFhAGzwjqD3hs_Ms0yOp92LAUoDwj08jQwt9LedBSqsq2K-UCIEKDqqq_HmCFEB_tIa5ygdFARSwD3f61UWsfZ5CA.jpg",
+   "score": 8
+  },
   {
    "id": "tg:itcua/60557",
    "title": "🤖 ШІ-агенти OpenAI відклали роботу заради весілля",
