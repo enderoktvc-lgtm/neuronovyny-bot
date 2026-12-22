@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/nova-digital-skorochennia-1796831675",
-  "https://dev.ua/news/nova-digital-skorochennia-1796831675",
-  "nova-digital-skorocuje-spivrobitnikiv-ale-zaiavi-pro-zvilnennia-40-statu-ne-vidpovidaiut-diisnosti",
-  "https://ain.ua/2026/12/09/nova-digital-skorocuje-spivrobitnikiv-ale-zaiavi-pro-zvilnennia-40-statu-ne-vidpovidaiut-diisnosti/",
-  "https://openai.com/index/mazda-openai-automotive-design-astra",
-  "https://openai.com/index/mazda-openai-automotive-design-astra",
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
   "tg:aioftheday/5645",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/za-rik-ukrainomovni-hravtsi-vytratyly-v-steam-pryblyzno-94-mln-1797937122",
   "https://dev.ua/news/za-rik-ukrainomovni-hravtsi-vytratyly-v-steam-pryblyzno-94-mln-1797937122",
   "bezpeka-komandi-zalisajetsia-persoiu-umovoiu-iak-eva-organizuvala-cornu-piatniciu-2026-v-umovax-vojennix-viklikiv",
-  "https://ain.ua/2026/12/21/bezpeka-komandi-zalisajetsia-persoiu-umovoiu-iak-eva-organizuvala-cornu-piatniciu-2026-v-umovax-vojennix-viklikiv/"
+  "https://ain.ua/2026/12/21/bezpeka-komandi-zalisajetsia-persoiu-umovoiu-iak-eva-organizuvala-cornu-piatniciu-2026-v-umovax-vojennix-viklikiv/",
+  "tg:aioftheday/5709",
+  "https://t.me/aioftheday/5709",
+  "https://dev.ua/news/uklon-navihator-1797941807",
+  "https://dev.ua/news/uklon-navihator-1797941807",
+  "https://dev.ua/news/veroniky-fenshui-sylikonovoi-dolyny-1797939128",
+  "https://dev.ua/news/veroniky-fenshui-sylikonovoi-dolyny-1797939128"
  ],
  "recent_titles": [
   "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic",
@@ -1586,6 +1586,15 @@
    "date": "2026-12-21T13:30:00+00:00",
    "image": "https://dev.ua/storage/images/29/05/14/81/derived/ea260932d580223c26e282fef88eec43.webp",
    "score": 7
+  },
+  {
+   "id": "tg:aioftheday/5709",
+   "title": "Создатель Claude Code заявил о начале программной сингулярности",
+   "link": "https://t.me/aioftheday/5709",
+   "summary": "Создатель Claude Code заявил о начале программной сингулярности\n\nТак Борис Черный называет момент, когда разработка софта начинает занимать меньше времени, чем его планирование.\n\nКогда разработчики Claude Code только начинали работу, они составляли планы на полгода. Первый реализовали за 4–6 месяцев, второй за 2–3 месяца, третий за месяц. С тех пор от долгосрочного планирования отказались.\n\nПо словам Черного, один инженер в Anthropic сегодня выполняет объём работы, для которого пару лет назад требовалось от 10 до 100 человек.\n\nСейчас Claude пишет почти 100% кода в Anthropic. Сам Черный говорит, что больше года не писал вручную ни одной строчки кода.\n\nhttps://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "date": "2026-12-22T12:23:15+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "tg:aioftheday/5708",
