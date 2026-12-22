@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/heneral-chereshnia-kodyfikuvala-ta-zapustyla-prodazhi-svoho-pershoho-kryla-kamikadze-khmarynka-1796830509",
-  "https://dev.ua/news/heneral-chereshnia-kodyfikuvala-ta-zapustyla-prodazhi-svoho-pershoho-kryla-kamikadze-khmarynka-1796830509",
-  "https://dev.ua/news/claude-mozhlyvo-znaishov-karlykovu-planetu-1796830223",
-  "https://dev.ua/news/claude-mozhlyvo-znaishov-karlykovu-planetu-1796830223",
-  "jes-rozgliadaje-dostup-ukrayini-do-antikrizovogo-fondu-na-eur395-mlrd-shho-ce-dast",
-  "https://ain.ua/2026/12/09/jes-rozgliadaje-dostup-ukrayini-do-antikrizovogo-fondu-na-eur395-mlrd-shho-ce-dast/",
-  "https://dev.ua/news/google-predstavyla-mylykh-shi-pomichnykiv-minis-1796831851",
-  "https://dev.ua/news/google-predstavyla-mylykh-shi-pomichnykiv-minis-1796831851",
   "https://dev.ua/news/nova-digital-skorochennia-1796831675",
   "https://dev.ua/news/nova-digital-skorochennia-1796831675",
   "nova-digital-skorocuje-spivrobitnikiv-ale-zaiavi-pro-zvilnennia-40-statu-ne-vidpovidaiut-diisnosti",
@@ -1499,10 +1491,17 @@
   "https://dev.ua/news/quantum-odyssey-1797935501",
   "https://dev.ua/news/quantum-odyssey-1797935501",
   "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
-  "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208"
+  "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
+  "tg:itcua/60560",
+  "https://t.me/itcua/60560",
+  "https://dev.ua/news/moskitni-flotylii-1797938741",
+  "https://dev.ua/news/moskitni-flotylii-1797938741",
+  "https://dev.ua/news/za-rik-ukrainomovni-hravtsi-vytratyly-v-steam-pryblyzno-94-mln-1797937122",
+  "https://dev.ua/news/za-rik-ukrainomovni-hravtsi-vytratyly-v-steam-pryblyzno-94-mln-1797937122",
+  "bezpeka-komandi-zalisajetsia-persoiu-umovoiu-iak-eva-organizuvala-cornu-piatniciu-2026-v-umovax-vojennix-viklikiv",
+  "https://ain.ua/2026/12/21/bezpeka-komandi-zalisajetsia-persoiu-umovoiu-iak-eva-organizuvala-cornu-piatniciu-2026-v-umovax-vojennix-viklikiv/"
  ],
  "recent_titles": [
-  "⚡️ Вийшла нова ШІ-модель Gemini Helium",
   "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic",
   "🎙 OpenAI представила Skydive для керування ПК голосом",
   "🧬 ШІ-агенти від Anthropic створили наукові гіпотези",
@@ -1521,18 +1520,10 @@
   "🤖 OpenAI тестує нову таємну модель GPT-Ada",
   "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички",
   "🌌 GPT-Ada допомогла фізикам розв'язати давні проблеми",
-  "⚡️ OpenAI офіційно представила GPT-Ada"
+  "⚡️ OpenAI офіційно представила GPT-Ada",
+  "🚀 OpenAI Voyager: новий доступ до передового ШІ"
  ],
  "queue": [
-  {
-   "id": "https://openai.com/index/voyager",
-   "title": "Introducing OpenAI Voyager",
-   "link": "https://openai.com/index/voyager",
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-   "date": "2026-12-21T14:00:00+00:00",
-   "image": null,
-   "score": 8
-  },
   {
    "id": "https://www.technologyreview.com/?p=1154381",
    "title": "Why biologists sense an AI reckoning ahead",
@@ -1633,15 +1624,6 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
-   "title": "CEO Microsoft закликав до дешевого доступу до ШІ для кіберзахисників",
-   "link": "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
-   "summary": "Генеральний директор Microsoft Сатья Наделла закликав надати фахівцям із кібербезпеки ранній доступ до найпередовіших можливостей штучного інтелекту та здешевити їх використання. На його думку, технології виявляють уразливості в програмному забезпеченні швидше, ніж компанії встигають їх усувати.",
-   "date": "2026-12-21T11:52:00+00:00",
-   "image": "https://dev.ua/storage/images/28/62/84/86/derived/4e46fa43007a54e58537abff8791f8fc.webp",
-   "score": 6
-  },
-  {
    "id": "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
    "title": "Економісти припускають, що компанії можуть прикривати реальні причини скорочень впровадженням ШІ, щоб не розчаровувати інвесторів",
    "link": "https://dev.ua/news/mozhlyvo-kompanii-lyshe-prykryvaiut-skorochennia-shi-shkoiu-1797936208",
@@ -1700,5 +1682,5 @@
   "2026-12-21T17:00:36.926747+00:00",
   "2026-12-21T19:30:28.312688+00:00"
  ],
- "last_regular": "2026-12-22T09:00:33.268178+00:00"
+ "last_regular": "2026-12-22T12:00:36.037580+00:00"
 }
