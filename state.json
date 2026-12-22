@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-  "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-  "tg:aioftheday/5645",
-  "https://t.me/aioftheday/5645",
-  "https://techcrunch.com/?p=3196668",
-  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-  "tg:aioftheday/5646",
-  "https://t.me/aioftheday/5646",
-  "https://techcrunch.com/?p=3196405",
-  "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-  "naibilsa-ugoda-v-istoriyi-kompaniyi-samsung-kupit-virobnika-sistem-oxolodzennia-data-centriv-za-145-mlrd",
-  "https://ain.ua/2026/12/09/naibilsa-ugoda-v-istoriyi-kompaniyi-samsung-kupit-virobnika-sistem-oxolodzennia-data-centriv-za-145-mlrd/",
   "https://techcrunch.com/?p=3197217",
   "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
   "https://techcrunch.com/?p=3197210",
@@ -1499,10 +1487,21 @@
   "https://dev.ua/news/uklon-navihator-1797941807",
   "https://dev.ua/news/uklon-navihator-1797941807",
   "https://dev.ua/news/veroniky-fenshui-sylikonovoi-dolyny-1797939128",
-  "https://dev.ua/news/veroniky-fenshui-sylikonovoi-dolyny-1797939128"
+  "https://dev.ua/news/veroniky-fenshui-sylikonovoi-dolyny-1797939128",
+  "tg:itcua/60561",
+  "https://t.me/itcua/60561",
+  "https://dev.ua/news/nortal-skorochennia-1797943115",
+  "https://dev.ua/news/nortal-skorochennia-1797943115",
+  "https://dev.ua/news/kerivnyky-kompanii-teper-mozhut-zdiisniuvaty-platezhi-zi-smartfona-sense-bank-onovyv-zastosunok-1797943457",
+  "https://dev.ua/news/kerivnyky-kompanii-teper-mozhut-zdiisniuvaty-platezhi-zi-smartfona-sense-bank-onovyv-zastosunok-1797943457",
+  "https://dev.ua/news/openai-predstavyla-gpt-62-cyber-1797941800",
+  "https://dev.ua/news/openai-predstavyla-gpt-62-cyber-1797941800",
+  "https://dev.ua/news/navi-uviishly-do-top-10-naipopuliarnishykh-kibersportyvnykh-komand-svitu-1797942376",
+  "https://dev.ua/news/navi-uviishly-do-top-10-naipopuliarnishykh-kibersportyvnykh-komand-svitu-1797942376",
+  "anthropic-vipustila-opus-56-i-sonnet-56-novi-modeli-claude-krashhe-praciuiut-iz-kodom-dokumentami-ta-3d",
+  "https://ain.ua/2026/12/22/anthropic-vipustila-opus-56-i-sonnet-56-novi-modeli-claude-krashhe-praciuiut-iz-kodom-dokumentami-ta-3d/"
  ],
  "recent_titles": [
-  "⚖️ Волл-стріт прогнозує трильйонні доходи Anthropic",
   "🎙 OpenAI представила Skydive для керування ПК голосом",
   "🧬 ШІ-агенти від Anthropic створили наукові гіпотези",
   "📜 ШІ відновив втрачені рядки 3000-річного епосу",
@@ -1521,9 +1520,19 @@
   "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички",
   "🌌 GPT-Ada допомогла фізикам розв'язати давні проблеми",
   "⚡️ OpenAI офіційно представила GPT-Ada",
-  "🚀 OpenAI Voyager: новий доступ до передового ШІ"
+  "🚀 OpenAI Voyager: новий доступ до передового ШІ",
+  "🚀 Нові моделі Claude 5.6 від Anthropic"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/openai-predstavyla-gpt-62-cyber-1797941800",
+   "title": "OpenAI представила GPT-6.2 Cyber: модель уміє латати програми та прошивки без вихідного коду",
+   "link": "https://dev.ua/news/openai-predstavyla-gpt-62-cyber-1797941800",
+   "summary": "OpenAI випустила модель кібербезпеки GPT-6.2 Cyber, яка шукає вразливості в скомпільованому ПЗ та прошивках, пише латки безпосередньо для бінарних файлів і перевіряє їх на фізичних пристроях. Компанія закликає інженерні команди сканувати збірки перед релізом за принципом «скануйте те, що відправляєте».",
+   "date": "2026-12-22T12:32:00+00:00",
+   "image": "https://dev.ua/storage/images/20/37/43/95/derived/8714aca79af385570baa9ba8cdc0f4cf.webp",
+   "score": 9
+  },
   {
    "id": "https://www.technologyreview.com/?p=1154381",
    "title": "Why biologists sense an AI reckoning ahead",
@@ -1689,7 +1698,8 @@
  ],
  "urgent_log": [
   "2026-12-21T17:00:36.926747+00:00",
-  "2026-12-21T19:30:28.312688+00:00"
+  "2026-12-21T19:30:28.312688+00:00",
+  "2026-12-22T13:00:36.426131+00:00"
  ],
  "last_regular": "2026-12-22T12:00:36.037580+00:00"
 }
