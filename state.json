@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://openai.com/index/violence-interventions-in-chatgpt",
-  "https://openai.com/index/violence-interventions-in-chatgpt",
-  "https://techcrunch.com/?p=3197200",
-  "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
-  "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-  "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-  "https://techcrunch.com/?p=3197414",
-  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
   "https://techcrunch.com/?p=3197273",
   "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
   "https://techcrunch.com/?p=3197412",
@@ -1499,10 +1491,17 @@
   "https://dev.ua/news/zaluzhnyi-durov-1797946970",
   "https://dev.ua/news/zaluzhnyi-durov-1797946970",
   "ocinka-quantum-systems-siagnula-11-mlrd-pid-cas-rozsirennia-raundu-series-d",
-  "https://ain.ua/2026/12/22/ocinka-quantum-systems-siagnula-11-mlrd-pid-cas-rozsirennia-raundu-series-d/"
+  "https://ain.ua/2026/12/22/ocinka-quantum-systems-siagnula-11-mlrd-pid-cas-rozsirennia-raundu-series-d/",
+  "tg:itcua/60563",
+  "https://t.me/itcua/60563",
+  "https://dev.ua/news/sem-altman-vklav-ponad-30-mln-v-ukriplennia-maietku-na-tli-rozmov-pro-kinets-svitu-cherez-shi-1797949968",
+  "https://dev.ua/news/sem-altman-vklav-ponad-30-mln-v-ukriplennia-maietku-na-tli-rozmov-pro-kinets-svitu-cherez-shi-1797949968",
+  "https://dev.ua/news/aitivets-z-cherkashchyny-otrymav-15-rokiv-tiurmy-za-stvorennia-botofermy-dlia-fsb-ta-verbuvannia-koryhuvalnykiv-1797948151",
+  "https://dev.ua/news/aitivets-z-cherkashchyny-otrymav-15-rokiv-tiurmy-za-stvorennia-botofermy-dlia-fsb-ta-verbuvannia-koryhuvalnykiv-1797948151",
+  "https://openai.com/index/opening-an-openai-office-in-canada",
+  "https://openai.com/index/opening-an-openai-office-in-canada"
  ],
  "recent_titles": [
-  "🎙 OpenAI представила Skydive для керування ПК голосом",
   "🧬 ШІ-агенти від Anthropic створили наукові гіпотези",
   "📜 ШІ відновив втрачені рядки 3000-річного епосу",
   "🪟 Skydive від OpenAI став доступним на Windows",
@@ -1521,18 +1520,10 @@
   "🌌 GPT-Ada допомогла фізикам розв'язати давні проблеми",
   "⚡️ OpenAI офіційно представила GPT-Ada",
   "🚀 OpenAI Voyager: новий доступ до передового ШІ",
-  "🚀 Нові моделі Claude 5.6 від Anthropic"
+  "🚀 Нові моделі Claude 5.6 від Anthropic",
+  "🛡 Нова модель OpenAI шукає вразливості у прошивках"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/openai-predstavyla-gpt-62-cyber-1797941800",
-   "title": "OpenAI представила GPT-6.2 Cyber: модель уміє латати програми та прошивки без вихідного коду",
-   "link": "https://dev.ua/news/openai-predstavyla-gpt-62-cyber-1797941800",
-   "summary": "OpenAI випустила модель кібербезпеки GPT-6.2 Cyber, яка шукає вразливості в скомпільованому ПЗ та прошивках, пише латки безпосередньо для бінарних файлів і перевіряє їх на фізичних пристроях. Компанія закликає інженерні команди сканувати збірки перед релізом за принципом «скануйте те, що відправляєте».",
-   "date": "2026-12-22T12:32:00+00:00",
-   "image": "https://dev.ua/storage/images/20/37/43/95/derived/8714aca79af385570baa9ba8cdc0f4cf.webp",
-   "score": 9
-  },
   {
    "id": "https://www.theverge.com/?p=1060907",
    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -1678,20 +1669,20 @@
    "score": 5
   },
   {
+   "id": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "title": "Opening an OpenAI Office in Canada",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "date": "2026-12-22T00:00:00+00:00",
+   "image": null,
+   "score": 5
+  },
+  {
    "id": "https://techcrunch.com/?p=3201973",
    "title": "Proton takes on Google Translate with a privacy-focused translation service",
    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
    "date": "2026-12-21T17:42:29+00:00",
-   "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3201831",
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-   "date": "2026-12-21T14:52:36+00:00",
    "image": null,
    "score": 5
   }
@@ -1701,5 +1692,5 @@
   "2026-12-21T19:30:28.312688+00:00",
   "2026-12-22T13:00:36.426131+00:00"
  ],
- "last_regular": "2026-12-22T12:00:36.037580+00:00"
+ "last_regular": "2026-12-22T14:53:13.945405+00:00"
 }
