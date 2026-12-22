@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5647",
-  "https://t.me/aioftheday/5647",
-  "https://dev.ua/news/samsung-kupuie-za-145-mlrd-kompaniiu-iaka-spetsializuietsia-na-okholodzhenni-tsentriv-obrobky-danykh-dlia-shi-shcho-vidomo-pro-uhodu-1796846942",
-  "https://dev.ua/news/samsung-kupuie-za-145-mlrd-kompaniiu-iaka-spetsializuietsia-na-okholodzhenni-tsentriv-obrobky-danykh-dlia-shi-shcho-vidomo-pro-uhodu-1796846942",
   "tg:aioftheday/5648",
   "https://t.me/aioftheday/5648",
   "https://dev.ua/news/stellarion-drones",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3202534",
   "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
   "https://dev.ua/news/meta-zapustyla-muse-network",
-  "https://dev.ua/news/meta-zapustyla-muse-network"
+  "https://dev.ua/news/meta-zapustyla-muse-network",
+  "tg:itcua/60564",
+  "https://t.me/itcua/60564",
+  "rada-pidtrimala-vidstavku-pisnogo-oboviazki-golovi-nbu-vikonuvatime-dmitro-oliinik",
+  "https://ain.ua/2026/12/22/rada-pidtrimala-vidstavku-pisnogo-oboviazki-golovi-nbu-vikonuvatime-dmitro-oliinik/"
  ],
  "recent_titles": [
   "🧬 ШІ-агенти від Anthropic створили наукові гіпотези",
@@ -1567,15 +1567,6 @@
    "summary": "Чат-бот DeepSeek станет платным\n\nПри этом платную подписку вводить не будут. После исчерпания бесплатного лимита пользователям чат-бота и приложения предложат платить за фактическое использование модели по тарифам API.\n\nВ ноябре DeepSeek уже ввёл лимиты на количество запросов и длину сообщений.\n\nВ следующем году компания планирует выйти на биржу в Шанхае с оценкой в 250 миллиардов долларов.\n\nhttps://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
    "date": "2026-12-21T17:03:31+00:00",
    "image": null,
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/eu-ai-tool-1797869265",
-   "title": "У Дія.Офіс запускають перший ШІ-сервіс для держслужбовців — EU AI Tool",
-   "link": "https://dev.ua/news/eu-ai-tool-1797869265",
-   "summary": "Міністерство цифрової трансформації України розпочало інтеграцію ШІ-інструментів у Дія.Офіс. Перший сервіс — EU AI Tool — має прискорити адаптацію українського законодавства до права ЄС та зняти рутину з команд міністерств і держорганів.",
-   "date": "2026-12-21T16:15:00+00:00",
-   "image": "https://dev.ua/storage/images/59/62/06/08/derived/942695f49615ac1967436d082805de7f.webp",
    "score": 7
   },
   {
