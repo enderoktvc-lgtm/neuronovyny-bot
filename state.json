@@ -1,9 +1,5 @@
 {
  "seen": [
-  "startapu-mecka-iakii-prodaje-si-laboratoriiam-dani-dlia-navcannia-robotiv-zaluciv-126-mln",
-  "https://ain.ua/2026/12/10/startapu-mecka-iakii-prodaje-si-laboratoriiam-dani-dlia-navcannia-robotiv-zaluciv-126-mln/",
-  "https://dev.ua/news/velyki-ukrainski-autsorsynhovi-kompanii-skorochuiut-shtat-a-malenki-naroshchuiut-pro-shcho-svidchyt-doslidzhennia-ahentsii-42dm-1796902425",
-  "https://dev.ua/news/velyki-ukrainski-autsorsynhovi-kompanii-skorochuiut-shtat-a-malenki-naroshchuiut-pro-shcho-svidchyt-doslidzhennia-ahentsii-42dm-1796902425",
   "https://dev.ua/news/iapontsi-voskhitilis-transformatorom-dtek",
   "https://dev.ua/news/iapontsi-voskhitilis-transformatorom-dtek",
   "povojenna-oborona-ukrayini-kostuvatime-do-900-mlrd",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/superhuman-pohodylasia-vyplatyty-3-mln-1798017391",
   "https://dev.ua/news/superhuman-pohodylasia-vyplatyty-3-mln-1798017391",
   "https://dev.ua/news/robota-dlia-koryhuvalnykiv-vohniu-1798016185",
-  "https://dev.ua/news/robota-dlia-koryhuvalnykiv-vohniu-1798016185"
+  "https://dev.ua/news/robota-dlia-koryhuvalnykiv-vohniu-1798016185",
+  "https://dev.ua/news/hroshei-u-nas-zovsim-nemaie-zaraz-cherez-brak-biudzhetu-ne-naimaiemo-chief-ai-officer-u-mintsyfry-rozpoviv-pro-uspikhy-v-umovakh-braku-finansuvannia-1798018250",
+  "https://dev.ua/news/hroshei-u-nas-zovsim-nemaie-zaraz-cherez-brak-biudzhetu-ne-naimaiemo-chief-ai-officer-u-mintsyfry-rozpoviv-pro-uspikhy-v-umovakh-braku-finansuvannia-1798018250",
+  "80-90-logistiki-mozna-perevesti-na-bezpilotni-zasobi-iak-u-roti-nrk-triglav-bacat-maibutnje-nrk",
+  "https://ain.ua/2026/12/21/80-90-logistiki-mozna-perevesti-na-bezpilotni-zasobi-iak-u-roti-nrk-triglav-bacat-maibutnje-nrk/"
  ],
  "recent_titles": [
   "💾 Qwen запустили з флешки без операційної системи",
@@ -1657,15 +1657,6 @@
    "summary": "Дедалі більше компаній пояснюють скорочення штату впровадженням ШІ. Утім, економісти припускають, що за частиною таких заяв ховаються значно менш привабливі для інвесторів причини — наприклад, надмірний найм у попередні роки чи падіння попиту на їхню продукцію.",
    "date": "2026-12-22T11:01:00+00:00",
    "image": "https://dev.ua/storage/images/71/12/35/95/derived/aa63c4ae74e0837aaf9d94a5c193f7a8.webp",
-   "score": 5
-  },
-  {
-   "id": "https://www.technologyreview.com/?p=1151371",
-   "title": "AI in science: 5 existential questions, answered",
-   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries. Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. But every headline about a grand math challenge solved or a predictive model made more precise also anticipates a time when machines have advanced so far that even the smartest human beings can’t hope to keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” As for top-shelf research? “AIs are not there yet,” says Ross King, the Cambridge University professor who created Adam. “They don’t understand the big picture well enough. Not yet.” But he’s paving the way. King co-organizes the Nobel Turing Challenge , an effort to program an AI that could produce science at the level of a Nobel laureate. The idea had an initial target date of 2050. King now predicts that Nobel Turing will be solved before 2040. A (human) generation may separate us from that future. But the shifts are already underway, and they’re rai",
-   "date": "2026-12-22T10:00:00+00:00",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
    "score": 5
   }
  ],
