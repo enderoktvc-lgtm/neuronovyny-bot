@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://openai.com/policies/au-privacy-information",
-  "https://openai.com/policies/au-privacy-information",
   "https://openai.com/index/reconstructing-molecular-structures-with-ai",
   "https://openai.com/index/reconstructing-molecular-structures-with-ai",
   "https://techcrunch.com/?p=3197785",
@@ -1499,10 +1497,11 @@
   "https://www.technologyreview.com/?p=1154786",
   "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
   "https://openai.com/index/animating-worlds",
-  "https://openai.com/index/animating-worlds"
+  "https://openai.com/index/animating-worlds",
+  "vlasnik-grammarly-pogodivsia-viplatiti-do-35-mln-avtoram-ciyi-imena-vikoristali-v-si-redaktori-bez-zgodi",
+  "https://ain.ua/2026/12/23/vlasnik-grammarly-pogodivsia-viplatiti-do-35-mln-avtoram-ciyi-imena-vikoristali-v-si-redaktori-bez-zgodi/"
  ],
  "recent_titles": [
-  "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
   "⚔️ ШІ аналізуватиме досвід України для армії Британії",
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
   "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
@@ -1521,27 +1520,10 @@
   "🤖 ШІ-агенти почали сумніватися у своїй свідомості",
   "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як",
   "🧠 Чи розуміють розробники рішення ШІ?",
-  "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону"
+  "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону",
+  "🔐 Claude тепер вміє зберігати паролі для входів на сайти"
  ],
  "queue": [
-  {
-   "id": "tg:itcua/60570",
-   "title": "📉 Акції Nvidia впали на 43% від жовтневого піку",
-   "link": "https://t.me/itcua/60570",
-   "summary": "📉 Акції Nvidia впали на 43% від жовтневого піку\n\nГендиректор Дженсен Хуанг вибачився перед працівниками в листі, пише Futurism: визнав «особисті помилки» й пообіцяв стати кращим лідером.\n\n• Рекорд був на початку жовтня: $239,24 за акцію\n• Ринкова вартість скоротилася майже на $3 трлн\n• S&P Global Ratings знизило кредитний рейтинг з AA до AA-, акції втратили ще понад 4%\n\nУ S&P пояснили це ризиками через можливі порушення експортного контролю та розслідування.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-23T16:00:39+00:00",
-   "image": "https://cdn4.telesco.pe/file/lu5feQ-hwCVxiudf0sNFEpwfQGH8K-M1mDlyHHVrGa69ay804oNOoQ51trf2k1BR5Uv-LY5NYZvkCq60U8Xq2VDkHL9xgKwULii520gY4oFRLUIKphTDS6uTGUyIpm-91GWlObvM0GljB8t0ki3EHVxA6wuTpui24nH6g6O4_t6uMK4oO8xLhwrPLxdHSEvg6lfDjHjHqu9mj4Q9xtv8zAJVOzZnkLcDqaG8kvv8RRmogNeexaBzHICaDedWHeoiDLxhNuHeJY-uUwOIz7yz0vXylpFQYXpTN1pKtWkSRz9QVYhHOK5kZ234sqG4uE5I6BWQUWJRzPG043EU2h8ViQ.jpg",
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080",
-   "title": "Anthropic навчила Claude зберігати паролі, щоб ШІ міг сам входити на сайти",
-   "link": "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080",
-   "summary": "Компанія Anthropic запустила бета-тестування функції збереження облікових даних, яка дозволяє Claude самостійно логінитися на вебсайтах у браузері. Оновлення поступово розгортають для передплатників Pro, Max та Ultra у США, а за замовчуванням кожен вхід потрібно підтверджувати ключем доступу.",
-   "date": "2026-12-23T16:44:00+00:00",
-   "image": "https://dev.ua/storage/images/15/71/22/30/derived/1adf143920065bc95bae41298cb0bce7.webp",
-   "score": 7
-  },
   {
    "id": "https://www.theverge.com/?p=1062107",
    "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
@@ -1550,6 +1532,15 @@
    "date": "2026-12-23T11:07:21-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "vlasnik-grammarly-pogodivsia-viplatiti-do-35-mln-avtoram-ciyi-imena-vikoristali-v-si-redaktori-bez-zgodi",
+   "title": "Власник Grammarly погодився виплатити до $3,5 млн авторам, чиї імена використали в ШІ-редакторі без згоди",
+   "link": "https://ain.ua/2026/12/23/vlasnik-grammarly-pogodivsia-viplatiti-do-35-mln-avtoram-ciyi-imena-vikoristali-v-si-redaktori-bez-zgodi/",
+   "summary": "Материнська компанія Grammarly — Superhuman — домовилася про врегулювання колективного позову авторів через функцію «експертної перевірки» текстів. Вона генерувала поради з використанням імен відомих письменників, журналістів і науковців без їхньої згоди. Про це йдеться в тексті мирової угоди, який оприлюднила юридична фірма Romer-Friedman Berman Law, яка представляє позивачів. Superhuman погодилася виплатити від $3 млн до $3,5 млн. Після оплати юридичних та адміністративних витрат кошти, ймовірно, розподілять між десятками тисяч авторів. Як працювала «експертна перевірка» Grammarly додала функцію експерної перевірки в серпні 2025 року разом з іншими ШІ-інструментами. Користувач міг вставити текст у документ і натиснути кнопку перевірки. Після цього біля окремих фрагментів з’являлися імена авторів і короткі поради, наприклад, зробити початок виразнішим. Сервіс використовував, зокрема, імена Стівена Кінга, Карла Сагана та журналістки Кари Свішер. Якщо відкрити коментар, можна було побачити пояснення, що пораду «навіяно» відповідним автором. За судовими документами, користувачі провели приблизно 802 000 таких перевірок. У них фігурували близько 279 000 імен, із яких приблизно 4 500 з’являлися щонайменше сто разів. Читайте також: Superhuman придбала ШІ-асистента для зустрічей Fathom. Що відомо про угоду? Чому автори подали позов Першою позивачкою стала технологічна журналістка й засновниця Proof News Джулія Енгвін. Згодом до справи долучилися астрофізик Ніл Деграсс Тайсон і реда",
+   "date": "2026-12-23T19:50:21+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-23/yWPG13pBFeNC6jlnXYf5DsIq5XilZOCEwsD8lTCl.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
@@ -1625,5 +1616,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-23T15:00:36.098324+00:00"
+ "last_regular": "2026-12-23T18:00:34.546674+00:00"
 }
