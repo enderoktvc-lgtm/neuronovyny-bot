@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-  "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
   "https://www.theverge.com/?p=1054113",
   "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
   "https://techcrunch.com/?p=3197894",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/fedorov-1798050798",
   "https://dev.ua/news/fedorov-1798050798",
   "https://dev.ua/news/fedorov-1798052305",
-  "https://dev.ua/news/fedorov-1798052305"
+  "https://dev.ua/news/fedorov-1798052305",
+  "https://techcrunch.com/?p=3203388",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
  ],
  "recent_titles": [
   "⚔️ ШІ аналізуватиме досвід України для армії Британії",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-23T18:51:10+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://techcrunch.com/?p=3203388",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "date": "2026-12-23T22:19:38+00:00",
+   "image": null,
+   "score": 7
   },
   {
    "id": "https://www.theverge.com/?p=1062107",
