@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/shcho-zminytsia-dlia-ukrainskykh-frilanseriv-na-upwork-ekspert-dav-porady-iak-rakhuvaty-sumu-podatkiv-i-vyvodyty-koshty-1796906253",
-  "https://dev.ua/news/shcho-zminytsia-dlia-ukrainskykh-frilanseriv-na-upwork-ekspert-dav-porady-iak-rakhuvaty-sumu-podatkiv-i-vyvodyty-koshty-1796906253",
-  "https://dev.ua/news/tsyfrove-ievro-1796905121",
-  "https://dev.ua/news/tsyfrove-ievro-1796905121",
   "u-mincifri-zvilnili-dvox-zastupnikiv-ministra",
   "https://ain.ua/2026/12/10/u-mincifri-zvilnili-dvox-zastupnikiv-ministra/",
   "https://dev.ua/news/zhenia-bondenko-1796906979",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/na-twitch-reklamuiut-pidsanktsiinyi-rosiiskyi-kamhu-1798021979",
   "https://dev.ua/news/na-twitch-reklamuiut-pidsanktsiinyi-rosiiskyi-kamhu-1798021979",
   "https://dev.ua/news/skyfall-predstavyv-svii-natsionalnyi-analoh-dji-mavic-zdatnyi-pratsiuvaty-bez-gps-yaki-ioho-kharakterystyky-1798022225",
-  "https://dev.ua/news/skyfall-predstavyv-svii-natsionalnyi-analoh-dji-mavic-zdatnyi-pratsiuvaty-bez-gps-yaki-ioho-kharakterystyky-1798022225"
+  "https://dev.ua/news/skyfall-predstavyv-svii-natsionalnyi-analoh-dji-mavic-zdatnyi-pratsiuvaty-bez-gps-yaki-ioho-kharakterystyky-1798022225",
+  "https://dev.ua/news/rosiia-bombyla-serbskyi-zavod-dronamy-1798026030",
+  "https://dev.ua/news/rosiia-bombyla-serbskyi-zavod-dronamy-1798026030",
+  "fire-point-predstavila-fp-7",
+  "https://ain.ua/2026/12/23/fire-point-predstavila-fp-7/"
  ],
  "recent_titles": [
-  "💾 Qwen запустили з флешки без операційної системи",
   "🚨 Експерт Google попереджає про неконтрольований ШІ",
   "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
   "⚔️ ШІ аналізуватиме досвід України для армії Британії",
@@ -1521,27 +1520,10 @@
   "🛡 Нова модель OpenAI шукає вразливості у прошивках",
   "📉 ШІ-пошук Google скорочує трафік на сайти",
   "🤖 ШІ-агенти почали сумніватися у своїй свідомості",
-  "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як"
+  "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як",
+  "🧠 Чи розуміють розробники рішення ШІ?"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/superhuman-pohodylasia-vyplatyty-3-mln-1798017391",
-   "title": "Superhuman погодилася виплатити понад $3 млн у позові через ШІ-функцію з порадами від імені відомих авторів",
-   "link": "https://dev.ua/news/superhuman-pohodylasia-vyplatyty-3-mln-1798017391",
-   "summary": "Компанія Superhuman (колишня Grammarly) погодилася виплатити від $3 млн до $3,5 млн для врегулювання колективного позову через ШІ-інструмент Expert Review. Автори, журналісти та науковці звинуватили сервіс у незаконному використанні їхніх імен і робіт без згоди та компенсації.",
-   "date": "2026-12-23T09:24:00+00:00",
-   "image": "https://dev.ua/storage/images/12/51/05/33/derived/cbc157d0af65ece36adbaa8a269ee150.webp",
-   "score": 6
-  },
-  {
-   "id": "tg:aioftheday/5713",
-   "title": "OpenAI выпустил большое исследование с кучей графиков, чтобы ответить на вопрос, понимают ли исследователи нейросетей, что решают за них агенты [wheth",
-   "link": "https://t.me/aioftheday/5713",
-   "summary": "OpenAI выпустил большое исследование с кучей графиков, чтобы ответить на вопрос, понимают ли исследователи нейросетей, что решают за них агенты [whether researchers understand the decisions made in their own Codex sessions]. \n\nЖизнь сложная, диаграмм много, но если упростить результат, то ответ — нет, не понимают.\n\nhttps://openai.com/index/human-oversight-of-ai-research",
-   "date": "2026-12-23T07:50:53+00:00",
-   "image": null,
-   "score": 6
-  },
   {
    "id": "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
    "title": "Майже 12% українських сайтів блокують ботів для навчання ШІ. Про що ще свідчить дослідження",
@@ -1622,19 +1604,10 @@
    "date": "2026-12-22T13:01:00+00:00",
    "image": "https://dev.ua/storage/images/23/63/36/95/derived/b44d0c2d623d734458a6820f73d80f28.webp",
    "score": 5
-  },
-  {
-   "id": "https://openai.com/index/openai-safety-cases-update",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "link": "https://openai.com/index/openai-safety-cases-update",
-   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-   "date": "2026-12-22T12:00:00+00:00",
-   "image": null,
-   "score": 5
   }
  ],
  "urgent_log": [
   "2026-12-22T13:00:36.426131+00:00"
  ],
- "last_regular": "2026-12-23T09:00:39.063960+00:00"
+ "last_regular": "2026-12-23T12:00:37.154535+00:00"
 }
