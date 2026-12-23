@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1053594",
-  "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-  "https://techcrunch.com/?p=3197744",
-  "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
   "https://www.theverge.com/?p=1053977",
   "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
   "tg:aioftheday/5654",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/ukrainskomovnyi-kibersport-u-2026-rotsi-zibrav-2429-mln-hodyn-1798041577",
   "https://dev.ua/news/ukrainskomovnyi-kibersport-u-2026-rotsi-zibrav-2429-mln-hodyn-1798041577",
   "sense-bank-zapustiv-sensejong-20-u-sense-superapp-iak-praciuje-igrova-platforma-z-dodatkovim-kesbekom",
-  "https://ain.ua/2026/12/21/sense-bank-zapustiv-sensejong-20-u-sense-superapp-iak-praciuje-igrova-platforma-z-dodatkovim-kesbekom/"
+  "https://ain.ua/2026/12/21/sense-bank-zapustiv-sensejong-20-u-sense-superapp-iak-praciuje-igrova-platforma-z-dodatkovim-kesbekom/",
+  "https://techcrunch.com/?p=3203042",
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080",
+  "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080"
  ],
  "recent_titles": [
   "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-23T16:00:39+00:00",
    "image": "https://cdn4.telesco.pe/file/lu5feQ-hwCVxiudf0sNFEpwfQGH8K-M1mDlyHHVrGa69ay804oNOoQ51trf2k1BR5Uv-LY5NYZvkCq60U8Xq2VDkHL9xgKwULii520gY4oFRLUIKphTDS6uTGUyIpm-91GWlObvM0GljB8t0ki3EHVxA6wuTpui24nH6g6O4_t6uMK4oO8xLhwrPLxdHSEvg6lfDjHjHqu9mj4Q9xtv8zAJVOzZnkLcDqaG8kvv8RRmogNeexaBzHICaDedWHeoiDLxhNuHeJY-uUwOIz7yz0vXylpFQYXpTN1pKtWkSRz9QVYhHOK5kZ234sqG4uE5I6BWQUWJRzPG043EU2h8ViQ.jpg",
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080",
+   "title": "Anthropic навчила Claude зберігати паролі, щоб ШІ міг сам входити на сайти",
+   "link": "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080",
+   "summary": "Компанія Anthropic запустила бета-тестування функції збереження облікових даних, яка дозволяє Claude самостійно логінитися на вебсайтах у браузері. Оновлення поступово розгортають для передплатників Pro, Max та Ultra у США, а за замовчуванням кожен вхід потрібно підтверджувати ключем доступу.",
+   "date": "2026-12-23T16:44:00+00:00",
+   "image": "https://dev.ua/storage/images/15/71/22/30/derived/1adf143920065bc95bae41298cb0bce7.webp",
+   "score": 7
   },
   {
    "id": "https://www.theverge.com/?p=1062107",
