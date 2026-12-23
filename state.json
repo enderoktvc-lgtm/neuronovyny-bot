@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/tiubinh-ecoflow-i-starlink-shcho-spysok-pokupok-roku-v-google-kazhe-pro-ukraintsiv-1796892933",
-  "https://dev.ua/news/tiubinh-ecoflow-i-starlink-shcho-spysok-pokupok-roku-v-google-kazhe-pro-ukraintsiv-1796892933",
-  "https://dev.ua/news/maizhe-30-ukraintsiv-planuiut-vykorystovuvaty-shi-dlia-poshuku-novorichnykh-podarunkiv-shcho-shche-kazhe-doslidzhennia-deloitte-ukraine-1796897941",
-  "https://dev.ua/news/maizhe-30-ukraintsiv-planuiut-vykorystovuvaty-shi-dlia-poshuku-novorichnykh-podarunkiv-shcho-shche-kazhe-doslidzhennia-deloitte-ukraine-1796897941",
-  "https://dev.ua/news/zastupnytsia-ministra-tsyfrovoi-transformatsii-nataliia-denikeieva-ide-z-posady-1796896609",
-  "https://dev.ua/news/zastupnytsia-ministra-tsyfrovoi-transformatsii-nataliia-denikeieva-ide-z-posady-1796896609",
   "iaki-dani-ne-mozna-peredavati-si-ta-iak-kontroliuvati-ai-agentiv-bezkostovnii-kurs-kiberbezpeki-dlia-msb",
   "https://ain.ua/2026/12/09/iaki-dani-ne-mozna-peredavati-si-ta-iak-kontroliuvati-ai-agentiv-bezkostovnii-kurs-kiberbezpeki-dlia-msb/",
   "tg:aioftheday/5651",
@@ -1499,7 +1493,13 @@
   "ukrayina-otrimala-ostannii-oboronnii-kredit-za-2026-rik-na-eur84-mlrd-vid-jes",
   "https://ain.ua/2026/12/22/ukrayina-otrimala-ostannii-oboronnii-kredit-za-2026-rik-na-eur84-mlrd-vid-jes/",
   "tg:aioftheday/5713",
-  "https://t.me/aioftheday/5713"
+  "https://t.me/aioftheday/5713",
+  "tg:itcua/60565",
+  "https://t.me/itcua/60565",
+  "https://dev.ua/news/chy-hotovi-deftech-kompanii-platyty-pdv-narivni-zi-vsimy-svoiu-pozytsiiu-ozvuchyly-tencore-heneral-chereshnia-ta-kvertus-1798012867",
+  "https://dev.ua/news/chy-hotovi-deftech-kompanii-platyty-pdv-narivni-zi-vsimy-svoiu-pozytsiiu-ozvuchyly-tencore-heneral-chereshnia-ta-kvertus-1798012867",
+  "https://dev.ua/news/matematyky-prosiat-poiasnyty-shcho-povidkryvaly-shi-shki-1798011842",
+  "https://dev.ua/news/matematyky-prosiat-poiasnyty-shcho-povidkryvaly-shi-shki-1798011842"
  ],
  "recent_titles": [
   "🪟 Skydive від OpenAI став доступним на Windows",
@@ -1524,6 +1524,15 @@
   "🤖 ШІ-агенти почали сумніватися у своїй свідомості"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/matematyky-prosiat-poiasnyty-shcho-povidkryvaly-shi-shki-1798011842",
+   "title": "Математики попросили OpenAI пояснити відкриття її ШІ. Охочих не знайшлося — науковці підозрюють, що в компанії самі їх не розуміють",
+   "link": "https://dev.ua/news/matematyky-prosiat-poiasnyty-shcho-povidkryvaly-shi-shki-1798011842",
+   "summary": "Математик з Університету Іллінойсу запропонував оплатити гендиректору OpenAI Сему Альтману переліт і проживання, якщо той приїде та розповість, як ШІ від OpenAI розв’язав одну з найскладніших математичних задач у світі. Альтман відмовився. Тож науковець просить компанію надіслати хоча б когось, хто здатен пояснити отримані результати та ставить питання: а чи є взагалі в OpenAI хтось, хто розуміє ці розв’язки?",
+   "date": "2026-12-23T08:07:00+00:00",
+   "image": "https://dev.ua/storage/images/10/54/73/82/derived/425099b848267cf76f25f2b72439ee8a.webp",
+   "score": 7
+  },
   {
    "id": "tg:aioftheday/5713",
    "title": "OpenAI выпустил большое исследование с кучей графиков, чтобы ответить на вопрос, понимают ли исследователи нейросетей, что решают за них агенты [wheth",
