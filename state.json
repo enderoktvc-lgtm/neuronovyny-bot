@@ -1,13 +1,5 @@
 {
  "seen": [
-  "u-mincifri-zvilnili-dvox-zastupnikiv-ministra",
-  "https://ain.ua/2026/12/10/u-mincifri-zvilnili-dvox-zastupnikiv-ministra/",
-  "https://dev.ua/news/zhenia-bondenko-1796906979",
-  "https://dev.ua/news/zhenia-bondenko-1796906979",
-  "https://www.theverge.com/?p=1053553",
-  "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-  "https://dev.ua/news/ai-roku-za-versiieiu-time",
-  "https://dev.ua/news/ai-roku-za-versiieiu-time",
   "https://dev.ua/news/rada-ukhvalyla-derzhbiudzhet-2027-1796909556",
   "https://dev.ua/news/rada-ukhvalyla-derzhbiudzhet-2027-1796909556",
   "nvidia-skorotila-zarplatu-dzensena-xuanga-do-1-na-rik-pislia-povernennia-na-posadu-ceo",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/rosiia-bombyla-serbskyi-zavod-dronamy-1798026030",
   "https://dev.ua/news/rosiia-bombyla-serbskyi-zavod-dronamy-1798026030",
   "fire-point-predstavila-fp-7",
-  "https://ain.ua/2026/12/23/fire-point-predstavila-fp-7/"
+  "https://ain.ua/2026/12/23/fire-point-predstavila-fp-7/",
+  "tg:itcua/60567",
+  "https://t.me/itcua/60567",
+  "https://www.theverge.com/?p=1061155",
+  "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+  "https://www.theverge.com/?p=1055139",
+  "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+  "https://dev.ua/news/chy-spravdi-trustee-plus-blokuie-hroshi-korystuvachiv-shcho-pokazala-statystyka-aml-perevirok-1798027962",
+  "https://dev.ua/news/chy-spravdi-trustee-plus-blokuie-hroshi-korystuvachiv-shcho-pokazala-statystyka-aml-perevirok-1798027962"
  ],
  "recent_titles": [
   "🚨 Експерт Google попереджає про неконтрольований ШІ",
@@ -1549,15 +1549,6 @@
    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves. Now, exasperated mathemati … Read the full story at The Verge.",
    "date": "2026-12-22T14:43:10-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
-   "id": "tg:aioftheday/5709",
-   "title": "Создатель Claude Code заявил о начале программной сингулярности",
-   "link": "https://t.me/aioftheday/5709",
-   "summary": "Создатель Claude Code заявил о начале программной сингулярности\n\nТак Борис Черный называет момент, когда разработка софта начинает занимать меньше времени, чем его планирование.\n\nКогда разработчики Claude Code только начинали работу, они составляли планы на полгода. Первый реализовали за 4–6 месяцев, второй за 2–3 месяца, третий за месяц. С тех пор от долгосрочного планирования отказались.\n\nПо словам Черного, один инженер в Anthropic сегодня выполняет объём работы, для которого пару лет назад требовалось от 10 до 100 человек.\n\nСейчас Claude пишет почти 100% кода в Anthropic. Сам Черный говорит, что больше года не писал вручную ни одной строчки кода.\n\nhttps://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "date": "2026-12-22T12:23:15+00:00",
-   "image": null,
    "score": 6
   },
   {
