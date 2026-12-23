@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3197785",
-  "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-  "https://techcrunch.com/?p=3197808",
-  "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
   "https://www.theverge.com/?p=1054033",
   "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
   "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
@@ -1499,7 +1495,11 @@
   "vlasnik-grammarly-pogodivsia-viplatiti-do-35-mln-avtoram-ciyi-imena-vikoristali-v-si-redaktori-bez-zgodi",
   "https://ain.ua/2026/12/23/vlasnik-grammarly-pogodivsia-viplatiti-do-35-mln-avtoram-ciyi-imena-vikoristali-v-si-redaktori-bez-zgodi/",
   "https://dev.ua/news/starlink-1798049586",
-  "https://dev.ua/news/starlink-1798049586"
+  "https://dev.ua/news/starlink-1798049586",
+  "https://techcrunch.com/?p=3203045",
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "https://dev.ua/news/fedorov-1798050798",
+  "https://dev.ua/news/fedorov-1798050798"
  ],
  "recent_titles": [
   "⚔️ ШІ аналізуватиме досвід України для армії Британії",
@@ -1524,6 +1524,15 @@
   "🔐 Claude тепер вміє зберігати паролі для входів на сайти"
  ],
  "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3203045",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "date": "2026-12-23T18:51:10+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://www.theverge.com/?p=1062107",
    "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
