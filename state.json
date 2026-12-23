@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/tsum-kyiv-zapustyv-virtualnu-prymirku-odiahu-na-osnovi-shtuchnoho-intelektu-1796900192",
-  "https://dev.ua/news/tsum-kyiv-zapustyv-virtualnu-prymirku-odiahu-na-osnovi-shtuchnoho-intelektu-1796900192",
-  "https://dev.ua/news/unwave-rozshyriuie-liniiku-produktsii-na-drony-litakovoho-typu-yaki-novynky-pokazala-kompaniia-1796900749",
-  "https://dev.ua/news/unwave-rozshyriuie-liniiku-produktsii-na-drony-litakovoho-typu-yaki-novynky-pokazala-kompaniia-1796900749",
   "startapu-mecka-iakii-prodaje-si-laboratoriiam-dani-dlia-navcannia-robotiv-zaluciv-126-mln",
   "https://ain.ua/2026/12/10/startapu-mecka-iakii-prodaje-si-laboratoriiam-dani-dlia-navcannia-robotiv-zaluciv-126-mln/",
   "https://dev.ua/news/velyki-ukrainski-autsorsynhovi-kompanii-skorochuiut-shtat-a-malenki-naroshchuiut-pro-shcho-svidchyt-doslidzhennia-ahentsii-42dm-1796902425",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/dlia-oryhinalnoi-stalker-vyishov-mod-iz-trasuvanniam-shliakhiv-i-dlss-1798015209",
   "https://dev.ua/news/dlia-oryhinalnoi-stalker-vyishov-mod-iz-trasuvanniam-shliakhiv-i-dlss-1798015209",
   "amerikanskii-foresight-planuje-pridbati-derzavnu-neruxomist-v-ukrayini-na-100-mln",
-  "https://ain.ua/2026/12/22/amerikanskii-foresight-planuje-pridbati-derzavnu-neruxomist-v-ukrayini-na-100-mln/"
+  "https://ain.ua/2026/12/22/amerikanskii-foresight-planuje-pridbati-derzavnu-neruxomist-v-ukrayini-na-100-mln/",
+  "https://dev.ua/news/superhuman-pohodylasia-vyplatyty-3-mln-1798017391",
+  "https://dev.ua/news/superhuman-pohodylasia-vyplatyty-3-mln-1798017391",
+  "https://dev.ua/news/robota-dlia-koryhuvalnykiv-vohniu-1798016185",
+  "https://dev.ua/news/robota-dlia-koryhuvalnykiv-vohniu-1798016185"
  ],
  "recent_titles": [
   "💾 Qwen запустили з флешки без операційної системи",
@@ -1524,6 +1524,15 @@
   "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/superhuman-pohodylasia-vyplatyty-3-mln-1798017391",
+   "title": "Superhuman погодилася виплатити понад $3 млн у позові через ШІ-функцію з порадами від імені відомих авторів",
+   "link": "https://dev.ua/news/superhuman-pohodylasia-vyplatyty-3-mln-1798017391",
+   "summary": "Компанія Superhuman (колишня Grammarly) погодилася виплатити від $3 млн до $3,5 млн для врегулювання колективного позову через ШІ-інструмент Expert Review. Автори, журналісти та науковці звинуватили сервіс у незаконному використанні їхніх імен і робіт без згоди та компенсації.",
+   "date": "2026-12-23T09:24:00+00:00",
+   "image": "https://dev.ua/storage/images/12/51/05/33/derived/cbc157d0af65ece36adbaa8a269ee150.webp",
+   "score": 6
+  },
   {
    "id": "tg:aioftheday/5713",
    "title": "OpenAI выпустил большое исследование с кучей графиков, чтобы ответить на вопрос, понимают ли исследователи нейросетей, что решают за них агенты [wheth",
