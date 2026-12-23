@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1053977",
-  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-  "tg:aioftheday/5654",
-  "https://t.me/aioftheday/5654",
-  "andrii-pisnii-prosit-pro-vidstavku-z-posadi-golovi-nbu",
-  "https://ain.ua/2026/12/10/andrii-pisnii-prosit-pro-vidstavku-z-posadi-golovi-nbu/",
   "https://openai.com/policies/au-privacy-information",
   "https://openai.com/policies/au-privacy-information",
   "https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -1499,7 +1493,13 @@
   "https://techcrunch.com/?p=3203042",
   "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
   "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080",
-  "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080"
+  "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080",
+  "https://www.technologyreview.com/?p=1154595",
+  "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+  "https://www.technologyreview.com/?p=1154786",
+  "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+  "https://openai.com/index/animating-worlds",
+  "https://openai.com/index/animating-worlds"
  ],
  "recent_titles": [
   "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
@@ -1570,12 +1570,12 @@
    "score": 6
   },
   {
-   "id": "disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti",
-   "title": "Disney робить ставку на ШІ та перебудовує Disney+ для конкуренції з YouTube: як компанія планує це робити",
-   "link": "https://ain.ua/2026/12/22/disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti/",
-   "summary": "Генеральний директор Disney Джош ДʼАмаро хоче посилити технологічний напрям компанії. Disney наймає колишніх керівників YouTube, залучає команду ШІ-стартапу Character.AI і додає нові функції до Disney+. Про це пише Business Insider, журналісти якого ознайомилися з аудіозаписом зустрічі ДʼАмаро зі співробітниками на початку грудня 2026 року. На зустрічі ДʼАмаро закликав команду експериментувати, відкрито обговорювати незгоду та швидше ухвалювати рішення. Що змінюють у Disney+ Disney хоче зробити Disney+ центральним цифровим продуктом компанії. До сервісу додають короткі вертикальні відео — зокрема, цього місяця там з’явилася добірка роликів із TikTok. Раніше Disney планувала розміщувати в сервісі згенеровані ШІ-кліпи в межах угоди з OpenAI, яку уклали в грудні 2025 року. Але в березні OpenAI припинила цю домовленість. Водночас Disney уже представила дитяче шоу «Ozzy Fox», яке частково створювали за допомогою ШІ-інструментів. Компанія також наймає фахівців із YouTube та Google. Стримінговий напрям Disney очолює колишній віцепрезидент YouTube із продукту Адам Сміт, який приєднався до компанії у вересні 2024 року. За оцінкою аналітика Lightshed Partners Річа Грінфілда, ці призначення показують, що Disney готується конкурувати передусім із YouTube. Як ШІ використовують усередині Disney і для чого залучили команду Character.AI Компанія рекомендує працівникам застосовувати чатботи для щоденних завдань. Деякі співробітники створили внутрішню панель, яка відстежує використання ШІ та з",
-   "date": "2026-12-22T19:15:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-22/Yr9jCIeXaY5sM8kHTWzDqh1kPTgFdwGSVwyLrAf9.webp",
+   "id": "https://openai.com/index/animating-worlds",
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "date": "2026-12-23T00:00:00+00:00",
+   "image": null,
    "score": 6
   },
   {
