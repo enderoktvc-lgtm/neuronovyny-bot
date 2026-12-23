@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3197637",
-  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-  "tg:aioftheday/5653",
-  "https://t.me/aioftheday/5653",
-  "https://techcrunch.com/?p=3197627",
-  "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
   "https://www.theverge.com/?p=1049441",
   "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
   "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/bitkoin-pidniavsia-pislia-doslidzhen-anthropic-1798028340",
   "https://dev.ua/news/bitkoin-pidniavsia-pislia-doslidzhen-anthropic-1798028340",
   "https://dev.ua/news/put-that-wing-back-1798027388",
-  "https://dev.ua/news/put-that-wing-back-1798027388"
+  "https://dev.ua/news/put-that-wing-back-1798027388",
+  "https://dev.ua/news/polshcha-na-kibiervoinie-1798031720",
+  "https://dev.ua/news/polshcha-na-kibiervoinie-1798031720",
+  "https://dev.ua/news/drony-ie-litaty-ni-na-chomu-viiskovi-skarzhatsia-na-nemozhlyvist-kupuvaty-akb-za-ye-baly-1798031098",
+  "https://dev.ua/news/drony-ie-litaty-ni-na-chomu-viiskovi-skarzhatsia-na-nemozhlyvist-kupuvaty-akb-za-ye-baly-1798031098",
+  "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
+  "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676"
  ],
  "recent_titles": [
   "🚨 Експерт Google попереджає про неконтрольований ШІ",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-23T12:34:48+00:00",
    "image": null,
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
+   "title": "Архітектура Blackwell у хмарі De Novo: доступна NVIDIA RTX PRO 6000 SE",
+   "link": "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
+   "summary": "Клієнтам De Novo відтепер доступні обчислювальні потужності нових універсальних GPU-прискорювачів NVIDIA RTX PRO 6000 SE, ефективних як для AI/ML-навантажень, так і для інших ресурсомістких завдань. До того ж модель має унікальні можливості, яких немає в інших відеокарт.",
+   "date": "2026-12-23T13:18:00+00:00",
+   "image": "https://dev.ua/storage/images/11/93/41/35/derived/203c2941982f852b8e12a4f44136ece9.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
@@ -1595,19 +1604,8 @@
    "date": "2026-12-22T13:33:18+00:00",
    "image": null,
    "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841",
-   "title": "Чому універсального чек-листа для AI-продуктів не існує",
-   "link": "https://dev.ua/news/chomu-universalnoho-chek-lysta-dlia-ai-produktiv-ne-isnuie-1797943841",
-   "summary": "Чи можна скласти універсальний юридичний чек-лист, за яким власник AI-продукту зможе самостійно перевірити його готовність до виходу на ринки ЄС та США? Особливо зараз, коли за допомогою того ж Claude наче можна проаналізувати законодавство, сформувати перелік вимог та навіть підготувати юридичні документи для запуску. На перший погляд, це цілком реальний спосіб заощадити на юридичних витратах. Та для того, щоб правильно визначити перелік вимог законодавства до конкретного продукту, потрібно врахувати значно більше інформації, ніж його загальний функціонал та країну запуску.",
-   "date": "2026-12-22T13:01:00+00:00",
-   "image": "https://dev.ua/storage/images/23/63/36/95/derived/b44d0c2d623d734458a6820f73d80f28.webp",
-   "score": 5
   }
  ],
- "urgent_log": [
-  "2026-12-22T13:00:36.426131+00:00"
- ],
+ "urgent_log": [],
  "last_regular": "2026-12-23T12:00:37.154535+00:00"
 }
