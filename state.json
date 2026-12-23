@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5650",
-  "https://t.me/aioftheday/5650",
-  "https://dev.ua/news/gpt-riieltor-1796894177",
-  "https://dev.ua/news/gpt-riieltor-1796894177",
   "https://dev.ua/news/sait-lbua-ne-pratsiuie-cherez-khakersku-ataku-yaki-naslidky-1796893432",
   "https://dev.ua/news/sait-lbua-ne-pratsiuie-cherez-khakersku-ataku-yaki-naslidky-1796893432",
   "https://dev.ua/news/openai-zaprovadzhuie-v-chatgpt-novi-obmezhennia-dlia-chativ-1796893198",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/koly-ia-rozpovidaiu-pro-tse-druziam-z-inshykh-kompanii-ikhnia-persha-reaktsiia-vau-chy-zatiahuie-it-pasky-abo-chomu-skeitbordy-v-ofisi-i-bonusy-zarady-bonusiv-vidkhodiat-u-mynule-1797957520",
   "https://dev.ua/news/koly-ia-rozpovidaiu-pro-tse-druziam-z-inshykh-kompanii-ikhnia-persha-reaktsiia-vau-chy-zatiahuie-it-pasky-abo-chomu-skeitbordy-v-ofisi-i-bonusy-zarady-bonusiv-vidkhodiat-u-mynule-1797957520",
   "https://dev.ua/news/danskyi-startap-rozrobliaie-pasyvnu-sensornu-merezhu-dlia-vyiavlennia-droniv-vzhe-za-kilka-misiatsiv-ii-vyprobuiut-v-ukraini-yak-vona-pratsiuie-1797963744",
-  "https://dev.ua/news/danskyi-startap-rozrobliaie-pasyvnu-sensornu-merezhu-dlia-vyiavlennia-droniv-vzhe-za-kilka-misiatsiv-ii-vyprobuiut-v-ukraini-yak-vona-pratsiuie-1797963744"
+  "https://dev.ua/news/danskyi-startap-rozrobliaie-pasyvnu-sensornu-merezhu-dlia-vyiavlennia-droniv-vzhe-za-kilka-misiatsiv-ii-vyprobuiut-v-ukraini-yak-vona-pratsiuie-1797963744",
+  "https://dev.ua/news/v-ukrainskomu-iedynorozi-preply-rozpovily-iak-zminyvsia-naim-v-epokhu-shi-i-chomu-pershym-etapom-spivbesidy-u-nykh-teper-ie-ai-assisted-interview-1798010402",
+  "https://dev.ua/news/v-ukrainskomu-iedynorozi-preply-rozpovily-iak-zminyvsia-naim-v-epokhu-shi-i-chomu-pershym-etapom-spivbesidy-u-nykh-teper-ie-ai-assisted-interview-1798010402",
+  "https://dev.ua/news/shtilerman-rozpoviv-hordonu-shcho-ukrainska-balistyka-fp7-pishla-u-seriine-vyrobnytstvo-koly-ii-zmozhut-vykorystovuvaty-iak-antybalistyku-dlia-zbyttia-rosiiskykh-raket-1798005454",
+  "https://dev.ua/news/shtilerman-rozpoviv-hordonu-shcho-ukrainska-balistyka-fp7-pishla-u-seriine-vyrobnytstvo-koly-ii-zmozhut-vykorystovuvaty-iak-antybalistyku-dlia-zbyttia-rosiiskykh-raket-1798005454"
  ],
  "recent_titles": [
   "🪟 Skydive від OpenAI став доступним на Windows",
@@ -1586,6 +1586,15 @@
    "date": "2026-12-22T05:41:22-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/v-ukrainskomu-iedynorozi-preply-rozpovily-iak-zminyvsia-naim-v-epokhu-shi-i-chomu-pershym-etapom-spivbesidy-u-nykh-teper-ie-ai-assisted-interview-1798010402",
+   "title": "«Немає фронтенду, бекенду — всі Product Engineers». В українському єдинорозі Preply розповіли, як змінився найм в епоху ШІ і чому першим етапом співбесіди у них тепер є AI-assisted interview",
+   "link": "https://dev.ua/news/v-ukrainskomu-iedynorozi-preply-rozpovily-iak-zminyvsia-naim-v-epokhu-shi-i-chomu-pershym-etapom-spivbesidy-u-nykh-teper-ie-ai-assisted-interview-1798010402",
+   "summary": "Співзасновник і CTO українського EdTech-єдинорога Preply Дмитро Волошин заявив, що компанія суттєво змінила процес інтерв’ю при прийомі на роботу — нині першим етапом є AI-assisted interview, адже використання інженерами ШІ-інструментів під час написання коду є у них обовʼязковою вимогою.",
+   "date": "2026-12-23T07:29:00+00:00",
+   "image": "https://dev.ua/storage/images/64/89/38/92/derived/750d587665d3a1dd8512d1841db348a2.webp",
+   "score": 5
   },
   {
    "id": "https://www.theverge.com/?p=1061790",
