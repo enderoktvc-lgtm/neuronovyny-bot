@@ -1,11 +1,5 @@
 {
  "seen": [
-  "unwave-predstavila-cotiri-droni-litakovogo-tipu-dlia-rozvidki-ta-udariv-iz-navantazenniam-do-15-kg",
-  "https://ain.ua/2026/12/10/unwave-predstavila-cotiri-droni-litakovogo-tipu-dlia-rozvidki-ta-udariv-iz-navantazenniam-do-15-kg/",
-  "https://techcrunch.com/?p=3197219",
-  "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-  "https://dev.ua/news/zastosunok-mizhbank-dlia-monitorynhu-kursiv-valiut-1796905682",
-  "https://dev.ua/news/zastosunok-mizhbank-dlia-monitorynhu-kursiv-valiut-1796905682",
   "https://dev.ua/news/shcho-zminytsia-dlia-ukrainskykh-frilanseriv-na-upwork-ekspert-dav-porady-iak-rakhuvaty-sumu-podatkiv-i-vyvodyty-koshty-1796906253",
   "https://dev.ua/news/shcho-zminytsia-dlia-ukrainskykh-frilanseriv-na-upwork-ekspert-dav-porady-iak-rakhuvaty-sumu-podatkiv-i-vyvodyty-koshty-1796906253",
   "https://dev.ua/news/tsyfrove-ievro-1796905121",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/zelenskyi-pidpysav-zakon-pro-obih-kryptovaliuty-v-ukraini-shcho-dali-1798020773",
   "https://dev.ua/news/zelenskyi-pidpysav-zakon-pro-obih-kryptovaliuty-v-ukraini-shcho-dali-1798020773",
   "ulis-sukaje-partnera-dlia-goteliu-ta-spa-u-voroxti-za-88-mln-rozbirajemo-investmodel",
-  "https://ain.ua/2026/12/22/ulis-sukaje-partnera-dlia-goteliu-ta-spa-u-voroxti-za-88-mln-rozbirajemo-investmodel/"
+  "https://ain.ua/2026/12/22/ulis-sukaje-partnera-dlia-goteliu-ta-spa-u-voroxti-za-88-mln-rozbirajemo-investmodel/",
+  "https://www.theverge.com/?p=1061905",
+  "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "https://dev.ua/news/na-twitch-reklamuiut-pidsanktsiinyi-rosiiskyi-kamhu-1798021979",
+  "https://dev.ua/news/na-twitch-reklamuiut-pidsanktsiinyi-rosiiskyi-kamhu-1798021979",
+  "https://dev.ua/news/skyfall-predstavyv-svii-natsionalnyi-analoh-dji-mavic-zdatnyi-pratsiuvaty-bez-gps-yaki-ioho-kharakterystyky-1798022225",
+  "https://dev.ua/news/skyfall-predstavyv-svii-natsionalnyi-analoh-dji-mavic-zdatnyi-pratsiuvaty-bez-gps-yaki-ioho-kharakterystyky-1798022225"
  ],
  "recent_titles": [
   "💾 Qwen запустили з флешки без операційної системи",
@@ -1576,24 +1576,6 @@
    "summary": "Создатель Claude Code заявил о начале программной сингулярности\n\nТак Борис Черный называет момент, когда разработка софта начинает занимать меньше времени, чем его планирование.\n\nКогда разработчики Claude Code только начинали работу, они составляли планы на полгода. Первый реализовали за 4–6 месяцев, второй за 2–3 месяца, третий за месяц. С тех пор от долгосрочного планирования отказались.\n\nПо словам Черного, один инженер в Anthropic сегодня выполняет объём работы, для которого пару лет назад требовалось от 10 до 100 человек.\n\nСейчас Claude пишет почти 100% кода в Anthropic. Сам Черный говорит, что больше года не писал вручную ни одной строчки кода.\n\nhttps://borischerny.com/ai/2026/12/21/software-singularity.html",
    "date": "2026-12-22T12:23:15+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "tg:aioftheday/5708",
-   "title": "Вышла Kimi K3.2 Flash",
-   "link": "https://t.me/aioftheday/5708",
-   "summary": "Вышла Kimi K3.2 Flash\n\nЗаявлена как быстрая модель для программирования и агентов. Контекст на 1 миллион токенов, поддерживает изображения и видео на входе.\n\nОптимизирована в том числе под китайские чипы Huawei Ascend 950DT и Alibaba T-Head Zhenwu M890.\n\nВ API миллион входных токенов стоит 0.3 доллара, выходных 1.2 доллара.\n\nУже доступна в приложениях Kimi. Открыть API и выложить веса обещают в ближайшие недели.\n\nhttps://www.kimi.ai/ru/resources/kimi-k3-2-flash-pricing",
-   "date": "2026-12-22T10:39:53+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://www.theverge.com/?p=1060822",
-   "title": "Meta Muses can now talk to each other",
-   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks. Some of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participan … Read the full story at The Verge.",
-   "date": "2026-12-22T05:41:22-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
