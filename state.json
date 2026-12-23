@@ -1,13 +1,5 @@
 {
  "seen": [
-  "rada-uxvalila-biudzet-na-2027-rik-na-bezpeku-i-oboronu-peredbacili-486-trln-grn",
-  "https://ain.ua/2026/12/10/rada-uxvalila-biudzet-na-2027-rik-na-bezpeku-i-oboronu-peredbacili-486-trln-grn/",
-  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
   "https://www.theverge.com/?p=1053594",
   "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
   "https://techcrunch.com/?p=3197744",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/drony-z-konteineriv-pg-robotics-1798040229",
   "https://dev.ua/news/drony-z-konteineriv-pg-robotics-1798040229",
   "ssa-zamovili-modernizaciiu-f-35-na-sumu-1928-mln-u-lockheed-martin",
-  "https://ain.ua/2026/12/23/ssa-zamovili-modernizaciiu-f-35-na-sumu-1928-mln-u-lockheed-martin/"
+  "https://ain.ua/2026/12/23/ssa-zamovili-modernizaciiu-f-35-na-sumu-1928-mln-u-lockheed-martin/",
+  "tg:itcua/60570",
+  "https://t.me/itcua/60570",
+  "https://www.theverge.com/?p=1062107",
+  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+  "https://dev.ua/news/ukrainskomovnyi-kibersport-u-2026-rotsi-zibrav-2429-mln-hodyn-1798041577",
+  "https://dev.ua/news/ukrainskomovnyi-kibersport-u-2026-rotsi-zibrav-2429-mln-hodyn-1798041577",
+  "sense-bank-zapustiv-sensejong-20-u-sense-superapp-iak-praciuje-igrova-platforma-z-dodatkovim-kesbekom",
+  "https://ain.ua/2026/12/21/sense-bank-zapustiv-sensejong-20-u-sense-superapp-iak-praciuje-igrova-platforma-z-dodatkovim-kesbekom/"
  ],
  "recent_titles": [
   "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
@@ -1524,6 +1524,24 @@
   "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону"
  ],
  "queue": [
+  {
+   "id": "tg:itcua/60570",
+   "title": "📉 Акції Nvidia впали на 43% від жовтневого піку",
+   "link": "https://t.me/itcua/60570",
+   "summary": "📉 Акції Nvidia впали на 43% від жовтневого піку\n\nГендиректор Дженсен Хуанг вибачився перед працівниками в листі, пише Futurism: визнав «особисті помилки» й пообіцяв стати кращим лідером.\n\n• Рекорд був на початку жовтня: $239,24 за акцію\n• Ринкова вартість скоротилася майже на $3 трлн\n• S&P Global Ratings знизило кредитний рейтинг з AA до AA-, акції втратили ще понад 4%\n\nУ S&P пояснили це ризиками через можливі порушення експортного контролю та розслідування.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-23T16:00:39+00:00",
+   "image": "https://cdn4.telesco.pe/file/lu5feQ-hwCVxiudf0sNFEpwfQGH8K-M1mDlyHHVrGa69ay804oNOoQ51trf2k1BR5Uv-LY5NYZvkCq60U8Xq2VDkHL9xgKwULii520gY4oFRLUIKphTDS6uTGUyIpm-91GWlObvM0GljB8t0ki3EHVxA6wuTpui24nH6g6O4_t6uMK4oO8xLhwrPLxdHSEvg6lfDjHjHqu9mj4Q9xtv8zAJVOzZnkLcDqaG8kvv8RRmogNeexaBzHICaDedWHeoiDLxhNuHeJY-uUwOIz7yz0vXylpFQYXpTN1pKtWkSRz9QVYhHOK5kZ234sqG4uE5I6BWQUWJRzPG043EU2h8ViQ.jpg",
+   "score": 8
+  },
+  {
+   "id": "https://www.theverge.com/?p=1062107",
+   "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC . METR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. The organization analyzed a swath of internal data - includi … Read the full story at The Verge.",
+   "date": "2026-12-23T11:07:21-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
    "title": "Архітектура Blackwell у хмарі De Novo: доступна NVIDIA RTX PRO 6000 SE",
