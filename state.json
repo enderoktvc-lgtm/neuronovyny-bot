@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
-  "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
-  "https://dev.ua/news/sens-dronotsentryzmu-1796915037",
-  "https://dev.ua/news/sens-dronotsentryzmu-1796915037",
-  "krai-xaosu-iak-model-upravlinnia-dosvid-i-keisi-kyivstartech",
-  "https://ain.ua/2026/12/10/krai-xaosu-iak-model-upravlinnia-dosvid-i-keisi-kyivstartech/",
-  "https://openai.com/index/investing-in-san-francisco-housing",
-  "https://openai.com/index/investing-in-san-francisco-housing",
   "https://techcrunch.com/?p=3197630",
   "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
   "https://dev.ua/news/sedler-ocholyv-asotsiatsiiu-it-ukraine-zminyvshy-kytsmeia-khto-shche-vviishov-do-novoho-kerivnytstva-1796917489",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
   "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
   "https://dev.ua/news/telegram-znaie-pro-vas-bilshe-nizh-vy-dumaiete-i-sprava-ne-lyshe-u-vashykh-povidomlenniakh-1798033647",
-  "https://dev.ua/news/telegram-znaie-pro-vas-bilshe-nizh-vy-dumaiete-i-sprava-ne-lyshe-u-vashykh-povidomlenniakh-1798033647"
+  "https://dev.ua/news/telegram-znaie-pro-vas-bilshe-nizh-vy-dumaiete-i-sprava-ne-lyshe-u-vashykh-povidomlenniakh-1798033647",
+  "tg:itcua/60568",
+  "https://t.me/itcua/60568",
+  "https://dev.ua/news/dvi-ukrainski-kompanii-realizuvaly-kolabu-z-vyrobnytstva-rozviduvalno-udarnykh-nrk-chym-mozhut-pokhvalytysia-ikh-spilni-modeli-1798035325",
+  "https://dev.ua/news/dvi-ukrainski-kompanii-realizuvaly-kolabu-z-vyrobnytstva-rozviduvalno-udarnykh-nrk-chym-mozhut-pokhvalytysia-ikh-spilni-modeli-1798035325",
+  "https://dev.ua/news/nvidia-zarplaty-1798034804",
+  "https://dev.ua/news/nvidia-zarplaty-1798034804",
+  "spacex-uperse-povernula-obidva-stupeni-starship-pislia-odnogo-orbitalnogo-polyotu",
+  "https://ain.ua/2026/12/23/spacex-uperse-povernula-obidva-stupeni-starship-pislia-odnogo-orbitalnogo-polyotu/"
  ],
  "recent_titles": [
   "🚨 Експерт Google попереджає про неконтрольований ШІ",
@@ -1568,6 +1568,15 @@
    "date": "2026-12-22T14:43:10-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/nvidia-zarplaty-1798034804",
+   "title": "Nvidia готова платити розробникам до $36 000 на місяць, але найбільша зарплата — не в ІТ-фахівців. Хто скільки заробляє в компанії?",
+   "link": "https://dev.ua/news/nvidia-zarplaty-1798034804",
+   "summary": "Nvidia готова платити розробникам та дослідникам штучного інтелекту майже $36 000 на місяць, і це навіть без урахування бонусів та винагороди акціями. Ще більші суми Nvidia готова платити деяким фахівцям за межами інженерних команд.",
+   "date": "2026-12-23T14:25:00+00:00",
+   "image": "https://dev.ua/storage/images/19/37/59/80/derived/64e8418a78b2d92b27ec03c3acd179a6.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/eksperty-proty-oliudnennia-shi-ahentiv-1798019233",
