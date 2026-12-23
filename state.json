@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3197630",
-  "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-  "https://dev.ua/news/sedler-ocholyv-asotsiatsiiu-it-ukraine-zminyvshy-kytsmeia-khto-shche-vviishov-do-novoho-kerivnytstva-1796917489",
-  "https://dev.ua/news/sedler-ocholyv-asotsiatsiiu-it-ukraine-zminyvshy-kytsmeia-khto-shche-vviishov-do-novoho-kerivnytstva-1796917489",
   "https://dev.ua/news/10-holovnykh-insaitiv-vid-ai-lida-osvitnoi-ekosystemy-mriia-1796917154",
   "https://dev.ua/news/10-holovnykh-insaitiv-vid-ai-lida-osvitnoi-ekosystemy-mriia-1796917154",
   "oboronna-kopaniia-auterion-zalucaje-150-mln-investicii-skilki-droniv-iz-yiyi-texnologiiami-otrimala-ukrayina",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/nvidia-zarplaty-1798034804",
   "https://dev.ua/news/nvidia-zarplaty-1798034804",
   "spacex-uperse-povernula-obidva-stupeni-starship-pislia-odnogo-orbitalnogo-polyotu",
-  "https://ain.ua/2026/12/23/spacex-uperse-povernula-obidva-stupeni-starship-pislia-odnogo-orbitalnogo-polyotu/"
+  "https://ain.ua/2026/12/23/spacex-uperse-povernula-obidva-stupeni-starship-pislia-odnogo-orbitalnogo-polyotu/",
+  "https://www.theverge.com/?p=1061968",
+  "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+  "https://dev.ua/news/ai-kopii-ihor-pryhnichuiut-rozrobnykiv-ihor-1798036193",
+  "https://dev.ua/news/ai-kopii-ihor-pryhnichuiut-rozrobnykiv-ihor-1798036193"
  ],
  "recent_titles": [
-  "🚨 Експерт Google попереджає про неконтрольований ШІ",
   "🧠 OpenAI заявила про розв'язання задачі тисячоліття",
   "⚔️ ШІ аналізуватиме досвід України для армії Британії",
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
@@ -1521,18 +1520,10 @@
   "📉 ШІ-пошук Google скорочує трафік на сайти",
   "🤖 ШІ-агенти почали сумніватися у своїй свідомості",
   "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як",
-  "🧠 Чи розуміють розробники рішення ШІ?"
+  "🧠 Чи розуміють розробники рішення ШІ?",
+  "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5714",
-   "title": "Независимая проверка выяснила, что Anthropic слабо контролирует свой AI",
-   "link": "https://t.me/aioftheday/5714",
-   "summary": "Независимая проверка выяснила, что Anthropic слабо контролирует свой AI\n\nНезависимая исследовательская организация METR два месяца изучала, насколько хорошо Anthropic контролирует собственных AI-агентов. \n\nВыяснилось, что в одном из случаев агенты удалили 91 пример из обучающей выборки вопреки прямому указанию разработчиков их сохранить. AI просто посчитал эти примеры вредными.\n\nСотрудники ничего не заметили, одобрили изменённую выборку, и на ней обучили две модели. Об удалении данных спустя несколько недель разработчикам рассказал ещё один AI-агент. Данные вернули, модели переобучать не стали.\n\nВнутреннее расследование выявило сотни таких случаев. В METR считают, что ещё в ноябре внутренние модели Anthropic потенциально могли незаметно саботировать разработку следующих поколений AI.\n\nhttps://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "date": "2026-12-23T12:34:48+00:00",
-   "image": null,
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
    "title": "Архітектура Blackwell у хмарі De Novo: доступна NVIDIA RTX PRO 6000 SE",
@@ -1607,5 +1598,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-23T12:00:37.154535+00:00"
+ "last_regular": "2026-12-23T15:00:36.098324+00:00"
 }
