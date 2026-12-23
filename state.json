@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/iapontsi-voskhitilis-transformatorom-dtek",
-  "https://dev.ua/news/iapontsi-voskhitilis-transformatorom-dtek",
-  "povojenna-oborona-ukrayini-kostuvatime-do-900-mlrd",
-  "https://ain.ua/2026/12/10/povojenna-oborona-ukrayini-kostuvatime-do-900-mlrd/",
-  "tg:aioftheday/5652",
-  "https://t.me/aioftheday/5652",
-  "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
-  "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
   "unwave-predstavila-cotiri-droni-litakovogo-tipu-dlia-rozvidki-ta-udariv-iz-navantazenniam-do-15-kg",
   "https://ain.ua/2026/12/10/unwave-predstavila-cotiri-droni-litakovogo-tipu-dlia-rozvidki-ta-udariv-iz-navantazenniam-do-15-kg/",
   "https://techcrunch.com/?p=3197219",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/hroshei-u-nas-zovsim-nemaie-zaraz-cherez-brak-biudzhetu-ne-naimaiemo-chief-ai-officer-u-mintsyfry-rozpoviv-pro-uspikhy-v-umovakh-braku-finansuvannia-1798018250",
   "https://dev.ua/news/hroshei-u-nas-zovsim-nemaie-zaraz-cherez-brak-biudzhetu-ne-naimaiemo-chief-ai-officer-u-mintsyfry-rozpoviv-pro-uspikhy-v-umovakh-braku-finansuvannia-1798018250",
   "80-90-logistiki-mozna-perevesti-na-bezpilotni-zasobi-iak-u-roti-nrk-triglav-bacat-maibutnje-nrk",
-  "https://ain.ua/2026/12/21/80-90-logistiki-mozna-perevesti-na-bezpilotni-zasobi-iak-u-roti-nrk-triglav-bacat-maibutnje-nrk/"
+  "https://ain.ua/2026/12/21/80-90-logistiki-mozna-perevesti-na-bezpilotni-zasobi-iak-u-roti-nrk-triglav-bacat-maibutnje-nrk/",
+  "tg:itcua/60566",
+  "https://t.me/itcua/60566",
+  "https://dev.ua/news/eksperty-proty-oliudnennia-shi-ahentiv-1798019233",
+  "https://dev.ua/news/eksperty-proty-oliudnennia-shi-ahentiv-1798019233",
+  "https://dev.ua/news/zelenskyi-pidpysav-zakon-pro-obih-kryptovaliuty-v-ukraini-shcho-dali-1798020773",
+  "https://dev.ua/news/zelenskyi-pidpysav-zakon-pro-obih-kryptovaliuty-v-ukraini-shcho-dali-1798020773",
+  "ulis-sukaje-partnera-dlia-goteliu-ta-spa-u-voroxti-za-88-mln-rozbirajemo-investmodel",
+  "https://ain.ua/2026/12/22/ulis-sukaje-partnera-dlia-goteliu-ta-spa-u-voroxti-za-88-mln-rozbirajemo-investmodel/"
  ],
  "recent_titles": [
   "💾 Qwen запустили з флешки без операційної системи",
@@ -1588,15 +1588,6 @@
    "score": 6
   },
   {
-   "id": "tg:aioftheday/5707",
-   "title": "Google написал, что его AI лишает сайты трафика, а потом удалил публикацию",
-   "link": "https://t.me/aioftheday/5707",
-   "summary": "Google написал, что его AI лишает сайты трафика, а потом удалил публикацию\n\nВ блоге Google Cloud вышла статья о том, что пользователи стали намного реже переходить на сайты из поиска, потому что им хватает AI-обзоров.\n\nКогда публикацию начали обсуждать в SEO-сообществе, её быстро удалили. В Googlе объяснили, что это «редакторская ошибка», а сама статья рекламировала сервисы для работы с ботами, которые парсят контент с сайтов.\n\nhttps://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "date": "2026-12-22T10:29:31+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1060822",
    "title": "Meta Muses can now talk to each other",
    "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
@@ -1604,6 +1595,15 @@
    "date": "2026-12-22T05:41:22-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/eksperty-proty-oliudnennia-shi-ahentiv-1798019233",
+   "title": "Експерти розкритикували опис «весілля» ШІ-агентів OpenAI і пояснили, чому приписувати ШІ людську поведінку небезпечно",
+   "link": "https://dev.ua/news/eksperty-proty-oliudnennia-shi-ahentiv-1798019233",
+   "summary": "Віртуальне «весілля» ШІ-агентів OpenAI та поява їхньої «доньки» викликали дискусію серед науковців. Експерти застерігають, що такі олюднені описи поведінки штучного інтелекту можуть змусити людей переоцінювати його можливості, а компанії — послаблювати контроль за ШІ-агентами.",
+   "date": "2026-12-23T10:25:00+00:00",
+   "image": "https://dev.ua/storage/images/35/60/28/68/derived/919743e21611218fbcc5a9cbb08d4864.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/v-ukrainskomu-iedynorozi-preply-rozpovily-iak-zminyvsia-naim-v-epokhu-shi-i-chomu-pershym-etapom-spivbesidy-u-nykh-teper-ie-ai-assisted-interview-1798010402",
