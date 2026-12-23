@@ -1502,7 +1502,6 @@
   "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
  ],
  "recent_titles": [
-  "📜 ШІ відновив втрачені рядки 3000-річного епосу",
   "🪟 Skydive від OpenAI став доступним на Windows",
   "💾 Qwen запустили з флешки без операційної системи",
   "🚨 Експерт Google попереджає про неконтрольований ШІ",
@@ -1521,18 +1520,10 @@
   "🚀 OpenAI Voyager: новий доступ до передового ШІ",
   "🚀 Нові моделі Claude 5.6 від Anthropic",
   "🛡 Нова модель OpenAI шукає вразливості у прошивках",
-  "📉 ШІ-пошук Google скорочує трафік на сайти"
+  "📉 ШІ-пошук Google скорочує трафік на сайти",
+  "🤖 ШІ-агенти почали сумніватися у своїй свідомості"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3202768",
-   "title": "AI agents are asking questions about their consciousness",
-   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-   "date": "2026-12-22T20:43:51+00:00",
-   "image": null,
-   "score": 6
-  },
   {
    "id": "disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti",
    "title": "Disney робить ставку на ШІ та перебудовує Disney+ для конкуренції з YouTube: як компанія планує це робити",
@@ -1654,5 +1645,5 @@
  "urgent_log": [
   "2026-12-22T13:00:36.426131+00:00"
  ],
- "last_regular": "2026-12-22T18:00:39.090496+00:00"
+ "last_regular": "2026-12-23T06:00:33.155197+00:00"
 }
