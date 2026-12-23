@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
-  "https://dev.ua/news/pliashky-vody-vystachyt-na-250-000-promptiv-1796890144",
   "https://dev.ua/news/u-mintsyfry-novyi-zastupnyk-1796890544",
   "https://dev.ua/news/u-mintsyfry-novyi-zastupnyk-1796890544",
   "openai-zmoze-blokuvati-cati-ta-zamorozuvati-akaunti-na-24-godini-cerez-zagrozu-nasilstva",
@@ -1499,7 +1497,9 @@
   "https://techcrunch.com/?p=3202787",
   "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
   "https://www.theverge.com/?p=1061790",
-  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
+  "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687"
  ],
  "recent_titles": [
   "🪟 Skydive від OpenAI став доступним на Windows",
@@ -1524,6 +1524,15 @@
   "🤖 ШІ-агенти почали сумніватися у своїй свідомості"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
+   "title": "Майже 12% українських сайтів блокують ботів для навчання ШІ. Про що ще свідчить дослідження",
+   "link": "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
+   "summary": "11,7% українських сайтів блокують ботів навчання ШІ, але лише 1,4% при цьому блокують ботів ШІ-пошуку.",
+   "date": "2026-12-23T06:15:00+00:00",
+   "image": "https://dev.ua/storage/images/77/98/46/91/derived/6f9c9c635571b0f2b15c3b225855bbc4.webp",
+   "score": 6
+  },
   {
    "id": "disney-robit-stavku-na-si-ta-perebudovuje-disney-dlia-konkurenciyi-z-youtube-iak-kompaniia-planuje-ce-robiti",
    "title": "Disney робить ставку на ШІ та перебудовує Disney+ для конкуренції з YouTube: як компанія планує це робити",
