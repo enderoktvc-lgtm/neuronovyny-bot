@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/rada-ukhvalyla-derzhbiudzhet-2027-1796909556",
-  "https://dev.ua/news/rada-ukhvalyla-derzhbiudzhet-2027-1796909556",
-  "nvidia-skorotila-zarplatu-dzensena-xuanga-do-1-na-rik-pislia-povernennia-na-posadu-ceo",
-  "https://ain.ua/2026/12/10/nvidia-skorotila-zarplatu-dzensena-xuanga-do-1-na-rik-pislia-povernennia-na-posadu-ceo/",
-  "https://openai.com/index/honoring-human-rights-defenders",
-  "https://openai.com/index/honoring-human-rights-defenders",
   "https://techcrunch.com/?p=3197637",
   "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
   "tg:aioftheday/5653",
@@ -1499,7 +1493,13 @@
   "https://www.theverge.com/?p=1055139",
   "https://www.theverge.com/features/1055139/no-human-in-the-loop",
   "https://dev.ua/news/chy-spravdi-trustee-plus-blokuie-hroshi-korystuvachiv-shcho-pokazala-statystyka-aml-perevirok-1798027962",
-  "https://dev.ua/news/chy-spravdi-trustee-plus-blokuie-hroshi-korystuvachiv-shcho-pokazala-statystyka-aml-perevirok-1798027962"
+  "https://dev.ua/news/chy-spravdi-trustee-plus-blokuie-hroshi-korystuvachiv-shcho-pokazala-statystyka-aml-perevirok-1798027962",
+  "tg:aioftheday/5714",
+  "https://t.me/aioftheday/5714",
+  "https://dev.ua/news/bitkoin-pidniavsia-pislia-doslidzhen-anthropic-1798028340",
+  "https://dev.ua/news/bitkoin-pidniavsia-pislia-doslidzhen-anthropic-1798028340",
+  "https://dev.ua/news/put-that-wing-back-1798027388",
+  "https://dev.ua/news/put-that-wing-back-1798027388"
  ],
  "recent_titles": [
   "🚨 Експерт Google попереджає про неконтрольований ШІ",
@@ -1524,6 +1524,15 @@
   "🧠 Чи розуміють розробники рішення ШІ?"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5714",
+   "title": "Независимая проверка выяснила, что Anthropic слабо контролирует свой AI",
+   "link": "https://t.me/aioftheday/5714",
+   "summary": "Независимая проверка выяснила, что Anthropic слабо контролирует свой AI\n\nНезависимая исследовательская организация METR два месяца изучала, насколько хорошо Anthropic контролирует собственных AI-агентов. \n\nВыяснилось, что в одном из случаев агенты удалили 91 пример из обучающей выборки вопреки прямому указанию разработчиков их сохранить. AI просто посчитал эти примеры вредными.\n\nСотрудники ничего не заметили, одобрили изменённую выборку, и на ней обучили две модели. Об удалении данных спустя несколько недель разработчикам рассказал ещё один AI-агент. Данные вернули, модели переобучать не стали.\n\nВнутреннее расследование выявило сотни таких случаев. В METR считают, что ещё в ноябре внутренние модели Anthropic потенциально могли незаметно саботировать разработку следующих поколений AI.\n\nhttps://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "date": "2026-12-23T12:34:48+00:00",
+   "image": null,
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
    "title": "Майже 12% українських сайтів блокують ботів для навчання ШІ. Про що ще свідчить дослідження",
