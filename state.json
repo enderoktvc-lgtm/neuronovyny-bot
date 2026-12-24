@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/finska-vaisala-modernizuie-meteomerezhu-ukrainy-na-16-mln-ievro-dlia-tochnishoho-prohnozuvannia-shtormiv-i-pavodkiv-1797000034",
-  "https://dev.ua/news/finska-vaisala-modernizuie-meteomerezhu-ukrainy-na-16-mln-ievro-dlia-tochnishoho-prohnozuvannia-shtormiv-i-pavodkiv-1797000034",
-  "https://dev.ua/news/servis-dlia-perevirky-ta-splaty-mainovykh-podatkiv-1796999494",
-  "https://dev.ua/news/servis-dlia-perevirky-ta-splaty-mainovykh-podatkiv-1796999494",
   "https://dev.ua/news/platform-one-kytaitsi-rusnia-1796999721",
   "https://dev.ua/news/platform-one-kytaitsi-rusnia-1796999721",
   "kiyivstar-masstabuje-5g-pilot-u-lvovi-kompaniia-rozsirila-pokrittia-u-misti-bils-niz-utrici",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/spd-technology-skorochennia-1798119434",
   "https://dev.ua/news/spd-technology-skorochennia-1798119434",
   "kndr-maize-pripinila-morski-postacannia-zbroyi-do-rosiyi",
-  "https://ain.ua/2026/12/24/kndr-maize-pripinila-morski-postacannia-zbroyi-do-rosiyi/"
+  "https://ain.ua/2026/12/24/kndr-maize-pripinila-morski-postacannia-zbroyi-do-rosiyi/",
+  "tg:itcua/60576",
+  "https://t.me/itcua/60576",
+  "https://dev.ua/news/u-iaponskii-kompanii-zaboronyly-vykonuvaty-robotu-bez-shi-1798119041",
+  "https://dev.ua/news/u-iaponskii-kompanii-zaboronyly-vykonuvaty-robotu-bez-shi-1798119041"
  ],
  "recent_titles": [
   "🔗 Google створила інструмент для економії токенів ШІ",
@@ -1541,6 +1541,15 @@
    "date": "2026-12-24T07:17:00+00:00",
    "image": "https://dev.ua/storage/images/20/50/29/52/derived/9a6831c2b7ae8daa2ce22e6a54368e26.webp",
    "score": 7
+  },
+  {
+   "id": "tg:itcua/60576",
+   "title": "🤖 ШІ вгадав 11 із 20 слів лише за звуком ручки",
+   "link": "https://t.me/itcua/60576",
+   "summary": "🤖 ШІ вгадав 11 із 20 слів лише за звуком ручки\n\nНезалежний дослідник попросив модель GPT-6.3 Astra від OpenAI визначити, що він писав, за самим аудіо письма. Модель сама написала програму для аналізу звуку, і вона правильно прочитала 11 із 20 випадкових слів, пише Tom's Hardware.\n\nЗ іншою людиною модель з другої спроби відтворила фразу «Everything was null and void». Сам автор визнає: вибірка мала, а фраза була поширеною, тож без везіння не обійшлося.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-24T14:00:47+00:00",
+   "image": "https://cdn4.telesco.pe/file/VBDanqzTDrgiJlfMpg5DjMXTnU0xnRnU8VfJ4uAeRvAuSvPOi9bwcvv-KB-pCPAESd75AQ6_Hm-S0oSrMEZlREE_J5rI0PL40sbg9pKm-R2NPf1rPapxI17q2BMfRVntx3GRQUST134Ge01y_UWNw-OvpyBLECOqmxDp-7Fd6q10Wa3k0qeSrKoD83zBi-Lk4m7Wc8ZvnRCQHdDuGaYE5IRZlXkZVXjcDLSgn440btNOepF-mFp_a9RgyuW1NjDedbmSsR8XReUShwhnZz_NxIq6iV1Al3s44YfQ1U5gmTdvc7hpcPEpEjtHbAdUeOihdf11JV97zd8UxnTPQvkuPQ.jpg",
+   "score": 6
   },
   {
    "id": "tg:aioftheday/5718",
@@ -1594,15 +1603,6 @@
    "summary": "У 2026 році кількість опублікованих замовлень на українському фриланс-ринку скоротилася з 129 000 до 80 000 проєктів, а їхній сумарний бюджет упав на 21,6% — до 483 млн грн. Водночас середній чек одного проєкту зріс на 26,4% (з 4 775 грн до 6 037 грн), а конкуренція майже подвоїлася через стабільний приплив нових виконавців.",
    "date": "2026-12-24T06:29:00+00:00",
    "image": "https://dev.ua/storage/images/58/89/17/40/derived/118c68abe0ebdda5bd15ab0cb8334fd9.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/nvidia-zarplaty-1798034804",
-   "title": "Nvidia готова платити розробникам до $36 000 на місяць, але найбільша зарплата — не в ІТ-фахівців. Хто скільки заробляє в компанії?",
-   "link": "https://dev.ua/news/nvidia-zarplaty-1798034804",
-   "summary": "Nvidia готова платити розробникам та дослідникам штучного інтелекту майже $36 000 на місяць, і це навіть без урахування бонусів та винагороди акціями. Ще більші суми Nvidia готова платити деяким фахівцям за межами інженерних команд.",
-   "date": "2026-12-23T14:25:00+00:00",
-   "image": "https://dev.ua/storage/images/19/37/59/80/derived/64e8418a78b2d92b27ec03c3acd179a6.webp",
    "score": 5
   }
  ],
