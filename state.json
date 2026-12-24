@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/iceye-zmenshyty-zalezhnist-vid-starlink-1796977907",
-  "https://dev.ua/news/iceye-zmenshyty-zalezhnist-vid-starlink-1796977907",
-  "https://dev.ua/news/adobe-intehruvala-svoi-instrumenty-v-shi-ahent-meta-muse-ta-rozshyryla-mozhlyvosti-dlia-copilot-i-claude-1796933213",
-  "https://dev.ua/news/adobe-intehruvala-svoi-instrumenty-v-shi-ahent-meta-muse-ta-rozshyryla-mozhlyvosti-dlia-copilot-i-claude-1796933213",
-  "jevrokomisiia-vidilit-eur35-mln-na-granti-dlia-defense-tech-startapiv",
-  "https://ain.ua/2026/12/11/jevrokomisiia-vidilit-eur35-mln-na-granti-dlia-defense-tech-startapiv/",
-  "https://www.theverge.com/?p=1054318",
-  "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-  "https://dev.ua/news/nrk-shi-1796981465",
-  "https://dev.ua/news/nrk-shi-1796981465",
-  "https://dev.ua/news/ukrainskyi-startap-abitly-zapustyv-mcp-server-dlia-analizu-danykh-pro-vstup-do-vyshiv-cherez-chatgpt-i-claude-1796972454",
-  "https://dev.ua/news/ukrainskyi-startap-abitly-zapustyv-mcp-server-dlia-analizu-danykh-pro-vstup-do-vyshiv-cherez-chatgpt-i-claude-1796972454",
   "tg:aioftheday/5656",
   "https://t.me/aioftheday/5656",
   "https://dev.ua/news/kyivstar-masshtabuie-5g-pilot-u-lvovi-1796983896",
@@ -1499,7 +1487,19 @@
   "https://dev.ua/news/podatok-na-telegram-1798101594",
   "https://dev.ua/news/podatok-na-telegram-1798101594",
   "https://dev.ua/news/openai-prypyniaie-pidtrymku-chatgpt-ta-codex-dlia-mac-na-bazi-intel-1798100627",
-  "https://dev.ua/news/openai-prypyniaie-pidtrymku-chatgpt-ta-codex-dlia-mac-na-bazi-intel-1798100627"
+  "https://dev.ua/news/openai-prypyniaie-pidtrymku-chatgpt-ta-codex-dlia-mac-na-bazi-intel-1798100627",
+  "tg:aioftheday/5716",
+  "https://t.me/aioftheday/5716",
+  "https://dev.ua/news/ovdp-u-2026-rotsi-iak-zminiuvalysia-investytsiini-priorytety-kliientiv-sense-bank-1798104366",
+  "https://dev.ua/news/ovdp-u-2026-rotsi-iak-zminiuvalysia-investytsiini-priorytety-kliientiv-sense-bank-1798104366",
+  "https://dev.ua/news/moddery-zapustyly-doom-3-na-3d-prynteri-zi-shvydkistiu-30-fps-1798102983",
+  "https://dev.ua/news/moddery-zapustyly-doom-3-na-3d-prynteri-zi-shvydkistiu-30-fps-1798102983",
+  "https://dev.ua/news/shcho-tam-iz-dzhunamy-v-it-1798101011",
+  "https://dev.ua/news/shcho-tam-iz-dzhunamy-v-it-1798101011",
+  "https://dev.ua/news/vid-rol-kiberbezpeky-perebilshena-do-kozhen-biznes-bude-atakovanyi-fedorov-prohnozuie-navalu-shi-ahentiv-u-2027-rotsi-1798103206",
+  "https://dev.ua/news/vid-rol-kiberbezpeky-perebilshena-do-kozhen-biznes-bude-atakovanyi-fedorov-prohnozuie-navalu-shi-ahentiv-u-2027-rotsi-1798103206",
+  "spacex-viznala-shho-obmezuvala-zviazok-dlia-ukrayinskix-droniv-i-zaiavila-shho-zniala-castinu-limitiv",
+  "https://ain.ua/2026/12/24/spacex-viznala-shho-obmezuvala-zviazok-dlia-ukrayinskix-droniv-i-zaiavila-shho-zniala-castinu-limitiv/"
  ],
  "recent_titles": [
   "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
@@ -1524,6 +1524,15 @@
   "🗺 ШІ викрив цензуру військових об'єктів у Яндексі"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/vid-rol-kiberbezpeky-perebilshena-do-kozhen-biznes-bude-atakovanyi-fedorov-prohnozuie-navalu-shi-ahentiv-u-2027-rotsi-1798103206",
+   "title": "Від «роль кібербезпеки перебільшена» до «кожен бізнес буде атакований». Федоров прогнозує навалу кібератак від ШІ-агентів у 2027 році",
+   "link": "https://dev.ua/news/vid-rol-kiberbezpeky-perebilshena-do-kozhen-biznes-bude-atakovanyi-fedorov-prohnozuie-navalu-shi-ahentiv-u-2027-rotsi-1798103206",
+   "summary": "У 2027 році ШІ-агенти можуть атакувати бізнес цілодобово — від невеликих кафе до об'єктів критичної інфраструктури. Причиною можуть стати відкриті китайські моделі штучного інтелекту, які дозволяють самостійно створювати мережі агентів для кібератак.",
+   "date": "2026-12-24T09:11:00+00:00",
+   "image": "https://dev.ua/storage/images/10/14/16/18/derived/c4d5715dc5ab12b065c994eabba822d3.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/hbr-1798093525",
    "title": "ШІ мав звільнити працівникам час, але роботи стало більше. HBR назвав 2026-й роком перевтоми та перевантаження",
