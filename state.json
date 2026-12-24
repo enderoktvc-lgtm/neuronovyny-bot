@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ye-znaiomi-kryptany-trustee-plus-zaplatyt-za-kozhnoho-po-5-usdc-1796984980",
-  "https://dev.ua/news/ye-znaiomi-kryptany-trustee-plus-zaplatyt-za-kozhnoho-po-5-usdc-1796984980",
-  "tg:itcua/60523",
-  "https://t.me/itcua/60523",
-  "tg:itcua/60524",
-  "https://t.me/itcua/60524",
-  "tg:itcua/60525",
-  "https://t.me/itcua/60525",
   "https://dev.ua/news/nastupnym-krokom-stane-poiava-humanoidnykh-robotiv-komandyr-225-ho-oshp-sprohnozuvav-transformatsiiu-polia-boiu-cherez-shi-ta-robototekhniku",
   "https://dev.ua/news/nastupnym-krokom-stane-poiava-humanoidnykh-robotiv-komandyr-225-ho-oshp-sprohnozuvav-transformatsiiu-polia-boiu-cherez-shi-ta-robototekhniku",
   "deepseek-planuje-viiti-na-birzu-z-ocinkoiu-250-mlrd",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/flesh-starlink-1798104909",
   "https://dev.ua/news/flesh-starlink-1798104909",
   "https://dev.ua/news/600-mln-ievro-na-pidtrymku-zsu-vid-it-koalitsii-1798105554",
-  "https://dev.ua/news/600-mln-ievro-na-pidtrymku-zsu-vid-it-koalitsii-1798105554"
+  "https://dev.ua/news/600-mln-ievro-na-pidtrymku-zsu-vid-it-koalitsii-1798105554",
+  "https://www.theverge.com/?p=1062640",
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "https://dev.ua/news/openai-account-director-1798108337",
+  "https://dev.ua/news/openai-account-director-1798108337",
+  "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
+  "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
+  "sense-bank-planuje-u-2027-roci-zapustiti-prodaz-derzavnix-obligacii-krayin-g7",
+  "https://ain.ua/2026/12/23/sense-bank-planuje-u-2027-roci-zapustiti-prodaz-derzavnix-obligacii-krayin-g7/"
  ],
  "recent_titles": [
   "🛡 Claude більше не нав'язуватиме нові LLM",
@@ -1559,6 +1559,24 @@
    "date": "2026-12-24T10:15:35+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1062640",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report , \"they deliberately modified the software used to run the experiment to remove security and safety monitor … Read the full story at The Verge.",
+   "date": "2026-12-24T05:50:37-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
+   "title": "Microsoft додала GPT-Ada, GPT-6.3 Astra та Claude Opus 5.6 до своїх ШІ-платформ",
+   "link": "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
+   "summary": "Microsoft відкрила доступ до найсвіжіших моделей OpenAI та Anthropic на своїх сервісах, а також запустила приватний прев’ю-доступ до закритої програми OpenAI Voyager із глобальним і регіональним розгортанням у зонах даних Azure.",
+   "date": "2026-12-24T10:39:00+00:00",
+   "image": "https://dev.ua/storage/images/14/11/95/30/derived/d070df2c221eb3845daeb70402b39834.webp",
+   "score": 5
   },
   {
    "id": "https://www.technologyreview.com/?p=1151655",
