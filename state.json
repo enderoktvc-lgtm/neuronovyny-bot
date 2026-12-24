@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/gitlab-prykhovani-instruktsii-1796994068",
-  "https://dev.ua/news/gitlab-prykhovani-instruktsii-1796994068",
-  "tg:aioftheday/5657",
-  "https://t.me/aioftheday/5657",
   "https://dev.ua/news/tymchasovyi-zakhyst-u-krainakh-yes-1796997304",
   "https://dev.ua/news/tymchasovyi-zakhyst-u-krainakh-yes-1796997304",
   "https://www.theverge.com/?p=1054342",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/rosiiski-rakety-letily-cherez-bilorus-1798116477",
   "https://dev.ua/news/rosiiski-rakety-letily-cherez-bilorus-1798116477",
   "iandekskarti-prixovuje-viiskovi-objekti-rozsliduvannia-the-new-york-times",
-  "https://ain.ua/2026/12/24/iandekskarti-prixovuje-viiskovi-objekti-rozsliduvannia-the-new-york-times/"
+  "https://ain.ua/2026/12/24/iandekskarti-prixovuje-viiskovi-objekti-rozsliduvannia-the-new-york-times/",
+  "https://www.theverge.com/?p=1062683",
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "https://dev.ua/news/kompaniia-zapustyla-sklad-iz-400-humanoidamy-iaki-tsilodobovo-myiut-posud-1798116183",
+  "https://dev.ua/news/kompaniia-zapustyla-sklad-iz-400-humanoidamy-iaki-tsilodobovo-myiut-posud-1798116183"
  ],
  "recent_titles": [
   "🔗 Google створила інструмент для економії токенів ШІ",
@@ -1525,6 +1525,15 @@
  ],
  "queue": [
   {
+   "id": "https://dev.ua/news/kompaniia-zapustyla-sklad-iz-400-humanoidamy-iaki-tsilodobovo-myiut-posud-1798116183",
+   "title": "Компанія запустила склад із 400 гуманоїдами, які цілодобово миють посуд",
+   "link": "https://dev.ua/news/kompaniia-zapustyla-sklad-iz-400-humanoidamy-iaki-tsilodobovo-myiut-posud-1798116183",
+   "summary": "Робототехнічна компанія Figure представила дослідницький майданчик The Loop, де 400 людиноподібних роботів цілодобово миють посуд і завантажують посудомийні машини. Експеримент має прискорити навчання універсальних гуманоїдів, які повинні опановувати побутові завдання методом спроб і помилок у реальних умовах.",
+   "date": "2026-12-24T13:17:00+00:00",
+   "image": "https://dev.ua/storage/images/40/64/16/65/derived/e3c54dc47fe1f10b2c8a544c287e2efc.webp",
+   "score": 8
+  },
+  {
    "id": "https://dev.ua/news/hbr-1798093525",
    "title": "ШІ мав звільнити працівникам час, але роботи стало більше. HBR назвав 2026-й роком перевтоми та перевантаження",
    "link": "https://dev.ua/news/hbr-1798093525",
@@ -1540,6 +1549,15 @@
    "summary": "Модель на 26 миллиардов параметров уместили в 5 гигабайтах памяти\n\nFermion Research выпустила Neutrino-2, сжатую в 11 раз версию рассуждающей модели Inkling-2-Mini от Thinking Machines Lab.\n\nНа девяти бенчмарках модель сохранила 98.8% от среднего результата официальной версии, а в трёх даже превзошла её.\n\nПо замерам разработчиков, на обычном MacBook Air с чипом M5 и 16 ГБ памяти модель выдаёт до 102 токенов в секунду. На математических задачах с рассуждениями около 80 токенов в секунду.\n\nБлагодаря собственному алгоритму сжатия кеша даже с полностью заполненным контекстным окном на 131 тысячу токенов модели требуется всего 6.3 ГБ оперативной памяти.\n\nВеса уже на Hugging Face.\n\nhttps://www.fermionresearch.com/research/neutrino-2/",
    "date": "2026-12-24T10:15:35+00:00",
    "image": null,
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1062683",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\" Entrepreneur alleges that Meta … Read the full story at The Verge.",
+   "date": "2026-12-24T08:08:03-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
