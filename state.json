@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/vidmak-4-glory-to-ukraine",
-  "https://dev.ua/news/vidmak-4-glory-to-ukraine",
   "https://dev.ua/news/grand-theft-auto-vi-stala-hroiu-roku-na-the-game-awards-2026-i-zdobula-sim-nahorod-1796970269",
   "https://dev.ua/news/grand-theft-auto-vi-stala-hroiu-roku-na-the-game-awards-2026-i-zdobula-sim-nahorod-1796970269",
   "https://dev.ua/news/u-rf-khochut-buduvaty-pidzemni-data-tsentry-sudnoho-dnia-v-arktychnykh-vuhilnykh-shakhtakh-pislia-udariv-ukrainskykh-droniv-1796971867",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/fedorov-zaiavyv-shcho-shakhrai-rozsylaiut-mizhnarodnym-partneram-i-donoram-feikovi-lysty-vid-ioho-imeni-yaki-adresy-vykorystovuiut-zlovmysnyky-1798090322",
   "https://dev.ua/news/fedorov-zaiavyv-shcho-shakhrai-rozsylaiut-mizhnarodnym-partneram-i-donoram-feikovi-lysty-vid-ioho-imeni-yaki-adresy-vykorystovuiut-zlovmysnyky-1798090322",
   "https://dev.ua/news/cherni-1798090912",
-  "https://dev.ua/news/cherni-1798090912"
+  "https://dev.ua/news/cherni-1798090912",
+  "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889",
+  "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889"
  ],
  "recent_titles": [
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
@@ -1524,6 +1524,15 @@
   "🤖 Українські сайти масово блокують ШІ"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889",
+   "title": "Мінус 38% проєктів і 17 виконавців на замовлення. Як ШІ та економія бізнесу перебудували український фриланс у 2026 році",
+   "link": "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889",
+   "summary": "У 2026 році кількість опублікованих замовлень на українському фриланс-ринку скоротилася з 129 000 до 80 000 проєктів, а їхній сумарний бюджет упав на 21,6% — до 483 млн грн. Водночас середній чек одного проєкту зріс на 26,4% (з 4 775 грн до 6 037 грн), а конкуренція майже подвоїлася через стабільний приплив нових виконавців.",
+   "date": "2026-12-24T06:29:00+00:00",
+   "image": "https://dev.ua/storage/images/58/89/17/40/derived/118c68abe0ebdda5bd15ab0cb8334fd9.webp",
+   "score": 5
+  },
   {
    "id": "https://dev.ua/news/nvidia-zarplaty-1798034804",
    "title": "Nvidia готова платити розробникам до $36 000 на місяць, але найбільша зарплата — не в ІТ-фахівців. Хто скільки заробляє в компанії?",
