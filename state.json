@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/epic-games-onovyla-litsenziiu-unreal-engine-59",
-  "https://dev.ua/news/epic-games-onovyla-litsenziiu-unreal-engine-59",
-  "https://dev.ua/news/ministr-ekonomiky-kravchenko-pro-broniuvannia-1796978768",
-  "https://dev.ua/news/ministr-ekonomiky-kravchenko-pro-broniuvannia-1796978768",
   "https://dev.ua/news/iceye-zmenshyty-zalezhnist-vid-starlink-1796977907",
   "https://dev.ua/news/iceye-zmenshyty-zalezhnist-vid-starlink-1796977907",
   "https://dev.ua/news/adobe-intehruvala-svoi-instrumenty-v-shi-ahent-meta-muse-ta-rozshyryla-mozhlyvosti-dlia-copilot-i-claude-1796933213",
@@ -1499,10 +1495,13 @@
   "sklad-palnogo-dlia-kosmicnix-raket-na-orbiti-shho-vidomo-pro-novii-eksperiment-nasa",
   "https://ain.ua/2026/12/23/sklad-palnogo-dlia-kosmicnix-raket-na-orbiti-shho-vidomo-pro-novii-eksperiment-nasa/",
   "https://dev.ua/news/polshcha-vyiavlennia-droniv-1798099069",
-  "https://dev.ua/news/polshcha-vyiavlennia-droniv-1798099069"
+  "https://dev.ua/news/polshcha-vyiavlennia-droniv-1798099069",
+  "https://dev.ua/news/podatok-na-telegram-1798101594",
+  "https://dev.ua/news/podatok-na-telegram-1798101594",
+  "https://dev.ua/news/openai-prypyniaie-pidtrymku-chatgpt-ta-codex-dlia-mac-na-bazi-intel-1798100627",
+  "https://dev.ua/news/openai-prypyniaie-pidtrymku-chatgpt-ta-codex-dlia-mac-na-bazi-intel-1798100627"
  ],
  "recent_titles": [
-  "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
   "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
   "🛡 Claude більше не нав'язуватиме нові LLM",
   "🔗 Google створила інструмент для економії токенів ШІ",
@@ -1521,18 +1520,10 @@
   "🧠 Чи розуміють розробники рішення ШІ?",
   "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону",
   "🔐 Claude тепер вміє зберігати паролі для входів на сайти",
-  "🤖 Українські сайти масово блокують ШІ"
+  "🤖 Українські сайти масово блокують ШІ",
+  "🗺 ШІ викрив цензуру військових об'єктів у Яндексі"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/shi-dopomih-vyiavyty-feikovyi-lis-pid-iakym-232-rosiiski-viiskovi-obiekty-1798095252",
-   "title": "ШІ допоміг виявити 232 російські військові об’єкти, які «Яндекс» замаскував фальшивими лісами та полями",
-   "link": "https://dev.ua/news/shi-dopomih-vyiavyty-feikovyi-lis-pid-iakym-232-rosiiski-viiskovi-obiekty-1798095252",
-   "summary": "Картографічний сервіс рф «Яндекс-карти» приховує ракетні шахти, об’єкти протиповітряної оборони та склади палива по всій росії, накладаючи на супутникові знімки штучні зображення лісів і полів. Масштабну цензуру вдалося задокументувати за допомогою моделі штучного інтелекту, яка виявила 232 змінені локації, зокрема нові об’єкти ППО поблизу москви та санкт-петербурга.",
-   "date": "2026-12-24T07:19:00+00:00",
-   "image": "https://dev.ua/storage/images/27/20/45/45/derived/6e3d9ec9968be149db978b0028e9d85d.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/hbr-1798093525",
    "title": "ШІ мав звільнити працівникам час, але роботи стало більше. HBR назвав 2026-й роком перевтоми та перевантаження",
@@ -1571,5 +1562,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-24T06:00:34.257022+00:00"
+ "last_regular": "2026-12-24T09:00:35.069916+00:00"
 }
