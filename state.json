@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/epic-games-vypustyla-unreal-engine-59-z-pidtrymkoiu-shi-ahentiv-1797002980",
-  "https://dev.ua/news/epic-games-vypustyla-unreal-engine-59-z-pidtrymkoiu-shi-ahentiv-1797002980",
   "nimeccina-planuje-vstanoviti-sistemi-dlia-viiavlennia-balistiki-poblizu-ukrayini-shho-pro-ce-vidomo",
   "https://ain.ua/2026/12/11/nimeccina-planuje-vstanoviti-sistemi-dlia-viiavlennia-balistiki-poblizu-ukrayini-shho-pro-ce-vidomo/",
   "https://techcrunch.com/?p=3197947",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/viiskovym-potribna-tekhnika-dlia-shi-1798118479",
   "https://dev.ua/news/viiskovym-potribna-tekhnika-dlia-shi-1798118479",
   "xmarne-videosposterezennia-dlia-biznesu-iak-zberegti-dostup-do-zapisiv-u-krizovix-situaciiax",
-  "https://ain.ua/2026/12/22/xmarne-videosposterezennia-dlia-biznesu-iak-zberegti-dostup-do-zapisiv-u-krizovix-situaciiax/"
+  "https://ain.ua/2026/12/22/xmarne-videosposterezennia-dlia-biznesu-iak-zberegti-dostup-do-zapisiv-u-krizovix-situaciiax/",
+  "https://dev.ua/news/shi-opratsovuvatyme-trudovi-knyzhky-ukraintsiv-1798123711",
+  "https://dev.ua/news/shi-opratsovuvatyme-trudovi-knyzhky-ukraintsiv-1798123711"
  ],
  "recent_titles": [
   "🎬 Нова модель Seedance 2.6 від ByteDance",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-24T07:17:00+00:00",
    "image": "https://dev.ua/storage/images/20/50/29/52/derived/9a6831c2b7ae8daa2ce22e6a54368e26.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/shi-opratsovuvatyme-trudovi-knyzhky-ukraintsiv-1798123711",
+   "title": "ШІ опрацьовуватиме трудові книжки українців: що відомо",
+   "link": "https://dev.ua/news/shi-opratsovuvatyme-trudovi-knyzhky-ukraintsiv-1798123711",
+   "summary": "Пенсійний фонд України планує частково автоматизувати роботу з документами про трудову діяльність і підготовку рішень щодо пенсій за допомогою штучного інтелекту. Водночас під час обговорень у фонді вже порушували питання відповідальності та ризику помилок під час обчислення страхового стажу.",
+   "date": "2026-12-24T15:15:00+00:00",
+   "image": "https://dev.ua/storage/images/33/05/15/40/derived/b4606396506b26cd9e7dbf810132dedc.webp",
+   "score": 6
   },
   {
    "id": "tg:itcua/60576",
