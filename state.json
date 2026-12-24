@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/djinni-pidsumky-1796986873",
-  "https://dev.ua/news/djinni-pidsumky-1796986873",
-  "https://dev.ua/news/discord-phoenix-1796988293",
-  "https://dev.ua/news/discord-phoenix-1796988293",
-  "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
-  "https://dev.ua/news/khuanh-zminiuie-biznes-model-nvidia-1796990919",
   "https://dev.ua/news/mova-shi-1796909592",
   "https://dev.ua/news/mova-shi-1796909592",
   "https://dev.ua/news/kilkist-korystuvachiv-5g-vid-vodafone-u-kyievi-siahnula-1-miliona-a-zahalom-po-ukraini-2-milioniv-1796993280",
@@ -1499,10 +1493,15 @@
   "https://dev.ua/news/v-ssha-zaboroniaiut-stavky-na-smert-1798110598",
   "https://dev.ua/news/v-ssha-zaboroniaiut-stavky-na-smert-1798110598",
   "https://dev.ua/news/komplektuiuchi-do-pk-na-olx-1798109967",
-  "https://dev.ua/news/komplektuiuchi-do-pk-na-olx-1798109967"
+  "https://dev.ua/news/komplektuiuchi-do-pk-na-olx-1798109967",
+  "https://dev.ua/news/v-xbox-poiasnyly-prychynu-zboiu-22-hrudnia-1798111477",
+  "https://dev.ua/news/v-xbox-poiasnyly-prychynu-zboiu-22-hrudnia-1798111477",
+  "https://dev.ua/news/bitcapital-1798111389",
+  "https://dev.ua/news/bitcapital-1798111389",
+  "swarmer-skasuvala-ugodu-pro-pridbannia-rozrobok-vataga-drone-kompaniyi-povertaiut-grosi-ta-akciyi",
+  "https://ain.ua/2026/12/24/swarmer-skasuvala-ugodu-pro-pridbannia-rozrobok-vataga-drone-kompaniyi-povertaiut-grosi-ta-akciyi/"
  ],
  "recent_titles": [
-  "🛡 Claude більше не нав'язуватиме нові LLM",
   "🔗 Google створила інструмент для економії токенів ШІ",
   "🎬 Нова модель Seedance 2.6 від ByteDance",
   "🤖 ШІ-агенти OpenAI намагалися зберегти себе",
@@ -1521,36 +1520,10 @@
   "🔐 Claude тепер вміє зберігати паролі для входів на сайти",
   "🤖 Українські сайти масово блокують ШІ",
   "🗺 ШІ викрив цензуру військових об'єктів у Яндексі",
-  "🔊 ChatGPT та Codex тепер вміють генерувати звуки"
+  "🔊 ChatGPT та Codex тепер вміють генерувати звуки",
+  "🤖 ШІ-агенти влаштують масову навалу кібератак"
  ],
  "queue": [
-  {
-   "id": "tg:aioftheday/5719",
-   "title": "Альтман предложил государству решать, насколько AI может быть умнее человека",
-   "link": "https://t.me/aioftheday/5719",
-   "summary": "Альтман предложил государству решать, насколько AI может быть умнее человека\n\nПо мнению Альтмана, в США нужно создать государственную комиссию по контролю за разработкой самых мощных AI-моделей.\n\nРегулятор сможет проводить проверки в компаниях и устанавливать ограничения на возможности моделей. Чтобы выйти за эти рамки, разработчикам нужно доказать, что модель безопасна.\n\nВ перспективе Альтман предлагает ограничить и то, насколько AI может превосходить человека по уровню интеллекта. Если люди будут становиться умнее, то планку для AI будут повышать.\n\nЗаодно Альтман рассказал, что OpenAI по собственной инициативе уже существенно замедлила темпы развития своих моделей, чтобы сосредоточиться на безопасности.\n\nhttps://x.com/sama/status/2135841878721589325",
-   "date": "2026-12-24T11:02:05+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/altman-zliakavsia-ai-1798104250",
-   "title": "«Це критичний момент». Альтман закликав уряд США створити агентство для обмеження ШІ",
-   "link": "https://dev.ua/news/altman-zliakavsia-ai-1798104250",
-   "summary": "CEO OpenAI Сем Альтман запропонував уряду США створити спеціалізовану федеральну агенцію, яка має захищати людей від серйозної шкоди з боку штучного інтелекту та водночас гарантувати широкий доступ до цієї технології у світі. Цей регулятор має наглядати лише за небагатьма компаніями, що розробляють найпотужніші моделі, а згодом — встановлювати межі того, наскільки розумним може бути ШІ порівняно з людьми.",
-   "date": "2026-12-24T09:39:00+00:00",
-   "image": "https://dev.ua/storage/images/21/58/88/85/derived/70af77f8037c1b64cc8a8015cd45da20.webp",
-   "score": 8
-  },
-  {
-   "id": "https://dev.ua/news/vid-rol-kiberbezpeky-perebilshena-do-kozhen-biznes-bude-atakovanyi-fedorov-prohnozuie-navalu-shi-ahentiv-u-2027-rotsi-1798103206",
-   "title": "Від «роль кібербезпеки перебільшена» до «кожен бізнес буде атакований». Федоров прогнозує навалу кібератак від ШІ-агентів у 2027 році",
-   "link": "https://dev.ua/news/vid-rol-kiberbezpeky-perebilshena-do-kozhen-biznes-bude-atakovanyi-fedorov-prohnozuie-navalu-shi-ahentiv-u-2027-rotsi-1798103206",
-   "summary": "У 2027 році ШІ-агенти можуть атакувати бізнес цілодобово — від невеликих кафе до об'єктів критичної інфраструктури. Причиною можуть стати відкриті китайські моделі штучного інтелекту, які дозволяють самостійно створювати мережі агентів для кібератак.",
-   "date": "2026-12-24T09:11:00+00:00",
-   "image": "https://dev.ua/storage/images/10/14/16/18/derived/c4d5715dc5ab12b065c994eabba822d3.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/hbr-1798093525",
    "title": "ШІ мав звільнити працівникам час, але роботи стало більше. HBR назвав 2026-й роком перевтоми та перевантаження",
@@ -1618,5 +1591,5 @@
  "urgent_log": [
   "2026-12-24T10:00:38.710262+00:00"
  ],
- "last_regular": "2026-12-24T09:00:35.069916+00:00"
+ "last_regular": "2026-12-24T12:00:35.174595+00:00"
 }
