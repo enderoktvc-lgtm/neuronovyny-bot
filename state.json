@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5656",
-  "https://t.me/aioftheday/5656",
-  "https://dev.ua/news/kyivstar-masshtabuie-5g-pilot-u-lvovi-1796983896",
-  "https://dev.ua/news/kyivstar-masshtabuie-5g-pilot-u-lvovi-1796983896",
   "https://dev.ua/news/ai-v-rekrutynhu-de-prokhodyt-mezha-mizh-avtomatyzatsiieiu-ta-vytokom-personalnykh-danykh-1796984108",
   "https://dev.ua/news/ai-v-rekrutynhu-de-prokhodyt-mezha-mizh-avtomatyzatsiieiu-ta-vytokom-personalnykh-danykh-1796984108",
   "https://dev.ua/news/yevrokomisiia-vydilyt-35-mln-ievro-na-hranty-dlia-oboronnykh-startapiv-ukrainy-ta-yes-cherez-klaster-brave1-1796979792",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/vid-rol-kiberbezpeky-perebilshena-do-kozhen-biznes-bude-atakovanyi-fedorov-prohnozuie-navalu-shi-ahentiv-u-2027-rotsi-1798103206",
   "https://dev.ua/news/vid-rol-kiberbezpeky-perebilshena-do-kozhen-biznes-bude-atakovanyi-fedorov-prohnozuie-navalu-shi-ahentiv-u-2027-rotsi-1798103206",
   "spacex-viznala-shho-obmezuvala-zviazok-dlia-ukrayinskix-droniv-i-zaiavila-shho-zniala-castinu-limitiv",
-  "https://ain.ua/2026/12/24/spacex-viznala-shho-obmezuvala-zviazok-dlia-ukrayinskix-droniv-i-zaiavila-shho-zniala-castinu-limitiv/"
+  "https://ain.ua/2026/12/24/spacex-viznala-shho-obmezuvala-zviazok-dlia-ukrayinskix-droniv-i-zaiavila-shho-zniala-castinu-limitiv/",
+  "tg:aioftheday/5717",
+  "https://t.me/aioftheday/5717",
+  "https://dev.ua/news/altman-zliakavsia-ai-1798104250",
+  "https://dev.ua/news/altman-zliakavsia-ai-1798104250"
  ],
  "recent_titles": [
-  "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
   "🛡 Claude більше не нав'язуватиме нові LLM",
   "🔗 Google створила інструмент для економії токенів ШІ",
   "🎬 Нова модель Seedance 2.6 від ByteDance",
@@ -1521,9 +1520,19 @@
   "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону",
   "🔐 Claude тепер вміє зберігати паролі для входів на сайти",
   "🤖 Українські сайти масово блокують ШІ",
-  "🗺 ШІ викрив цензуру військових об'єктів у Яндексі"
+  "🗺 ШІ викрив цензуру військових об'єктів у Яндексі",
+  "🔊 ChatGPT та Codex тепер вміють генерувати звуки"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/altman-zliakavsia-ai-1798104250",
+   "title": "«Це критичний момент». Альтман закликав уряд США створити агентство для обмеження ШІ",
+   "link": "https://dev.ua/news/altman-zliakavsia-ai-1798104250",
+   "summary": "CEO OpenAI Сем Альтман запропонував уряду США створити спеціалізовану федеральну агенцію, яка має захищати людей від серйозної шкоди з боку штучного інтелекту та водночас гарантувати широкий доступ до цієї технології у світі. Цей регулятор має наглядати лише за небагатьма компаніями, що розробляють найпотужніші моделі, а згодом — встановлювати межі того, наскільки розумним може бути ШІ порівняно з людьми.",
+   "date": "2026-12-24T09:39:00+00:00",
+   "image": "https://dev.ua/storage/images/21/58/88/85/derived/70af77f8037c1b64cc8a8015cd45da20.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/vid-rol-kiberbezpeky-perebilshena-do-kozhen-biznes-bude-atakovanyi-fedorov-prohnozuie-navalu-shi-ahentiv-u-2027-rotsi-1798103206",
    "title": "Від «роль кібербезпеки перебільшена» до «кожен бізнес буде атакований». Федоров прогнозує навалу кібератак від ШІ-агентів у 2027 році",
@@ -1570,6 +1579,8 @@
    "score": 5
   }
  ],
- "urgent_log": [],
+ "urgent_log": [
+  "2026-12-24T10:00:38.710262+00:00"
+ ],
  "last_regular": "2026-12-24T09:00:35.069916+00:00"
 }
