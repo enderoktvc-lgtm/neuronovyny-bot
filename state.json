@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3197894",
-  "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
   "tg:aioftheday/5655",
   "https://t.me/aioftheday/5655",
   "https://dev.ua/news/vidmak-4-glory-to-ukraine",
@@ -1499,10 +1497,11 @@
   "https://techcrunch.com/?p=3203388",
   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
   "https://techcrunch.com/?p=3203112",
-  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "https://dev.ua/news/fedorov-zaiavyv-shcho-shakhrai-rozsylaiut-mizhnarodnym-partneram-i-donoram-feikovi-lysty-vid-ioho-imeni-yaki-adresy-vykorystovuiut-zlovmysnyky-1798090322",
+  "https://dev.ua/news/fedorov-zaiavyv-shcho-shakhrai-rozsylaiut-mizhnarodnym-partneram-i-donoram-feikovi-lysty-vid-ioho-imeni-yaki-adresy-vykorystovuiut-zlovmysnyky-1798090322"
  ],
  "recent_titles": [
-  "⚔️ ШІ аналізуватиме досвід України для армії Британії",
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
   "📉 ШІ ускладнює пошук роботи для джунів: звіт Anthropic",
   "🛡 Claude більше не нав'язуватиме нові LLM",
@@ -1521,63 +1520,10 @@
   "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як",
   "🧠 Чи розуміють розробники рішення ШІ?",
   "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону",
-  "🔐 Claude тепер вміє зберігати паролі для входів на сайти"
+  "🔐 Claude тепер вміє зберігати паролі для входів на сайти",
+  "🤖 Українські сайти масово блокують ШІ"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3203045",
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-   "date": "2026-12-23T18:51:10+00:00",
-   "image": null,
-   "score": 8
-  },
-  {
-   "id": "https://techcrunch.com/?p=3203388",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "date": "2026-12-23T22:19:38+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
-   "id": "https://www.theverge.com/?p=1062107",
-   "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC . METR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. The organization analyzed a swath of internal data - includi … Read the full story at The Verge.",
-   "date": "2026-12-23T11:07:21-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 7
-  },
-  {
-   "id": "vlasnik-grammarly-pogodivsia-viplatiti-do-35-mln-avtoram-ciyi-imena-vikoristali-v-si-redaktori-bez-zgodi",
-   "title": "Власник Grammarly погодився виплатити до $3,5 млн авторам, чиї імена використали в ШІ-редакторі без згоди",
-   "link": "https://ain.ua/2026/12/23/vlasnik-grammarly-pogodivsia-viplatiti-do-35-mln-avtoram-ciyi-imena-vikoristali-v-si-redaktori-bez-zgodi/",
-   "summary": "Материнська компанія Grammarly — Superhuman — домовилася про врегулювання колективного позову авторів через функцію «експертної перевірки» текстів. Вона генерувала поради з використанням імен відомих письменників, журналістів і науковців без їхньої згоди. Про це йдеться в тексті мирової угоди, який оприлюднила юридична фірма Romer-Friedman Berman Law, яка представляє позивачів. Superhuman погодилася виплатити від $3 млн до $3,5 млн. Після оплати юридичних та адміністративних витрат кошти, ймовірно, розподілять між десятками тисяч авторів. Як працювала «експертна перевірка» Grammarly додала функцію експерної перевірки в серпні 2025 року разом з іншими ШІ-інструментами. Користувач міг вставити текст у документ і натиснути кнопку перевірки. Після цього біля окремих фрагментів з’являлися імена авторів і короткі поради, наприклад, зробити початок виразнішим. Сервіс використовував, зокрема, імена Стівена Кінга, Карла Сагана та журналістки Кари Свішер. Якщо відкрити коментар, можна було побачити пояснення, що пораду «навіяно» відповідним автором. За судовими документами, користувачі провели приблизно 802 000 таких перевірок. У них фігурували близько 279 000 імен, із яких приблизно 4 500 з’являлися щонайменше сто разів. Читайте також: Superhuman придбала ШІ-асистента для зустрічей Fathom. Що відомо про угоду? Чому автори подали позов Першою позивачкою стала технологічна журналістка й засновниця Proof News Джулія Енгвін. Згодом до справи долучилися астрофізик Ніл Деграсс Тайсон і реда",
-   "date": "2026-12-23T19:50:21+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-23/yWPG13pBFeNC6jlnXYf5DsIq5XilZOCEwsD8lTCl.webp",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
-   "title": "Архітектура Blackwell у хмарі De Novo: доступна NVIDIA RTX PRO 6000 SE",
-   "link": "https://dev.ua/news/arkhitektura-blackwell-u-khmari-de-novo-dostupna-nvidia-rtx-pro-6000-se-1798031676",
-   "summary": "Клієнтам De Novo відтепер доступні обчислювальні потужності нових універсальних GPU-прискорювачів NVIDIA RTX PRO 6000 SE, ефективних як для AI/ML-навантажень, так і для інших ресурсомістких завдань. До того ж модель має унікальні можливості, яких немає в інших відеокарт.",
-   "date": "2026-12-23T13:18:00+00:00",
-   "image": "https://dev.ua/storage/images/11/93/41/35/derived/203c2941982f852b8e12a4f44136ece9.webp",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
-   "title": "Майже 12% українських сайтів блокують ботів для навчання ШІ. Про що ще свідчить дослідження",
-   "link": "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
-   "summary": "11,7% українських сайтів блокують ботів навчання ШІ, але лише 1,4% при цьому блокують ботів ШІ-пошуку.",
-   "date": "2026-12-23T06:15:00+00:00",
-   "image": "https://dev.ua/storage/images/77/98/46/91/derived/6f9c9c635571b0f2b15c3b225855bbc4.webp",
-   "score": 6
-  },
   {
    "id": "https://dev.ua/news/nvidia-zarplaty-1798034804",
    "title": "Nvidia готова платити розробникам до $36 000 на місяць, але найбільша зарплата — не в ІТ-фахівців. Хто скільки заробляє в компанії?",
@@ -1607,5 +1553,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-23T18:00:34.546674+00:00"
+ "last_regular": "2026-12-24T06:00:34.257022+00:00"
 }
