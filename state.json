@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/platform-one-kytaitsi-rusnia-1796999721",
-  "https://dev.ua/news/platform-one-kytaitsi-rusnia-1796999721",
-  "kiyivstar-masstabuje-5g-pilot-u-lvovi-kompaniia-rozsirila-pokrittia-u-misti-bils-niz-utrici",
-  "https://ain.ua/2026/12/11/kiyivstar-masstabuje-5g-pilot-u-lvovi-kompaniia-rozsirila-pokrittia-u-misti-bils-niz-utrici/",
-  "https://techcrunch.com/?p=3197946",
-  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
   "https://dev.ua/news/epic-games-vypustyla-unreal-engine-59-z-pidtrymkoiu-shi-ahentiv-1797002980",
   "https://dev.ua/news/epic-games-vypustyla-unreal-engine-59-z-pidtrymkoiu-shi-ahentiv-1797002980",
   "nimeccina-planuje-vstanoviti-sistemi-dlia-viiavlennia-balistiki-poblizu-ukrayini-shho-pro-ce-vidomo",
@@ -1499,10 +1493,15 @@
   "tg:itcua/60576",
   "https://t.me/itcua/60576",
   "https://dev.ua/news/u-iaponskii-kompanii-zaboronyly-vykonuvaty-robotu-bez-shi-1798119041",
-  "https://dev.ua/news/u-iaponskii-kompanii-zaboronyly-vykonuvaty-robotu-bez-shi-1798119041"
+  "https://dev.ua/news/u-iaponskii-kompanii-zaboronyly-vykonuvaty-robotu-bez-shi-1798119041",
+  "https://dev.ua/news/vyrobnyky-paperu-ta-prynteriv-nespodivano-staly-peremozhtsiamy-kiberkryzy-1798121346",
+  "https://dev.ua/news/vyrobnyky-paperu-ta-prynteriv-nespodivano-staly-peremozhtsiamy-kiberkryzy-1798121346",
+  "https://dev.ua/news/viiskovym-potribna-tekhnika-dlia-shi-1798118479",
+  "https://dev.ua/news/viiskovym-potribna-tekhnika-dlia-shi-1798118479",
+  "xmarne-videosposterezennia-dlia-biznesu-iak-zberegti-dostup-do-zapisiv-u-krizovix-situaciiax",
+  "https://ain.ua/2026/12/22/xmarne-videosposterezennia-dlia-biznesu-iak-zberegti-dostup-do-zapisiv-u-krizovix-situaciiax/"
  ],
  "recent_titles": [
-  "🔗 Google створила інструмент для економії токенів ШІ",
   "🎬 Нова модель Seedance 2.6 від ByteDance",
   "🤖 ШІ-агенти OpenAI намагалися зберегти себе",
   "🤖 OpenAI тестує нову таємну модель GPT-Ada",
@@ -1521,18 +1520,10 @@
   "🤖 Українські сайти масово блокують ШІ",
   "🗺 ШІ викрив цензуру військових об'єктів у Яндексі",
   "🔊 ChatGPT та Codex тепер вміють генерувати звуки",
-  "🤖 ШІ-агенти влаштують масову навалу кібератак"
+  "🤖 ШІ-агенти влаштують масову навалу кібератак",
+  "🍽 400 гуманоїдів миють посуд на новому ШІ-майданчику"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/kompaniia-zapustyla-sklad-iz-400-humanoidamy-iaki-tsilodobovo-myiut-posud-1798116183",
-   "title": "Компанія запустила склад із 400 гуманоїдами, які цілодобово миють посуд",
-   "link": "https://dev.ua/news/kompaniia-zapustyla-sklad-iz-400-humanoidamy-iaki-tsilodobovo-myiut-posud-1798116183",
-   "summary": "Робототехнічна компанія Figure представила дослідницький майданчик The Loop, де 400 людиноподібних роботів цілодобово миють посуд і завантажують посудомийні машини. Експеримент має прискорити навчання універсальних гуманоїдів, які повинні опановувати побутові завдання методом спроб і помилок у реальних умовах.",
-   "date": "2026-12-24T13:17:00+00:00",
-   "image": "https://dev.ua/storage/images/40/64/16/65/derived/e3c54dc47fe1f10b2c8a544c287e2efc.webp",
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/hbr-1798093525",
    "title": "ШІ мав звільнити працівникам час, але роботи стало більше. HBR назвав 2026-й роком перевтоми та перевантаження",
@@ -1579,6 +1570,15 @@
    "score": 6
   },
   {
+   "id": "https://dev.ua/news/viiskovym-potribna-tekhnika-dlia-shi-1798118479",
+   "title": "Військовим потрібне «залізо» для ШІ. У фонді Притули розповіли про нові запити підрозділів",
+   "link": "https://dev.ua/news/viiskovym-potribna-tekhnika-dlia-shi-1798118479",
+   "summary": "У другій половині 2026-го року благодійний фонд Сергія Притули зіткнувся з новою потребою військових — у потужній обчислювальній техніці. Підрозділи дедалі частіше хочуть розгортати власні ШІ-моделі та працювати з конфіденційними даними без використання хмарних сервісів.",
+   "date": "2026-12-24T14:26:00+00:00",
+   "image": "https://dev.ua/storage/images/36/26/83/84/derived/c65db624471fca14cf99a7aad967fcbc.webp",
+   "score": 5
+  },
+  {
    "id": "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
    "title": "Microsoft додала GPT-Ada, GPT-6.3 Astra та Claude Opus 5.6 до своїх ШІ-платформ",
    "link": "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
@@ -1609,5 +1609,5 @@
  "urgent_log": [
   "2026-12-24T10:00:38.710262+00:00"
  ],
- "last_regular": "2026-12-24T12:00:35.174595+00:00"
+ "last_regular": "2026-12-24T15:00:35.512654+00:00"
 }
