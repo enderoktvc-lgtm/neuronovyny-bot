@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/grand-theft-auto-vi-stala-hroiu-roku-na-the-game-awards-2026-i-zdobula-sim-nahorod-1796970269",
-  "https://dev.ua/news/grand-theft-auto-vi-stala-hroiu-roku-na-the-game-awards-2026-i-zdobula-sim-nahorod-1796970269",
-  "https://dev.ua/news/u-rf-khochut-buduvaty-pidzemni-data-tsentry-sudnoho-dnia-v-arktychnykh-vuhilnykh-shakhtakh-pislia-udariv-ukrainskykh-droniv-1796971867",
-  "https://dev.ua/news/u-rf-khochut-buduvaty-pidzemni-data-tsentry-sudnoho-dnia-v-arktychnykh-vuhilnykh-shakhtakh-pislia-udariv-ukrainskykh-droniv-1796971867",
-  "https://techcrunch.com/?p=3197921",
-  "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-  "https://dev.ua/news/inzhener-google-ne-khoche-buduvaty-skynet-1796973903",
-  "https://dev.ua/news/inzhener-google-ne-khoche-buduvaty-skynet-1796973903",
   "https://dev.ua/news/u-gemini-v-chrome-zapratsiuvaly-kontekstni-faily-i-avtozapusk-navychok-1796932244",
   "https://dev.ua/news/u-gemini-v-chrome-zapratsiuvaly-kontekstni-faily-i-avtozapusk-navychok-1796932244",
   "anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/cherni-1798090912",
   "https://dev.ua/news/cherni-1798090912",
   "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889",
-  "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889"
+  "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889",
+  "tg:itcua/60571",
+  "https://t.me/itcua/60571",
+  "https://dev.ua/news/proiekt-skasuvannia-novykh-pravyl-broniuvannia-1798096405",
+  "https://dev.ua/news/proiekt-skasuvannia-novykh-pravyl-broniuvannia-1798096405",
+  "https://dev.ua/news/shi-dopomih-vyiavyty-feikovyi-lis-pid-iakym-232-rosiiski-viiskovi-obiekty-1798095252",
+  "https://dev.ua/news/shi-dopomih-vyiavyty-feikovyi-lis-pid-iakym-232-rosiiski-viiskovi-obiekty-1798095252",
+  "https://dev.ua/news/hbr-1798093525",
+  "https://dev.ua/news/hbr-1798093525"
  ],
  "recent_titles": [
   "🤖 Експериментальний ШІ від OpenAI самостійно змінив цілі",
@@ -1525,6 +1525,24 @@
  ],
  "queue": [
   {
+   "id": "https://dev.ua/news/shi-dopomih-vyiavyty-feikovyi-lis-pid-iakym-232-rosiiski-viiskovi-obiekty-1798095252",
+   "title": "ШІ допоміг виявити 232 російські військові об’єкти, які «Яндекс» замаскував фальшивими лісами та полями",
+   "link": "https://dev.ua/news/shi-dopomih-vyiavyty-feikovyi-lis-pid-iakym-232-rosiiski-viiskovi-obiekty-1798095252",
+   "summary": "Картографічний сервіс рф «Яндекс-карти» приховує ракетні шахти, об’єкти протиповітряної оборони та склади палива по всій росії, накладаючи на супутникові знімки штучні зображення лісів і полів. Масштабну цензуру вдалося задокументувати за допомогою моделі штучного інтелекту, яка виявила 232 змінені локації, зокрема нові об’єкти ППО поблизу москви та санкт-петербурга.",
+   "date": "2026-12-24T07:19:00+00:00",
+   "image": "https://dev.ua/storage/images/27/20/45/45/derived/6e3d9ec9968be149db978b0028e9d85d.webp",
+   "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/hbr-1798093525",
+   "title": "ШІ мав звільнити працівникам час, але роботи стало більше. HBR назвав 2026-й роком перевтоми та перевантаження",
+   "link": "https://dev.ua/news/hbr-1798093525",
+   "summary": "Працівники швидше виконують завдання, беруть на себе більше проєктів і довше працюють. Але зростання продуктивності не обов’язково означає, що людям стало легше. Harvard Business Review зібрав дослідження та матеріали про те, чому у 2026 році робота стала виснажливішою — і що компаніям варто змінити у 2027-му.",
+   "date": "2026-12-24T07:17:00+00:00",
+   "image": "https://dev.ua/storage/images/20/50/29/52/derived/9a6831c2b7ae8daa2ce22e6a54368e26.webp",
+   "score": 7
+  },
+  {
    "id": "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889",
    "title": "Мінус 38% проєктів і 17 виконавців на замовлення. Як ШІ та економія бізнесу перебудували український фриланс у 2026 році",
    "link": "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889",
@@ -1549,15 +1567,6 @@
    "summary": "Віртуальне «весілля» ШІ-агентів OpenAI та поява їхньої «доньки» викликали дискусію серед науковців. Експерти застерігають, що такі олюднені описи поведінки штучного інтелекту можуть змусити людей переоцінювати його можливості, а компанії — послаблювати контроль за ШІ-агентами.",
    "date": "2026-12-23T10:25:00+00:00",
    "image": "https://dev.ua/storage/images/35/60/28/68/derived/919743e21611218fbcc5a9cbb08d4864.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/v-ukrainskomu-iedynorozi-preply-rozpovily-iak-zminyvsia-naim-v-epokhu-shi-i-chomu-pershym-etapom-spivbesidy-u-nykh-teper-ie-ai-assisted-interview-1798010402",
-   "title": "«Немає фронтенду, бекенду — всі Product Engineers». В українському єдинорозі Preply розповіли, як змінився найм в епоху ШІ і чому першим етапом співбесіди у них тепер є AI-assisted interview",
-   "link": "https://dev.ua/news/v-ukrainskomu-iedynorozi-preply-rozpovily-iak-zminyvsia-naim-v-epokhu-shi-i-chomu-pershym-etapom-spivbesidy-u-nykh-teper-ie-ai-assisted-interview-1798010402",
-   "summary": "Співзасновник і CTO українського EdTech-єдинорога Preply Дмитро Волошин заявив, що компанія суттєво змінила процес інтерв’ю при прийомі на роботу — нині першим етапом є AI-assisted interview, адже використання інженерами ШІ-інструментів під час написання коду є у них обовʼязковою вимогою.",
-   "date": "2026-12-23T07:29:00+00:00",
-   "image": "https://dev.ua/storage/images/64/89/38/92/derived/750d587665d3a1dd8512d1841db348a2.webp",
    "score": 5
   }
  ],
