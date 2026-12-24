@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/nastupnym-krokom-stane-poiava-humanoidnykh-robotiv-komandyr-225-ho-oshp-sprohnozuvav-transformatsiiu-polia-boiu-cherez-shi-ta-robototekhniku",
-  "https://dev.ua/news/nastupnym-krokom-stane-poiava-humanoidnykh-robotiv-komandyr-225-ho-oshp-sprohnozuvav-transformatsiiu-polia-boiu-cherez-shi-ta-robototekhniku",
-  "deepseek-planuje-viiti-na-birzu-z-ocinkoiu-250-mlrd",
-  "https://ain.ua/2026/12/11/deepseek-planuje-viiti-na-birzu-z-ocinkoiu-250-mlrd/",
-  "tg:itcua/60526",
-  "https://t.me/itcua/60526",
   "https://dev.ua/news/djinni-pidsumky-1796986873",
   "https://dev.ua/news/djinni-pidsumky-1796986873",
   "https://dev.ua/news/discord-phoenix-1796988293",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
   "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
   "sense-bank-planuje-u-2027-roci-zapustiti-prodaz-derzavnix-obligacii-krayin-g7",
-  "https://ain.ua/2026/12/23/sense-bank-planuje-u-2027-roci-zapustiti-prodaz-derzavnix-obligacii-krayin-g7/"
+  "https://ain.ua/2026/12/23/sense-bank-planuje-u-2027-roci-zapustiti-prodaz-derzavnix-obligacii-krayin-g7/",
+  "tg:aioftheday/5719",
+  "https://t.me/aioftheday/5719",
+  "https://dev.ua/news/v-ssha-zaboroniaiut-stavky-na-smert-1798110598",
+  "https://dev.ua/news/v-ssha-zaboroniaiut-stavky-na-smert-1798110598",
+  "https://dev.ua/news/komplektuiuchi-do-pk-na-olx-1798109967",
+  "https://dev.ua/news/komplektuiuchi-do-pk-na-olx-1798109967"
  ],
  "recent_titles": [
   "🛡 Claude більше не нав'язуватиме нові LLM",
@@ -1524,6 +1524,15 @@
   "🔊 ChatGPT та Codex тепер вміють генерувати звуки"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5719",
+   "title": "Альтман предложил государству решать, насколько AI может быть умнее человека",
+   "link": "https://t.me/aioftheday/5719",
+   "summary": "Альтман предложил государству решать, насколько AI может быть умнее человека\n\nПо мнению Альтмана, в США нужно создать государственную комиссию по контролю за разработкой самых мощных AI-моделей.\n\nРегулятор сможет проводить проверки в компаниях и устанавливать ограничения на возможности моделей. Чтобы выйти за эти рамки, разработчикам нужно доказать, что модель безопасна.\n\nВ перспективе Альтман предлагает ограничить и то, насколько AI может превосходить человека по уровню интеллекта. Если люди будут становиться умнее, то планку для AI будут повышать.\n\nЗаодно Альтман рассказал, что OpenAI по собственной инициативе уже существенно замедлила темпы развития своих моделей, чтобы сосредоточиться на безопасности.\n\nhttps://x.com/sama/status/2135841878721589325",
+   "date": "2026-12-24T11:02:05+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/altman-zliakavsia-ai-1798104250",
    "title": "«Це критичний момент». Альтман закликав уряд США створити агентство для обмеження ШІ",
