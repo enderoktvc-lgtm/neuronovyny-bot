@@ -1,7 +1,5 @@
 {
  "seen": [
-  "pereotrimannia-kriticnosti-moze-zainiati-ponad-40-kalendarnix-dniv-dlia-oboronnogo-virobnictvo-ce-dovgo-igor-fedirko-pro-novi-pravila-broniuvannia",
-  "https://ain.ua/2026/12/11/pereotrimannia-kriticnosti-moze-zainiati-ponad-40-kalendarnix-dniv-dlia-oboronnogo-virobnictvo-ce-dovgo-igor-fedirko-pro-novi-pravila-broniuvannia/",
   "https://dev.ua/news/github-ziv-donaty-1797076165",
   "https://dev.ua/news/github-ziv-donaty-1797076165",
   "https://dev.ua/news/avstraliiu-atakuiut-1797081697",
@@ -1499,7 +1497,9 @@
   "sist-gucnix-igrovix-reliziv-igor-2026-roku",
   "https://ain.ua/2026/12/15/sist-gucnix-igrovix-reliziv-igor-2026-roku/",
   "tg:itcua/60581",
-  "https://t.me/itcua/60581"
+  "https://t.me/itcua/60581",
+  "https://techcrunch.com/?p=3203654",
+  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
  ],
  "recent_titles": [
   "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички",
@@ -1523,7 +1523,17 @@
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
   "🤖 OpenAI відновила тести моделі, яка зіграла весілля"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://techcrunch.com/?p=3203654",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "date": "2026-12-25T23:25:29+00:00",
+   "image": null,
+   "score": 6
+  }
+ ],
  "urgent_log": [],
  "last_regular": "2026-12-25T09:00:37.301309+00:00"
 }
