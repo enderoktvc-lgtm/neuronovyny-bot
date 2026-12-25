@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5659",
-  "https://t.me/aioftheday/5659",
   "https://openai.com/index/introducing-gpt-6-3-astra",
   "https://openai.com/index/introducing-gpt-6-3-astra",
   "https://techcrunch.com/?p=3198112",
@@ -1499,10 +1497,11 @@
   "https://dev.ua/news/chomu-shi-shki-z-oblychchiam-taki-dyvni-1798178934",
   "https://dev.ua/news/chomu-shi-shki-z-oblychchiam-taki-dyvni-1798178934",
   "tg:itcua/60579",
-  "https://t.me/itcua/60579"
+  "https://t.me/itcua/60579",
+  "https://dev.ua/news/steam-localization-badge-1798187115",
+  "https://dev.ua/news/steam-localization-badge-1798187115"
  ],
  "recent_titles": [
-  "🤖 OpenAI тестує нову таємну модель GPT-Ada",
   "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички",
   "🌌 GPT-Ada допомогла фізикам розв'язати давні проблеми",
   "⚡️ OpenAI офіційно представила GPT-Ada",
@@ -1521,27 +1520,10 @@
   "🤖 ШІ-агенти влаштують масову навалу кібератак",
   "🍽 400 гуманоїдів миють посуд на новому ШІ-майданчику",
   "🛡 Сем Альтман просить США взяти під контроль потужний ШІ",
-  "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ"
+  "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
+  "🤖 OpenAI відновила тести моделі, яка зіграла весілля"
  ],
  "queue": [
-  {
-   "id": "https://www.theverge.com/?p=1062683",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\" Entrepreneur alleges that Meta … Read the full story at The Verge.",
-   "date": "2026-12-24T08:08:03-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
-   "id": "https://www.theverge.com/?p=1062640",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report , \"they deliberately modified the software used to run the experiment to remove security and safety monitor … Read the full story at The Verge.",
-   "date": "2026-12-24T05:50:37-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
   {
    "id": "https://dev.ua/news/viiskovym-potribna-tekhnika-dlia-shi-1798118479",
    "title": "Військовим потрібне «залізо» для ШІ. У фонді Притули розповіли про нові запити підрозділів",
@@ -1573,5 +1555,5 @@
  "urgent_log": [
   "2026-12-24T10:00:38.710262+00:00"
  ],
- "last_regular": "2026-12-25T06:00:31.782116+00:00"
+ "last_regular": "2026-12-25T09:00:37.301309+00:00"
 }
