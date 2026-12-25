@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1055315",
-  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
   "https://techcrunch.com/?p=3198032",
   "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
   "ci-je-ukrayina-maibutnim-xabom-dlia-zelenogo-vodniu-ta-biometanu-dlia-jes",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/ukrainskoho-khakera-ekstraduvaly-do-pivdennoi-korei-yoho-pidozriuiut-u-spravi-pro-vykradennia-65-bitkoiniv-cherez-ataky-clop-na-universytety-i-kompanii-1798191409",
   "https://dev.ua/news/ukrainskoho-khakera-ekstraduvaly-do-pivdennoi-korei-yoho-pidozriuiut-u-spravi-pro-vykradennia-65-bitkoiniv-cherez-ataky-clop-na-universytety-i-kompanii-1798191409",
   "vid-arxangela-do-sucasnogo-voyina-iak-ukrayinske-mistectvo-pereosmisliuje-obraz-zaxisnika",
-  "https://ain.ua/2026/12/23/vid-arxangela-do-sucasnogo-voyina-iak-ukrayinske-mistectvo-pereosmisliuje-obraz-zaxisnika/"
+  "https://ain.ua/2026/12/23/vid-arxangela-do-sucasnogo-voyina-iak-ukrayinske-mistectvo-pereosmisliuje-obraz-zaxisnika/",
+  "tg:aioftheday/5720",
+  "https://t.me/aioftheday/5720"
  ],
  "recent_titles": [
   "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички",
@@ -1531,15 +1531,6 @@
    "summary": "У другій половині 2026-го року благодійний фонд Сергія Притули зіткнувся з новою потребою військових — у потужній обчислювальній техніці. Підрозділи дедалі частіше хочуть розгортати власні ШІ-моделі та працювати з конфіденційними даними без використання хмарних сервісів.",
    "date": "2026-12-24T14:26:00+00:00",
    "image": "https://dev.ua/storage/images/36/26/83/84/derived/c65db624471fca14cf99a7aad967fcbc.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
-   "title": "Microsoft додала GPT-Ada, GPT-6.3 Astra та Claude Opus 5.6 до своїх ШІ-платформ",
-   "link": "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
-   "summary": "Microsoft відкрила доступ до найсвіжіших моделей OpenAI та Anthropic на своїх сервісах, а також запустила приватний прев’ю-доступ до закритої програми OpenAI Voyager із глобальним і регіональним розгортанням у зонах даних Azure.",
-   "date": "2026-12-24T10:39:00+00:00",
-   "image": "https://dev.ua/storage/images/14/11/95/30/derived/d070df2c221eb3845daeb70402b39834.webp",
    "score": 5
   }
  ],
