@@ -1523,17 +1523,7 @@
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
   "🤖 OpenAI відновила тести моделі, яка зіграла весілля"
  ],
- "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3203654",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "date": "2026-12-25T23:25:29+00:00",
-   "image": null,
-   "score": 6
-  }
- ],
+ "queue": [],
  "urgent_log": [],
  "last_regular": "2026-12-25T09:00:37.301309+00:00"
 }
