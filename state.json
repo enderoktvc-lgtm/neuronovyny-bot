@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/avstraliiu-atakuiut-1797081697",
-  "https://dev.ua/news/avstraliiu-atakuiut-1797081697",
-  "tg:aioftheday/5661",
-  "https://t.me/aioftheday/5661",
-  "https://dev.ua/news/terra-drone-shantazh-rusni-1797084345",
-  "https://dev.ua/news/terra-drone-shantazh-rusni-1797084345",
   "nvidia-perebuduje-model-prodazu-si-cipivcerez-rizik-yixnyogo-potrapliannia-do-kitaiu",
   "https://ain.ua/2026/12/11/nvidia-perebuduje-model-prodazu-si-cipivcerez-rizik-yixnyogo-potrapliannia-do-kitaiu/",
   "https://techcrunch.com/?p=3198263",
@@ -1499,10 +1493,15 @@
   "https://techcrunch.com/?p=3203654",
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
   "tg:itcua/60582",
-  "https://t.me/itcua/60582"
+  "https://t.me/itcua/60582",
+  "tg:aioftheday/5723",
+  "https://t.me/aioftheday/5723",
+  "https://dev.ua/news/spacex-otrymala-patent-ssha-na-lazernu-peredachu-mobilnoho-trafiku-mizh-suputnykamy-1798272337",
+  "https://dev.ua/news/spacex-otrymala-patent-ssha-na-lazernu-peredachu-mobilnoho-trafiku-mizh-suputnykamy-1798272337",
+  "openai-sukaje-direktora-dlia-roboti-z-ukrayinoiu-ta-krayinami-sxidnoyi-jevropi",
+  "https://ain.ua/2026/12/24/openai-sukaje-direktora-dlia-roboti-z-ukrayinoiu-ta-krayinami-sxidnoyi-jevropi/"
  ],
  "recent_titles": [
-  "🎨 Нові моделі Sonnet та Opus отримали покращені 3D-навички",
   "🌌 GPT-Ada допомогла фізикам розв'язати давні проблеми",
   "⚡️ OpenAI офіційно представила GPT-Ada",
   "🚀 OpenAI Voyager: новий доступ до передового ШІ",
@@ -1521,9 +1520,10 @@
   "🍽 400 гуманоїдів миють посуд на новому ШІ-майданчику",
   "🛡 Сем Альтман просить США взяти під контроль потужний ШІ",
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
-  "🤖 OpenAI відновила тести моделі, яка зіграла весілля"
+  "🤖 OpenAI відновила тести моделі, яка зіграла весілля",
+  "🇺🇦 OpenAI шукає директора для роботи з Україною"
  ],
  "queue": [],
  "urgent_log": [],
- "last_regular": "2026-12-25T09:00:37.301309+00:00"
+ "last_regular": "2026-12-26T09:00:33.251155+00:00"
 }
