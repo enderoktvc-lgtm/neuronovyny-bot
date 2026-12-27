@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/klyn-1797164423",
-  "https://dev.ua/news/klyn-1797164423",
-  "https://dev.ua/news/synthid-onovlennia-1797167467",
-  "https://dev.ua/news/synthid-onovlennia-1797167467",
-  "https://techcrunch.com/?p=3198282",
-  "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
   "https://techcrunch.com/?p=3197984",
   "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
   "https://techcrunch.com/?p=3198302",
@@ -1499,10 +1493,15 @@
   "https://techcrunch.com/?p=3203703",
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
   "https://techcrunch.com/?p=3203707",
-  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "https://dev.ua/news/taryfy-1798355976",
+  "https://dev.ua/news/taryfy-1798355976",
+  "https://dev.ua/news/yaponiia-1798355114",
+  "https://dev.ua/news/yaponiia-1798355114",
+  "https://dev.ua/news/ataka-1798354185",
+  "https://dev.ua/news/ataka-1798354185"
  ],
  "recent_titles": [
-  "⚡️ OpenAI офіційно представила GPT-Ada",
   "🚀 OpenAI Voyager: новий доступ до передового ШІ",
   "🚀 Нові моделі Claude 5.6 від Anthropic",
   "🛡 Нова модель OpenAI шукає вразливості у прошивках",
@@ -1521,9 +1520,10 @@
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
   "🤖 OpenAI відновила тести моделі, яка зіграла весілля",
   "🇺🇦 OpenAI шукає директора для роботи з Україною",
-  "💊 ШІ-боти відмовляються від безпечних порад"
+  "💊 ШІ-боти відмовляються від безпечних порад",
+  "🇯🇵 Нова відкрита ШІ-модель для локального запуск"
  ],
  "queue": [],
  "urgent_log": [],
- "last_regular": "2026-12-26T18:30:28.704691+00:00"
+ "last_regular": "2026-12-27T07:30:29.280248+00:00"
 }
