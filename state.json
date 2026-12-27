@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/frankenshtein-1797225458",
-  "https://dev.ua/news/frankenshtein-1797225458",
   "https://dev.ua/news/novynky-apple-u-2027-rotsi-1797232365",
   "https://dev.ua/news/novynky-apple-u-2027-rotsi-1797232365",
   "https://dev.ua/news/smit-1797228542",
@@ -1499,10 +1497,11 @@
   "amerikanska-neros-pocala-postacati-droni-perexopliuvaci-bandit-v-ukrayinu",
   "https://ain.ua/2026/12/24/amerikanska-neros-pocala-postacati-droni-perexopliuvaci-bandit-v-ukrayinu/",
   "universitet-pislia-frontu-iak-osvita-moze-dopomogti-veteranam-zminiuvati-ukrayinu",
-  "https://ain.ua/2026/11/25/universitet-pislia-frontu-iak-osvita-moze-dopomogti-veteranam-zminiuvati-ukrayinu/"
+  "https://ain.ua/2026/11/25/universitet-pislia-frontu-iak-osvita-moze-dopomogti-veteranam-zminiuvati-ukrayinu/",
+  "tg:aioftheday/5724",
+  "https://t.me/aioftheday/5724"
  ],
  "recent_titles": [
-  "🚀 OpenAI Voyager: новий доступ до передового ШІ",
   "🚀 Нові моделі Claude 5.6 від Anthropic",
   "🛡 Нова модель OpenAI шукає вразливості у прошивках",
   "📉 ШІ-пошук Google скорочує трафік на сайти",
@@ -1521,9 +1520,10 @@
   "🤖 OpenAI відновила тести моделі, яка зіграла весілля",
   "🇺🇦 OpenAI шукає директора для роботи з Україною",
   "💊 ШІ-боти відмовляються від безпечних порад",
-  "🇯🇵 Нова відкрита ШІ-модель для локального запуск"
+  "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
+  "🤖 ШІ за 2 дні створив найкращого покериста"
  ],
  "queue": [],
  "urgent_log": [],
- "last_regular": "2026-12-27T07:30:29.280248+00:00"
+ "last_regular": "2026-12-27T12:00:33.131783+00:00"
 }
