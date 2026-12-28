@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1055729",
-  "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
   "postacannia-raket-dlia-nasams-vidkladaiut-do-sicnia-cerez-problemi-z-pz-u-ssa",
   "https://ain.ua/2026/12/14/postacannia-raket-dlia-nasams-vidkladaiut-do-sicnia-cerez-problemi-z-pz-u-ssa/",
   "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/ukrainskyi-aitivets-sudytsia-z-amerykanskoiu-kompaniieiu-ne-vyizhdzhaiuchy-z-ukrainy-1798467767",
   "https://dev.ua/news/ukrainskyi-aitivets-sudytsia-z-amerykanskoiu-kompaniieiu-ne-vyizhdzhaiuchy-z-ukrainy-1798467767",
   "bez-botiv-komisii-i-pereplat-iak-it-faxivciam-bezkostovno-otrimati-premialni-kartki-ta-vigrati-playstation-5-pro",
-  "https://ain.ua/2026/12/23/bez-botiv-komisii-i-pereplat-iak-it-faxivciam-bezkostovno-otrimati-premialni-kartki-ta-vigrati-playstation-5-pro/"
+  "https://ain.ua/2026/12/23/bez-botiv-komisii-i-pereplat-iak-it-faxivciam-bezkostovno-otrimati-premialni-kartki-ta-vigrati-playstation-5-pro/",
+  "https://dev.ua/news/claude-trokhy-shpyhuvav-za-liudmy-1798471885",
+  "https://dev.ua/news/claude-trokhy-shpyhuvav-za-liudmy-1798471885"
  ],
  "recent_titles": [
   "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як",
@@ -1524,6 +1524,15 @@
   "🧬 Gemini знайшов причину смерті немовляти"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/claude-trokhy-shpyhuvav-za-liudmy-1798471885",
+   "title": "Anthropic таємно використовувала інструмент для сканування комп’ютерів користувачів Claude. Які дані він збирав?",
+   "link": "https://dev.ua/news/claude-trokhy-shpyhuvav-za-liudmy-1798471885",
+   "summary": "У десктопному застосунку Claude знайшли прихований компонент, здатний збирати детальні дані про комп’ютери користувачів. Він може, зокрема, зчитувати імена користувачів системи, перевіряти стан антивірусу та навіть підраховувати натискання клавіш та кліки миші. Після звинувачень у шпигунстві Anthropic згорнула експеримент і відключила компонет.",
+   "date": "2026-12-28T15:55:00+00:00",
+   "image": "https://dev.ua/storage/images/90/72/08/12/derived/7cf82446b2e69dac48ec0bc66cea4d59.webp",
+   "score": 8
+  },
   {
    "id": "https://www.theverge.com/?p=1062867",
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
