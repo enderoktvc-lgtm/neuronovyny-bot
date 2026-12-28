@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1152838",
-  "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-  "https://www.theverge.com/?p=1055846",
-  "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
   "https://openai.com/index/meet-skydive",
   "https://openai.com/index/meet-skydive",
   "tg:aioftheday/5670",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/the-fourth-law-vypuskaie-naibilshe-teploviziinykh-kamer-poza-kytaiem-1798473027",
   "https://dev.ua/news/the-fourth-law-vypuskaie-naibilshe-teploviziinykh-kamer-poza-kytaiem-1798473027",
   "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "https://dev.ua/news/ofis-dlia-ai-ahentiv-1798476038",
+  "https://dev.ua/news/ofis-dlia-ai-ahentiv-1798476038",
+  "uah40-mln-na-rozvitok-laboratorii-robototexniki-iak-universiteti-mozut-zaluciti-kosti-cerez-robolab",
+  "https://ain.ua/2026/12/28/uah40-mln-na-rozvitok-laboratorii-robototexniki-iak-universiteti-mozut-zaluciti-kosti-cerez-robolab/"
  ],
  "recent_titles": [
-  "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як",
   "🧠 Чи розуміють розробники рішення ШІ?",
   "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону",
   "🔐 Claude тепер вміє зберігати паролі для входів на сайти",
@@ -1521,18 +1520,10 @@
   "🛡 Google захистить криптографію від Gemini",
   "🛒 OpenAI планує відкрити власні магазини",
   "🛒 ШІ-агенти пропонують багатіям дорожчі товари",
-  "🧬 Gemini знайшов причину смерті немовляти"
+  "🧬 Gemini знайшов причину смерті немовляти",
+  "🕵️‍♂️ Claude шпигував за користувачами на ПК"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/claude-trokhy-shpyhuvav-za-liudmy-1798471885",
-   "title": "Anthropic таємно використовувала інструмент для сканування комп’ютерів користувачів Claude. Які дані він збирав?",
-   "link": "https://dev.ua/news/claude-trokhy-shpyhuvav-za-liudmy-1798471885",
-   "summary": "У десктопному застосунку Claude знайшли прихований компонент, здатний збирати детальні дані про комп’ютери користувачів. Він може, зокрема, зчитувати імена користувачів системи, перевіряти стан антивірусу та навіть підраховувати натискання клавіш та кліки миші. Після звинувачень у шпигунстві Anthropic згорнула експеримент і відключила компонет.",
-   "date": "2026-12-28T15:55:00+00:00",
-   "image": "https://dev.ua/storage/images/90/72/08/12/derived/7cf82446b2e69dac48ec0bc66cea4d59.webp",
-   "score": 8
-  },
   {
    "id": "https://www.theverge.com/?p=1062867",
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -1607,5 +1598,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-28T14:00:36.819725+00:00"
+ "last_regular": "2026-12-28T17:00:35.419461+00:00"
 }
