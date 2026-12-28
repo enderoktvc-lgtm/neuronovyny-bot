@@ -1,15 +1,5 @@
 {
  "seen": [
-  "77-mln-na-vidbudovu-shho-vidomo-pro-persi-investiciyi-amerikansko-ukrayinskogo-fondu",
-  "https://ain.ua/2026/12/14/77-mln-na-vidbudovu-shho-vidomo-pro-persi-investiciyi-amerikansko-ukrayinskogo-fondu/",
-  "https://www.theverge.com/?p=1055733",
-  "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-  "https://openai.com/index/norad-tracks-santa-2026",
-  "https://openai.com/index/norad-tracks-santa-2026",
-  "https://www.theverge.com/?p=1055800",
-  "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-  "udari-po-zavodax-atlant-aero-planeta-ximicnix-pidprijemstvax-ta-portu-ust-luga-ataki-po-rf-7-13-grudnia-monitoring-minos",
-  "https://ain.ua/2026/12/14/udari-po-zavodax-atlant-aero-planeta-ximicnix-pidprijemstvax-ta-portu-ust-luga-ataki-po-rf-7-13-grudnia-monitoring-minos/",
   "https://www.theverge.com/?p=1055729",
   "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
   "postacannia-raket-dlia-nasams-vidkladaiut-do-sicnia-cerez-problemi-z-pz-u-ssa",
@@ -1499,7 +1489,17 @@
   "https://dev.ua/news/358-dniv-u-kil-zoni",
   "https://dev.ua/news/358-dniv-u-kil-zoni",
   "arsenal-bilia-mozdoka-elektrodetal-ta-viiskovi-aerodromi-ataki-po-rf-21-27-grudnia-monitoring-minos",
-  "https://ain.ua/2026/12/28/arsenal-bilia-mozdoka-elektrodetal-ta-viiskovi-aerodromi-ataki-po-rf-21-27-grudnia-monitoring-minos/"
+  "https://ain.ua/2026/12/28/arsenal-bilia-mozdoka-elektrodetal-ta-viiskovi-aerodromi-ataki-po-rf-21-27-grudnia-monitoring-minos/",
+  "https://dev.ua/news/prodazh-suziria-1798470747",
+  "https://dev.ua/news/prodazh-suziria-1798470747",
+  "https://www.theverge.com/?p=1062867",
+  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "https://dev.ua/news/u-force-rozrobyla-symuliator-defstrike-dlia-pilotiv-droniv-perekhopliuvachiv-1798469865",
+  "https://dev.ua/news/u-force-rozrobyla-symuliator-defstrike-dlia-pilotiv-droniv-perekhopliuvachiv-1798469865",
+  "https://dev.ua/news/ukrainskyi-aitivets-sudytsia-z-amerykanskoiu-kompaniieiu-ne-vyizhdzhaiuchy-z-ukrainy-1798467767",
+  "https://dev.ua/news/ukrainskyi-aitivets-sudytsia-z-amerykanskoiu-kompaniieiu-ne-vyizhdzhaiuchy-z-ukrainy-1798467767",
+  "bez-botiv-komisii-i-pereplat-iak-it-faxivciam-bezkostovno-otrimati-premialni-kartki-ta-vigrati-playstation-5-pro",
+  "https://ain.ua/2026/12/23/bez-botiv-komisii-i-pereplat-iak-it-faxivciam-bezkostovno-otrimati-premialni-kartki-ta-vigrati-playstation-5-pro/"
  ],
  "recent_titles": [
   "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як",
@@ -1524,6 +1524,15 @@
   "🧬 Gemini знайшов причину смерті немовляти"
  ],
  "queue": [
+  {
+   "id": "https://www.theverge.com/?p=1062867",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a … Read the full story at The Verge.",
+   "date": "2026-12-28T10:13:10-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 8
+  },
   {
    "id": "tg:itcua/60593",
    "title": "🔞 Andreessen Horowitz інвестувала в застосунки, що «роздягають» людей на фото",
