@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/troianskyi-max-1797245171",
-  "https://dev.ua/news/troianskyi-max-1797245171",
-  "https://dev.ua/news/stavka-za-ekskliuzyvnyi-nomer-kyivstar-380-77-777-77-77-siahnula-105-mln-hrn-1797244801",
-  "https://dev.ua/news/stavka-za-ekskliuzyvnyi-nomer-kyivstar-380-77-777-77-77-siahnula-105-mln-hrn-1797244801",
-  "https://dev.ua/news/ceo-linkedin-sprohnozuvav-holovne-zapytannia-na-spivbesidakh-u-2027-rotsi-1797246848",
-  "https://dev.ua/news/ceo-linkedin-sprohnozuvav-holovne-zapytannia-na-spivbesidakh-u-2027-rotsi-1797246848",
   "britaniia-vvela-sankciyi-proti-xakerskogo-centru-rosiiskoyi-fsb",
   "https://ain.ua/2026/12/14/britaniia-vvela-sankciyi-proti-xakerskogo-centru-rosiiskoyi-fsb/",
   "https://dev.ua/news/uklon-1797250318",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
   "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
   "u-diyi-ziavilisia-cifrovi-dokumenti-jevropeiskogo-zrazka",
-  "https://ain.ua/2026/12/28/u-diyi-ziavilisia-cifrovi-dokumenti-jevropeiskogo-zrazka/"
+  "https://ain.ua/2026/12/28/u-diyi-ziavilisia-cifrovi-dokumenti-jevropeiskogo-zrazka/",
+  "tg:aioftheday/5726",
+  "https://t.me/aioftheday/5726",
+  "https://dev.ua/news/ukraintsi-vytratyly-304-mlrd-hrn-na-onlain-pokupky-u-2026-rotsi-rynok-zris-na-18-a-v-top-trendiv-uviishov-shi-1798447156",
+  "https://dev.ua/news/ukraintsi-vytratyly-304-mlrd-hrn-na-onlain-pokupky-u-2026-rotsi-rynok-zris-na-18-a-v-top-trendiv-uviishov-shi-1798447156",
+  "https://dev.ua/news/gta-6-fpv-1798447082",
+  "https://dev.ua/news/gta-6-fpv-1798447082"
  ],
  "recent_titles": [
   "📉 ШІ-пошук Google скорочує трафік на сайти",
@@ -1524,6 +1524,15 @@
   "🛒 OpenAI планує відкрити власні магазини"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5726",
+   "title": "Anthropic добавил в Claude троян для проверки пользователей",
+   "link": "https://t.me/aioftheday/5726",
+   "summary": "Anthropic добавил в Claude троян для проверки пользователей\n\nВ десктопном Claude нашли зашифрованный модуль, который Anthropic мог активировать удалённо. На Windows он выполнял 150 системных запросов, формировал отчёт и отправлял его разработчикам.\n\nМодуль проверял характеристики железа, имена пользователей, настройки прокси, наличие виртуальных машин, состояние антивируса, активацию Windows и считал количество нажатий клавиш и действий мышью за пять секунд. \n\nКогда в X завирусился плагин, отключающий проверку, в тред пришёл инженер Anthropic и объяснил, что так тестируют систему для выявления тех, кто перепродаёт доступ к Claude. Тест уже отключили. Подробнее о механизме пообещали рассказать, если решат внедрить его на постоянной основе.\n\nhttps://x.com/addyosmani/status/2137276318526148657",
+   "date": "2026-12-28T09:05:02+00:00",
+   "image": null,
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
    "title": "Gemini менше ніж за 2 години знайшов можливе пояснення смерті немовляти. Експерти вважають, що причиною може бути мутація, знайдена ШІ",
