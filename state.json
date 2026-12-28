@@ -1502,7 +1502,6 @@
   "https://t.me/itcua/60595"
  ],
  "recent_titles": [
-  "🧠 Чи розуміють розробники рішення ШІ?",
   "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону",
   "🔐 Claude тепер вміє зберігати паролі для входів на сайти",
   "🤖 Українські сайти масово блокують ШІ",
@@ -1521,18 +1520,10 @@
   "🛒 OpenAI планує відкрити власні магазини",
   "🛒 ШІ-агенти пропонують багатіям дорожчі товари",
   "🧬 Gemini знайшов причину смерті немовляти",
-  "🕵️‍♂️ Claude шпигував за користувачами на ПК"
+  "🕵️‍♂️ Claude шпигував за користувачами на ПК",
+  "Згідно з повідомленнями CNBC та The Verge, президент США Дональд Трамп заявив у соцмережі Truth Soci"
  ],
  "queue": [
-  {
-   "id": "https://www.theverge.com/?p=1062867",
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a … Read the full story at The Verge.",
-   "date": "2026-12-28T10:13:10-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 8
-  },
   {
    "id": "tg:itcua/60593",
    "title": "🔞 Andreessen Horowitz інвестувала в застосунки, що «роздягають» людей на фото",
@@ -1598,5 +1589,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-28T17:00:35.419461+00:00"
+ "last_regular": "2026-12-28T19:52:10.551902+00:00"
 }
