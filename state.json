@@ -1,11 +1,5 @@
 {
  "seen": [
-  "vid-14-do-106-tisiac-griven-iaki-galuzi-lidiruiut-za-zarplatami",
-  "https://ain.ua/2026/12/14/vid-14-do-106-tisiac-griven-iaki-galuzi-lidiruiut-za-zarplatami/",
-  "tg:aioftheday/5665",
-  "https://t.me/aioftheday/5665",
-  "tg:itcua/60528",
-  "https://t.me/itcua/60528",
   "https://dev.ua/news/troianskyi-max-1797245171",
   "https://dev.ua/news/troianskyi-max-1797245171",
   "https://dev.ua/news/stavka-za-ekskliuzyvnyi-nomer-kyivstar-380-77-777-77-77-siahnula-105-mln-hrn-1797244801",
@@ -1499,7 +1493,13 @@
   "tg:itcua/60589",
   "https://t.me/itcua/60589",
   "https://dev.ua/news/ne-terpitymemo-taku-zbroiu-bilia-nashykh-berehiv-ssha-znyshchyly-na-kubi-sklady-z-povitrianymy-ta-pidvodnymy-dronamy-1798445884",
-  "https://dev.ua/news/ne-terpitymemo-taku-zbroiu-bilia-nashykh-berehiv-ssha-znyshchyly-na-kubi-sklady-z-povitrianymy-ta-pidvodnymy-dronamy-1798445884"
+  "https://dev.ua/news/ne-terpitymemo-taku-zbroiu-bilia-nashykh-berehiv-ssha-znyshchyly-na-kubi-sklady-z-povitrianymy-ta-pidvodnymy-dronamy-1798445884",
+  "tg:itcua/60590",
+  "https://t.me/itcua/60590",
+  "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
+  "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
+  "u-diyi-ziavilisia-cifrovi-dokumenti-jevropeiskogo-zrazka",
+  "https://ain.ua/2026/12/28/u-diyi-ziavilisia-cifrovi-dokumenti-jevropeiskogo-zrazka/"
  ],
  "recent_titles": [
   "📉 ШІ-пошук Google скорочує трафік на сайти",
@@ -1524,6 +1524,15 @@
   "🛒 OpenAI планує відкрити власні магазини"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
+   "title": "Gemini менше ніж за 2 години знайшов можливе пояснення смерті немовляти. Експерти вважають, що причиною може бути мутація, знайдена ШІ",
+   "link": "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
+   "summary": "Gemini допоміг знайти ймовірну генетичну причину вроджених патологій новонародженого, яку раніше не вдалося встановити. Експерти, проаналізували знайдену ШІ-помічником мутацію та погодилися, що вона може пояснити стан дитини.",
+   "date": "2026-12-28T08:45:00+00:00",
+   "image": "https://dev.ua/storage/images/23/53/58/83/derived/2abcf2c11f9a03cc97ebee5cd57bea60.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/macpaw-vytratyla-1-mln-na-shi-modeli-u-2026-rotsi-98-kodu-kompanii-vzhe-pyshe-shtuchnyi-intelekt-1798442788",
    "title": "MacPaw витратила $1 млн на ШІ-моделі у 2026 році. 98% коду компанії вже пише штучний інтелект",
