@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/shurkh-1797253795",
-  "https://dev.ua/news/shurkh-1797253795",
-  "udari-po-gromadskomu-transportu-zaporizzia-kiyivvodokanalu-ta-zrostannia-urazen-energetiki-ataki-rf-7-13-grudnia-monitoring-minos",
-  "https://ain.ua/2026/12/14/udari-po-gromadskomu-transportu-zaporizzia-kiyivvodokanalu-ta-zrostannia-urazen-energetiki-ataki-rf-7-13-grudnia-monitoring-minos/",
-  "https://dev.ua/news/playciti-oshtrafuvalo-stolychne-kazyno-na-562-mln-hrn-1797256839",
-  "https://dev.ua/news/playciti-oshtrafuvalo-stolychne-kazyno-na-562-mln-hrn-1797256839",
-  "https://dev.ua/news/khakery-vykorystovuiut-feikovyi-servis-znaiomstv-ukrainian-queens-1797255755",
-  "https://dev.ua/news/khakery-vykorystovuiut-feikovyi-servis-znaiomstv-ukrainian-queens-1797255755",
   "https://www.theverge.com/?p=1049447",
   "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
   "https://dev.ua/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/kravchenkoo-broniuvannia-1798456162",
   "https://dev.ua/news/kravchenkoo-broniuvannia-1798456162",
   "https://dev.ua/news/drs-1798454556",
-  "https://dev.ua/news/drs-1798454556"
+  "https://dev.ua/news/drs-1798454556",
+  "https://www.theverge.com/?p=1061012",
+  "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+  "https://dev.ua/news/u-softserve-pryznachyly-novoho-finansovoho-dyrektora-1798457976",
+  "https://dev.ua/news/u-softserve-pryznachyly-novoho-finansovoho-dyrektora-1798457976",
+  "https://dev.ua/news/azhniuk-pro-ai-v-rozrobtsi-zbroi-1798456764",
+  "https://dev.ua/news/azhniuk-pro-ai-v-rozrobtsi-zbroi-1798456764",
+  "softserve-priznacila-finansovim-direktorom-andriia-okseniuka-iakii-ranise-praciuvav-u-ciklum",
+  "https://ain.ua/2026/12/28/softserve-priznacila-finansovim-direktorom-andriia-okseniuka-iakii-ranise-praciuvav-u-ciklum/"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти почали сумніватися у своїй свідомості",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-28T08:45:00+00:00",
    "image": "https://dev.ua/storage/images/23/53/58/83/derived/2abcf2c11f9a03cc97ebee5cd57bea60.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/azhniuk-pro-ai-v-rozrobtsi-zbroi-1798456764",
+   "title": "Ажнюк вважає, що китайські ШІ-моделі можуть обійти американські в розробці зброї через фільтри OpenAI та Anthropic",
+   "link": "https://dev.ua/news/azhniuk-pro-ai-v-rozrobtsi-zbroi-1798456764",
+   "summary": "Засновник української оборонно-технологічної компанії The Fourth Law Ярослав Ажнюк вважає, що жорсткі фільтри американських ШІ-компаній OpenAI та Anthropic щодо військових проєктів мають зворотний ефект. Через неможливість працювати із цими сервісами розробники дронів та іншого озброєння змушені переходити на відкриті китайські моделі, які згодом можуть випередити американські саме у сфері створення зброї.",
+   "date": "2026-12-28T11:41:00+00:00",
+   "image": "https://dev.ua/storage/images/44/04/16/26/derived/860b2bc449b3db9232994d396eb28d7f.webp",
+   "score": 6
   },
   {
    "id": "tg:itcua/60591",
