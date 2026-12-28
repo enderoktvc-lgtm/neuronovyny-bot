@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1152751",
-  "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-  "https://dev.ua/news/khostynh-1797243477",
-  "https://dev.ua/news/khostynh-1797243477",
   "https://dev.ua/news/open-source-instrument-interview-review-dlia-analizu-tekhnichnykh-spivbesid-1797241459",
   "https://dev.ua/news/open-source-instrument-interview-review-dlia-analizu-tekhnichnykh-spivbesid-1797241459",
   "https://dev.ua/news/retrostyle-games-zaminyla-rozrobnykiv-shi-ahentamy-1797241376",
@@ -1499,10 +1495,13 @@
   "tg:itcua/60588",
   "https://t.me/itcua/60588",
   "iaki-benefiti-proponuiut-pracivnikam-ukrayinski-defence-tech-kompaniyi",
-  "https://ain.ua/2026/12/23/iaki-benefiti-proponuiut-pracivnikam-ukrayinski-defence-tech-kompaniyi/"
+  "https://ain.ua/2026/12/23/iaki-benefiti-proponuiut-pracivnikam-ukrayinski-defence-tech-kompaniyi/",
+  "https://dev.ua/news/openai-shukaie-pratsivnykiv-dlia-mahazynu-1798442279",
+  "https://dev.ua/news/openai-shukaie-pratsivnykiv-dlia-mahazynu-1798442279",
+  "https://dev.ua/news/macpaw-vytratyla-1-mln-na-shi-modeli-u-2026-rotsi-98-kodu-kompanii-vzhe-pyshe-shtuchnyi-intelekt-1798442788",
+  "https://dev.ua/news/macpaw-vytratyla-1-mln-na-shi-modeli-u-2026-rotsi-98-kodu-kompanii-vzhe-pyshe-shtuchnyi-intelekt-1798442788"
  ],
  "recent_titles": [
-  "🛡 Нова модель OpenAI шукає вразливості у прошивках",
   "📉 ШІ-пошук Google скорочує трафік на сайти",
   "🤖 ШІ-агенти почали сумніватися у своїй свідомості",
   "🤖 ШІ вирішив складну задачу, але в OpenAI не знають як",
@@ -1521,9 +1520,20 @@
   "💊 ШІ-боти відмовляються від безпечних порад",
   "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
   "🤖 ШІ за 2 дні створив найкращого покериста",
-  "🛡 Google захистить криптографію від Gemini"
+  "🛡 Google захистить криптографію від Gemini",
+  "🛒 OpenAI планує відкрити власні магазини"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://dev.ua/news/macpaw-vytratyla-1-mln-na-shi-modeli-u-2026-rotsi-98-kodu-kompanii-vzhe-pyshe-shtuchnyi-intelekt-1798442788",
+   "title": "MacPaw витратила $1 млн на ШІ-моделі у 2026 році. 98% коду компанії вже пише штучний інтелект",
+   "link": "https://dev.ua/news/macpaw-vytratyla-1-mln-na-shi-modeli-u-2026-rotsi-98-kodu-kompanii-vzhe-pyshe-shtuchnyi-intelekt-1798442788",
+   "summary": "Українська продуктова IT-компанія MacPaw у 2026 році витратила близько $1 млн на ШІ-моделі для співробітників, що дозволило в кілька разів пришвидшити розробку. Наразі приблизно 98% коду в компанії створює штучний інтелект, тоді як інженери переважно переглядають його роботу.",
+   "date": "2026-12-28T07:31:00+00:00",
+   "image": "https://dev.ua/storage/images/12/90/81/68/derived/11ac402f2c9b90e0a88a4fd747e0d921.webp",
+   "score": 5
+  }
+ ],
  "urgent_log": [],
- "last_regular": "2026-12-27T20:00:31.624798+00:00"
+ "last_regular": "2026-12-28T08:00:48.719115+00:00"
 }
