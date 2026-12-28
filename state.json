@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
-  "https://dev.ua/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
-  "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
-  "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
-  "tg:itcua/60531",
-  "https://t.me/itcua/60531",
   "https://www.theverge.com/?p=1055677",
   "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
   "https://dev.ua/news/kiberpolitsiia-vykryla-mizhrehionalnu-merezhu-dropiv-dlia-vidmyvannia-koshtiv-onlain-kazyno-1797259851",
@@ -1499,7 +1493,13 @@
   "softserve-priznacila-finansovim-direktorom-andriia-okseniuka-iakii-ranise-praciuvav-u-ciklum",
   "https://ain.ua/2026/12/28/softserve-priznacila-finansovim-direktorom-andriia-okseniuka-iakii-ranise-praciuvav-u-ciklum/",
   "tg:itcua/60592",
-  "https://t.me/itcua/60592"
+  "https://t.me/itcua/60592",
+  "https://www.theverge.com/?p=1062169",
+  "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "https://www.theverge.com/?p=1062023",
+  "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "litovska-aforce-viprobuvala-analog-shahed-136-shho-vidomo-pro-novii-bezpilotnik",
+  "https://ain.ua/2026/12/28/litovska-aforce-viprobuvala-analog-shahed-136-shho-vidomo-pro-novii-bezpilotnik/"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти почали сумніватися у своїй свідомості",
@@ -1568,6 +1568,24 @@
    "date": "2026-12-28T10:57:00+00:00",
    "image": "https://dev.ua/storage/images/26/18/96/07/derived/f63fd85f92d3c49956dc0526f72c57dd.webp",
    "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1062023",
+   "title": "The year AI broke our faith in the written world",
+   "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\" A noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge.",
+   "date": "2026-12-28T07:30:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1062169",
+   "title": "I’m ready to hand my inbox over to AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough. This summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had the agents not brought them to my attention. \"Huh,\" I thought. \"That's nice.\" I'm not alone: Joanna Stern gave Chat … Read the full story at The Verge.",
+   "date": "2026-12-28T08:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/macpaw-vytratyla-1-mln-na-shi-modeli-u-2026-rotsi-98-kodu-kompanii-vzhe-pyshe-shtuchnyi-intelekt-1798442788",
