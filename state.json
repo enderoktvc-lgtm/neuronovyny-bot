@@ -1,11 +1,5 @@
 {
  "seen": [
-  "britaniia-vvela-sankciyi-proti-xakerskogo-centru-rosiiskoyi-fsb",
-  "https://ain.ua/2026/12/14/britaniia-vvela-sankciyi-proti-xakerskogo-centru-rosiiskoyi-fsb/",
-  "https://dev.ua/news/uklon-1797250318",
-  "https://dev.ua/news/uklon-1797250318",
-  "https://dev.ua/news/nvidia-1797249950",
-  "https://dev.ua/news/nvidia-1797249950",
   "https://dev.ua/news/bebradron-100-1797249030",
   "https://dev.ua/news/bebradron-100-1797249030",
   "tg:aioftheday/5666",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/ukraintsi-vytratyly-304-mlrd-hrn-na-onlain-pokupky-u-2026-rotsi-rynok-zris-na-18-a-v-top-trendiv-uviishov-shi-1798447156",
   "https://dev.ua/news/ukraintsi-vytratyly-304-mlrd-hrn-na-onlain-pokupky-u-2026-rotsi-rynok-zris-na-18-a-v-top-trendiv-uviishov-shi-1798447156",
   "https://dev.ua/news/gta-6-fpv-1798447082",
-  "https://dev.ua/news/gta-6-fpv-1798447082"
+  "https://dev.ua/news/gta-6-fpv-1798447082",
+  "https://dev.ua/news/shi-shka-vtiukhuie-dorozhchi-tovary-bahatym-1798449493",
+  "https://dev.ua/news/shi-shka-vtiukhuie-dorozhchi-tovary-bahatym-1798449493",
+  "https://dev.ua/news/yak-za-rik-zminylysia-plahiny-chatgpt-i-shcho-teper-robyty-biznesu-1798450368",
+  "https://dev.ua/news/yak-za-rik-zminylysia-plahiny-chatgpt-i-shcho-teper-robyty-biznesu-1798450368",
+  "ssa-zavdali-udaru-po-viiskovomu-objektu-u-kubi",
+  "https://ain.ua/2026/12/28/ssa-zavdali-udaru-po-viiskovomu-objektu-u-kubi/"
  ],
  "recent_titles": [
   "📉 ШІ-пошук Google скорочує трафік на сайти",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-28T09:05:02+00:00",
    "image": null,
    "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/shi-shka-vtiukhuie-dorozhchi-tovary-bahatym-1798449493",
+   "title": "ШІ-агенти змушують покупців витрачати більше та пропонують заможним людям дорожчі товари — навіть на запит про найдешевші",
+   "link": "https://dev.ua/news/shi-shka-vtiukhuie-dorozhchi-tovary-bahatym-1798449493",
+   "summary": "Особисті ШІ-помічники, покликані допомагати користувачам знаходити найвигідніші пропозиції, можуть робити навпаки — підбирати дорожчі варіанти на основі інформації про фінансове становище людини, навіть якщо вона прямо просить знайти найдешевший.",
+   "date": "2026-12-28T09:52:00+00:00",
+   "image": "https://dev.ua/storage/images/36/43/94/75/derived/48162f33f98122bb5bbf37c14cc66063.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
