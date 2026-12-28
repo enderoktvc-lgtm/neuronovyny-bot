@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1049447",
-  "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
   "https://dev.ua/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
   "https://dev.ua/news/dron-babka-otrymav-navihatsiiu-bez-gps-1797259275",
   "https://dev.ua/news/v-ukraini-zapustyly-medtech-sandbox-1797258012",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/azhniuk-pro-ai-v-rozrobtsi-zbroi-1798456764",
   "https://dev.ua/news/azhniuk-pro-ai-v-rozrobtsi-zbroi-1798456764",
   "softserve-priznacila-finansovim-direktorom-andriia-okseniuka-iakii-ranise-praciuvav-u-ciklum",
-  "https://ain.ua/2026/12/28/softserve-priznacila-finansovim-direktorom-andriia-okseniuka-iakii-ranise-praciuvav-u-ciklum/"
+  "https://ain.ua/2026/12/28/softserve-priznacila-finansovim-direktorom-andriia-okseniuka-iakii-ranise-praciuvav-u-ciklum/",
+  "tg:itcua/60592",
+  "https://t.me/itcua/60592"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти почали сумніватися у своїй свідомості",
@@ -1524,6 +1524,15 @@
   "🛒 ШІ-агенти пропонують багатіям дорожчі товари"
  ],
  "queue": [
+  {
+   "id": "tg:itcua/60592",
+   "title": "🏛 Трамп попередив про війну через нові обмеження на експорт чипів до Китаю",
+   "link": "https://t.me/itcua/60592",
+   "summary": "🏛 Трамп попередив про війну через нові обмеження на експорт чипів до Китаю\n\nДоналд Трамп у повідомленні для республіканців у Конгресі заявив, що закон про експортний контроль 2026 року може підштовхнути Китай до атаки на Тайвань і навіть до світової війни, пише Tom's Hardware з посиланням на Axios.\n\nВін також попросив про термінову зустріч із законодавцями, тож невідомо, чи підпише закон.\n\nЗакон на 18 місяців забороняє послаблювати межі продуктивності, які закривають Китаю доступ до чипів класу Blackwell від Nvidia. Про ціни на техніку в Україні в матеріалі нічого не сказано.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-28T12:00:46+00:00",
+   "image": "https://cdn4.telesco.pe/file/SoxoJguKSTvmU5xDFYlbDLLDX5GsGTFamOwkK6Z6s5faHnss5RTLm6KA-_oXIDNmk_dFxu1DapOYDzCUfhMlnu3haeJaGN_9EhloYKHPC1K9xaQ8Z0rDvyPrgUieTd_jP_lXg5wU73Vvh7Zj72GR8vfGGRXdpEUPnGXV7kd3vEf7d5Jtq3S8Mb5vtkRzttqLnR4RevFvfjwsvAIxr-2vj6X5Kcv21o-ccxRn5lxsz9h73ANiD7wziX6E6uFRJTXACTnfrG3eA8tVzOJhlN23F-0FlBWf7ohPXDXY2U3bgMJA3cHI495zaUB5HmBSUuQqcmyTB981G2lyi_C9JT-1mw.jpg",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
    "title": "Gemini менше ніж за 2 години знайшов можливе пояснення смерті немовляти. Експерти вважають, що причиною може бути мутація, знайдена ШІ",
