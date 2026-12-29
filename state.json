@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3198785",
-  "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-  "https://dev.ua/news/yak-buduvaty-skladni-proiekty-z-shi-ahentamy-1797347203",
-  "https://dev.ua/news/yak-buduvaty-skladni-proiekty-z-shi-ahentamy-1797347203",
-  "https://dev.ua/news/ukrainskyi-vyrobnyk-skyriper-vyviv-na-rynok-modernizovanyi-nosii-retransliatora-skyriper-15-r-1797346492",
-  "https://dev.ua/news/ukrainskyi-vyrobnyk-skyriper-vyviv-na-rynok-modernizovanyi-nosii-retransliatora-skyriper-15-r-1797346492",
-  "kiyivstar-zapustiv-testuvannia-mesendzeriv-i-map-cerez-starlink-na-iphone-iak-ce-praciuje",
-  "https://ain.ua/2026/12/15/kiyivstar-zapustiv-testuvannia-mesendzeriv-i-map-cerez-starlink-na-iphone-iak-ce-praciuje/",
-  "https://dev.ua/news/nova-post-stala-partnerom-ievropeiskoho-marketpleisu-avtozapchastyn-ovoko-1797348216",
-  "https://dev.ua/news/nova-post-stala-partnerom-ievropeiskoho-marketpleisu-avtozapchastyn-ovoko-1797348216",
   "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376",
   "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376",
   "tg:aioftheday/5675",
@@ -1499,7 +1489,17 @@
   "https://dev.ua/news/feikovi-povidomlennia-pro-shtrafy-pdr-1798556829",
   "https://dev.ua/news/feikovi-povidomlennia-pro-shtrafy-pdr-1798556829",
   "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
-  "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140"
+  "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
+  "tg:itcua/60604",
+  "https://t.me/itcua/60604",
+  "https://techcrunch.com/?p=2942343",
+  "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+  "https://techcrunch.com/?p=3202869",
+  "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+  "https://dev.ua/news/claude-poradyv-ukrainskomu-aitivtsiu-zakryty-dostup-do-github-dlia-chatgpt-ale-zabuv-pro-vlasnu-pryvatnist-1798559994",
+  "https://dev.ua/news/claude-poradyv-ukrainskomu-aitivtsiu-zakryty-dostup-do-github-dlia-chatgpt-ale-zabuv-pro-vlasnu-pryvatnist-1798559994",
+  "finliandiia-vitratit-eur80-mln-na-radari-dlia-borotbi-z-bpla-pislia-togo-iak-rosiiska-raketa-peretnula-povitrianii-prostir-krayini",
+  "https://ain.ua/2026/12/29/finliandiia-vitratit-eur80-mln-na-radari-dlia-borotbi-z-bpla-pislia-togo-iak-rosiiska-raketa-peretnula-povitrianii-prostir-krayini/"
  ],
  "recent_titles": [
   "🗺 ШІ викрив цензуру військових об'єктів у Яндексі",
@@ -1588,6 +1588,15 @@
    "score": 7
   },
   {
+   "id": "https://techcrunch.com/?p=2942343",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "date": "2026-12-29T16:05:00+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
    "title": "Мадяр поділився, як використовується ШІ у Силах безпілотних систем, і спрогнозував, скільки триватиме війна",
    "link": "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
@@ -1640,6 +1649,15 @@
    "date": "2026-12-29T07:23:00+00:00",
    "image": "https://dev.ua/storage/images/44/66/26/35/derived/8592e6b6a9d7ccc39afa90704c470119.webp",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3202869",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "date": "2026-12-29T15:45:00+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "tg:itcua/60603",
