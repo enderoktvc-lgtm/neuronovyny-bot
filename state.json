@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/hovard-baffet-profinansuvav-remont-budivli-kabminu-pislia-raketnoho-udaru-1797344395",
-  "https://dev.ua/news/hovard-baffet-profinansuvav-remont-budivli-kabminu-pislia-raketnoho-udaru-1797344395",
-  "https://dev.ua/news/cloudflare-vanhuie-tiazhki-roky-dlia-kiberbezpeky-1797344631",
-  "https://dev.ua/news/cloudflare-vanhuie-tiazhki-roky-dlia-kiberbezpeky-1797344631",
-  "https://openai.com/index/enterprise-ai-in-2027",
-  "https://openai.com/index/enterprise-ai-in-2027",
-  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
   "https://techcrunch.com/?p=3198785",
   "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
   "https://dev.ua/news/yak-buduvaty-skladni-proiekty-z-shi-ahentamy-1797347203",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/open-source-zastosunok-uchiva-dlia-nastilnoho-tenisu-1798554900",
   "https://dev.ua/news/open-source-zastosunok-uchiva-dlia-nastilnoho-tenisu-1798554900",
   "kerivniki-kompanii-teper-mozut-zdiisniuvati-platezi-zi-smartfona-sense-bank-onoviv-zastosunok",
-  "https://ain.ua/2026/12/28/kerivniki-kompanii-teper-mozut-zdiisniuvati-platezi-zi-smartfona-sense-bank-onoviv-zastosunok/"
+  "https://ain.ua/2026/12/28/kerivniki-kompanii-teper-mozut-zdiisniuvati-platezi-zi-smartfona-sense-bank-onoviv-zastosunok/",
+  "https://dev.ua/news/khaker-vykrav-gemini-1798558745",
+  "https://dev.ua/news/khaker-vykrav-gemini-1798558745",
+  "https://dev.ua/news/serhii-tihipko-khoche-kupyty-novostvorenu-it-kompaniiu-oleksiia-dubileta-1798558758",
+  "https://dev.ua/news/serhii-tihipko-khoche-kupyty-novostvorenu-it-kompaniiu-oleksiia-dubileta-1798558758",
+  "https://dev.ua/news/feikovi-povidomlennia-pro-shtrafy-pdr-1798556829",
+  "https://dev.ua/news/feikovi-povidomlennia-pro-shtrafy-pdr-1798556829",
+  "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
+  "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140"
  ],
  "recent_titles": [
   "🗺 ШІ викрив цензуру військових об'єктів у Яндексі",
@@ -1524,6 +1524,24 @@
   "⚖️ ШІ каратиме водіїв в Україні"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/khaker-vykrav-gemini-1798558745",
+   "title": "Хакер викрав копії коду моделей Gemini 4 Hydrogen і Gemini 4 Carbon із тестової хмари Google",
+   "link": "https://dev.ua/news/khaker-vykrav-gemini-1798558745",
+   "summary": "Компанія Google повідомила про кібератаку на автономне хмарне тестове середовище, у якому розміщувалися ШІ-моделі Gemini. Унаслідок інциденту зловмисник отримав копії коду з версій двох широко доступних моделей — Gemini 4 Hydrogen та Gemini 4 Carbon.",
+   "date": "2026-12-29T15:52:00+00:00",
+   "image": "https://dev.ua/storage/images/70/24/99/52/derived/534758645d5a54b94abf857681b002c2.webp",
+   "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
+   "title": "Claude використав безплатний інструмент вченого для гучного відкриття, а згодом почав блокувати його дослідження",
+   "link": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
+   "summary": "Професор біологічних наук Сеульського національного університету Мартін Штайнеггер заявив, що компанія Anthropic використала його відкритий інструмент для відкриття, яке тепер збирається запатентувати, водночас обмеживши доступ самого вченого до Claude для досліджень.",
+   "date": "2026-12-29T15:26:00+00:00",
+   "image": "https://dev.ua/storage/images/30/58/36/01/derived/9903844cc734b8f206938369e97071c4.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/kompaniia-fedorova-rozrobliaie-soft-dlia-holosovoho-keruvannia-roiem-droniv-shcho-pro-tse-vidomo-1798538681",
    "title": "Компанія Федорова розробляє софт для голосового керування роєм дронів. Що про це відомо",
