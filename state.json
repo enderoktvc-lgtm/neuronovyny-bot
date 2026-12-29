@@ -1,15 +1,5 @@
 {
  "seen": [
-  "andrii-pisnii-stane-predstavnikom-ukrayini-pri-mvf",
-  "https://ain.ua/2026/12/15/andrii-pisnii-stane-predstavnikom-ukrayini-pri-mvf/",
-  "https://www.theverge.com/?p=1049455",
-  "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-  "https://www.theverge.com/?p=1056214",
-  "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-  "https://dev.ua/news/plotmydoc-peretvoriuie-pocherk-na-shryft-dlia-napysannia-lystivok-ploterom-abo-3d-prynterom-1797333721",
-  "https://dev.ua/news/plotmydoc-peretvoriuie-pocherk-na-shryft-dlia-napysannia-lystivok-ploterom-abo-3d-prynterom-1797333721",
-  "https://dev.ua/news/operatsiinyi-dyrektor-epic-games-zaiavyv-shcho-shi-zmozhe-stvoryty-hru-rivnia-gta-6-za-kilka-misiatsiv-1797333250",
-  "https://dev.ua/news/operatsiinyi-dyrektor-epic-games-zaiavyv-shcho-shi-zmozhe-stvoryty-hru-rivnia-gta-6-za-kilka-misiatsiv-1797333250",
   "tg:aioftheday/5673",
   "https://t.me/aioftheday/5673",
   "tg:itcua/60534",
@@ -1499,7 +1489,17 @@
   "https://dev.ua/news/vcheni-zmusyly-klityny-akvariumnykh-rybok-vyprominiuvaty-lazerne-svitlo-1798544338",
   "https://dev.ua/news/vcheni-zmusyly-klityny-akvariumnykh-rybok-vyprominiuvaty-lazerne-svitlo-1798544338",
   "iak-otrimati-grant-na-rozrobku-kompleksu-aktivnogo-zaxistu-dlia-nrk-brave1-priimaje-zaiavki",
-  "https://ain.ua/2026/12/29/iak-otrimati-grant-na-rozrobku-kompleksu-aktivnogo-zaxistu-dlia-nrk-brave1-priimaje-zaiavki/"
+  "https://ain.ua/2026/12/29/iak-otrimati-grant-na-rozrobku-kompleksu-aktivnogo-zaxistu-dlia-nrk-brave1-priimaje-zaiavki/",
+  "tg:aioftheday/5732",
+  "https://t.me/aioftheday/5732",
+  "tg:itcua/60602",
+  "https://t.me/itcua/60602",
+  "https://dev.ua/news/10-podatku-na-frylans-cherez-platformy-z-2027-roku-1798545898",
+  "https://dev.ua/news/10-podatku-na-frylans-cherez-platformy-z-2027-roku-1798545898",
+  "https://dev.ua/news/nardep-yurchyshyn-poiasnyv-iak-naishvydshe-zablokuvaty-telegram-v-ukraini-1798545810",
+  "https://dev.ua/news/nardep-yurchyshyn-poiasnyv-iak-naishvydshe-zablokuvaty-telegram-v-ukraini-1798545810",
+  "https://dev.ua/news/studenty-khaknuly-terminal-starlink-1798545546",
+  "https://dev.ua/news/studenty-khaknuly-terminal-starlink-1798545546"
  ],
  "recent_titles": [
   "🤖 Українські сайти масово блокують ШІ",
@@ -1585,15 +1585,6 @@
    "summary": "За одним запитом сайти одразу трьох компаній можуть посідати перше місце у видачі. У Google Search Console огляд від ШІ (AI Overview) займає одну позицію. Якщо це перша позиція у видачі, то для всіх посилань у межах цього блоку, покази яких зафіксував Google, позиція також буде першою. Припустімо, що користувач попросив порівняти три програмні продукти. Один із них Google рекомендував, другий запропонував як дешевшу альтернативу, а щодо третього пояснив, чому той не відповідає вимогам користувача. У кожному з трьох випадків послався на сайт розробника. З погляду обліку позицій маємо однаковий результат. З погляду бізнесу — три принципово різні результати. І саме з цієї особливості варто почати розмову про те, як змінилася пошукова видача у 2026 році.",
    "date": "2026-12-29T07:23:00+00:00",
    "image": "https://dev.ua/storage/images/44/66/26/35/derived/8592e6b6a9d7ccc39afa90704c470119.webp",
-   "score": 6
-  },
-  {
-   "id": "https://www.theverge.com/?p=1062023",
-   "title": "The year AI broke our faith in the written world",
-   "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\" A noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge.",
-   "date": "2026-12-28T07:30:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
