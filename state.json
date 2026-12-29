@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5673",
-  "https://t.me/aioftheday/5673",
-  "tg:itcua/60534",
-  "https://t.me/itcua/60534",
-  "https://techcrunch.com/?p=3198723",
-  "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-  "https://techcrunch.com/?p=3198487",
-  "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
   "https://dev.ua/news/dyspetcher-brekhni-1797335851",
   "https://dev.ua/news/dyspetcher-brekhni-1797335851",
   "https://dev.ua/news/korystuvachi-iphone-u-merezhi-kyivstar-otrymaly-dostup-do-suputnykovoi-peredachi-danykh-cherez-starlink-direct-to-cell-1797332271",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/nardep-yurchyshyn-poiasnyv-iak-naishvydshe-zablokuvaty-telegram-v-ukraini-1798545810",
   "https://dev.ua/news/nardep-yurchyshyn-poiasnyv-iak-naishvydshe-zablokuvaty-telegram-v-ukraini-1798545810",
   "https://dev.ua/news/studenty-khaknuly-terminal-starlink-1798545546",
-  "https://dev.ua/news/studenty-khaknuly-terminal-starlink-1798545546"
+  "https://dev.ua/news/studenty-khaknuly-terminal-starlink-1798545546",
+  "https://dev.ua/news/rozrobnyk-peretvoryv-platu-za-20-na-4g-bazovu-stantsiiu-dlia-iphone-1798547747",
+  "https://dev.ua/news/rozrobnyk-peretvoryv-platu-za-20-na-4g-bazovu-stantsiiu-dlia-iphone-1798547747",
+  "https://dev.ua/news/uriad-shukaie-holovu-playcity-1798547754",
+  "https://dev.ua/news/uriad-shukaie-holovu-playcity-1798547754",
+  "https://dev.ua/news/ministr-ekonomiky-pidtrymav-vvedennia-pdv-dlia-fopiv-z-dokhodom-ponad-42-mln-hrn-na-rik-chym-tse-poiasnyv-chynovnyk-1798547641",
+  "https://dev.ua/news/ministr-ekonomiky-pidtrymav-vvedennia-pdv-dlia-fopiv-z-dokhodom-ponad-42-mln-hrn-na-rik-chym-tse-poiasnyv-chynovnyk-1798547641",
+  "https://dev.ua/news/opendy-1798544165",
+  "https://dev.ua/news/opendy-1798544165"
  ],
  "recent_titles": [
   "🤖 Українські сайти масово блокують ШІ",
@@ -1594,15 +1594,6 @@
    "summary": "Как AI на завод пустили\n\nВ ноябре здесь рассказывали, как Claude сможет помогать с ремонтом станков: изучит техническую документацию и подскажет, с чего начать. Отличный план, пока не выяснится, что инструкция написана два года назад и вообще относится к другой технике.\n\nС этим столкнулись в ярославской компании ПСМ — производителе автономных электростанции. Её владелец Андрей Медведев решил создать AI-помощника, который отвечал бы сотрудникам на вопросы об оборудовании. На реализацию проекта отвели три недели.\nОднако у одной модели нашлось 44 модификации, а руководство по эксплуатации описывало версию, которую уже не производят. \n\nВместо трёх недель подготовка заняла три месяца. Основная работа оказалась связана не с разработкой AI, а с проверкой и систематизацией технической документации.\n\nПроблема в том, что нейросеть не всегда может определить, насколько достоверны исходные сведения. Устаревшую инструкцию она перескажет так же уверенно, как актуальную.\n\nАндрей уже сталкивался с этим на собственном опыте. Однажды он за несколько вечеров с помощью ChatGPT разобрался в новом для себя производстве, а затем посетил похожее предприятие. Около 60% информации совпало. Остальное, по его словам, «GPT очень убедительно додумал».\n\nНесмотря на сложности, от внедрения AI в ПСМ не отказались. Напротив, Андрей решил максимально распространить его использование на процессы предприятия.\n\nВ своём канале он рассказывает, какие задачи нейросети уже решают на производстве, где пока не справляю",
    "date": "2026-12-29T10:00:04+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://www.theverge.com/?p=1062169",
-   "title": "I’m ready to hand my inbox over to AI",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-   "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough. This summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had the agents not brought them to my attention. \"Huh,\" I thought. \"That's nice.\" I'm not alone: Joanna Stern gave Chat … Read the full story at The Verge.",
-   "date": "2026-12-28T08:00:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 5
   }
  ],
