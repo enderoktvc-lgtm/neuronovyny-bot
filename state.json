@@ -1502,7 +1502,6 @@
   "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
  ],
  "recent_titles": [
-  "⚠️ ШІ-агенти Anthropic видаляли дані попри заборону",
   "🔐 Claude тепер вміє зберігати паролі для входів на сайти",
   "🤖 Українські сайти масово блокують ШІ",
   "🗺 ШІ викрив цензуру військових об'єктів у Яндексі",
@@ -1521,27 +1520,10 @@
   "🛒 ШІ-агенти пропонують багатіям дорожчі товари",
   "🧬 Gemini знайшов причину смерті немовляти",
   "🕵️‍♂️ Claude шпигував за користувачами на ПК",
-  "Згідно з повідомленнями CNBC та The Verge, президент США Дональд Трамп заявив у соцмережі Truth Soci"
+  "Згідно з повідомленнями CNBC та The Verge, президент США Дональд Трамп заявив у соцмережі Truth Soci",
+  "🇺🇦 Китайський ШІ обійде США в розробці зброї?"
  ],
  "queue": [
-  {
-   "id": "tg:itcua/60593",
-   "title": "🔞 Andreessen Horowitz інвестувала в застосунки, що «роздягають» людей на фото",
-   "link": "https://t.me/itcua/60593",
-   "summary": "🔞 Andreessen Horowitz інвестувала в застосунки, що «роздягають» людей на фото\n\nВенчурний фонд Andreessen Horowitz фінансував кілька ШІ-застосунків для створення оголених зображень без згоди людей, йдеться у звіті некомерційної організації Tech Transparency Project.\n\nСеред них Reface, яку фонд підтримав посівним раундом на $5,5 млн, і Krea: вона досі дозволяє роздягати людей на знімках. Творці Reface також стоять за застосунком Letsy, де таке теж можливо.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-28T13:51:11+00:00",
-   "image": "https://cdn4.telesco.pe/file/K4ZMr6AzCfhruNel2EzyFAEHMpEOh0MEQotZEsEq7x_l3xY6UxdjOFzPCZvLIy9GunT2uY8aWdWUalIRoto0R6Sumhj1goDrqvs_nCCjkeUkmMySTDpQf2AL5wOSVTacAv7zUQipHPBe3LZw392CHIjFAeEysyYDGlgAnOvickoyS7PbmZTx-IVsthy3GrkRwKC8AjZvp8EXGYyaBN4YgjLmYiwdUX_8tay51bgVdg-LmpxeZgFJe4vPyy5VZjPLvsGL3a9ow_xTAOfxLTnzFuHmdrgkfg4zd451f-U7cy3Xkr6SHYAbKpe-8_fV5WeHrACzlej8hF3GZ1AW0bkP6g.jpg",
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/azhniuk-pro-ai-v-rozrobtsi-zbroi-1798456764",
-   "title": "Ажнюк вважає, що китайські ШІ-моделі можуть обійти американські в розробці зброї через фільтри OpenAI та Anthropic",
-   "link": "https://dev.ua/news/azhniuk-pro-ai-v-rozrobtsi-zbroi-1798456764",
-   "summary": "Засновник української оборонно-технологічної компанії The Fourth Law Ярослав Ажнюк вважає, що жорсткі фільтри американських ШІ-компаній OpenAI та Anthropic щодо військових проєктів мають зворотний ефект. Через неможливість працювати із цими сервісами розробники дронів та іншого озброєння змушені переходити на відкриті китайські моделі, які згодом можуть випередити американські саме у сфері створення зброї.",
-   "date": "2026-12-28T11:41:00+00:00",
-   "image": "https://dev.ua/storage/images/44/04/16/26/derived/860b2bc449b3db9232994d396eb28d7f.webp",
-   "score": 6
-  },
   {
    "id": "tg:itcua/60591",
    "title": "⚖️ Сінгапур першим у світі висунув обвинувачення Megaspeed",
@@ -1589,5 +1571,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-28T19:52:10.551902+00:00"
+ "last_regular": "2026-12-29T06:00:35.372316+00:00"
 }
