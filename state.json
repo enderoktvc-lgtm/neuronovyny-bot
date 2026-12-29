@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/kyivstar-prodav-nomer-iz-deviatma-simkamy-za-ponad-30-mln-hrn-1797342055",
-  "https://dev.ua/news/kyivstar-prodav-nomer-iz-deviatma-simkamy-za-ponad-30-mln-hrn-1797342055",
-  "tg:itcua/60535",
-  "https://t.me/itcua/60535",
-  "https://dev.ua/news/startap-halter-shcho-rozrobliaie-rozumni-shi-nashyinyky-dlia-koriv-zaluchyv-255-mln-ta-zris-v-otsintsi-do-53-mlrd-1797343455",
-  "https://dev.ua/news/startap-halter-shcho-rozrobliaie-rozumni-shi-nashyinyky-dlia-koriv-zaluchyv-255-mln-ta-zris-v-otsintsi-do-53-mlrd-1797343455",
   "nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ",
   "https://ain.ua/2026/12/15/nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ/",
   "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/shi-v-ukrainskykh-sudakh-1798549666",
   "https://dev.ua/news/shi-v-ukrainskykh-sudakh-1798549666",
   "udar-ssa-po-kubi-viklikav-superecki-shhodo-zagrozi-yiyi-droniv",
-  "https://ain.ua/2026/12/29/udar-ssa-po-kubi-viklikav-superecki-shhodo-zagrozi-yiyi-droniv/"
+  "https://ain.ua/2026/12/29/udar-ssa-po-kubi-viklikav-superecki-shhodo-zagrozi-yiyi-droniv/",
+  "tg:itcua/60603",
+  "https://t.me/itcua/60603",
+  "https://dev.ua/news/shi-ahent-khakera-nazvav-perevirku-vkradenykh-paroliv-nesanktsionovanoiu-ale-skhvalyv-zlam-microsoft-exchange-za-vlasnymy-pravylamy-1798551991",
+  "https://dev.ua/news/shi-ahent-khakera-nazvav-perevirku-vkradenykh-paroliv-nesanktsionovanoiu-ale-skhvalyv-zlam-microsoft-exchange-za-vlasnymy-pravylamy-1798551991",
+  "ugrupovannia-sil-bezpilotnix-sistem-znishhilo-rosiiskix-cilei-na-753-mlrd-iz-momentu-stvorennia",
+  "https://ain.ua/2026/12/29/ugrupovannia-sil-bezpilotnix-sistem-znishhilo-rosiiskix-cilei-na-753-mlrd-iz-momentu-stvorennia/"
  ],
  "recent_titles": [
   "🤖 Українські сайти масово блокують ШІ",
@@ -1622,6 +1622,15 @@
    "date": "2026-12-29T07:23:00+00:00",
    "image": "https://dev.ua/storage/images/44/66/26/35/derived/8592e6b6a9d7ccc39afa90704c470119.webp",
    "score": 6
+  },
+  {
+   "id": "tg:itcua/60603",
+   "title": "🎮 Sony дозволила собі навчати ШІ на даних гравців PlayStation",
+   "link": "https://t.me/itcua/60603",
+   "summary": "🎮 Sony дозволила собі навчати ШІ на даних гравців PlayStation\n\nSony оновила політику конфіденційності PlayStation: тепер персональні дані гравців можуть використовуватися для розробки та навчання моделей штучного інтелекту, пише SPEKA. Нова редакція діє з 29 вересня, а листи гравцям розіслали лише наприкінці грудня.\n\nОкремої відмови від цього в налаштуваннях немає.\n\nОбмежити можна персоналізовану рекламу, рекомендації покупок, маркетингові листи, поширення контенту в соцмережах і голосові дані для Chat Transcription.\n\nПродовження користування сервісами означає згоду з новими умовами.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-29T14:00:49+00:00",
+   "image": "https://cdn4.telesco.pe/file/qpyDLFJTyzHUApZgqxpC5CBjEY5IuC3YTV5UDEGDuPuiLZCKxtFudh0K0hhSC-X3YJdi5zwJJpcoHOy3snTy_N6iISUJ7o-CNFJCTHnika-xmOkGy_xTx-07-VJL_YIK9VH4nhcYQiH7y49gYdYwI8TfPh5fTIPIIt1xBCcmkNGycsfYVz1r9gbhOxlS-F0bOPgedqOihiFCoqPhyZ3mE2_udRw7eRsVNZjUF3qzvUNIniHPNi8wwtINv9uavZCh3omETQtCCjwjLoVD8P-7WLznBAJhO-o1nY8Ry56pPCJlH6_1skLXFq4YYML4sg2Jcz2XMmeWbihUBhosodl9HQ.jpg",
+   "score": 5
   },
   {
    "id": "tg:aioftheday/5731",
