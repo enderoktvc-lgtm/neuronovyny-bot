@@ -1,9 +1,5 @@
 {
  "seen": [
-  "nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ",
-  "https://ain.ua/2026/12/15/nvidia-nadaje-amazon-vidstrocku-rik-na-oplatu-cipiv-ta-posuk-alternativ/",
-  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-  "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
   "tg:aioftheday/5674",
   "https://t.me/aioftheday/5674",
   "https://techcrunch.com/?p=3198486",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/shi-ahent-khakera-nazvav-perevirku-vkradenykh-paroliv-nesanktsionovanoiu-ale-skhvalyv-zlam-microsoft-exchange-za-vlasnymy-pravylamy-1798551991",
   "https://dev.ua/news/shi-ahent-khakera-nazvav-perevirku-vkradenykh-paroliv-nesanktsionovanoiu-ale-skhvalyv-zlam-microsoft-exchange-za-vlasnymy-pravylamy-1798551991",
   "ugrupovannia-sil-bezpilotnix-sistem-znishhilo-rosiiskix-cilei-na-753-mlrd-iz-momentu-stvorennia",
-  "https://ain.ua/2026/12/29/ugrupovannia-sil-bezpilotnix-sistem-znishhilo-rosiiskix-cilei-na-753-mlrd-iz-momentu-stvorennia/"
+  "https://ain.ua/2026/12/29/ugrupovannia-sil-bezpilotnix-sistem-znishhilo-rosiiskix-cilei-na-753-mlrd-iz-momentu-stvorennia/",
+  "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
+  "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
+  "https://dev.ua/news/pivnichna-koreia-vykrala-rekordni-695-mlrd-u-kryptoaktyvakh-1798554831",
+  "https://dev.ua/news/pivnichna-koreia-vykrala-rekordni-695-mlrd-u-kryptoaktyvakh-1798554831"
  ],
  "recent_titles": [
   "🤖 Українські сайти масово блокують ШІ",
@@ -1577,6 +1577,15 @@
    "date": "2026-12-29T08:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
+   "title": "Мадяр поділився, як використовується ШІ у Силах безпілотних систем, і спрогнозував, скільки триватиме війна",
+   "link": "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
+   "summary": "Командувач Сил безпілотних систем Роберт «Мадяр» Бровді заявив, що використання штучного інтелекту дозволило СБС у два рази збільшити глибину аналітики бойових місій.",
+   "date": "2026-12-29T14:51:00+00:00",
+   "image": "https://dev.ua/storage/images/19/20/23/25/derived/af94081acc269f65d795a3be90d5c35d.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/natyvnyi-mac-zastosunok-helix-dlia-shi-ahentiv-1798541825",
