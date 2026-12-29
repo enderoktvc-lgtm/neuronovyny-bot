@@ -1,17 +1,5 @@
 {
  "seen": [
-  "spilne-pidprijemstvo-quantum-systems-i-frontline-robotics-vigotovilo-v-nimeccini-10-000-droniv-dlia-ukrayini",
-  "https://ain.ua/2026/12/15/spilne-pidprijemstvo-quantum-systems-i-frontline-robotics-vigotovilo-v-nimeccini-10-000-droniv-dlia-ukrayini/",
-  "https://techcrunch.com/?p=3198726",
-  "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-  "https://dev.ua/news/rosiiski-heimdev-koty-pid-sanktsiiamy-ies-1797339191",
-  "https://dev.ua/news/rosiiski-heimdev-koty-pid-sanktsiiamy-ies-1797339191",
-  "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
-  "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
-  "https://dev.ua/news/moder-zapustyv-povnotsinnyi-emuliator-ps2-prosto-na-televizori-v-gta-6-1797336714",
-  "https://dev.ua/news/moder-zapustyv-povnotsinnyi-emuliator-ps2-prosto-na-televizori-v-gta-6-1797336714",
-  "openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi",
-  "https://ain.ua/2026/12/15/openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi/",
   "https://dev.ua/news/kyivstar-prodav-nomer-iz-deviatma-simkamy-za-ponad-30-mln-hrn-1797342055",
   "https://dev.ua/news/kyivstar-prodav-nomer-iz-deviatma-simkamy-za-ponad-30-mln-hrn-1797342055",
   "tg:itcua/60535",
@@ -1499,7 +1487,19 @@
   "https://www.theverge.com/?p=1058674",
   "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
   "https://www.theverge.com/?p=1062287",
-  "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+  "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "tg:aioftheday/5733",
+  "https://t.me/aioftheday/5733",
+  "https://www.theverge.com/?p=1063188",
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "https://dev.ua/news/usyk-rozpoviv-iak-shi-dopomahaie-iomu-hotuvatysia-do-boiv-1798551969",
+  "https://dev.ua/news/usyk-rozpoviv-iak-shi-dopomahaie-iomu-hotuvatysia-do-boiv-1798551969",
+  "https://dev.ua/news/u-rf-vyznaly-nebazhanoiu-4a-games-1798551031",
+  "https://dev.ua/news/u-rf-vyznaly-nebazhanoiu-4a-games-1798551031",
+  "https://dev.ua/news/shi-v-ukrainskykh-sudakh-1798549666",
+  "https://dev.ua/news/shi-v-ukrainskykh-sudakh-1798549666",
+  "udar-ssa-po-kubi-viklikav-superecki-shhodo-zagrozi-yiyi-droniv",
+  "https://ain.ua/2026/12/29/udar-ssa-po-kubi-viklikav-superecki-shhodo-zagrozi-yiyi-droniv/"
  ],
  "recent_titles": [
   "🤖 Українські сайти масово блокують ШІ",
@@ -1524,6 +1524,15 @@
   "🛡 ШІ стежить за іншим ШІ в DeepMind"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/shi-v-ukrainskykh-sudakh-1798549666",
+   "title": "ШІ в українських судах: уряд затвердив правила експерименту зі справами водіїв — навіть із ризиком позбавлення прав",
+   "link": "https://dev.ua/news/shi-v-ukrainskykh-sudakh-1798549666",
+   "summary": "Кабінет Міністрів оприлюднив затверджений Порядок реалізації експериментального проєкту із залучення штучного інтелекту до опрацювання справ про адміністративні правопорушення. Алгоритми формуватимуть проєкти постанов автоматично й без попередньої згоди водія на технічне опрацювання матеріалів, а охоплюватимуть зокрема статті, за якими загрожує втрата посвідчення водія.",
+   "date": "2026-12-29T13:28:00+00:00",
+   "image": "https://dev.ua/storage/images/45/15/06/81/derived/3b5f73e5320756407a305e8642b79d19.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/kompaniia-fedorova-rozrobliaie-soft-dlia-holosovoho-keruvannia-roiem-droniv-shcho-pro-tse-vidomo-1798538681",
    "title": "Компанія Федорова розробляє софт для голосового керування роєм дронів. Що про це відомо",
@@ -1576,6 +1585,15 @@
    "summary": "AI Automation Engineer Олександр Тесленко з Києва розробив безплатний нативний застосунок для Mac під назвою Helix, який дозволяє запускати ШІ-агентів у межах чинної підписки на ChatGPT. У дописі в LinkedIn інженер розповів, що агент всередині самого Helix без зупинок працював 48 годин — і після цього у щоденній роботі інструмент виявився для нього швидшим, плавнішим і стабільнішим за Codex.",
    "date": "2026-12-29T11:24:00+00:00",
    "image": "https://dev.ua/storage/images/33/01/00/50/derived/75852f3b3116edc8652b536f99fb4b0f.webp",
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1063188",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026. Here's the full notification that was emailed out to PlayStation users: We want to let you know that we are updating our user Privacy Policy, … Read the full story at The Verge.",
+   "date": "2026-12-29T08:57:14-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
