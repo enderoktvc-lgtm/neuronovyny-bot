@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5674",
-  "https://t.me/aioftheday/5674",
-  "https://techcrunch.com/?p=3198486",
-  "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
   "https://dev.ua/news/hovard-baffet-profinansuvav-remont-budivli-kabminu-pislia-raketnoho-udaru-1797344395",
   "https://dev.ua/news/hovard-baffet-profinansuvav-remont-budivli-kabminu-pislia-raketnoho-udaru-1797344395",
   "https://dev.ua/news/cloudflare-vanhuie-tiazhki-roky-dlia-kiberbezpeky-1797344631",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
   "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
   "https://dev.ua/news/pivnichna-koreia-vykrala-rekordni-695-mlrd-u-kryptoaktyvakh-1798554831",
-  "https://dev.ua/news/pivnichna-koreia-vykrala-rekordni-695-mlrd-u-kryptoaktyvakh-1798554831"
+  "https://dev.ua/news/pivnichna-koreia-vykrala-rekordni-695-mlrd-u-kryptoaktyvakh-1798554831",
+  "https://dev.ua/news/open-source-zastosunok-uchiva-dlia-nastilnoho-tenisu-1798554900",
+  "https://dev.ua/news/open-source-zastosunok-uchiva-dlia-nastilnoho-tenisu-1798554900",
+  "kerivniki-kompanii-teper-mozut-zdiisniuvati-platezi-zi-smartfona-sense-bank-onoviv-zastosunok",
+  "https://ain.ua/2026/12/28/kerivniki-kompanii-teper-mozut-zdiisniuvati-platezi-zi-smartfona-sense-bank-onoviv-zastosunok/"
  ],
  "recent_titles": [
-  "🤖 Українські сайти масово блокують ШІ",
   "🗺 ШІ викрив цензуру військових об'єктів у Яндексі",
   "🔊 ChatGPT та Codex тепер вміють генерувати звуки",
   "🤖 ШІ-агенти влаштують масову навалу кібератак",
@@ -1521,18 +1520,10 @@
   "🕵️‍♂️ Claude шпигував за користувачами на ПК",
   "Згідно з повідомленнями CNBC та The Verge, президент США Дональд Трамп заявив у соцмережі Truth Soci",
   "🇺🇦 Китайський ШІ обійде США в розробці зброї?",
-  "🛡 ШІ стежить за іншим ШІ в DeepMind"
+  "🛡 ШІ стежить за іншим ШІ в DeepMind",
+  "⚖️ ШІ каратиме водіїв в Україні"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/shi-v-ukrainskykh-sudakh-1798549666",
-   "title": "ШІ в українських судах: уряд затвердив правила експерименту зі справами водіїв — навіть із ризиком позбавлення прав",
-   "link": "https://dev.ua/news/shi-v-ukrainskykh-sudakh-1798549666",
-   "summary": "Кабінет Міністрів оприлюднив затверджений Порядок реалізації експериментального проєкту із залучення штучного інтелекту до опрацювання справ про адміністративні правопорушення. Алгоритми формуватимуть проєкти постанов автоматично й без попередньої згоди водія на технічне опрацювання матеріалів, а охоплюватимуть зокрема статті, за якими загрожує втрата посвідчення водія.",
-   "date": "2026-12-29T13:28:00+00:00",
-   "image": "https://dev.ua/storage/images/45/15/06/81/derived/3b5f73e5320756407a305e8642b79d19.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/kompaniia-fedorova-rozrobliaie-soft-dlia-holosovoho-keruvannia-roiem-droniv-shcho-pro-tse-vidomo-1798538681",
    "title": "Компанія Федорова розробляє софт для голосового керування роєм дронів. Що про це відомо",
@@ -1652,5 +1643,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-29T11:42:42.516294+00:00"
+ "last_regular": "2026-12-29T15:30:27.654731+00:00"
 }
