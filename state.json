@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1057060",
-  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-  "https://techcrunch.com/?p=3199338",
-  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
   "https://techcrunch.com/?p=3199281",
   "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
   "https://techcrunch.com/?p=3198325",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/liudy-tupi-meta-1798621261",
   "https://dev.ua/news/liudy-tupi-meta-1798621261",
   "ukrayina-spriamuje-dodatkovii-eur1-mlrd-iz-poziki-jes-na-virobnictvo-zbroyi",
-  "https://ain.ua/2026/12/30/ukrayina-spriamuje-dodatkovii-eur1-mlrd-iz-poziki-jes-na-virobnictvo-zbroyi/"
+  "https://ain.ua/2026/12/30/ukrayina-spriamuje-dodatkovii-eur1-mlrd-iz-poziki-jes-na-virobnictvo-zbroyi/",
+  "tg:aioftheday/5734",
+  "https://t.me/aioftheday/5734",
+  "tg:itcua/60607",
+  "https://t.me/itcua/60607"
  ],
  "recent_titles": [
   "🍽 400 гуманоїдів миють посуд на новому ШІ-майданчику",
@@ -1540,15 +1540,6 @@
    "summary": "Професор біологічних наук Сеульського національного університету Мартін Штайнеггер заявив, що компанія Anthropic використала його відкритий інструмент для відкриття, яке тепер збирається запатентувати, водночас обмеживши доступ самого вченого до Claude для досліджень.",
    "date": "2026-12-29T15:26:00+00:00",
    "image": "https://dev.ua/storage/images/30/58/36/01/derived/9903844cc734b8f206938369e97071c4.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/kompaniia-fedorova-rozrobliaie-soft-dlia-holosovoho-keruvannia-roiem-droniv-shcho-pro-tse-vidomo-1798538681",
-   "title": "Компанія Федорова розробляє софт для голосового керування роєм дронів. Що про це відомо",
-   "link": "https://dev.ua/news/kompaniia-fedorova-rozrobliaie-soft-dlia-holosovoho-keruvannia-roiem-droniv-shcho-pro-tse-vidomo-1798538681",
-   "summary": "Компанія екс-міністра оборони Михайла Федорова Mission Defense Partners, серед іншого, працює над програмним забезпеченням, яке дозволить керувати роєм дронів за допомогою голосу.",
-   "date": "2026-12-29T10:16:00+00:00",
-   "image": "https://dev.ua/storage/images/30/82/50/97/derived/94761a172b41fe5ea349517f1e9e144a.webp",
    "score": 7
   },
   {
