@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://openai.com/business/customer-stories/meesho-code-review-codex",
-  "https://openai.com/business/customer-stories/meesho-code-review-codex",
-  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
   "https://www.theverge.com/?p=1056741",
   "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
   "https://openai.com/index/the-judgement-bubble",
@@ -1499,7 +1495,11 @@
   "https://techcrunch.com/?p=3203884",
   "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
   "https://dev.ua/news/poiasnennia-amazon-1798609961",
-  "https://dev.ua/news/poiasnennia-amazon-1798609961"
+  "https://dev.ua/news/poiasnennia-amazon-1798609961",
+  "https://dev.ua/news/charivna-pihulka-vyiavylasia-chornoiu-skrynkoiu-7-zmin-iaki-prynis-2026-rik-ukrainskomu-it-1798556004",
+  "https://dev.ua/news/charivna-pihulka-vyiavylasia-chornoiu-skrynkoiu-7-zmin-iaki-prynis-2026-rik-ukrainskomu-it-1798556004",
+  "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050",
+  "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти влаштують масову навалу кібератак",
@@ -1524,6 +1524,15 @@
   "🧠 ШІ перевершить людей у бізнесі"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050",
+   "title": "Очільники OpenAI, Anthropic, Alphabet, Meta та SpaceXAI свідчитимуть у Конгресі США щодо безпеки ШІ",
+   "link": "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050",
+   "summary": "П’ятеро керівників провідних американських технологічних та ШІ-компаній 9 лютого 2027 року виступлять на слуханнях у Палаті представників США, присвячених безпеці їхніх технологій. Перед Комітетом з питань енергетики та торгівлі постануть Сем Альтман, Даріо Амодей, Сундар Пічаї, Марк Цукерберг та Ілон Маск.",
+   "date": "2026-12-30T06:40:00+00:00",
+   "image": "https://dev.ua/storage/images/62/22/90/21/derived/c40970059fd6cd95177a7f699c8375fd.webp",
+   "score": 8
+  },
   {
    "id": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
    "title": "Claude використав безплатний інструмент вченого для гучного відкриття, а згодом почав блокувати його дослідження",
