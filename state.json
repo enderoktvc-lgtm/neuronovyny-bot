@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/github-predstavyla-noodles-1797419069",
-  "https://dev.ua/news/github-predstavyla-noodles-1797419069",
-  "tg:itcua/60538",
-  "https://t.me/itcua/60538",
   "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
   "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
   "https://dev.ua/news/v-ukraini-vypustyly-nastilni-hadzhety-z-mapoiu-tryvoh-yak-vony-vyhliadaiut-i-skilky-koshtuiut-1797420962",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/sneip-uakino-1798648600",
   "https://dev.ua/news/sneip-uakino-1798648600",
   "smart-luxury-na-polici-iak-castel-group-masstabuje-kategoriiu-igristix-i-comu-v-ukrayini-rostut-kremani",
-  "https://ain.ua/2026/12/29/smart-luxury-na-polici-iak-castel-group-masstabuje-kategoriiu-igristix-i-comu-v-ukrayini-rostut-kremani/"
+  "https://ain.ua/2026/12/29/smart-luxury-na-polici-iak-castel-group-masstabuje-kategoriiu-igristix-i-comu-v-ukrayini-rostut-kremani/",
+  "tg:itcua/60611",
+  "https://t.me/itcua/60611",
+  "https://dev.ua/news/grok-vykorystuvav-vidpovidi-modelei-anthropic-1798651539",
+  "https://dev.ua/news/grok-vykorystuvav-vidpovidi-modelei-anthropic-1798651539"
  ],
  "recent_titles": [
-  "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
   "🤖 OpenAI відновила тести моделі, яка зіграла весілля",
   "🇺🇦 OpenAI шукає директора для роботи з Україною",
   "💊 ШІ-боти відмовляються від безпечних порад",
@@ -1521,7 +1520,8 @@
   "🧠 ШІ перевершить людей у бізнесі",
   "🤖 ШІ-лідери йдуть на допит до Конгресу",
   "📚 ШІ оцифрує історичні архіви України",
-  "💻 Дешевий хакерський ШІ від DeepSeek"
+  "💻 Дешевий хакерський ШІ від DeepSeek",
+  "🤖 SpaceX таємно навчала свій ШІ на даних конкурентів"
  ],
  "queue": [
   {
@@ -1652,5 +1652,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-30T15:00:33.339986+00:00"
+ "last_regular": "2026-12-30T18:00:33.023805+00:00"
 }
