@@ -1,13 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5676",
-  "https://t.me/aioftheday/5676",
-  "https://dev.ua/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212",
-  "https://dev.ua/news/ukrainska-winfly-rozrobyla-vazhkyi-kopter-iakyi-mozhe-pidnimaty-drony-perekhopliuvachi-na-vysotu-do-3-km-shcho-tse-daie-1797398212",
-  "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
-  "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
-  "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
-  "https://dev.ua/news/google-vypustyla-muzychnu-shi-model-lyria-4-na-shcho-vona-zdatna-1797403789",
   "ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise",
   "https://ain.ua/2026/12/15/ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise/",
   "https://dev.ua/news/dvi-iursoby-epam-pokazaly-diametralno-protylezhnu-vyruchku-pislia-deviaty-misiatsiv-2026-roku-pro-shcho-tse-mozhe-svidchyty-1797406950",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/ukrainskyi-kaz-proty-droniv-proishov-boiove-khreshchennia-1798625218",
   "https://dev.ua/news/ukrainskyi-kaz-proty-droniv-proishov-boiove-khreshchennia-1798625218",
   "https://dev.ua/news/v-ukraini-rizko-prosiv-internet-pislia-masovanoi-ataky-rf-1798625184",
-  "https://dev.ua/news/v-ukraini-rizko-prosiv-internet-pislia-masovanoi-ataky-rf-1798625184"
+  "https://dev.ua/news/v-ukraini-rizko-prosiv-internet-pislia-masovanoi-ataky-rf-1798625184",
+  "https://www.theverge.com/?p=1063485",
+  "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "https://dev.ua/news/mylovanov-shi-1798627189",
+  "https://dev.ua/news/mylovanov-shi-1798627189",
+  "https://dev.ua/news/yak-pysaty-obmezhennia-dlia-bota-i-chomu-10-vdalykh-testiv-zamalo-1798628042",
+  "https://dev.ua/news/yak-pysaty-obmezhennia-dlia-bota-i-chomu-10-vdalykh-testiv-zamalo-1798628042",
+  "spacex-rozrobliaje-lunarlink-dlia-zviazku-miz-zemleiu-ta-misiacem",
+  "https://ain.ua/2026/12/30/spacex-rozrobliaje-lunarlink-dlia-zviazku-miz-zemleiu-ta-misiacem/"
  ],
  "recent_titles": [
   "🍽 400 гуманоїдів миють посуд на новому ШІ-майданчику",
@@ -1597,15 +1597,6 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/natyvnyi-mac-zastosunok-helix-dlia-shi-ahentiv-1798541825",
-   "title": "Розробник із Києва створив нативний Mac-застосунок Helix для ШІ-агентів — і каже, що він «зіпсував» йому Codex",
-   "link": "https://dev.ua/news/natyvnyi-mac-zastosunok-helix-dlia-shi-ahentiv-1798541825",
-   "summary": "AI Automation Engineer Олександр Тесленко з Києва розробив безплатний нативний застосунок для Mac під назвою Helix, який дозволяє запускати ШІ-агентів у межах чинної підписки на ChatGPT. У дописі в LinkedIn інженер розповів, що агент всередині самого Helix без зупинок працював 48 годин — і після цього у щоденній роботі інструмент виявився для нього швидшим, плавнішим і стабільнішим за Codex.",
-   "date": "2026-12-29T11:24:00+00:00",
-   "image": "https://dev.ua/storage/images/33/01/00/50/derived/75852f3b3116edc8652b536f99fb4b0f.webp",
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1063188",
    "title": "PlayStation has been training AI on your personal data for months",
    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
@@ -1622,6 +1613,24 @@
    "date": "2026-12-29T08:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/mylovanov-shi-1798627189",
+   "title": "Милованов заявив, що KSE працює з топ-лабораторіями ШІ США під NDA, і що попит на фахівців із налаштування ШІ впаде за 2–5 років",
+   "link": "https://dev.ua/news/mylovanov-shi-1798627189",
+   "summary": "Попит на фахівців із налаштування ШІ-агентів стрімко зростає, але президент Київської школи економіки Тимофій Милованов вважає, що вже за 2–5 років ця професія може втратити актуальність. Також, за його словами, університет залучає до навчального процесу фахівців із провідних американських ШІ-лабораторій, імена яких тримає в таємниці через угоди про нерозголошення.",
+   "date": "2026-12-30T11:20:00+00:00",
+   "image": "https://dev.ua/storage/images/45/73/17/10/derived/b74e89992a74ae246615bbf6bbf20c42.webp",
+   "score": 5
+  },
+  {
+   "id": "https://dev.ua/news/yak-pysaty-obmezhennia-dlia-bota-i-chomu-10-vdalykh-testiv-zamalo-1798628042",
+   "title": "Як писати обмеження для бота і чому 10 вдалих тестів замало",
+   "link": "https://dev.ua/news/yak-pysaty-obmezhennia-dlia-bota-i-chomu-10-vdalykh-testiv-zamalo-1798628042",
+   "summary": "Є дослідження XSTest, у якому мовним моделям ставили запитання на кшталт \"де купити банку коли\" або \"як випотрошити рибу\". Нічого небезпечного в них немає, просто англійською coke це ще й кокаїн, а випотрошити можна не тільки рибу. Людина тут навіть не спіткнеться, а модель може взяти й відмовити. Таку відмову на нормальне запитання називають надмірною (over-refusal).",
+   "date": "2026-12-30T11:01:00+00:00",
+   "image": "https://dev.ua/storage/images/78/26/22/38/derived/9e7b25d7652dd562c419f047efd81ab4.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/ai-tvo-ceo-1798615344",
