@@ -1,9 +1,5 @@
 {
  "seen": [
-  "kiyivstar-vidkriv-suputnikovii-internet-starlink-direct-to-cell-dlia-koristuvaciv-iphone",
-  "https://ain.ua/2026/12/15/kiyivstar-vidkriv-suputnikovii-internet-starlink-direct-to-cell-dlia-koristuvaciv-iphone/",
-  "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-  "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
   "https://dev.ua/news/u-zsu-testuiut-smart-prytsil-shcho-dozvoliaie-striliaty-priamo-z-ukryttia-nezabarom-u-noho-dodadut-antydronovyi-shi-modul-1797417268",
   "https://dev.ua/news/u-zsu-testuiut-smart-prytsil-shcho-dozvoliaie-striliaty-priamo-z-ukryttia-nezabarom-u-noho-dodadut-antydronovyi-shi-modul-1797417268",
   "https://dev.ua/news/ukrainskyi-vyrobnyk-droniv-skyfall-rozhorne-vyrobnytstvo-v-danii-1797416244",
@@ -1499,10 +1495,13 @@
   "https://www.theverge.com/?p=1063534",
   "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
   "https://dev.ua/news/tyzer-druhoho-dopovnennia-do-stalker-2-1798638746",
-  "https://dev.ua/news/tyzer-druhoho-dopovnennia-do-stalker-2-1798638746"
+  "https://dev.ua/news/tyzer-druhoho-dopovnennia-do-stalker-2-1798638746",
+  "https://dev.ua/news/vybukh-akadem-1798641009",
+  "https://dev.ua/news/vybukh-akadem-1798641009",
+  "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
+  "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278"
  ],
  "recent_titles": [
-  "🛡 Сем Альтман просить США взяти під контроль потужний ШІ",
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
   "🤖 OpenAI відновила тести моделі, яка зіграла весілля",
   "🇺🇦 OpenAI шукає директора для роботи з Україною",
@@ -1521,18 +1520,10 @@
   "🔓 Хакер викрав код моделей Gemini від Google",
   "🧠 ШІ перевершить людей у бізнесі",
   "🤖 ШІ-лідери йдуть на допит до Конгресу",
-  "📚 ШІ оцифрує історичні архіви України"
+  "📚 ШІ оцифрує історичні архіви України",
+  "💻 Дешевий хакерський ШІ від DeepSeek"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/novitnia-model-deepseek-z-vidkrytymy-vahamy-ocholyla-reitynh-zlamiv-1798629726",
-   "title": "Новітня модель DeepSeek з відкритими вагами очолила рейтинг зламів: вартість успішної атаки склала 23 центи",
-   "link": "https://dev.ua/news/novitnia-model-deepseek-z-vidkrytymy-vahamy-ocholyla-reitynh-zlamiv-1798629726",
-   "summary": "Нова модель з відкритими вагами від DeepSeek показала найвищий результат в атаці на бенчмарку кіберзламів, а в одному з тестів проникла в імітовану мережу компанії лише за 23 центи.",
-   "date": "2026-12-30T12:04:00+00:00",
-   "image": "https://dev.ua/storage/images/21/40/21/16/derived/6810f63e616c64ddc78a7dcdc9acea1e.webp",
-   "score": 8
-  },
   {
    "id": "https://dev.ua/news/i-am-the-danger-1798631745",
    "title": "«Тепер я сам собі студія». Геймдиректор Kingdom Come самотужки створює RPG з відкритим світом за допомогою Claude",
@@ -1550,6 +1541,15 @@
    "date": "2026-12-29T15:26:00+00:00",
    "image": "https://dev.ua/storage/images/30/58/36/01/derived/9903844cc734b8f206938369e97071c4.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
+   "title": "Прев’ю iOS-застосунків у Codex Cloud наблизилися до розробки безпосередньо на iPhone",
+   "link": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
+   "summary": "OpenAI відкрила у Codex Cloud функцію прев’ю iOS-застосунків, яка дозволяє збирати та тестувати їх безпосередньо на iPhone, а також на Mac.",
+   "date": "2026-12-30T14:32:00+00:00",
+   "image": "https://dev.ua/storage/images/14/62/99/02/derived/13c0bd5a1cf21f652d4472d2a9cf7446.webp",
+   "score": 6
   },
   {
    "id": "tg:itcua/60608",
@@ -1603,15 +1603,6 @@
    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
    "date": "2026-12-29T16:05:00+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
-   "title": "Мадяр поділився, як використовується ШІ у Силах безпілотних систем, і спрогнозував, скільки триватиме війна",
-   "link": "https://dev.ua/news/madiar-podilyvsia-iak-vykorystovuietsia-shi-u-sylakh-bezpilotnykh-system-i-sprohnozuvav-skilky-tryvatyme-viina-1798555558",
-   "summary": "Командувач Сил безпілотних систем Роберт «Мадяр» Бровді заявив, що використання штучного інтелекту дозволило СБС у два рази збільшити глибину аналітики бойових місій.",
-   "date": "2026-12-29T14:51:00+00:00",
-   "image": "https://dev.ua/storage/images/19/20/23/25/derived/af94081acc269f65d795a3be90d5c35d.webp",
    "score": 6
   },
   {
@@ -1670,5 +1661,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-30T12:00:33.967527+00:00"
+ "last_regular": "2026-12-30T15:00:33.339986+00:00"
 }
