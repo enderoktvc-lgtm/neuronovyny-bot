@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5677",
-  "https://t.me/aioftheday/5677",
   "https://dev.ua/news/lvivska-rozrobnytsia-stvoryla-rozumne-namysto-treker-postavy-dotsy-1797410574",
   "https://dev.ua/news/lvivska-rozrobnytsia-stvoryla-rozumne-namysto-treker-postavy-dotsy-1797410574",
   "https://dev.ua/news/honchark-1797409006",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/madiar-made-1798632890",
   "https://dev.ua/news/madiar-made-1798632890",
   "gruden-bez-zavislix-raxunkiv-iak-si-ta-mittjevi-platezi-znimaiut-operaciine-navantazennia-z-biznesu",
-  "https://ain.ua/2026/12/28/gruden-bez-zavislix-raxunkiv-iak-si-ta-mittjevi-platezi-znimaiut-operaciine-navantazennia-z-biznesu/"
+  "https://ain.ua/2026/12/28/gruden-bez-zavislix-raxunkiv-iak-si-ta-mittjevi-platezi-znimaiut-operaciine-navantazennia-z-biznesu/",
+  "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445",
+  "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445"
  ],
  "recent_titles": [
   "🛡 Сем Альтман просить США взяти під контроль потужний ШІ",
@@ -1622,6 +1622,15 @@
    "date": "2026-12-29T08:57:14-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445",
+   "title": "Топменеджер OpenAI вважає, що ШІ замінить сейлзів, які першими обдзвонюють клієнтів",
+   "link": "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445",
+   "summary": "Голова ради директорів OpenAI та співзасновник стартапу Sierra Брет Тейлор прогнозує, що штучний інтелект візьме на себе значну частину телефонних продажів. На його думку, компанії збережуть основні команди продажів, але передадуть перші розмови з потенційними клієнтами ШІ, що може усунути потребу у фахівцях першої лінії розвитку продажів.",
+   "date": "2026-12-30T13:12:00+00:00",
+   "image": "https://dev.ua/storage/images/11/33/96/81/derived/6e84316afbcd201a7fd95f826105f667.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/mylovanov-shi-1798627189",
