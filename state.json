@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/ukrainets-zmusyv-chatgpt-prokhodyty-dark-souls-na-virtualnii-klaviaturi-1797349849",
-  "https://dev.ua/news/ukrainets-zmusyv-chatgpt-prokhodyty-dark-souls-na-virtualnii-klaviaturi-1797349849",
   "vibuxi-zupinili-serbskii-zavod-vibuxivki-ce-zagrozuje-posiliti-deficit-trotilu-v-jevropi",
   "https://ain.ua/2026/12/15/vibuxi-zupinili-serbskii-zavod-vibuxivki-ce-zagrozuje-posiliti-deficit-trotilu-v-jevropi/",
   "https://openai.com/business/customer-stories/meesho-code-review-codex",
@@ -1499,7 +1497,9 @@
   "https://www.theverge.com/?p=1063402",
   "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
   "https://techcrunch.com/?p=3203609",
-  "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+  "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "https://techcrunch.com/?p=3203884",
+  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
  ],
  "recent_titles": [
   "🔊 ChatGPT та Codex тепер вміють генерувати звуки",
@@ -1586,6 +1586,15 @@
    "date": "2026-12-29T08:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://techcrunch.com/?p=3203884",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "date": "2026-12-30T00:02:26+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3202350",
