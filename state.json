@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/u-zsu-testuiut-smart-prytsil-shcho-dozvoliaie-striliaty-priamo-z-ukryttia-nezabarom-u-noho-dodadut-antydronovyi-shi-modul-1797417268",
-  "https://dev.ua/news/u-zsu-testuiut-smart-prytsil-shcho-dozvoliaie-striliaty-priamo-z-ukryttia-nezabarom-u-noho-dodadut-antydronovyi-shi-modul-1797417268",
   "https://dev.ua/news/ukrainskyi-vyrobnyk-droniv-skyfall-rozhorne-vyrobnytstvo-v-danii-1797416244",
   "https://dev.ua/news/ukrainskyi-vyrobnyk-droniv-skyfall-rozhorne-vyrobnytstvo-v-danii-1797416244",
   "ain-awards-2026-premiia-defense-tech",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/vybukh-akadem-1798641009",
   "https://dev.ua/news/vybukh-akadem-1798641009",
   "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
-  "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278"
+  "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-modyfikuvav-kliient-instagram-za-dopomohoiu-shi-shchob-prybraty-reklamu-i-rils-1798642166",
+  "https://dev.ua/news/ukrainskyi-rozrobnyk-modyfikuvav-kliient-instagram-za-dopomohoiu-shi-shchob-prybraty-reklamu-i-rils-1798642166"
  ],
  "recent_titles": [
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
@@ -1531,15 +1531,6 @@
    "summary": "Геймдиректор Kingdom Come: Deliverance 2 Даніель Вавра після виходу з Warhorse Studios самостійно взявся за розробку рольової гри з відкритим світом. Приблизно за три тижні він зібрав прототип в Unreal Engine за допомогою штучного інтелекту Claude від Anthropic.",
    "date": "2026-12-30T12:08:00+00:00",
    "image": "https://dev.ua/storage/images/24/40/73/59/derived/076f7d94c1208c9bcb6f1485b61cc3e2.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
-   "title": "Claude використав безплатний інструмент вченого для гучного відкриття, а згодом почав блокувати його дослідження",
-   "link": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
-   "summary": "Професор біологічних наук Сеульського національного університету Мартін Штайнеггер заявив, що компанія Anthropic використала його відкритий інструмент для відкриття, яке тепер збирається запатентувати, водночас обмеживши доступ самого вченого до Claude для досліджень.",
-   "date": "2026-12-29T15:26:00+00:00",
-   "image": "https://dev.ua/storage/images/30/58/36/01/derived/9903844cc734b8f206938369e97071c4.webp",
    "score": 7
   },
   {
