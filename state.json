@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1056741",
-  "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-  "https://openai.com/index/the-judgement-bubble",
-  "https://openai.com/index/the-judgement-bubble",
-  "https://openai.com/index/dynamic-weird-machine-programming",
-  "https://openai.com/index/dynamic-weird-machine-programming",
   "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
   "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
   "tg:itcua/60536",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/charivna-pihulka-vyiavylasia-chornoiu-skrynkoiu-7-zmin-iaki-prynis-2026-rik-ukrainskomu-it-1798556004",
   "https://dev.ua/news/charivna-pihulka-vyiavylasia-chornoiu-skrynkoiu-7-zmin-iaki-prynis-2026-rik-ukrainskomu-it-1798556004",
   "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050",
-  "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050"
+  "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050",
+  "https://dev.ua/news/naismilyvishi-prohnozy-shchodo-bitkoina-na-2027-rik-1798615711",
+  "https://dev.ua/news/naismilyvishi-prohnozy-shchodo-bitkoina-na-2027-rik-1798615711",
+  "https://dev.ua/news/ai-tvo-ceo-1798615344",
+  "https://dev.ua/news/ai-tvo-ceo-1798615344",
+  "italiia-vidklade-novi-postacannia-zbroyi-ukrayini-do-viboriv-2027-roku",
+  "https://ain.ua/2026/12/29/italiia-vidklade-novi-postacannia-zbroyi-ukrayini-do-viboriv-2027-roku/"
  ],
  "recent_titles": [
   "🤖 ШІ-агенти влаштують масову навалу кібератак",
@@ -1549,15 +1549,6 @@
    "summary": "Компанія екс-міністра оборони Михайла Федорова Mission Defense Partners, серед іншого, працює над програмним забезпеченням, яке дозволить керувати роєм дронів за допомогою голосу.",
    "date": "2026-12-29T10:16:00+00:00",
    "image": "https://dev.ua/storage/images/30/82/50/97/derived/94761a172b41fe5ea349517f1e9e144a.webp",
-   "score": 7
-  },
-  {
-   "id": "tramp-zaiaviv-shho-zakon-pro-obmezennia-eksportu-cipiv-moze-prizvesti-do-tretyoyi-svitovoyi-viini",
-   "title": "Трамп заявив, що закон про обмеження експорту чипів може призвести до Третьої світової війни",
-   "link": "https://ain.ua/2026/12/28/tramp-zaiaviv-shho-zakon-pro-obmezennia-eksportu-cipiv-moze-prizvesti-do-tretyoyi-svitovoyi-viini/",
-   "summary": "Білий дім попередив республіканців у Конгресі, що закон про посилення експортного контролю за чипами може спровокувати напад Китаю на Тайвань і навіть Третю світову війну. Про це повідомляє Axios, яке отримало повний текст повідомлення Трампа до республіканців. Очільник США закликав терміново зустрітися з членами Палати представників і Сенату, щоб обговорити ситуацію. Чому Трамп виступив проти закону про посилення контролю за експортом чипів У повідомленні президент стверджує, що закон зруйнував прогрес у відносинах із Китаєм, якого він досягнув. За його словами, раніше Пекін не розглядав би напад на Тайвань за його президентства, а тепер такий напад нібито став «неминучим». Трамп попереджає щонайменше про торговельну війну, а в найгіршому випадку — про військове зіткнення. «Навіщо нам починати конфлікт із Китаєм, який може закінчитися буквально Третьою світовою війною?» — йдеться в повідомленні. Закон Export Controls Modernization Act одностайно підтримав Конгрес. За даними Axios, він набуде чинності наприкінці року, якщо Трамп до того часу не накладе вето. У Truth Social президент заявив, що не підпише документ, але прямо не оголосив про вето. Раніше його позиція змінювалася: у середу він попереджав про торговельну війну, а в четвер говорив, що планує підписати закон. Обґрунтовуючи свою позицію, Трамп заявив, що Тайвань, де виробляють чипи, є частиною Китаю. Він також стверджував, що такої думки дотримуються всі. Axios зазначає, що це відрізняється від багаторічної політики",
-   "date": "2026-12-29T09:50:27+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-28/g0nBlG1iKhrTRIx7zI2VLc3YYvDDcgzGt4WrPOyo.webp",
    "score": 7
   },
   {
@@ -1658,6 +1649,15 @@
    "date": "2026-12-29T08:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://dev.ua/news/ai-tvo-ceo-1798615344",
+   "title": "Австралійська компанія відклала пошук нового CEO, бо частково перекинула його обов'язки на ШІ",
+   "link": "https://dev.ua/news/ai-tvo-ceo-1798615344",
+   "summary": "Австралійська інвестиційна компанія Scalare Partners, яка вкладається в технологічні стартапи, вирішила не поспішати з призначенням нового гендиректора після відставки своєї CEO. Обов’язки керівника розподілили між чотирма партнерами та інструментами штучного інтелекту.",
+   "date": "2026-12-30T07:32:00+00:00",
+   "image": "https://dev.ua/storage/images/21/80/29/74/derived/cb48f2cf250b1788c659668908d74dba.webp",
+   "score": 5
   },
   {
    "id": "https://techcrunch.com/?p=3202869",
