@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/premier-brytanii-poperedyv-shcho-vzhe-za-kilka-tyzhniv-cherez-kiberataky-mozhe-nastaty-katastrofa-z-bankivskoiu-systemoiu-ale-poprosyv-ne-bihty-do-bankomativ-za-hotivkoiu-1797413303",
-  "https://dev.ua/news/premier-brytanii-poperedyv-shcho-vzhe-za-kilka-tyzhniv-cherez-kiberataky-mozhe-nastaty-katastrofa-z-bankivskoiu-systemoiu-ale-poprosyv-ne-bihty-do-bankomativ-za-hotivkoiu-1797413303",
-  "https://dev.ua/news/binance-hotuietsia-otrymaty-litsenziiu-v-ukraini-ta-stvoryty-tut-lokalnu-kryptobirzhu-shcho-pro-tse-vidomo-1797415513",
-  "https://dev.ua/news/binance-hotuietsia-otrymaty-litsenziiu-v-ukraini-ta-stvoryty-tut-lokalnu-kryptobirzhu-shcho-pro-tse-vidomo-1797415513",
-  "https://dev.ua/news/nova-poshta-vodnyi-transport-1797415344",
-  "https://dev.ua/news/nova-poshta-vodnyi-transport-1797415344",
   "kiyivstar-vidkriv-suputnikovii-internet-starlink-direct-to-cell-dlia-koristuvaciv-iphone",
   "https://ain.ua/2026/12/15/kiyivstar-vidkriv-suputnikovii-internet-starlink-direct-to-cell-dlia-koristuvaciv-iphone/",
   "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/ukrainskyi-dyzainer-zapustyv-servis-redly-dlia-pravok-ekraniv-zastosunkiv-cherez-shi-ahentiv-1798636671",
   "https://dev.ua/news/ukrainskyi-dyzainer-zapustyv-servis-redly-dlia-pravok-ekraniv-zastosunkiv-cherez-shi-ahentiv-1798636671",
   "pentagon-ogolosiv-konkurs-na-postacannia-desevix-perexopliuvaciv-bpla-dlia-armiyi-ssa-iaki-vimogi-ta-xto-moze-vziati-ucast",
-  "https://ain.ua/2026/12/30/pentagon-ogolosiv-konkurs-na-postacannia-desevix-perexopliuvaciv-bpla-dlia-armiyi-ssa-iaki-vimogi-ta-xto-moze-vziati-ucast/"
+  "https://ain.ua/2026/12/30/pentagon-ogolosiv-konkurs-na-postacannia-desevix-perexopliuvaciv-bpla-dlia-armiyi-ssa-iaki-vimogi-ta-xto-moze-vziati-ucast/",
+  "tg:itcua/60609",
+  "https://t.me/itcua/60609",
+  "https://www.theverge.com/?p=1063534",
+  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "https://dev.ua/news/tyzer-druhoho-dopovnennia-do-stalker-2-1798638746",
+  "https://dev.ua/news/tyzer-druhoho-dopovnennia-do-stalker-2-1798638746"
  ],
  "recent_titles": [
   "🛡 Сем Альтман просить США взяти під контроль потужний ШІ",
@@ -1666,15 +1666,6 @@
    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
    "date": "2026-12-29T15:45:00+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "tg:itcua/60603",
-   "title": "🎮 Sony дозволила собі навчати ШІ на даних гравців PlayStation",
-   "link": "https://t.me/itcua/60603",
-   "summary": "🎮 Sony дозволила собі навчати ШІ на даних гравців PlayStation\n\nSony оновила політику конфіденційності PlayStation: тепер персональні дані гравців можуть використовуватися для розробки та навчання моделей штучного інтелекту, пише SPEKA. Нова редакція діє з 29 вересня, а листи гравцям розіслали лише наприкінці грудня.\n\nОкремої відмови від цього в налаштуваннях немає.\n\nОбмежити можна персоналізовану рекламу, рекомендації покупок, маркетингові листи, поширення контенту в соцмережах і голосові дані для Chat Transcription.\n\nПродовження користування сервісами означає згоду з новими умовами.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-29T14:00:49+00:00",
-   "image": "https://cdn4.telesco.pe/file/qpyDLFJTyzHUApZgqxpC5CBjEY5IuC3YTV5UDEGDuPuiLZCKxtFudh0K0hhSC-X3YJdi5zwJJpcoHOy3snTy_N6iISUJ7o-CNFJCTHnika-xmOkGy_xTx-07-VJL_YIK9VH4nhcYQiH7y49gYdYwI8TfPh5fTIPIIt1xBCcmkNGycsfYVz1r9gbhOxlS-F0bOPgedqOihiFCoqPhyZ3mE2_udRw7eRsVNZjUF3qzvUNIniHPNi8wwtINv9uavZCh3omETQtCCjwjLoVD8P-7WLznBAJhO-o1nY8Ry56pPCJlH6_1skLXFq4YYML4sg2Jcz2XMmeWbihUBhosodl9HQ.jpg",
    "score": 5
   }
  ],
