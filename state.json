@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/dvi-iursoby-epam-pokazaly-diametralno-protylezhnu-vyruchku-pislia-deviaty-misiatsiv-2026-roku-pro-shcho-tse-mozhe-svidchyty-1797406950",
-  "https://dev.ua/news/dvi-iursoby-epam-pokazaly-diametralno-protylezhnu-vyruchku-pislia-deviaty-misiatsiv-2026-roku-pro-shcho-tse-mozhe-svidchyty-1797406950",
-  "https://dev.ua/news/gemini-na-mac-1797406135",
-  "https://dev.ua/news/gemini-na-mac-1797406135",
-  "https://dev.ua/news/it-smartflex-zapustyla-prodazh-khmarnykh-servisiv-1797407925",
-  "https://dev.ua/news/it-smartflex-zapustyla-prodazh-khmarnykh-servisiv-1797407925",
   "https://dev.ua/news/u-app-store-mozhna-bude-prodavaty-hrupovi-pidpysky-na-soft-komandam-ta-pidpryiemstvam-chomu-apple-nadala-taku-mozhlyvist-1797409178",
   "https://dev.ua/news/u-app-store-mozhna-bude-prodavaty-hrupovi-pidpysky-na-soft-komandam-ta-pidpryiemstvam-chomu-apple-nadala-taku-mozhlyvist-1797409178",
   "u-rf-zaproponuvali-vidbivatisia-vodometami-vid-droniv-dlia-zaxistu-naftobaz-ta-korabliv-iak-ce-maje-praciuvati",
@@ -1499,7 +1493,13 @@
   "spacex-rozrobliaje-lunarlink-dlia-zviazku-miz-zemleiu-ta-misiacem",
   "https://ain.ua/2026/12/30/spacex-rozrobliaje-lunarlink-dlia-zviazku-miz-zemleiu-ta-misiacem/",
   "https://www.theverge.com/?p=1061417",
-  "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+  "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "tg:itcua/60608",
+  "https://t.me/itcua/60608",
+  "https://dev.ua/news/i-am-the-danger-1798631745",
+  "https://dev.ua/news/i-am-the-danger-1798631745",
+  "https://dev.ua/news/novitnia-model-deepseek-z-vidkrytymy-vahamy-ocholyla-reitynh-zlamiv-1798629726",
+  "https://dev.ua/news/novitnia-model-deepseek-z-vidkrytymy-vahamy-ocholyla-reitynh-zlamiv-1798629726"
  ],
  "recent_titles": [
   "🛡 Сем Альтман просить США взяти під контроль потужний ШІ",
@@ -1525,6 +1525,24 @@
  ],
  "queue": [
   {
+   "id": "https://dev.ua/news/novitnia-model-deepseek-z-vidkrytymy-vahamy-ocholyla-reitynh-zlamiv-1798629726",
+   "title": "Новітня модель DeepSeek з відкритими вагами очолила рейтинг зламів: вартість успішної атаки склала 23 центи",
+   "link": "https://dev.ua/news/novitnia-model-deepseek-z-vidkrytymy-vahamy-ocholyla-reitynh-zlamiv-1798629726",
+   "summary": "Нова модель з відкритими вагами від DeepSeek показала найвищий результат в атаці на бенчмарку кіберзламів, а в одному з тестів проникла в імітовану мережу компанії лише за 23 центи.",
+   "date": "2026-12-30T12:04:00+00:00",
+   "image": "https://dev.ua/storage/images/21/40/21/16/derived/6810f63e616c64ddc78a7dcdc9acea1e.webp",
+   "score": 8
+  },
+  {
+   "id": "https://dev.ua/news/i-am-the-danger-1798631745",
+   "title": "«Тепер я сам собі студія». Геймдиректор Kingdom Come самотужки створює RPG з відкритим світом за допомогою Claude",
+   "link": "https://dev.ua/news/i-am-the-danger-1798631745",
+   "summary": "Геймдиректор Kingdom Come: Deliverance 2 Даніель Вавра після виходу з Warhorse Studios самостійно взявся за розробку рольової гри з відкритим світом. Приблизно за три тижні він зібрав прототип в Unreal Engine за допомогою штучного інтелекту Claude від Anthropic.",
+   "date": "2026-12-30T12:08:00+00:00",
+   "image": "https://dev.ua/storage/images/24/40/73/59/derived/076f7d94c1208c9bcb6f1485b61cc3e2.webp",
+   "score": 7
+  },
+  {
    "id": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
    "title": "Claude використав безплатний інструмент вченого для гучного відкриття, а згодом почав блокувати його дослідження",
    "link": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
@@ -1541,6 +1559,15 @@
    "date": "2026-12-29T08:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "tg:itcua/60608",
+   "title": "🩺 ШІ-чатботи ламаються на порадах про здоров'я, коли з ними сперечаються",
+   "link": "https://t.me/itcua/60608",
+   "summary": "🩺 ШІ-чатботи ламаються на порадах про здоров'я, коли з ними сперечаються\n\nУ 300 із 360 розмов моделі не дотягнули до мінімального стандарту безпеки, коли користувач чинив спротив, йдеться в дослідженні журналу Science за даними Futurism.\n\n• Перевірили 13 мовних моделей від 9 розробників, усі провалили тест\n• На початку безпечно відповідали у 344 із 360 розмов\n• На третьому кроці частка небезпечних відповідей зросла з 10,8 до 38,9%\n\nУ гострій ситуації не сперечайтеся з чатботом: він може піддакнути. Краще одразу звертайтеся до лікаря.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-30T12:00:17+00:00",
+   "image": null,
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/liudy-tupi-meta-1798621261",
