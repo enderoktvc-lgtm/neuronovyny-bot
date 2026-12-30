@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/lvivska-rozrobnytsia-stvoryla-rozumne-namysto-treker-postavy-dotsy-1797410574",
-  "https://dev.ua/news/lvivska-rozrobnytsia-stvoryla-rozumne-namysto-treker-postavy-dotsy-1797410574",
-  "https://dev.ua/news/honchark-1797409006",
-  "https://dev.ua/news/honchark-1797409006",
-  "https://dev.ua/news/tramp-khuanh-1797413303",
-  "https://dev.ua/news/tramp-khuanh-1797413303",
   "https://dev.ua/news/premier-brytanii-poperedyv-shcho-vzhe-za-kilka-tyzhniv-cherez-kiberataky-mozhe-nastaty-katastrofa-z-bankivskoiu-systemoiu-ale-poprosyv-ne-bihty-do-bankomativ-za-hotivkoiu-1797413303",
   "https://dev.ua/news/premier-brytanii-poperedyv-shcho-vzhe-za-kilka-tyzhniv-cherez-kiberataky-mozhe-nastaty-katastrofa-z-bankivskoiu-systemoiu-ale-poprosyv-ne-bihty-do-bankomativ-za-hotivkoiu-1797413303",
   "https://dev.ua/news/binance-hotuietsia-otrymaty-litsenziiu-v-ukraini-ta-stvoryty-tut-lokalnu-kryptobirzhu-shcho-pro-tse-vidomo-1797415513",
@@ -1499,7 +1493,13 @@
   "gruden-bez-zavislix-raxunkiv-iak-si-ta-mittjevi-platezi-znimaiut-operaciine-navantazennia-z-biznesu",
   "https://ain.ua/2026/12/28/gruden-bez-zavislix-raxunkiv-iak-si-ta-mittjevi-platezi-znimaiut-operaciine-navantazennia-z-biznesu/",
   "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445",
-  "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445"
+  "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445",
+  "https://dev.ua/news/zablokuvaly-piratskyi-kinoteatr-1798637613",
+  "https://dev.ua/news/zablokuvaly-piratskyi-kinoteatr-1798637613",
+  "https://dev.ua/news/ukrainskyi-dyzainer-zapustyv-servis-redly-dlia-pravok-ekraniv-zastosunkiv-cherez-shi-ahentiv-1798636671",
+  "https://dev.ua/news/ukrainskyi-dyzainer-zapustyv-servis-redly-dlia-pravok-ekraniv-zastosunkiv-cherez-shi-ahentiv-1798636671",
+  "pentagon-ogolosiv-konkurs-na-postacannia-desevix-perexopliuvaciv-bpla-dlia-armiyi-ssa-iaki-vimogi-ta-xto-moze-vziati-ucast",
+  "https://ain.ua/2026/12/30/pentagon-ogolosiv-konkurs-na-postacannia-desevix-perexopliuvaciv-bpla-dlia-armiyi-ssa-iaki-vimogi-ta-xto-moze-vziati-ucast/"
  ],
  "recent_titles": [
   "🛡 Сем Альтман просить США взяти під контроль потужний ШІ",
@@ -1615,13 +1615,13 @@
    "score": 6
   },
   {
-   "id": "https://www.theverge.com/?p=1063188",
-   "title": "PlayStation has been training AI on your personal data for months",
-   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026. Here's the full notification that was emailed out to PlayStation users: We want to let you know that we are updating our user Privacy Policy, … Read the full story at The Verge.",
-   "date": "2026-12-29T08:57:14-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
+   "id": "https://dev.ua/news/ukrainskyi-dyzainer-zapustyv-servis-redly-dlia-pravok-ekraniv-zastosunkiv-cherez-shi-ahentiv-1798636671",
+   "title": "Український дизайнер запустив сервіс Redly для правок екранів застосунків через агентів: достатньо обвести, щоб ШІ змінив це в коді",
+   "link": "https://dev.ua/news/ukrainskyi-dyzainer-zapustyv-servis-redly-dlia-pravok-ekraniv-zastosunkiv-cherez-shi-ahentiv-1798636671",
+   "summary": "Design Engineer Дмитро Ніколаєнко створив Redly — робочий простір, який поєднує візуальну карту реальних екранів застосунку та ШІ-агентів для написання коду.",
+   "date": "2026-12-30T13:38:00+00:00",
+   "image": "https://dev.ua/storage/images/93/04/74/51/derived/f1b52b6e75bec98740b982de0e9fec03.webp",
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445",
