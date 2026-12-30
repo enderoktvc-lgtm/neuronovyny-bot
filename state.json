@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1054844",
-  "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-  "https://dev.ua/news/frogwares-pid-zahrozoiu-zakryttia",
-  "https://dev.ua/news/frogwares-pid-zahrozoiu-zakryttia",
-  "https://dev.ua/news/broniuvannia-v-obmin-na-15-shtatu-1797420378",
-  "https://dev.ua/news/broniuvannia-v-obmin-na-15-shtatu-1797420378",
   "https://dev.ua/news/github-predstavyla-noodles-1797419069",
   "https://dev.ua/news/github-predstavyla-noodles-1797419069",
   "tg:itcua/60538",
@@ -1499,7 +1493,13 @@
   "https://dev.ua/news/shcho-v-2027-mu-rotsi-1798646857",
   "https://dev.ua/news/shcho-v-2027-mu-rotsi-1798646857",
   "tureccina-vivezla-rosiiski-sistemi-ppo-s-400-v-obmin-na-povernennia-do-amerikanskoyi-programi-f-35",
-  "https://ain.ua/2026/12/30/tureccina-vivezla-rosiiski-sistemi-ppo-s-400-v-obmin-na-povernennia-do-amerikanskoyi-programi-f-35/"
+  "https://ain.ua/2026/12/30/tureccina-vivezla-rosiiski-sistemi-ppo-s-400-v-obmin-na-povernennia-do-amerikanskoyi-programi-f-35/",
+  "tg:aioftheday/5736",
+  "https://t.me/aioftheday/5736",
+  "https://dev.ua/news/sneip-uakino-1798648600",
+  "https://dev.ua/news/sneip-uakino-1798648600",
+  "smart-luxury-na-polici-iak-castel-group-masstabuje-kategoriiu-igristix-i-comu-v-ukrayini-rostut-kremani",
+  "https://ain.ua/2026/12/29/smart-luxury-na-polici-iak-castel-group-masstabuje-kategoriiu-igristix-i-comu-v-ukrayini-rostut-kremani/"
  ],
  "recent_titles": [
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
@@ -1595,6 +1595,15 @@
    "date": "2026-12-29T20:15:00+00:00",
    "image": null,
    "score": 6
+  },
+  {
+   "id": "tg:aioftheday/5736",
+   "title": "Австралийского писателя подозревают в получении восьми литературных премий с помощью AI",
+   "link": "https://t.me/aioftheday/5736",
+   "summary": "Австралийского писателя подозревают в получении восьми литературных премий с помощью AI\n\nПисатель Кайлум Грейвс начал публиковаться только в 2026 году, но уже успел получить восемь литературных наград, попасть в шорт-листы ещё шести премий. Теперь организаторы обвиняют его в использовании AI для написания произведений.\n\nПервые подозрения появились у корректора литературного журнала. Конструкции в тексте показались ей очень специфичными, например, на одной странице 12 предложений были построены по «правилу трёх».\n\nЛетом за рассказ «Сороки объединились в профсоюз» Грейвс получил 15 тысяч австралийских долларов (примерно 10 тысяч обычных). Один из членов жюри назвал его «аллегорическим шедевром». Позже текст прогнали через AI-детектор Pangram, и он оценил вероятность того, что его сгенерировала нейросеть в 100%.\n\nСам Грейвс всё отрицает. Говорит, что писал тексты самостоятельно и иногда пользовался Grammarly. Показать черновики писатель отказался.\n\nТ. е. научиться пользоваться Claude достаточно, чтобы стать уважаемым писателем третьего ряда и зарабатывать пару тысяч долларов в месяц на премиях и гонорарах. А с другой стороны, сами книги всем нравятся, а потом ужас-скандал, строитель использовал молоток, какой кошмар, не хочу больше жить в этом доме, где настоящий ручной труд. \n\nhttps://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "date": "2026-12-30T17:09:37+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "https://dev.ua/news/ukrainskyi-dyzainer-zapustyv-servis-redly-dlia-pravok-ekraniv-zastosunkiv-cherez-shi-ahentiv-1798636671",
