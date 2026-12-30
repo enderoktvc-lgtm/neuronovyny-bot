@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ain-awards-2026-premiia-defense-tech",
-  "https://ain.ua/2026/12/16/ain-awards-2026-premiia-defense-tech/",
   "tg:itcua/60537",
   "https://t.me/itcua/60537",
   "https://dev.ua/news/fediienko-proponuie-zarobliaty-na-nomerakh-1797417145",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/ukrainskyi-rozrobnyk-modyfikuvav-kliient-instagram-za-dopomohoiu-shi-shchob-prybraty-reklamu-i-rils-1798642166",
   "https://dev.ua/news/ukrainskyi-rozrobnyk-modyfikuvav-kliient-instagram-za-dopomohoiu-shi-shchob-prybraty-reklamu-i-rils-1798642166",
   "https://techcrunch.com/?p=3134048",
-  "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+  "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "https://dev.ua/news/pivdenna-koreia-stala-pershoiu-krainoiu-iaka-vstanovyla-pravyla-dlia-dzvinkiv-shi-ahentiv-u-derzhustanovy-1798643680",
+  "https://dev.ua/news/pivdenna-koreia-stala-pershoiu-krainoiu-iaka-vstanovyla-pravyla-dlia-dzvinkiv-shi-ahentiv-u-derzhustanovy-1798643680"
  ],
  "recent_titles": [
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
@@ -1532,6 +1532,15 @@
    "date": "2026-12-30T12:08:00+00:00",
    "image": "https://dev.ua/storage/images/24/40/73/59/derived/076f7d94c1208c9bcb6f1485b61cc3e2.webp",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/pivdenna-koreia-stala-pershoiu-krainoiu-iaka-vstanovyla-pravyla-dlia-dzvinkiv-shi-ahentiv-u-derzhustanovy-1798643680",
+   "title": "Південна Корея стала першою країною, яка встановила правила для дзвінків ШІ-агентів у держустанови",
+   "link": "https://dev.ua/news/pivdenna-koreia-stala-pershoiu-krainoiu-iaka-vstanovyla-pravyla-dlia-dzvinkiv-shi-ahentiv-u-derzhustanovy-1798643680",
+   "summary": "На тлі стрімкого зростання кількості ШІ-агентів для запитів і бронювань уряд Південної Кореї оприлюднив державні рекомендації щодо того, як працівники кол-центрів і держслужб мають реагувати на такі телефонні звернення.",
+   "date": "2026-12-30T15:45:00+00:00",
+   "image": "https://dev.ua/storage/images/15/69/87/36/derived/064d766bfc81aeedb2d9ee23ed7effc5.webp",
+   "score": 6
   },
   {
    "id": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
@@ -1639,15 +1648,6 @@
    "summary": "Австралійська інвестиційна компанія Scalare Partners, яка вкладається в технологічні стартапи, вирішила не поспішати з призначенням нового гендиректора після відставки своєї CEO. Обов’язки керівника розподілили між чотирма партнерами та інструментами штучного інтелекту.",
    "date": "2026-12-30T07:32:00+00:00",
    "image": "https://dev.ua/storage/images/21/80/29/74/derived/cb48f2cf250b1788c659668908d74dba.webp",
-   "score": 5
-  },
-  {
-   "id": "https://techcrunch.com/?p=3202869",
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-   "date": "2026-12-29T15:45:00+00:00",
-   "image": null,
    "score": 5
   }
  ],
