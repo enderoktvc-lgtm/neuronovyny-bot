@@ -1,11 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60537",
-  "https://t.me/itcua/60537",
-  "https://dev.ua/news/fediienko-proponuie-zarobliaty-na-nomerakh-1797417145",
-  "https://dev.ua/news/fediienko-proponuie-zarobliaty-na-nomerakh-1797417145",
-  "tg:aioftheday/5678",
-  "https://t.me/aioftheday/5678",
   "https://www.theverge.com/?p=1054844",
   "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
   "https://dev.ua/news/frogwares-pid-zahrozoiu-zakryttia",
@@ -1499,7 +1493,13 @@
   "https://techcrunch.com/?p=3134048",
   "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
   "https://dev.ua/news/pivdenna-koreia-stala-pershoiu-krainoiu-iaka-vstanovyla-pravyla-dlia-dzvinkiv-shi-ahentiv-u-derzhustanovy-1798643680",
-  "https://dev.ua/news/pivdenna-koreia-stala-pershoiu-krainoiu-iaka-vstanovyla-pravyla-dlia-dzvinkiv-shi-ahentiv-u-derzhustanovy-1798643680"
+  "https://dev.ua/news/pivdenna-koreia-stala-pershoiu-krainoiu-iaka-vstanovyla-pravyla-dlia-dzvinkiv-shi-ahentiv-u-derzhustanovy-1798643680",
+  "tg:itcua/60610",
+  "https://t.me/itcua/60610",
+  "https://dev.ua/news/shcho-v-2027-mu-rotsi-1798646857",
+  "https://dev.ua/news/shcho-v-2027-mu-rotsi-1798646857",
+  "tureccina-vivezla-rosiiski-sistemi-ppo-s-400-v-obmin-na-povernennia-do-amerikanskoyi-programi-f-35",
+  "https://ain.ua/2026/12/30/tureccina-vivezla-rosiiski-sistemi-ppo-s-400-v-obmin-na-povernennia-do-amerikanskoyi-programi-f-35/"
  ],
  "recent_titles": [
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
@@ -1593,15 +1593,6 @@
    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
    "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
    "date": "2026-12-29T20:15:00+00:00",
-   "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://techcrunch.com/?p=2942343",
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-   "date": "2026-12-29T16:05:00+00:00",
    "image": null,
    "score": 6
   },
