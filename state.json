@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise",
-  "https://ain.ua/2026/12/15/ukrayina-otrimala-700-mln-vid-svitovogo-banku-za-programoiu-rise/",
   "https://dev.ua/news/dvi-iursoby-epam-pokazaly-diametralno-protylezhnu-vyruchku-pislia-deviaty-misiatsiv-2026-roku-pro-shcho-tse-mozhe-svidchyty-1797406950",
   "https://dev.ua/news/dvi-iursoby-epam-pokazaly-diametralno-protylezhnu-vyruchku-pislia-deviaty-misiatsiv-2026-roku-pro-shcho-tse-mozhe-svidchyty-1797406950",
   "https://dev.ua/news/gemini-na-mac-1797406135",
@@ -1499,10 +1497,11 @@
   "https://dev.ua/news/yak-pysaty-obmezhennia-dlia-bota-i-chomu-10-vdalykh-testiv-zamalo-1798628042",
   "https://dev.ua/news/yak-pysaty-obmezhennia-dlia-bota-i-chomu-10-vdalykh-testiv-zamalo-1798628042",
   "spacex-rozrobliaje-lunarlink-dlia-zviazku-miz-zemleiu-ta-misiacem",
-  "https://ain.ua/2026/12/30/spacex-rozrobliaje-lunarlink-dlia-zviazku-miz-zemleiu-ta-misiacem/"
+  "https://ain.ua/2026/12/30/spacex-rozrobliaje-lunarlink-dlia-zviazku-miz-zemleiu-ta-misiacem/",
+  "https://www.theverge.com/?p=1061417",
+  "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
  ],
  "recent_titles": [
-  "🍽 400 гуманоїдів миють посуд на новому ШІ-майданчику",
   "🛡 Сем Альтман просить США взяти під контроль потужний ШІ",
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
   "🤖 OpenAI відновила тести моделі, яка зіграла весілля",
@@ -1521,18 +1520,10 @@
   "⚖️ ШІ каратиме водіїв в Україні",
   "🔓 Хакер викрав код моделей Gemini від Google",
   "🧠 ШІ перевершить людей у бізнесі",
-  "🤖 ШІ-лідери йдуть на допит до Конгресу"
+  "🤖 ШІ-лідери йдуть на допит до Конгресу",
+  "📚 ШІ оцифрує історичні архіви України"
  ],
  "queue": [
-  {
-   "id": "mincifri-xoce-ocifruvati-istoricni-arxivi-ukrayini-iak-dolucitisia-do-novogo-projektu-archive",
-   "title": "Мінцифри хоче оцифрувати історичні архіви України — як долучитися до нового проєкту ArcHive",
-   "link": "https://ain.ua/2026/12/29/mincifri-xoce-ocifruvati-istoricni-arxivi-ukrayini-iak-dolucitisia-do-novogo-projektu-archive/",
-   "summary": "Мінцифри презентувала новий проєкт ArcHive, у якому ШІ й волонтери перетворять скани архівних документів на текст із можливістю пошуку за словом, назвою та датою. Процес оцифрування архівів ШІ зчитує текст і готує чернетку, однак на рукописних чи пошкоджених сторінках він помиляється. Кожну сторінку перевіряють двоє волонтерів: звіряють скан із розпізнаним текстом і виправляють помилки. Починають процес із Центрального державного архіву вищих органів влади та управління України (ЦДАВО). Там зберігаються понад 2 млн архівних справ, починаючи з 1917 року, зокрема Акт проголошення незалежності України, Універсали УЦР, Акт Злуки 1919 року тощо. Усі дані зберігаються й обробляються в Україні на потужностях AI Factory та Label Studio без сторонніх сервісів. До кінця першого кварталу 2027 року планується перевірка близько 30 тис. сторінок. Загалом у роботі — 6 254 архівні описи, що містять понад 290 тис. сторінок. Архів використає перевірені тексти для пошуку на своїх порталах. Скани й тексти будуть опубліковані як відкритий датасет за ліцензією CC BY 4.0. Ним зможуть користуватися дослідники й розробники. Як долучитися до ArcHive До проєкту можна долучитися дистанційно та без досвіду роботи в архівах. Серед умов — уважність і вільне володіння українською мовою. Одна сторінка займає до 10 хвилин. Щоб долучитися до проєкту: заповніть анкету на archive.diia.gov.ua; отримайте інструкцію від координаторів; пройдіть калібоування — перевірте 30 тестових сторінок за чотири дні; працюйте в ",
-   "date": "2026-12-30T10:51:00+02:00",
-   "image": "https://cdn.ain.ua/ua/articles/2026-12-29/bSynZhoHbj6kJuFsLbXikD4CEMHRFfrVnUzWa8wP.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
    "title": "Claude використав безплатний інструмент вченого для гучного відкриття, а згодом почав блокувати його дослідження",
@@ -1661,5 +1652,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-30T09:00:32.259341+00:00"
+ "last_regular": "2026-12-30T12:00:33.967527+00:00"
 }
