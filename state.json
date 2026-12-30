@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3197985",
-  "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-  "https://techcrunch.com/?p=3199191",
-  "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-  "https://www.theverge.com/?p=1056950",
-  "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-  "https://techcrunch.com/?p=3199070",
-  "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
   "https://www.theverge.com/?p=1057060",
   "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
   "https://techcrunch.com/?p=3199338",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/pivdenna-koreia-molodi-fakhivtsi-shi-1798618910",
   "https://dev.ua/news/pivdenna-koreia-molodi-fakhivtsi-shi-1798618910",
   "mincifri-xoce-ocifruvati-istoricni-arxivi-ukrayini-iak-dolucitisia-do-novogo-projektu-archive",
-  "https://ain.ua/2026/12/29/mincifri-xoce-ocifruvati-istoricni-arxivi-ukrayini-iak-dolucitisia-do-novogo-projektu-archive/"
+  "https://ain.ua/2026/12/29/mincifri-xoce-ocifruvati-istoricni-arxivi-ukrayini-iak-dolucitisia-do-novogo-projektu-archive/",
+  "https://dev.ua/news/rosiiany-pohrozhuvaly-zbyty-starlink-1798622716",
+  "https://dev.ua/news/rosiiany-pohrozhuvaly-zbyty-starlink-1798622716",
+  "https://dev.ua/news/artex-siie-kiberkhaos-1798622337",
+  "https://dev.ua/news/artex-siie-kiberkhaos-1798622337",
+  "https://dev.ua/news/liudy-tupi-meta-1798621261",
+  "https://dev.ua/news/liudy-tupi-meta-1798621261",
+  "ukrayina-spriamuje-dodatkovii-eur1-mlrd-iz-poziki-jes-na-virobnictvo-zbroyi",
+  "https://ain.ua/2026/12/30/ukrayina-spriamuje-dodatkovii-eur1-mlrd-iz-poziki-jes-na-virobnictvo-zbroyi/"
  ],
  "recent_titles": [
   "🍽 400 гуманоїдів миють посуд на новому ШІ-майданчику",
@@ -1559,6 +1559,15 @@
    "date": "2026-12-29T08:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 7
+  },
+  {
+   "id": "https://dev.ua/news/liudy-tupi-meta-1798621261",
+   "title": "«Люди такі тупі». Керівник ШІ-напряму Meta пророкував майбутнє, у якому ШІ створюватиме бізнеси, а людям не доведеться працювати",
+   "link": "https://dev.ua/news/liudy-tupi-meta-1798621261",
+   "summary": "Керівник ШІ-напряму Meta Александер Ванг назвав людей тупими, змалював майбутнє, у якому людям більше не доведеться працювати, і припустив, що кілька ШІ-гігантів можуть поступово спустошити людське суспільство й економіку. Це прозвучало на закритій зустрічі із засновниками стартапів. Коли запис розмови потрапив до журналістів, топменеджеру довелося перепросити.",
+   "date": "2026-12-30T09:27:00+00:00",
+   "image": "https://dev.ua/storage/images/34/58/28/37/derived/fa2cfcdec9dec7dc1afb2004bb80f570.webp",
+   "score": 6
   },
   {
    "id": "https://techcrunch.com/?p=3203884",
@@ -1648,15 +1657,6 @@
    "summary": "🎮 Sony дозволила собі навчати ШІ на даних гравців PlayStation\n\nSony оновила політику конфіденційності PlayStation: тепер персональні дані гравців можуть використовуватися для розробки та навчання моделей штучного інтелекту, пише SPEKA. Нова редакція діє з 29 вересня, а листи гравцям розіслали лише наприкінці грудня.\n\nОкремої відмови від цього в налаштуваннях немає.\n\nОбмежити можна персоналізовану рекламу, рекомендації покупок, маркетингові листи, поширення контенту в соцмережах і голосові дані для Chat Transcription.\n\nПродовження користування сервісами означає згоду з новими умовами.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
    "date": "2026-12-29T14:00:49+00:00",
    "image": "https://cdn4.telesco.pe/file/qpyDLFJTyzHUApZgqxpC5CBjEY5IuC3YTV5UDEGDuPuiLZCKxtFudh0K0hhSC-X3YJdi5zwJJpcoHOy3snTy_N6iISUJ7o-CNFJCTHnika-xmOkGy_xTx-07-VJL_YIK9VH4nhcYQiH7y49gYdYwI8TfPh5fTIPIIt1xBCcmkNGycsfYVz1r9gbhOxlS-F0bOPgedqOihiFCoqPhyZ3mE2_udRw7eRsVNZjUF3qzvUNIniHPNi8wwtINv9uavZCh3omETQtCCjwjLoVD8P-7WLznBAJhO-o1nY8Ry56pPCJlH6_1skLXFq4YYML4sg2Jcz2XMmeWbihUBhosodl9HQ.jpg",
-   "score": 5
-  },
-  {
-   "id": "tg:aioftheday/5731",
-   "title": "Как AI на завод пустили",
-   "link": "https://t.me/aioftheday/5731",
-   "summary": "Как AI на завод пустили\n\nВ ноябре здесь рассказывали, как Claude сможет помогать с ремонтом станков: изучит техническую документацию и подскажет, с чего начать. Отличный план, пока не выяснится, что инструкция написана два года назад и вообще относится к другой технике.\n\nС этим столкнулись в ярославской компании ПСМ — производителе автономных электростанции. Её владелец Андрей Медведев решил создать AI-помощника, который отвечал бы сотрудникам на вопросы об оборудовании. На реализацию проекта отвели три недели.\nОднако у одной модели нашлось 44 модификации, а руководство по эксплуатации описывало версию, которую уже не производят. \n\nВместо трёх недель подготовка заняла три месяца. Основная работа оказалась связана не с разработкой AI, а с проверкой и систематизацией технической документации.\n\nПроблема в том, что нейросеть не всегда может определить, насколько достоверны исходные сведения. Устаревшую инструкцию она перескажет так же уверенно, как актуальную.\n\nАндрей уже сталкивался с этим на собственном опыте. Однажды он за несколько вечеров с помощью ChatGPT разобрался в новом для себя производстве, а затем посетил похожее предприятие. Около 60% информации совпало. Остальное, по его словам, «GPT очень убедительно додумал».\n\nНесмотря на сложности, от внедрения AI в ПСМ не отказались. Напротив, Андрей решил максимально распространить его использование на процессы предприятия.\n\nВ своём канале он рассказывает, какие задачи нейросети уже решают на производстве, где пока не справляю",
-   "date": "2026-12-29T10:00:04+00:00",
-   "image": null,
    "score": 5
   }
  ],
