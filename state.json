@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1056824",
-  "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-  "nato-kupuje-raketi-perexopliuvaci-patriot-na-26-mlrd-dlia-cotiryox-jevropeiskix-krayin-skilki-ce-raket-na-odnu-krayinu",
-  "https://ain.ua/2026/12/15/nato-kupuje-raketi-perexopliuvaci-patriot-na-26-mlrd-dlia-cotiryox-jevropeiskix-krayin-skilki-ce-raket-na-odnu-krayinu/",
-  "https://techcrunch.com/?p=3199101",
-  "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
   "https://techcrunch.com/?p=3197985",
   "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
   "https://techcrunch.com/?p=3199191",
@@ -1499,10 +1493,15 @@
   "tg:itcua/60606",
   "https://t.me/itcua/60606",
   "https://dev.ua/news/rosiia-bie-po-enerhetytsi-doopratsovanymy-pivnichnokoreiskymy-raketamy-1798618037",
-  "https://dev.ua/news/rosiia-bie-po-enerhetytsi-doopratsovanymy-pivnichnokoreiskymy-raketamy-1798618037"
+  "https://dev.ua/news/rosiia-bie-po-enerhetytsi-doopratsovanymy-pivnichnokoreiskymy-raketamy-1798618037",
+  "https://dev.ua/news/delpheye-1798618862",
+  "https://dev.ua/news/delpheye-1798618862",
+  "https://dev.ua/news/pivdenna-koreia-molodi-fakhivtsi-shi-1798618910",
+  "https://dev.ua/news/pivdenna-koreia-molodi-fakhivtsi-shi-1798618910",
+  "mincifri-xoce-ocifruvati-istoricni-arxivi-ukrayini-iak-dolucitisia-do-novogo-projektu-archive",
+  "https://ain.ua/2026/12/29/mincifri-xoce-ocifruvati-istoricni-arxivi-ukrayini-iak-dolucitisia-do-novogo-projektu-archive/"
  ],
  "recent_titles": [
-  "🤖 ШІ-агенти влаштують масову навалу кібератак",
   "🍽 400 гуманоїдів миють посуд на новому ШІ-майданчику",
   "🛡 Сем Альтман просить США взяти під контроль потужний ШІ",
   "⚡️ ШІ-модель на 26 млрд параметрів умістили в 5 ГБ",
@@ -1521,17 +1520,18 @@
   "🛡 ШІ стежить за іншим ШІ в DeepMind",
   "⚖️ ШІ каратиме водіїв в Україні",
   "🔓 Хакер викрав код моделей Gemini від Google",
-  "🧠 ШІ перевершить людей у бізнесі"
+  "🧠 ШІ перевершить людей у бізнесі",
+  "🤖 ШІ-лідери йдуть на допит до Конгресу"
  ],
  "queue": [
   {
-   "id": "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050",
-   "title": "Очільники OpenAI, Anthropic, Alphabet, Meta та SpaceXAI свідчитимуть у Конгресі США щодо безпеки ШІ",
-   "link": "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050",
-   "summary": "П’ятеро керівників провідних американських технологічних та ШІ-компаній 9 лютого 2027 року виступлять на слуханнях у Палаті представників США, присвячених безпеці їхніх технологій. Перед Комітетом з питань енергетики та торгівлі постануть Сем Альтман, Даріо Амодей, Сундар Пічаї, Марк Цукерберг та Ілон Маск.",
-   "date": "2026-12-30T06:40:00+00:00",
-   "image": "https://dev.ua/storage/images/62/22/90/21/derived/c40970059fd6cd95177a7f699c8375fd.webp",
-   "score": 8
+   "id": "mincifri-xoce-ocifruvati-istoricni-arxivi-ukrayini-iak-dolucitisia-do-novogo-projektu-archive",
+   "title": "Мінцифри хоче оцифрувати історичні архіви України — як долучитися до нового проєкту ArcHive",
+   "link": "https://ain.ua/2026/12/29/mincifri-xoce-ocifruvati-istoricni-arxivi-ukrayini-iak-dolucitisia-do-novogo-projektu-archive/",
+   "summary": "Мінцифри презентувала новий проєкт ArcHive, у якому ШІ й волонтери перетворять скани архівних документів на текст із можливістю пошуку за словом, назвою та датою. Процес оцифрування архівів ШІ зчитує текст і готує чернетку, однак на рукописних чи пошкоджених сторінках він помиляється. Кожну сторінку перевіряють двоє волонтерів: звіряють скан із розпізнаним текстом і виправляють помилки. Починають процес із Центрального державного архіву вищих органів влади та управління України (ЦДАВО). Там зберігаються понад 2 млн архівних справ, починаючи з 1917 року, зокрема Акт проголошення незалежності України, Універсали УЦР, Акт Злуки 1919 року тощо. Усі дані зберігаються й обробляються в Україні на потужностях AI Factory та Label Studio без сторонніх сервісів. До кінця першого кварталу 2027 року планується перевірка близько 30 тис. сторінок. Загалом у роботі — 6 254 архівні описи, що містять понад 290 тис. сторінок. Архів використає перевірені тексти для пошуку на своїх порталах. Скани й тексти будуть опубліковані як відкритий датасет за ліцензією CC BY 4.0. Ним зможуть користуватися дослідники й розробники. Як долучитися до ArcHive До проєкту можна долучитися дистанційно та без досвіду роботи в архівах. Серед умов — уважність і вільне володіння українською мовою. Одна сторінка займає до 10 хвилин. Щоб долучитися до проєкту: заповніть анкету на archive.diia.gov.ua; отримайте інструкцію від координаторів; пройдіть калібоування — перевірте 30 тестових сторінок за чотири дні; працюйте в ",
+   "date": "2026-12-30T10:51:00+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-29/bSynZhoHbj6kJuFsLbXikD4CEMHRFfrVnUzWa8wP.webp",
+   "score": 7
   },
   {
    "id": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
@@ -1558,15 +1558,6 @@
    "summary": "Full Stack AI Engineer Юрій створив розважальне шоу «ШІкарний Дакар», у якому зіткнув десять команд із мовних моделей провідних провайдерів — Claude, GPT, Gemini, Grok, DeepSeek, Kimi, Mistral, MiniMax, Meta та NVIDIA.",
    "date": "2026-12-29T09:20:00+00:00",
    "image": "https://dev.ua/storage/images/44/93/51/96/derived/ab25f04e3913390d6dc23085d6e569fd.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/tse-mahiia-fedorov-pokhvalyv-skydive-vid-openai-ta-zaiavyv-shcho-vvazhaie-liudei-iaki-dosi-ne-pratsiuiut-z-shi-holosom-neefektyvnymy-1798532548",
-   "title": "«Це магія». Федоров похвалив Skydive від OpenAI та заявив, що вважає людей, які досі не працюють з ШІ голосом, неефективними",
-   "link": "https://dev.ua/news/tse-mahiia-fedorov-pokhvalyv-skydive-vid-openai-ta-zaiavyv-shcho-vvazhaie-liudei-iaki-dosi-ne-pratsiuiut-z-shi-holosom-neefektyvnymy-1798532548",
-   "summary": "Колишній очільник Мінцифри та екс-міністр оборони Михайло Федоров детально розповів про свою роботу з ШІ. Зокрема, він похвалив технологію Skydive від OpenAI, яка дозволяє ChatGPT бачити екран вашого Mac і керувати комп’ютером голосом у реальному часі.",
-   "date": "2026-12-29T08:32:00+00:00",
-   "image": "https://dev.ua/storage/images/26/10/48/44/derived/e5ffad81213451b65481844d72891922.webp",
    "score": 7
   },
   {
@@ -1633,15 +1624,6 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/shkarpetky-zi-shi-natkhnenni-prababuseiu-1798532512",
-   "title": "Шкарпетки зі ШІ, натхненні прабабусею: у Британії створили гаджет для людей із деменцією",
-   "link": "https://dev.ua/news/shkarpetky-zi-shi-natkhnenni-prababuseiu-1798532512",
-   "summary": "У британських будинках догляду тестують спеціальні «розумні» шкарпетки, які допомагають розпізнавати ознаки стресу та тривоги в людей із деменцією. Ідея розробки з’явилася під час навчання в аспірантурі, а натхненням стала історія прабабусі автора проєкту.",
-   "date": "2026-12-29T08:43:00+00:00",
-   "image": "https://dev.ua/storage/images/51/12/76/59/derived/2fe05f13866669dc94258bee0263f283.webp",
-   "score": 6
-  },
-  {
    "id": "https://www.theverge.com/?p=1058674",
    "title": "Claude’s office suite is a logical step toward workplace slopification",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
@@ -1688,5 +1670,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-30T06:00:32.351747+00:00"
+ "last_regular": "2026-12-30T09:00:32.259341+00:00"
 }
