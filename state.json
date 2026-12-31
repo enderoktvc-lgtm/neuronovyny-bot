@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3199606",
-  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-  "https://techcrunch.com/?p=3199490",
-  "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
   "https://www.theverge.com/?p=1057449",
   "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
   "https://dev.ua/news/navaibkodyv-hru-a-zamist-heroia-kubyk-1797340391",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/skyfall-predstavyla-quattro-v6-1798711040",
   "https://dev.ua/news/skyfall-predstavyla-quattro-v6-1798711040",
   "https://dev.ua/news/zabolotna-zalyshaie-posadu-1798710654",
-  "https://dev.ua/news/zabolotna-zalyshaie-posadu-1798710654"
+  "https://dev.ua/news/zabolotna-zalyshaie-posadu-1798710654",
+  "tg:aioftheday/5737",
+  "https://t.me/aioftheday/5737",
+  "tg:aioftheday/5738",
+  "https://t.me/aioftheday/5738"
  ],
  "recent_titles": [
   "💊 ШІ-боти відмовляються від безпечних порад",
@@ -1524,6 +1524,24 @@
   "🛡 Хакери намагалися зламати Anthropic"
  ],
  "queue": [
+  {
+   "id": "tg:aioftheday/5738",
+   "title": "Claude передавал названия личных чатов сторонней компании",
+   "link": "https://t.me/aioftheday/5738",
+   "summary": "Claude передавал названия личных чатов сторонней компании\n\nНе успел Anthropic оправдаться за недавний скандал с нарушением приватности, как назревает новый. Разработчик обнаружил в кэше приложения Claude на своем Mac сотни запросов к сервису Sift Science. Это американская компания, которая выявляет мошенников по поведению и данным о железе.\n\nВместе с ID аккаунта и 75 параметрами устройства и браузера Sift Science получал ссылки на чаты и их названия. \n\nЗапросы шли через поддомен anthropic.com, так что со стороны это выглядит, как будто приложение общается с серверами самого Anthropic.\n\nhttps://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "date": "2026-12-31T10:51:07+00:00",
+   "image": null,
+   "score": 6
+  },
+  {
+   "id": "tg:aioftheday/5737",
+   "title": "Глава AI в Meta* назвал людей дебилами и предсказал исчезновение предпринимателей",
+   "link": "https://t.me/aioftheday/5737",
+   "summary": "Глава AI в Meta* назвал людей дебилами и предсказал исчезновение предпринимателей\n\nЖурналисты получили запись закрытой встречи Александра Вана (основатель Scale AI, его вместе с компанией купили) со стартаперами.\n\nГоворил он вещи достаточно неприятные.\n«Мы такие дебилы. Люди настолько глупы. AI определённо будет лучше людей строить бизнес.» \n\n«[А техногиганты станут] сифоном, который медленно выедет изнутри всё человеческое общество и экономику, как будто высасывая костный мозг.» \n\nНарод активно возмущается, Ван извиняется и пишет, что слова вырвали из контекста. В общем, сам факт проблем никого не беспокоит, а вот то, что кто-то осмелился сказать что-то вслух — вот это ужас и неприятность.\n\n*Meta признана экстремистской организацией и запрещена в РФ\n\nhttps://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "date": "2026-12-31T10:30:18+00:00",
+   "image": null,
+   "score": 6
+  },
   {
    "id": "https://dev.ua/news/chomu-providnyi-fakhivets-microsoft-zaviazav-iz-softom-1798706471",
    "title": "Провідний фахівець Microsoft заявив, що «зав’язав із софтом», бо ШІ забрав у професії задоволення",
