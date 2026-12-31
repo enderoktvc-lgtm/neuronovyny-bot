@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/pryvat24-shakhrai-1797423702",
-  "https://dev.ua/news/pryvat24-shakhrai-1797423702",
-  "https://dev.ua/news/rosiiany-znyshchyly-ofis-it-kompanii-o-digital-v-kyievi-shcho-vidomo-pro-naslidky-ataky-1797424690",
-  "https://dev.ua/news/rosiiany-znyshchyly-ofis-it-kompanii-o-digital-v-kyievi-shcho-vidomo-pro-naslidky-ataky-1797424690",
-  "https://dev.ua/news/maizhe-bez-vtrat-enerhii-ta-z-rozumnym-upravlinniam-huawei-prezentuvala-domashniu-ustanovku-zberihannia-enerhii-luterra-s2-1797418785",
-  "https://dev.ua/news/maizhe-bez-vtrat-enerhii-ta-z-rozumnym-upravlinniam-huawei-prezentuvala-domashniu-ustanovku-zberihannia-enerhii-luterra-s2-1797418785",
-  "tg:itcua/60539",
-  "https://t.me/itcua/60539",
   "https://www.theverge.com/?p=1057364",
   "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
   "https://www.technologyreview.com/?p=1148156",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/liudy-taki-durni-shi-buduvatyme-biznesy-krashche-za-nas-hlava-ai-napriamu-meta-nazvav-liudei-tupymy-a-potim-pereprosyv-za-slova-1798698116",
   "https://dev.ua/news/liudy-taki-durni-shi-buduvatyme-biznesy-krashche-za-nas-hlava-ai-napriamu-meta-nazvav-liudei-tupymy-a-potim-pereprosyv-za-slova-1798698116",
   "https://dev.ua/news/fbr-vzialosia-za-spravu-pro-vykradennia-kodu-shi-modelei-gemini-u-google-1798697465",
-  "https://dev.ua/news/fbr-vzialosia-za-spravu-pro-vykradennia-kodu-shi-modelei-gemini-u-google-1798697465"
+  "https://dev.ua/news/fbr-vzialosia-za-spravu-pro-vykradennia-kodu-shi-modelei-gemini-u-google-1798697465",
+  "tg:itcua/60613",
+  "https://t.me/itcua/60613",
+  "https://dev.ua/news/anthropic-zafiksuvala-nevdali-sproby-zlamu-pryblyzno-todi-zh-koly-stavsia-intsydent-u-google-1798700814",
+  "https://dev.ua/news/anthropic-zafiksuvala-nevdali-sproby-zlamu-pryblyzno-todi-zh-koly-stavsia-intsydent-u-google-1798700814",
+  "https://dev.ua/news/24-richnyi-odesyt-zapustyv-pawmi-zastosunok-dlia-vlasnykiv-sobak-yak-vin-shukaie-biznes-model-i-pershykh-platnykh-korystuvachiv-1798700846",
+  "https://dev.ua/news/24-richnyi-odesyt-zapustyv-pawmi-zastosunok-dlia-vlasnykiv-sobak-yak-vin-shukaie-biznes-model-i-pershykh-platnykh-korystuvachiv-1798700846",
+  "https://dev.ua/news/svitlo-sekretar-1798699428",
+  "https://dev.ua/news/svitlo-sekretar-1798699428"
  ],
  "recent_titles": [
   "🇺🇦 OpenAI шукає директора для роботи з Україною",
@@ -1524,6 +1524,15 @@
   "📞 Правила для дзвінків від ШІ в держустановах"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/anthropic-zafiksuvala-nevdali-sproby-zlamu-pryblyzno-todi-zh-koly-stavsia-intsydent-u-google-1798700814",
+   "title": "Anthropic зафіксувала невдалі спроби зламу приблизно тоді ж, коли стався інцидент у Google",
+   "link": "https://dev.ua/news/anthropic-zafiksuvala-nevdali-sproby-zlamu-pryblyzno-todi-zh-koly-stavsia-intsydent-u-google-1798700814",
+   "summary": "Anthropic виявила та відбила спроби проникнення у свої системи, подібні до тих, про які Google повідомила у вівторок. Це може свідчити про те, що кампанія з викрадення чутливих даних, пов’язаних із ШІ, була ширшою, ніж вважалося раніше.",
+   "date": "2026-12-31T07:22:00+00:00",
+   "image": "https://dev.ua/storage/images/92/45/05/94/derived/53d0c126c1ba24b8ac911e298a6e72b1.webp",
+   "score": 7
+  },
   {
    "id": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
    "title": "Прев’ю iOS-застосунків у Codex Cloud наблизилися до розробки безпосередньо на iPhone",
