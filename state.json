@@ -1,9 +1,5 @@
 {
  "seen": [
-  "v-anthropic-odnocasno-praciuvali-43-000-si-agentiv-za-statu-5-300-liudei-shho-yim-dorucaiut",
-  "https://ain.ua/2026/12/16/v-anthropic-odnocasno-praciuvali-43-000-si-agentiv-za-statu-5-300-liudei-shho-yim-dorucaiut/",
-  "tg:itcua/60540",
-  "https://t.me/itcua/60540",
   "https://www.technologyreview.com/?p=1148691",
   "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
   "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
@@ -1499,10 +1495,13 @@
   "https://dev.ua/news/ukrainskyi-aitivets-stvoryv-servis-poshuku-i-perevirky-promokodiv-lesspls-1798704208",
   "https://dev.ua/news/ukrainskyi-aitivets-stvoryv-servis-poshuku-i-perevirky-promokodiv-lesspls-1798704208",
   "tg:itcua/60614",
-  "https://t.me/itcua/60614"
+  "https://t.me/itcua/60614",
+  "https://dev.ua/news/povernys-zhyvym-brakuie-aitivtsiv-1798704880",
+  "https://dev.ua/news/povernys-zhyvym-brakuie-aitivtsiv-1798704880",
+  "fbr-rozsliduje-vikradennia-kodu-dvox-si-modelei-google-shho-vidomo",
+  "https://ain.ua/2026/12/30/fbr-rozsliduje-vikradennia-kodu-dvox-si-modelei-google-shho-vidomo/"
  ],
  "recent_titles": [
-  "🇺🇦 OpenAI шукає директора для роботи з Україною",
   "💊 ШІ-боти відмовляються від безпечних порад",
   "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
   "🤖 ШІ за 2 дні створив найкращого покериста",
@@ -1521,18 +1520,10 @@
   "📚 ШІ оцифрує історичні архіви України",
   "💻 Дешевий хакерський ШІ від DeepSeek",
   "🤖 SpaceX таємно навчала свій ШІ на даних конкурентів",
-  "📞 Правила для дзвінків від ШІ в держустановах"
+  "📞 Правила для дзвінків від ШІ в держустановах",
+  "🛡 Хакери намагалися зламати Anthropic"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/anthropic-zafiksuvala-nevdali-sproby-zlamu-pryblyzno-todi-zh-koly-stavsia-intsydent-u-google-1798700814",
-   "title": "Anthropic зафіксувала невдалі спроби зламу приблизно тоді ж, коли стався інцидент у Google",
-   "link": "https://dev.ua/news/anthropic-zafiksuvala-nevdali-sproby-zlamu-pryblyzno-todi-zh-koly-stavsia-intsydent-u-google-1798700814",
-   "summary": "Anthropic виявила та відбила спроби проникнення у свої системи, подібні до тих, про які Google повідомила у вівторок. Це може свідчити про те, що кампанія з викрадення чутливих даних, пов’язаних із ШІ, була ширшою, ніж вважалося раніше.",
-   "date": "2026-12-31T07:22:00+00:00",
-   "image": "https://dev.ua/storage/images/92/45/05/94/derived/53d0c126c1ba24b8ac911e298a6e72b1.webp",
-   "score": 7
-  },
   {
    "id": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
    "title": "Прев’ю iOS-застосунків у Codex Cloud наблизилися до розробки безпосередньо на iPhone",
@@ -1616,5 +1607,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-31T06:00:30.730793+00:00"
+ "last_regular": "2026-12-31T09:00:27.448208+00:00"
 }
