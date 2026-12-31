@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3199710",
-  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-  "https://techcrunch.com/?p=3199719",
-  "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
   "jevropeiska-alternativa-starshield-shho-pro-ce-vidomo-ta-koli-planujetsia-zapusk",
   "https://ain.ua/2026/12/16/jevropeiska-alternativa-starshield-shho-pro-ce-vidomo-ta-koli-planujetsia-zapusk/",
   "tg:aioftheday/5680",
@@ -1499,7 +1495,11 @@
   "raketniki-zsu-sprostuvali-video-z-nibito-puskami-balisticnogo-sapsana-ci-oznacaje-ce-shho-raketi-nemaje",
   "https://ain.ua/2026/12/31/raketniki-zsu-sprostuvali-video-z-nibito-puskami-balisticnogo-sapsana-ci-oznacaje-ce-shho-raketi-nemaje/",
   "https://dev.ua/news/rekord-shvydkosti-dlia-droniv-1798718992",
-  "https://dev.ua/news/rekord-shvydkosti-dlia-droniv-1798718992"
+  "https://dev.ua/news/rekord-shvydkosti-dlia-droniv-1798718992",
+  "https://dev.ua/news/pryvatbank-zaznav-odniiei-z-naibilshykh-ddos-atak-u-2026-rotsi-1798722125",
+  "https://dev.ua/news/pryvatbank-zaznav-odniiei-z-naibilshykh-ddos-atak-u-2026-rotsi-1798722125",
+  "ia-b-ranise-pereviv-nasi-onlain-zamovlennia-na-samoviviz-na-iakix-pomilkax-vcivsia-ukrayinskii-biznes-u-2026-roci",
+  "https://ain.ua/2026/12/23/ia-b-ranise-pereviv-nasi-onlain-zamovlennia-na-samoviviz-na-iakix-pomilkax-vcivsia-ukrayinskii-biznes-u-2026-roci/"
  ],
  "recent_titles": [
   "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
@@ -1585,15 +1585,6 @@
    "summary": "Design Engineer Дмитро Ніколаєнко створив Redly — робочий простір, який поєднує візуальну карту реальних екранів застосунку та ШІ-агентів для написання коду.",
    "date": "2026-12-30T13:38:00+00:00",
    "image": "https://dev.ua/storage/images/93/04/74/51/derived/f1b52b6e75bec98740b982de0e9fec03.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445",
-   "title": "Топменеджер OpenAI вважає, що ШІ замінить сейлзів, які першими обдзвонюють клієнтів",
-   "link": "https://dev.ua/news/ai-zaminyt-prodazhnykiv-1798635445",
-   "summary": "Голова ради директорів OpenAI та співзасновник стартапу Sierra Брет Тейлор прогнозує, що штучний інтелект візьме на себе значну частину телефонних продажів. На його думку, компанії збережуть основні команди продажів, але передадуть перші розмови з потенційними клієнтами ШІ, що може усунути потребу у фахівцях першої лінії розвитку продажів.",
-   "date": "2026-12-30T13:12:00+00:00",
-   "image": "https://dev.ua/storage/images/11/33/96/81/derived/6e84316afbcd201a7fd95f826105f667.webp",
    "score": 5
   }
  ],
