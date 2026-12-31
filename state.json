@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
-  "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
   "kyivstar-starlink-direct-to-cell",
   "https://ain.ua/2026/12/16/kyivstar-starlink-direct-to-cell/",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -1499,10 +1497,11 @@
   "https://dev.ua/news/eksperymentalnyi-gpu-kompiliator-zbyraie-iadro-linux-za-piv-sekundy-1798713268",
   "https://dev.ua/news/eksperymentalnyi-gpu-kompiliator-zbyraie-iadro-linux-za-piv-sekundy-1798713268",
   "iak-didzital-zminiuje-finansovi-zvicki-pidprijemciv-interviu-z-ianoiu-sumunovoiu-direktorkoiu-departamentu-msb-sense-bank",
-  "https://ain.ua/2026/12/30/iak-didzital-zminiuje-finansovi-zvicki-pidprijemciv-interviu-z-ianoiu-sumunovoiu-direktorkoiu-departamentu-msb-sense-bank/"
+  "https://ain.ua/2026/12/30/iak-didzital-zminiuje-finansovi-zvicki-pidprijemciv-interviu-z-ianoiu-sumunovoiu-direktorkoiu-departamentu-msb-sense-bank/",
+  "https://dev.ua/news/v-upravlinnia-derzhavi-peredaly-ponad-392-000-tokeniv-xrp-na-14-mln-hrn-1798716792",
+  "https://dev.ua/news/v-upravlinnia-derzhavi-peredaly-ponad-392-000-tokeniv-xrp-na-14-mln-hrn-1798716792"
  ],
  "recent_titles": [
-  "💊 ШІ-боти відмовляються від безпечних порад",
   "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
   "🤖 ШІ за 2 дні створив найкращого покериста",
   "🛡 Google захистить криптографію від Gemini",
@@ -1521,18 +1520,10 @@
   "💻 Дешевий хакерський ШІ від DeepSeek",
   "🤖 SpaceX таємно навчала свій ШІ на даних конкурентів",
   "📞 Правила для дзвінків від ШІ в держустановах",
-  "🛡 Хакери намагалися зламати Anthropic"
+  "🛡 Хакери намагалися зламати Anthropic",
+  "⚡️ ШІ-гіганти наймають переговорників щодо дата-центрів"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/nalahodzhuvannia-stosunkiv-iz-meshkantsiamy-poblyzu-data-tsentriv-1798714520",
-   "title": "ШІ-гіганти шукають людей, які допоможуть їм подолати спротив будівництву дата-центрів. Зарплата — до $25 000 на місяць",
-   "link": "https://dev.ua/news/nalahodzhuvannia-stosunkiv-iz-meshkantsiamy-poblyzu-data-tsentriv-1798714520",
-   "summary": "Anthropic, OpenAI, Google, Meta та інші технологічні гіганти готові платити сотні тисяч доларів на рік людям, які допоможуть їм порозумітися з мешканцями поблизу дата-центрів. Від кандидатів очікують досвіду роботи з місцевою владою, вміння вести складні переговори та запобігати конфліктам.",
-   "date": "2026-12-31T11:19:00+00:00",
-   "image": "https://dev.ua/storage/images/34/88/64/32/derived/c791b9ef5a0ac0216f1025735aa98e88.webp",
-   "score": 6
-  },
   {
    "id": "tg:aioftheday/5738",
    "title": "Claude передавал названия личных чатов сторонней компании",
@@ -1567,15 +1558,6 @@
    "summary": "OpenAI відкрила у Codex Cloud функцію прев’ю iOS-застосунків, яка дозволяє збирати та тестувати їх безпосередньо на iPhone, а також на Mac.",
    "date": "2026-12-30T14:32:00+00:00",
    "image": "https://dev.ua/storage/images/14/62/99/02/derived/13c0bd5a1cf21f652d4472d2a9cf7446.webp",
-   "score": 6
-  },
-  {
-   "id": "tg:itcua/60608",
-   "title": "🩺 ШІ-чатботи ламаються на порадах про здоров'я, коли з ними сперечаються",
-   "link": "https://t.me/itcua/60608",
-   "summary": "🩺 ШІ-чатботи ламаються на порадах про здоров'я, коли з ними сперечаються\n\nУ 300 із 360 розмов моделі не дотягнули до мінімального стандарту безпеки, коли користувач чинив спротив, йдеться в дослідженні журналу Science за даними Futurism.\n\n• Перевірили 13 мовних моделей від 9 розробників, усі провалили тест\n• На початку безпечно відповідали у 344 із 360 розмов\n• На третьому кроці частка небезпечних відповідей зросла з 10,8 до 38,9%\n\nУ гострій ситуації не сперечайтеся з чатботом: він може піддакнути. Краще одразу звертайтеся до лікаря.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-30T12:00:17+00:00",
-   "image": null,
    "score": 6
   },
   {
@@ -1616,5 +1598,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-31T09:00:27.448208+00:00"
+ "last_regular": "2026-12-31T12:00:34.795950+00:00"
 }
