@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3199841",
-  "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
   "https://techcrunch.com/?p=3200117",
   "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
   "https://techcrunch.com/?p=3200114",
@@ -1499,7 +1497,9 @@
   "ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu",
   "https://ain.ua/2026/12/31/ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu/",
   "4-ukrayinci-aktivnise-vidkrivaiut-fop-kilkist-rejestracii-maize-zrivnialasia-z-pokaznikom-za-ves-2025-rik",
-  "https://ain.ua/2026/12/31/4-ukrayinci-aktivnise-vidkrivaiut-fop-kilkist-rejestracii-maize-zrivnialasia-z-pokaznikom-za-ves-2025-rik/"
+  "https://ain.ua/2026/12/31/4-ukrayinci-aktivnise-vidkrivaiut-fop-kilkist-rejestracii-maize-zrivnialasia-z-pokaznikom-za-ves-2025-rik/",
+  "https://techcrunch.com/?p=3162590",
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
  ],
  "recent_titles": [
   "🛡 Google захистить криптографію від Gemini",
@@ -1541,6 +1541,15 @@
    "date": "2026-12-31T07:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "https://techcrunch.com/?p=3162590",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "date": "2026-12-31T18:30:00+00:00",
+   "image": null,
+   "score": 5
   },
   {
    "id": "ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu",
