@@ -1,13 +1,5 @@
 {
  "seen": [
-  "xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu",
-  "https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/",
-  "https://www.theverge.com/?p=1057612",
-  "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-  "https://www.theverge.com/?p=1057620",
-  "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-  "https://techcrunch.com/?p=3199744",
-  "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
   "https://techcrunch.com/?p=3199892",
   "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
   "https://techcrunch.com/?p=3186475",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/entuziast-zapustyv-windows-nt-40-na-playstation-2-1798724302",
   "https://dev.ua/news/entuziast-zapustyv-windows-nt-40-na-playstation-2-1798724302",
   "https://dev.ua/news/gta-zaporizhzhia-1798721587",
-  "https://dev.ua/news/gta-zaporizhzhia-1798721587"
+  "https://dev.ua/news/gta-zaporizhzhia-1798721587",
+  "tg:itcua/60617",
+  "https://t.me/itcua/60617",
+  "https://dev.ua/news/eksport-it-posluh-1798725890",
+  "https://dev.ua/news/eksport-it-posluh-1798725890",
+  "https://dev.ua/news/maizhe-dva-roky-zhyv-u-mashyni-a-potim-zibrav-noutbuk-iakomu-ne-potribna-rozetka-istoriia-ukraintsia-iakyi-zibrav-nout-1798718441",
+  "https://dev.ua/news/maizhe-dva-roky-zhyv-u-mashyni-a-potim-zibrav-noutbuk-iakomu-ne-potribna-rozetka-istoriia-ukraintsia-iakyi-zibrav-nout-1798718441",
+  "ukrayinska-sistema-f-drones-i-sargan-3000-proisla-do-nastupnogo-etapu-konkursu-diu-shho-vidomo",
+  "https://ain.ua/2026/12/30/ukrayinska-sistema-f-drones-i-sargan-3000-proisla-do-nastupnogo-etapu-konkursu-diu-shho-vidomo/"
  ],
  "recent_titles": [
   "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
@@ -1524,6 +1524,15 @@
   "⚡️ ШІ-гіганти наймають переговорників щодо дата-центрів"
  ],
  "queue": [
+  {
+   "id": "tg:itcua/60617",
+   "title": "📰 У Meta знали, що її ШІ відводить трафік від сайтів видавців",
+   "link": "https://t.me/itcua/60617",
+   "summary": "📰 У Meta знали, що її ШІ відводить трафік від сайтів видавців\n\nУ матеріалах позову журналу Entrepreneur проти Meta, які нещодавно розсекретили, є слова співробітників: «we are disintermediating websites». Тобто ШІ стає посередником між читачем і сайтом, пише Futurism.\n\nЗа позовом, Meta зібрала близько 715 000 сторінок видання для навчання Llama 4. Внутрішній тест показав, що лише 0,24% відповідей Meta AI мали бодай одне зовнішнє посилання.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
+   "date": "2026-12-31T14:00:47+00:00",
+   "image": "https://cdn4.telesco.pe/file/sMbwykrzglMKhK4S6JQOzc-k6iqMtHFPJxGe-SKpY6CVmo0t1YLNJbBXgji-6k2KQyda5Vk2EgMvHAXHnGNTNFis9DgMUDuR7D8XRVofI-pIyj2hE18C-oZNLuG8UtI0Rbpx5HpJU6K-hXCLk0e8C-bY2RIsfwkU9fZ0jlpGpkwkJccQ73MTBTmm1sJQ7t07MA2z12UoBmcd6NIpqRJNRwWXOrDg2KdpDGKdrKe9ZsoMVPgS5OLWU-5aQGzaPVrBKr7JfISA88AuEsxaTqHU8-viNmDjYgR0z-qzZIZ3aiGSpfXEvmGIxDcbGmBbbZkNXRE8AY3ZW5Ov51ZbadKXuA.jpg",
+   "score": 6
+  },
   {
    "id": "tg:aioftheday/5738",
    "title": "Claude передавал названия личных чатов сторонней компании",
