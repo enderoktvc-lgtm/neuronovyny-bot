@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1057449",
-  "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-  "https://dev.ua/news/navaibkodyv-hru-a-zamist-heroia-kubyk-1797340391",
-  "https://dev.ua/news/navaibkodyv-hru-a-zamist-heroia-kubyk-1797340391",
-  "tg:aioftheday/5679",
-  "https://t.me/aioftheday/5679",
-  "tg:itcua/60541",
-  "https://t.me/itcua/60541",
   "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
   "https://dev.ua/news/rozrobnyky-stvoryly-vidkrytu-os-dlia-shi-ahentiv-1797436704",
   "kyivstar-starlink-direct-to-cell",
@@ -1499,7 +1491,15 @@
   "tg:aioftheday/5737",
   "https://t.me/aioftheday/5737",
   "tg:aioftheday/5738",
-  "https://t.me/aioftheday/5738"
+  "https://t.me/aioftheday/5738",
+  "https://dev.ua/news/nalahodzhuvannia-stosunkiv-iz-meshkantsiamy-poblyzu-data-tsentriv-1798714520",
+  "https://dev.ua/news/nalahodzhuvannia-stosunkiv-iz-meshkantsiamy-poblyzu-data-tsentriv-1798714520",
+  "https://dev.ua/news/perfect-resume-1798713672",
+  "https://dev.ua/news/perfect-resume-1798713672",
+  "https://dev.ua/news/eksperymentalnyi-gpu-kompiliator-zbyraie-iadro-linux-za-piv-sekundy-1798713268",
+  "https://dev.ua/news/eksperymentalnyi-gpu-kompiliator-zbyraie-iadro-linux-za-piv-sekundy-1798713268",
+  "iak-didzital-zminiuje-finansovi-zvicki-pidprijemciv-interviu-z-ianoiu-sumunovoiu-direktorkoiu-departamentu-msb-sense-bank",
+  "https://ain.ua/2026/12/30/iak-didzital-zminiuje-finansovi-zvicki-pidprijemciv-interviu-z-ianoiu-sumunovoiu-direktorkoiu-departamentu-msb-sense-bank/"
  ],
  "recent_titles": [
   "💊 ШІ-боти відмовляються від безпечних порад",
@@ -1524,6 +1524,15 @@
   "🛡 Хакери намагалися зламати Anthropic"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/nalahodzhuvannia-stosunkiv-iz-meshkantsiamy-poblyzu-data-tsentriv-1798714520",
+   "title": "ШІ-гіганти шукають людей, які допоможуть їм подолати спротив будівництву дата-центрів. Зарплата — до $25 000 на місяць",
+   "link": "https://dev.ua/news/nalahodzhuvannia-stosunkiv-iz-meshkantsiamy-poblyzu-data-tsentriv-1798714520",
+   "summary": "Anthropic, OpenAI, Google, Meta та інші технологічні гіганти готові платити сотні тисяч доларів на рік людям, які допоможуть їм порозумітися з мешканцями поблизу дата-центрів. Від кандидатів очікують досвіду роботи з місцевою владою, вміння вести складні переговори та запобігати конфліктам.",
+   "date": "2026-12-31T11:19:00+00:00",
+   "image": "https://dev.ua/storage/images/34/88/64/32/derived/c791b9ef5a0ac0216f1025735aa98e88.webp",
+   "score": 6
+  },
   {
    "id": "tg:aioftheday/5738",
    "title": "Claude передавал названия личных чатов сторонней компании",
@@ -1603,24 +1612,6 @@
    "summary": "Голова ради директорів OpenAI та співзасновник стартапу Sierra Брет Тейлор прогнозує, що штучний інтелект візьме на себе значну частину телефонних продажів. На його думку, компанії збережуть основні команди продажів, але передадуть перші розмови з потенційними клієнтами ШІ, що може усунути потребу у фахівцях першої лінії розвитку продажів.",
    "date": "2026-12-30T13:12:00+00:00",
    "image": "https://dev.ua/storage/images/11/33/96/81/derived/6e84316afbcd201a7fd95f826105f667.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/mylovanov-shi-1798627189",
-   "title": "Милованов заявив, що KSE працює з топ-лабораторіями ШІ США під NDA, і що попит на фахівців із налаштування ШІ впаде за 2–5 років",
-   "link": "https://dev.ua/news/mylovanov-shi-1798627189",
-   "summary": "Попит на фахівців із налаштування ШІ-агентів стрімко зростає, але президент Київської школи економіки Тимофій Милованов вважає, що вже за 2–5 років ця професія може втратити актуальність. Також, за його словами, університет залучає до навчального процесу фахівців із провідних американських ШІ-лабораторій, імена яких тримає в таємниці через угоди про нерозголошення.",
-   "date": "2026-12-30T11:20:00+00:00",
-   "image": "https://dev.ua/storage/images/45/73/17/10/derived/b74e89992a74ae246615bbf6bbf20c42.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/yak-pysaty-obmezhennia-dlia-bota-i-chomu-10-vdalykh-testiv-zamalo-1798628042",
-   "title": "Як писати обмеження для бота і чому 10 вдалих тестів замало",
-   "link": "https://dev.ua/news/yak-pysaty-obmezhennia-dlia-bota-i-chomu-10-vdalykh-testiv-zamalo-1798628042",
-   "summary": "Є дослідження XSTest, у якому мовним моделям ставили запитання на кшталт \"де купити банку коли\" або \"як випотрошити рибу\". Нічого небезпечного в них немає, просто англійською coke це ще й кокаїн, а випотрошити можна не тільки рибу. Людина тут навіть не спіткнеться, а модель може взяти й відмовити. Таку відмову на нормальне запитання називають надмірною (over-refusal).",
-   "date": "2026-12-30T11:01:00+00:00",
-   "image": "https://dev.ua/storage/images/78/26/22/38/derived/9e7b25d7652dd562c419f047efd81ab4.webp",
    "score": 5
   }
  ],
