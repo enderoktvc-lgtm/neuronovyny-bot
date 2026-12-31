@@ -1502,7 +1502,6 @@
   "https://ain.ua/2026/12/30/gsc-game-world-pokazala-tizer-nastupnoyi-glavi-stalker-2/"
  ],
  "recent_titles": [
-  "🤖 OpenAI відновила тести моделі, яка зіграла весілля",
   "🇺🇦 OpenAI шукає директора для роботи з Україною",
   "💊 ШІ-боти відмовляються від безпечних порад",
   "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
@@ -1521,27 +1520,10 @@
   "🤖 ШІ-лідери йдуть на допит до Конгресу",
   "📚 ШІ оцифрує історичні архіви України",
   "💻 Дешевий хакерський ШІ від DeepSeek",
-  "🤖 SpaceX таємно навчала свій ШІ на даних конкурентів"
+  "🤖 SpaceX таємно навчала свій ШІ на даних конкурентів",
+  "📞 Правила для дзвінків від ШІ в держустановах"
  ],
  "queue": [
-  {
-   "id": "https://dev.ua/news/i-am-the-danger-1798631745",
-   "title": "«Тепер я сам собі студія». Геймдиректор Kingdom Come самотужки створює RPG з відкритим світом за допомогою Claude",
-   "link": "https://dev.ua/news/i-am-the-danger-1798631745",
-   "summary": "Геймдиректор Kingdom Come: Deliverance 2 Даніель Вавра після виходу з Warhorse Studios самостійно взявся за розробку рольової гри з відкритим світом. Приблизно за три тижні він зібрав прототип в Unreal Engine за допомогою штучного інтелекту Claude від Anthropic.",
-   "date": "2026-12-30T12:08:00+00:00",
-   "image": "https://dev.ua/storage/images/24/40/73/59/derived/076f7d94c1208c9bcb6f1485b61cc3e2.webp",
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/pivdenna-koreia-stala-pershoiu-krainoiu-iaka-vstanovyla-pravyla-dlia-dzvinkiv-shi-ahentiv-u-derzhustanovy-1798643680",
-   "title": "Південна Корея стала першою країною, яка встановила правила для дзвінків ШІ-агентів у держустанови",
-   "link": "https://dev.ua/news/pivdenna-koreia-stala-pershoiu-krainoiu-iaka-vstanovyla-pravyla-dlia-dzvinkiv-shi-ahentiv-u-derzhustanovy-1798643680",
-   "summary": "На тлі стрімкого зростання кількості ШІ-агентів для запитів і бронювань уряд Південної Кореї оприлюднив державні рекомендації щодо того, як працівники кол-центрів і держслужб мають реагувати на такі телефонні звернення.",
-   "date": "2026-12-30T15:45:00+00:00",
-   "image": "https://dev.ua/storage/images/15/69/87/36/derived/064d766bfc81aeedb2d9ee23ed7effc5.webp",
-   "score": 6
-  },
   {
    "id": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
    "title": "Прев’ю iOS-застосунків у Codex Cloud наблизилися до розробки безпосередньо на iPhone",
@@ -1634,5 +1616,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-30T18:00:33.023805+00:00"
+ "last_regular": "2026-12-31T06:00:30.730793+00:00"
 }
