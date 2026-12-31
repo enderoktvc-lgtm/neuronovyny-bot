@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.theverge.com/?p=1057364",
-  "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-  "https://www.technologyreview.com/?p=1148156",
-  "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
   "https://dev.ua/news/meta-muse-ziavyvsia-na-windows-11-1797424507",
   "https://dev.ua/news/meta-muse-ziavyvsia-na-windows-11-1797424507",
   "https://dev.ua/news/ne-lyshe-roboty-khto-zarobyt-na-nastupnii-khvyli-rozvytku-shtuchnoho-intelektu-1797425998",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/24-richnyi-odesyt-zapustyv-pawmi-zastosunok-dlia-vlasnykiv-sobak-yak-vin-shukaie-biznes-model-i-pershykh-platnykh-korystuvachiv-1798700846",
   "https://dev.ua/news/24-richnyi-odesyt-zapustyv-pawmi-zastosunok-dlia-vlasnykiv-sobak-yak-vin-shukaie-biznes-model-i-pershykh-platnykh-korystuvachiv-1798700846",
   "https://dev.ua/news/svitlo-sekretar-1798699428",
-  "https://dev.ua/news/svitlo-sekretar-1798699428"
+  "https://dev.ua/news/svitlo-sekretar-1798699428",
+  "https://dev.ua/news/vtraty-vid-kryptozlamiv-u-2026-rotsi-zrosly-bilsh-nizh-utrychi-do-rekordu-1798702163",
+  "https://dev.ua/news/vtraty-vid-kryptozlamiv-u-2026-rotsi-zrosly-bilsh-nizh-utrychi-do-rekordu-1798702163",
+  "provaideriv-zoboviazali-obmeziti-dostup-do-uakino-do-zaversennia-vojennogo-stanu",
+  "https://ain.ua/2026/12/30/provaideriv-zoboviazali-obmeziti-dostup-do-uakino-do-zaversennia-vojennogo-stanu/"
  ],
  "recent_titles": [
   "🇺🇦 OpenAI шукає директора для роботи з Україною",
@@ -1612,15 +1612,6 @@
    "summary": "Є дослідження XSTest, у якому мовним моделям ставили запитання на кшталт \"де купити банку коли\" або \"як випотрошити рибу\". Нічого небезпечного в них немає, просто англійською coke це ще й кокаїн, а випотрошити можна не тільки рибу. Людина тут навіть не спіткнеться, а модель може взяти й відмовити. Таку відмову на нормальне запитання називають надмірною (over-refusal).",
    "date": "2026-12-30T11:01:00+00:00",
    "image": "https://dev.ua/storage/images/78/26/22/38/derived/9e7b25d7652dd562c419f047efd81ab4.webp",
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/ai-tvo-ceo-1798615344",
-   "title": "Австралійська компанія відклала пошук нового CEO, бо частково перекинула його обов'язки на ШІ",
-   "link": "https://dev.ua/news/ai-tvo-ceo-1798615344",
-   "summary": "Австралійська інвестиційна компанія Scalare Partners, яка вкладається в технологічні стартапи, вирішила не поспішати з призначенням нового гендиректора після відставки своєї CEO. Обов’язки керівника розподілили між чотирма партнерами та інструментами штучного інтелекту.",
-   "date": "2026-12-30T07:32:00+00:00",
-   "image": "https://dev.ua/storage/images/21/80/29/74/derived/cb48f2cf250b1788c659668908d74dba.webp",
    "score": 5
   }
  ],
