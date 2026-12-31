@@ -1,13 +1,5 @@
 {
  "seen": [
-  "kyivstar-starlink-direct-to-cell",
-  "https://ain.ua/2026/12/16/kyivstar-starlink-direct-to-cell/",
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-  "https://www.theverge.com/?p=1057321",
-  "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-  "https://dev.ua/news/shcho-vmiie-novenka-astra-1797432961",
-  "https://dev.ua/news/shcho-vmiie-novenka-astra-1797432961",
   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
   "https://techcrunch.com/?p=3199710",
@@ -1499,7 +1491,15 @@
   "iak-didzital-zminiuje-finansovi-zvicki-pidprijemciv-interviu-z-ianoiu-sumunovoiu-direktorkoiu-departamentu-msb-sense-bank",
   "https://ain.ua/2026/12/30/iak-didzital-zminiuje-finansovi-zvicki-pidprijemciv-interviu-z-ianoiu-sumunovoiu-direktorkoiu-departamentu-msb-sense-bank/",
   "https://dev.ua/news/v-upravlinnia-derzhavi-peredaly-ponad-392-000-tokeniv-xrp-na-14-mln-hrn-1798716792",
-  "https://dev.ua/news/v-upravlinnia-derzhavi-peredaly-ponad-392-000-tokeniv-xrp-na-14-mln-hrn-1798716792"
+  "https://dev.ua/news/v-upravlinnia-derzhavi-peredaly-ponad-392-000-tokeniv-xrp-na-14-mln-hrn-1798716792",
+  "tg:itcua/60616",
+  "https://t.me/itcua/60616",
+  "https://www.theverge.com/?p=1057753",
+  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "https://dev.ua/news/tribute-zablokuvaly-1798716487",
+  "https://dev.ua/news/tribute-zablokuvaly-1798716487",
+  "raketniki-zsu-sprostuvali-video-z-nibito-puskami-balisticnogo-sapsana-ci-oznacaje-ce-shho-raketi-nemaje",
+  "https://ain.ua/2026/12/31/raketniki-zsu-sprostuvali-video-z-nibito-puskami-balisticnogo-sapsana-ci-oznacaje-ce-shho-raketi-nemaje/"
  ],
  "recent_titles": [
   "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
@@ -1549,6 +1549,15 @@
    "summary": "Інженер-програміст Microsoft Берк Голленд, який обіймає посаду головного адвоката розробників, опублікував допис у блозі I’m done with software («Я зав’язав із софтом»). У ньому він заявив, що розробка програмного забезпечення звелася до промптів, а інженерні навички загалом «переважно марні». Водначас, на його думку, в індустрії залишається кілька сегментів, які відносно захищені від розвитку ШІ.",
    "date": "2026-12-31T09:10:00+00:00",
    "image": "https://dev.ua/storage/images/16/09/15/43/derived/1efdfbee7140cb8e67fdd7ad47abcdd2.webp",
+   "score": 6
+  },
+  {
+   "id": "https://www.theverge.com/?p=1057753",
+   "title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. \"We're very nervous,\" one nearby resident told The Verge in February . \"We can't imagine the changes that are coming.\" They spoke too soon … Read the full story at The Verge.",
+   "date": "2026-12-31T07:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
   },
   {
