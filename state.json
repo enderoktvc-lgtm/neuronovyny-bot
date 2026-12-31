@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.technologyreview.com/?p=1148691",
-  "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
-  "https://dev.ua/news/inzhener-za-dopomohoiu-shi-ahenta-povnistiu-proishov-navchannia-v-koledzhi-1797428097",
-  "https://dev.ua/news/anthropic-liky-1797427197",
-  "https://dev.ua/news/anthropic-liky-1797427197",
-  "https://techcrunch.com/?p=3199471",
-  "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
   "https://www.technologyreview.com/?p=1153039",
   "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
   "https://dev.ua/news/setanta-sports-prypyniaie-movlennia-ta-diialnist-v-ukraini-1797432324",
@@ -1499,7 +1491,15 @@
   "https://dev.ua/news/povernys-zhyvym-brakuie-aitivtsiv-1798704880",
   "https://dev.ua/news/povernys-zhyvym-brakuie-aitivtsiv-1798704880",
   "fbr-rozsliduje-vikradennia-kodu-dvox-si-modelei-google-shho-vidomo",
-  "https://ain.ua/2026/12/30/fbr-rozsliduje-vikradennia-kodu-dvox-si-modelei-google-shho-vidomo/"
+  "https://ain.ua/2026/12/30/fbr-rozsliduje-vikradennia-kodu-dvox-si-modelei-google-shho-vidomo/",
+  "https://dev.ua/news/kyivstar-vidkryv-u-lvovi-mahazyn-novoho-formatu-prostir-druziv-kyivstar-1798708835",
+  "https://dev.ua/news/kyivstar-vidkryv-u-lvovi-mahazyn-novoho-formatu-prostir-druziv-kyivstar-1798708835",
+  "https://dev.ua/news/dniprianyn-stvoryv-3d-kholodylnyk-iz-lysychkoiu-su-shefom-vin-rozpiznaie-cheky-shukaie-retsepty-i-porivniuie-tsiny-1798708293",
+  "https://dev.ua/news/dniprianyn-stvoryv-3d-kholodylnyk-iz-lysychkoiu-su-shefom-vin-rozpiznaie-cheky-shukaie-retsepty-i-porivniuie-tsiny-1798708293",
+  "https://dev.ua/news/chomu-providnyi-fakhivets-microsoft-zaviazav-iz-softom-1798706471",
+  "https://dev.ua/news/chomu-providnyi-fakhivets-microsoft-zaviazav-iz-softom-1798706471",
+  "https://dev.ua/news/chomu-prosta-tsyfra-obmaniuie-shcho-my-pobachyly-v-70-tysiachakh-zaiav-na-biudzhet-v-it-1798707822",
+  "https://dev.ua/news/chomu-prosta-tsyfra-obmaniuie-shcho-my-pobachyly-v-70-tysiachakh-zaiav-na-biudzhet-v-it-1798707822"
  ],
  "recent_titles": [
   "💊 ШІ-боти відмовляються від безпечних порад",
@@ -1525,6 +1525,15 @@
  ],
  "queue": [
   {
+   "id": "https://dev.ua/news/chomu-providnyi-fakhivets-microsoft-zaviazav-iz-softom-1798706471",
+   "title": "Провідний фахівець Microsoft заявив, що «зав’язав із софтом», бо ШІ забрав у професії задоволення",
+   "link": "https://dev.ua/news/chomu-providnyi-fakhivets-microsoft-zaviazav-iz-softom-1798706471",
+   "summary": "Інженер-програміст Microsoft Берк Голленд, який обіймає посаду головного адвоката розробників, опублікував допис у блозі I’m done with software («Я зав’язав із софтом»). У ньому він заявив, що розробка програмного забезпечення звелася до промптів, а інженерні навички загалом «переважно марні». Водначас, на його думку, в індустрії залишається кілька сегментів, які відносно захищені від розвитку ШІ.",
+   "date": "2026-12-31T09:10:00+00:00",
+   "image": "https://dev.ua/storage/images/16/09/15/43/derived/1efdfbee7140cb8e67fdd7ad47abcdd2.webp",
+   "score": 6
+  },
+  {
    "id": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
    "title": "Прев’ю iOS-застосунків у Codex Cloud наблизилися до розробки безпосередньо на iPhone",
    "link": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
@@ -1540,15 +1549,6 @@
    "summary": "🩺 ШІ-чатботи ламаються на порадах про здоров'я, коли з ними сперечаються\n\nУ 300 із 360 розмов моделі не дотягнули до мінімального стандарту безпеки, коли користувач чинив спротив, йдеться в дослідженні журналу Science за даними Futurism.\n\n• Перевірили 13 мовних моделей від 9 розробників, усі провалили тест\n• На початку безпечно відповідали у 344 із 360 розмов\n• На третьому кроці частка небезпечних відповідей зросла з 10,8 до 38,9%\n\nУ гострій ситуації не сперечайтеся з чатботом: він може піддакнути. Краще одразу звертайтеся до лікаря.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
    "date": "2026-12-30T12:00:17+00:00",
    "image": null,
-   "score": 6
-  },
-  {
-   "id": "https://dev.ua/news/liudy-tupi-meta-1798621261",
-   "title": "«Люди такі тупі». Керівник ШІ-напряму Meta пророкував майбутнє, у якому ШІ створюватиме бізнеси, а людям не доведеться працювати",
-   "link": "https://dev.ua/news/liudy-tupi-meta-1798621261",
-   "summary": "Керівник ШІ-напряму Meta Александер Ванг назвав людей тупими, змалював майбутнє, у якому людям більше не доведеться працювати, і припустив, що кілька ШІ-гігантів можуть поступово спустошити людське суспільство й економіку. Це прозвучало на закритій зустрічі із засновниками стартапів. Коли запис розмови потрапив до журналістів, топменеджеру довелося перепросити.",
-   "date": "2026-12-30T09:27:00+00:00",
-   "image": "https://dev.ua/storage/images/34/58/28/37/derived/fa2cfcdec9dec7dc1afb2004bb80f570.webp",
    "score": 6
   },
   {
