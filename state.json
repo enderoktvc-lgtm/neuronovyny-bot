@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3199892",
-  "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-  "https://techcrunch.com/?p=3186475",
-  "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
   "https://techcrunch.com/?p=3199861",
   "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
   "https://techcrunch.com/?p=3199841",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/maizhe-dva-roky-zhyv-u-mashyni-a-potim-zibrav-noutbuk-iakomu-ne-potribna-rozetka-istoriia-ukraintsia-iakyi-zibrav-nout-1798718441",
   "https://dev.ua/news/maizhe-dva-roky-zhyv-u-mashyni-a-potim-zibrav-noutbuk-iakomu-ne-potribna-rozetka-istoriia-ukraintsia-iakyi-zibrav-nout-1798718441",
   "ukrayinska-sistema-f-drones-i-sargan-3000-proisla-do-nastupnogo-etapu-konkursu-diu-shho-vidomo",
-  "https://ain.ua/2026/12/30/ukrayinska-sistema-f-drones-i-sargan-3000-proisla-do-nastupnogo-etapu-konkursu-diu-shho-vidomo/"
+  "https://ain.ua/2026/12/30/ukrayinska-sistema-f-drones-i-sargan-3000-proisla-do-nastupnogo-etapu-konkursu-diu-shho-vidomo/",
+  "https://dev.ua/news/polis-1798701535",
+  "https://dev.ua/news/polis-1798701535",
+  "ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu",
+  "https://ain.ua/2026/12/31/ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu/"
  ],
  "recent_titles": [
   "🤖 ШІ за 2 дні створив найкращого покериста",
@@ -1559,6 +1559,15 @@
    "date": "2026-12-31T07:00:00-05:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "score": 6
+  },
+  {
+   "id": "ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu",
+   "title": "США закликають компанії оновити шифрування для захисту даних від ШІ: які системи під загрозою",
+   "link": "https://ain.ua/2026/12/31/ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu/",
+   "summary": "Агентство національної безпеки США закликає компанії прискорити перехід на нові стандарти та оновити системи шифрування відповідно до CSA, NSA та рекомендацій Національного інституту стандартів і технологій США (NIST) й Агентства з кібербезпеки та безпеки інфраструктури США (CISA). 2 грудня 2026 року США заявили, що передові моделі ШІ Anthropic, OpenAI та інших техкомпаній створюють загрози конфіденційності. Попри сучасне шифрування на основі складних математичних задач, все ще існує ризик зламу за допомогою ШІ. Які системи під загрозою Серед переліку технологій, які потребують термінового оновлення: алгоритм цифрового підпису (DSA); застарілі групи Діффі–Геллмана (IKE 22, 23 та 24); шифрування на основі парних еліптичних кривих; шифрування на основі еліптичних кривих простого поля (EC DH P-256, EC DSA P-256 або Ed25519). АНБ радить використовувати лише схвалені NIST алгоритми. Для систем нацбезпеки — стандарти CNSA 2.0 або CNSA 1.0. За даними Financial Times , висновки щодо досліджень компаній, які розробляють ШІ, не поставили під загрозу шифрування RSA-2048 — стандарт шифрування для вебсайтів, онлайн-банкінгу та електронної пошти. Кібератаки за допомогою ШІ За 2026 рік хакери викрали майже $9 млрд внаслідок криптовалютних зламів. Найбільше постраждала криптобіржа Binance. Для захисту біткоїн-гаманців і підтвердження транзакцій використовують еліптичні криві. За допомогою ШІ можна видавати себе за іншу людину, таким чином вводити в оману та отримувати доступ до приватних клю",
+   "date": "2026-12-31T17:13:32+02:00",
+   "image": "https://cdn.ain.ua/ua/articles/2026-12-31/ZAuVY0pnUvp5owjhke8FgPt1jxekJS4oJnKTRtgS.webp",
+   "score": 5
   },
   {
    "id": "tg:aioftheday/5736",
