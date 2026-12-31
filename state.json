@@ -1502,7 +1502,6 @@
   "https://ain.ua/2026/12/30/ukrayinska-sistema-f-drones-i-sargan-3000-proisla-do-nastupnogo-etapu-konkursu-diu-shho-vidomo/"
  ],
  "recent_titles": [
-  "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
   "🤖 ШІ за 2 дні створив найкращого покериста",
   "🛡 Google захистить криптографію від Gemini",
   "🛒 OpenAI планує відкрити власні магазини",
@@ -1521,18 +1520,10 @@
   "🤖 SpaceX таємно навчала свій ШІ на даних конкурентів",
   "📞 Правила для дзвінків від ШІ в держустановах",
   "🛡 Хакери намагалися зламати Anthropic",
-  "⚡️ ШІ-гіганти наймають переговорників щодо дата-центрів"
+  "⚡️ ШІ-гіганти наймають переговорників щодо дата-центрів",
+  "📉 Meta знала, що її ШІ відбирає читачів у сайтів"
  ],
  "queue": [
-  {
-   "id": "tg:itcua/60617",
-   "title": "📰 У Meta знали, що її ШІ відводить трафік від сайтів видавців",
-   "link": "https://t.me/itcua/60617",
-   "summary": "📰 У Meta знали, що її ШІ відводить трафік від сайтів видавців\n\nУ матеріалах позову журналу Entrepreneur проти Meta, які нещодавно розсекретили, є слова співробітників: «we are disintermediating websites». Тобто ШІ стає посередником між читачем і сайтом, пише Futurism.\n\nЗа позовом, Meta зібрала близько 715 000 сторінок видання для навчання Llama 4. Внутрішній тест показав, що лише 0,24% відповідей Meta AI мали бодай одне зовнішнє посилання.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2026-12-31T14:00:47+00:00",
-   "image": "https://cdn4.telesco.pe/file/sMbwykrzglMKhK4S6JQOzc-k6iqMtHFPJxGe-SKpY6CVmo0t1YLNJbBXgji-6k2KQyda5Vk2EgMvHAXHnGNTNFis9DgMUDuR7D8XRVofI-pIyj2hE18C-oZNLuG8UtI0Rbpx5HpJU6K-hXCLk0e8C-bY2RIsfwkU9fZ0jlpGpkwkJccQ73MTBTmm1sJQ7t07MA2z12UoBmcd6NIpqRJNRwWXOrDg2KdpDGKdrKe9ZsoMVPgS5OLWU-5aQGzaPVrBKr7JfISA88AuEsxaTqHU8-viNmDjYgR0z-qzZIZ3aiGSpfXEvmGIxDcbGmBbbZkNXRE8AY3ZW5Ov51ZbadKXuA.jpg",
-   "score": 6
-  },
   {
    "id": "tg:aioftheday/5738",
    "title": "Claude передавал названия личных чатов сторонней компании",
@@ -1570,15 +1561,6 @@
    "score": 6
   },
   {
-   "id": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
-   "title": "Прев’ю iOS-застосунків у Codex Cloud наблизилися до розробки безпосередньо на iPhone",
-   "link": "https://dev.ua/news/previu-ios-zastosunkiv-u-codex-cloud-nablyzylysia-do-rozrobky-bezposeredno-na-iphone-1798639278",
-   "summary": "OpenAI відкрила у Codex Cloud функцію прев’ю iOS-застосунків, яка дозволяє збирати та тестувати їх безпосередньо на iPhone, а також на Mac.",
-   "date": "2026-12-30T14:32:00+00:00",
-   "image": "https://dev.ua/storage/images/14/62/99/02/derived/13c0bd5a1cf21f652d4472d2a9cf7446.webp",
-   "score": 6
-  },
-  {
    "id": "tg:aioftheday/5736",
    "title": "Австралийского писателя подозревают в получении восьми литературных премий с помощью AI",
    "link": "https://t.me/aioftheday/5736",
@@ -1589,5 +1571,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-31T12:00:34.795950+00:00"
+ "last_regular": "2026-12-31T15:00:33.349677+00:00"
 }
