@@ -1,9 +1,5 @@
 {
  "seen": [
-  "jevropeiska-alternativa-starshield-shho-pro-ce-vidomo-ta-koli-planujetsia-zapusk",
-  "https://ain.ua/2026/12/16/jevropeiska-alternativa-starshield-shho-pro-ce-vidomo-ta-koli-planujetsia-zapusk/",
-  "tg:aioftheday/5680",
-  "https://t.me/aioftheday/5680",
   "xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu",
   "https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/",
   "https://www.theverge.com/?p=1057612",
@@ -1499,7 +1495,11 @@
   "https://dev.ua/news/pryvatbank-zaznav-odniiei-z-naibilshykh-ddos-atak-u-2026-rotsi-1798722125",
   "https://dev.ua/news/pryvatbank-zaznav-odniiei-z-naibilshykh-ddos-atak-u-2026-rotsi-1798722125",
   "ia-b-ranise-pereviv-nasi-onlain-zamovlennia-na-samoviviz-na-iakix-pomilkax-vcivsia-ukrayinskii-biznes-u-2026-roci",
-  "https://ain.ua/2026/12/23/ia-b-ranise-pereviv-nasi-onlain-zamovlennia-na-samoviviz-na-iakix-pomilkax-vcivsia-ukrayinskii-biznes-u-2026-roci/"
+  "https://ain.ua/2026/12/23/ia-b-ranise-pereviv-nasi-onlain-zamovlennia-na-samoviviz-na-iakix-pomilkax-vcivsia-ukrayinskii-biznes-u-2026-roci/",
+  "https://dev.ua/news/entuziast-zapustyv-windows-nt-40-na-playstation-2-1798724302",
+  "https://dev.ua/news/entuziast-zapustyv-windows-nt-40-na-playstation-2-1798724302",
+  "https://dev.ua/news/gta-zaporizhzhia-1798721587",
+  "https://dev.ua/news/gta-zaporizhzhia-1798721587"
  ],
  "recent_titles": [
   "🇯🇵 Нова відкрита ШІ-модель для локального запуск",
@@ -1576,15 +1576,6 @@
    "summary": "Австралийского писателя подозревают в получении восьми литературных премий с помощью AI\n\nПисатель Кайлум Грейвс начал публиковаться только в 2026 году, но уже успел получить восемь литературных наград, попасть в шорт-листы ещё шести премий. Теперь организаторы обвиняют его в использовании AI для написания произведений.\n\nПервые подозрения появились у корректора литературного журнала. Конструкции в тексте показались ей очень специфичными, например, на одной странице 12 предложений были построены по «правилу трёх».\n\nЛетом за рассказ «Сороки объединились в профсоюз» Грейвс получил 15 тысяч австралийских долларов (примерно 10 тысяч обычных). Один из членов жюри назвал его «аллегорическим шедевром». Позже текст прогнали через AI-детектор Pangram, и он оценил вероятность того, что его сгенерировала нейросеть в 100%.\n\nСам Грейвс всё отрицает. Говорит, что писал тексты самостоятельно и иногда пользовался Grammarly. Показать черновики писатель отказался.\n\nТ. е. научиться пользоваться Claude достаточно, чтобы стать уважаемым писателем третьего ряда и зарабатывать пару тысяч долларов в месяц на премиях и гонорарах. А с другой стороны, сами книги всем нравятся, а потом ужас-скандал, строитель использовал молоток, какой кошмар, не хочу больше жить в этом доме, где настоящий ручной труд. \n\nhttps://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
    "date": "2026-12-30T17:09:37+00:00",
    "image": null,
-   "score": 5
-  },
-  {
-   "id": "https://dev.ua/news/ukrainskyi-dyzainer-zapustyv-servis-redly-dlia-pravok-ekraniv-zastosunkiv-cherez-shi-ahentiv-1798636671",
-   "title": "Український дизайнер запустив сервіс Redly для правок екранів застосунків через агентів: достатньо обвести, щоб ШІ змінив це в коді",
-   "link": "https://dev.ua/news/ukrainskyi-dyzainer-zapustyv-servis-redly-dlia-pravok-ekraniv-zastosunkiv-cherez-shi-ahentiv-1798636671",
-   "summary": "Design Engineer Дмитро Ніколаєнко створив Redly — робочий простір, який поєднує візуальну карту реальних екранів застосунку та ШІ-агентів для написання коду.",
-   "date": "2026-12-30T13:38:00+00:00",
-   "image": "https://dev.ua/storage/images/93/04/74/51/derived/f1b52b6e75bec98740b982de0e9fec03.webp",
    "score": 5
   }
  ],
