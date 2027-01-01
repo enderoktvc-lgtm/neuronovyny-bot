@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/google-predstavyla-titanium-1797488717",
-  "https://dev.ua/news/google-predstavyla-titanium-1797488717",
   "inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom",
   "https://ain.ua/2026/12/16/inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom/",
   "tg:itcua/60542",
@@ -1499,7 +1497,9 @@
   "https://dev.ua/news/ukrainets-za-try-dni-navaibkodyv-kozakiv",
   "https://dev.ua/news/ukrainets-za-try-dni-navaibkodyv-kozakiv",
   "https://dev.ua/news/tsym-bulo-lin-zaimatysia-navit-meni-20-richnyi-uchytel-z-ternopolia-stvoryv-shi-platformu-dlia-repetytoriv-teper-neiu-korystuiutsia-ponad-200-vykladachiv-1798704785",
-  "https://dev.ua/news/tsym-bulo-lin-zaimatysia-navit-meni-20-richnyi-uchytel-z-ternopolia-stvoryv-shi-platformu-dlia-repetytoriv-teper-neiu-korystuiutsia-ponad-200-vykladachiv-1798704785"
+  "https://dev.ua/news/tsym-bulo-lin-zaimatysia-navit-meni-20-richnyi-uchytel-z-ternopolia-stvoryv-shi-platformu-dlia-repetytoriv-teper-neiu-korystuiutsia-ponad-200-vykladachiv-1798704785",
+  "https://www.theverge.com/?p=1062472",
+  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
  ],
  "recent_titles": [
   "🧬 Gemini знайшов причину смерті немовляти",
@@ -1523,7 +1523,17 @@
   "🪦 Цвинтар ШІ: які проєкти та стартапи зазнали невдачі",
   "🔐 ШІ загрожує системі шифрування"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://www.theverge.com/?p=1062472",
+   "title": "Meet the new tech laws of 2027",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across the nation, they'll provide data points for evaluating their effects. Ca … Read the full story at The Verge.",
+   "date": "2027-01-01T08:00:00-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 7
+  }
+ ],
  "urgent_log": [],
  "last_regular": "2027-01-01T12:00:28.297152+00:00"
 }
