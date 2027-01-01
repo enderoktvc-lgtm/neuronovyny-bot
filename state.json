@@ -1502,7 +1502,6 @@
   "https://dev.ua/news/svitlohraf-1798732618"
  ],
  "recent_titles": [
-  "🛒 OpenAI планує відкрити власні магазини",
   "🛒 ШІ-агенти пропонують багатіям дорожчі товари",
   "🧬 Gemini знайшов причину смерті немовляти",
   "🕵️‍♂️ Claude шпигував за користувачами на ПК",
@@ -1521,27 +1520,10 @@
   "⚡️ ШІ-гіганти наймають переговорників щодо дата-центрів",
   "📉 Meta знала, що її ШІ відбирає читачів у сайтів",
   "🚨 ШІ-директор Meta назвав людей дурними",
-  "🚨 ШІ вбив задоволення від програмування"
+  "🚨 ШІ вбив задоволення від програмування",
+  "🪦 Цвинтар ШІ: які проєкти та стартапи зазнали невдачі"
  ],
  "queue": [
-  {
-   "id": "https://www.theverge.com/?p=1057753",
-   "title": "2026’s biggest power play",
-   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. \"We're very nervous,\" one nearby resident told The Verge in February . \"We can't imagine the changes that are coming.\" They spoke too soon … Read the full story at The Verge.",
-   "date": "2026-12-31T07:00:00-05:00",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "score": 6
-  },
-  {
-   "id": "https://techcrunch.com/?p=3162590",
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-   "date": "2026-12-31T18:30:00+00:00",
-   "image": null,
-   "score": 5
-  },
   {
    "id": "ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu",
    "title": "США закликають компанії оновити шифрування для захисту даних від ШІ: які системи під загрозою",
@@ -1553,5 +1535,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2027-01-01T06:00:28.357804+00:00"
+ "last_regular": "2027-01-01T09:00:29.127783+00:00"
 }
