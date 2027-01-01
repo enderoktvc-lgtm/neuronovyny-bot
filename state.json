@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/vchasno-zapustyla-okremyi-servis-vchasno-arkhiv-1797492706",
-  "https://dev.ua/news/vchasno-zapustyla-okremyi-servis-vchasno-arkhiv-1797492706",
   "https://dev.ua/news/binance-zapuskaie-bezplatni-sotsialni-khaby-v-kyievi-ta-odesi-1797490816",
   "https://dev.ua/news/binance-zapuskaie-bezplatni-sotsialni-khaby-v-kyievi-ta-odesi-1797490816",
   "https://dev.ua/news/voithos-ai-1797332379",
@@ -1499,7 +1497,9 @@
   "anthropic-vidbila-sprobu-zlomu-na-tli-kiberataki-na-goog",
   "https://ain.ua/2026/12/31/anthropic-vidbila-sprobu-zlomu-na-tli-kiberataki-na-goog/",
   "kompaniia-vlasnik-tiktok-rozrobiv-virtualnii-svit-de-roboti-vcatsia-diiati-v-realnosti",
-  "https://ain.ua/2026/12/31/kompaniia-vlasnik-tiktok-rozrobiv-virtualnii-svit-de-roboti-vcatsia-diiati-v-realnosti/"
+  "https://ain.ua/2026/12/31/kompaniia-vlasnik-tiktok-rozrobiv-virtualnii-svit-de-roboti-vcatsia-diiati-v-realnosti/",
+  "https://www.theverge.com/?p=1063985",
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
  ],
  "recent_titles": [
   "🕵️‍♂️ Claude шпигував за користувачами на ПК",
@@ -1523,7 +1523,17 @@
   "🔐 ШІ загрожує системі шифрування",
   "🤖 ШІ-світ для тренування роботів"
  ],
- "queue": [],
+ "queue": [
+  {
+   "id": "https://www.theverge.com/?p=1063985",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday , Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider . Sift's website says it collects information about how users interact with a platform. The admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios , Anthropic recently removed a tool called \"Glistening … Read the full story at The Verge.",
+   "date": "2027-01-01T11:56:47-05:00",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "score": 6
+  }
+ ],
  "urgent_log": [],
  "last_regular": "2027-01-01T15:30:22.300917+00:00"
 }
