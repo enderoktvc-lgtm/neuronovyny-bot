@@ -1,7 +1,5 @@
 {
  "seen": [
-  "tg:itcua/60542",
-  "https://t.me/itcua/60542",
   "https://dev.ua/news/vchasno-zapustyla-okremyi-servis-vchasno-arkhiv-1797492706",
   "https://dev.ua/news/vchasno-zapustyla-okremyi-servis-vchasno-arkhiv-1797492706",
   "https://dev.ua/news/binance-zapuskaie-bezplatni-sotsialni-khaby-v-kyievi-ta-odesi-1797490816",
@@ -1499,10 +1497,11 @@
   "https://www.theverge.com/?p=1062472",
   "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
   "anthropic-vidbila-sprobu-zlomu-na-tli-kiberataki-na-goog",
-  "https://ain.ua/2026/12/31/anthropic-vidbila-sprobu-zlomu-na-tli-kiberataki-na-goog/"
+  "https://ain.ua/2026/12/31/anthropic-vidbila-sprobu-zlomu-na-tli-kiberataki-na-goog/",
+  "kompaniia-vlasnik-tiktok-rozrobiv-virtualnii-svit-de-roboti-vcatsia-diiati-v-realnosti",
+  "https://ain.ua/2026/12/31/kompaniia-vlasnik-tiktok-rozrobiv-virtualnii-svit-de-roboti-vcatsia-diiati-v-realnosti/"
  ],
  "recent_titles": [
-  "🧬 Gemini знайшов причину смерті немовляти",
   "🕵️‍♂️ Claude шпигував за користувачами на ПК",
   "Згідно з повідомленнями CNBC та The Verge, президент США Дональд Трамп заявив у соцмережі Truth Soci",
   "🇺🇦 Китайський ШІ обійде США в розробці зброї?",
@@ -1521,9 +1520,10 @@
   "🚨 ШІ-директор Meta назвав людей дурними",
   "🚨 ШІ вбив задоволення від програмування",
   "🪦 Цвинтар ШІ: які проєкти та стартапи зазнали невдачі",
-  "🔐 ШІ загрожує системі шифрування"
+  "🔐 ШІ загрожує системі шифрування",
+  "🤖 ШІ-світ для тренування роботів"
  ],
  "queue": [],
  "urgent_log": [],
- "last_regular": "2027-01-01T12:00:28.297152+00:00"
+ "last_regular": "2027-01-01T15:30:22.300917+00:00"
 }
