@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://techcrunch.com/?p=3200114",
-  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
   "https://techcrunch.com/?p=3199837",
   "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
   "tg:aioftheday/5681",
@@ -1499,10 +1497,11 @@
   "https://techcrunch.com/?p=3162590",
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
   "https://techcrunch.com/?p=3203975",
-  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "https://dev.ua/news/zminy-1798780981",
+  "https://dev.ua/news/zminy-1798780981"
  ],
  "recent_titles": [
-  "🛡 Google захистить криптографію від Gemini",
   "🛒 OpenAI планує відкрити власні магазини",
   "🛒 ШІ-агенти пропонують багатіям дорожчі товари",
   "🧬 Gemini знайшов причину смерті немовляти",
@@ -1521,27 +1520,10 @@
   "🛡 Хакери намагалися зламати Anthropic",
   "⚡️ ШІ-гіганти наймають переговорників щодо дата-центрів",
   "📉 Meta знала, що її ШІ відбирає читачів у сайтів",
-  "🚨 ШІ-директор Meta назвав людей дурними"
+  "🚨 ШІ-директор Meta назвав людей дурними",
+  "🚨 ШІ вбив задоволення від програмування"
  ],
  "queue": [
-  {
-   "id": "https://techcrunch.com/?p=3203975",
-   "title": "AI is coming up with math that even experts find strange",
-   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-   "date": "2026-12-31T19:27:58+00:00",
-   "image": null,
-   "score": 7
-  },
-  {
-   "id": "https://dev.ua/news/chomu-providnyi-fakhivets-microsoft-zaviazav-iz-softom-1798706471",
-   "title": "Провідний фахівець Microsoft заявив, що «зав’язав із софтом», бо ШІ забрав у професії задоволення",
-   "link": "https://dev.ua/news/chomu-providnyi-fakhivets-microsoft-zaviazav-iz-softom-1798706471",
-   "summary": "Інженер-програміст Microsoft Берк Голленд, який обіймає посаду головного адвоката розробників, опублікував допис у блозі I’m done with software («Я зав’язав із софтом»). У ньому він заявив, що розробка програмного забезпечення звелася до промптів, а інженерні навички загалом «переважно марні». Водначас, на його думку, в індустрії залишається кілька сегментів, які відносно захищені від розвитку ШІ.",
-   "date": "2026-12-31T09:10:00+00:00",
-   "image": "https://dev.ua/storage/images/16/09/15/43/derived/1efdfbee7140cb8e67fdd7ad47abcdd2.webp",
-   "score": 6
-  },
   {
    "id": "https://www.theverge.com/?p=1057753",
    "title": "2026’s biggest power play",
@@ -1571,5 +1553,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2026-12-31T18:00:48.897133+00:00"
+ "last_regular": "2027-01-01T06:00:28.357804+00:00"
 }
