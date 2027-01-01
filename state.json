@@ -1,9 +1,5 @@
 {
  "seen": [
-  "tg:aioftheday/5682",
-  "https://t.me/aioftheday/5682",
-  "https://dev.ua/news/16-richnyi-pidlitok-zi-ssha-ne-spav-usiu-nich-shchob-stvoryty-shi-servis-1797487130",
-  "https://dev.ua/news/16-richnyi-pidlitok-zi-ssha-ne-spav-usiu-nich-shchob-stvoryty-shi-servis-1797487130",
   "tg:aioftheday/5683",
   "https://t.me/aioftheday/5683",
   "https://dev.ua/news/shi-ahent-muse-vid-meta-navchyvsia-heneruvaty-foto-ta-video-1797487824",
@@ -1499,7 +1495,11 @@
   "tg:itcua/60618",
   "https://t.me/itcua/60618",
   "https://dev.ua/news/svitlohraf-1798732618",
-  "https://dev.ua/news/svitlohraf-1798732618"
+  "https://dev.ua/news/svitlohraf-1798732618",
+  "https://dev.ua/news/shi-rozhadav-za-kilka-khvylyn-1798783001",
+  "https://dev.ua/news/shi-rozhadav-za-kilka-khvylyn-1798783001",
+  "dron-pocekun-kerovana-bomba-bez-radiozviazku-i-pasivni-sensori-shho-ukrayinskii-defence-tech-proponuvav-u-2026-roci",
+  "https://ain.ua/2026/12/24/dron-pocekun-kerovana-bomba-bez-radiozviazku-i-pasivni-sensori-shho-ukrayinskii-defence-tech-proponuvav-u-2026-roci/"
  ],
  "recent_titles": [
   "🛒 ШІ-агенти пропонують багатіям дорожчі товари",
@@ -1524,6 +1524,15 @@
   "🪦 Цвинтар ШІ: які проєкти та стартапи зазнали невдачі"
  ],
  "queue": [
+  {
+   "id": "https://dev.ua/news/shi-rozhadav-za-kilka-khvylyn-1798783001",
+   "title": "Люди роками шукали відповіді, а ШІ допоміг знайти їх за лічені години: топ-10 історій 2026-го року",
+   "link": "https://dev.ua/news/shi-rozhadav-za-kilka-khvylyn-1798783001",
+   "summary": "Що спільного між зашифрованим посланням часів Наполеона, невідомим небесним тілом на околицях Сонячної системи та рідкісними захворюваннями, які лікарі роками не могли діагностувати? Над розгадкою цих і деяких інших таємниць люди працювали роками. А штучному інтелекту, щоб допомогти знайти відповіді, нерідко вистачало дуже обмеженої клькості часу. Подекуди він робив це за години, а іноді — взагалі за хвилини. dev.ua зібрав найцікавіші з таких історій 2026-го року та розібрався, як саме ШІ це вдалося.",
+   "date": "2027-01-01T09:00:00+00:00",
+   "image": "https://dev.ua/storage/images/17/36/08/66/derived/40e3cab5391f7cf7a2573a43c5e52a2d.webp",
+   "score": 6
+  },
   {
    "id": "ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu",
    "title": "США закликають компанії оновити шифрування для захисту даних від ШІ: які системи під загрозою",
