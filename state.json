@@ -1502,7 +1502,6 @@
   "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
  ],
  "recent_titles": [
-  "🕵️‍♂️ Claude шпигував за користувачами на ПК",
   "Згідно з повідомленнями CNBC та The Verge, президент США Дональд Трамп заявив у соцмережі Truth Soci",
   "🇺🇦 Китайський ШІ обійде США в розробці зброї?",
   "🛡 ШІ стежить за іншим ШІ в DeepMind",
@@ -1521,18 +1520,10 @@
   "🚨 ШІ вбив задоволення від програмування",
   "🪦 Цвинтар ШІ: які проєкти та стартапи зазнали невдачі",
   "🔐 ШІ загрожує системі шифрування",
-  "🤖 ШІ-світ для тренування роботів"
+  "🤖 ШІ-світ для тренування роботів",
+  "⚖️ На Anthropic подали до суду за приховане стеження в Claude"
  ],
  "queue": [
-  {
-   "id": "tg:itcua/60620",
-   "title": "🕵️ На Anthropic подали колективний позов через приховане тестування Umber Finch у Claude Desktop",
-   "link": "https://t.me/itcua/60620",
-   "summary": "🕵️ На Anthropic подали колективний позов через приховане тестування Umber Finch у Claude Desktop\n\nДвоє користувачів зі США звинувачують компанію в прихованому зборі даних у застосунку Claude Desktop, пише Tom's Hardware. Інструмент міг фіксувати ідентифікатори пристрою, мережеві дані, рухи миші й натискання клавіш.\n\nAnthropic називає це тестом проти шахрайства: він працював з 15 по 27 грудня менш ніж на 10% усіх акаунтів Claude. Тест вимкнули, а зібрані дані компанія обіцяє видалити.\n\nПозов охоплює Free, Pro, Max і Ultra, а тих, хто користувався лише браузером, мобільним застосунком чи API, не враховує.\n\n💻 Більше ITC: TG • FB • X • YouTube • Додати в Google",
-   "date": "2027-01-01T17:03:42+00:00",
-   "image": "https://cdn4.telesco.pe/file/ujGTmOW596sWqqPupQq1yX7k6KQlTBtYWvErECYRbS01lam5ePp08e9WDaKEO-J81AaXK5cXtpA1dqvBMsWeIV4CICBuLT9UqVimJEUUmoXi_s2TNi2K3rBtvBWpjq6SXxm5SS_VRMDNerCD4xXpXi3GVDfgwbucO_dMz1l3aPOHkSFcWP4rBGCuaB3rvM0CTmLgyPc7doe0qxFV_plJHoxBxCZbsk93E1jFj-Eu37Zjn7miqWCnZ16Q4MhOOOetPnBoNjG5hVuyCR7HVaOssZOCXFuS1XQxKqZW_EhUbJugKVRkz9_YDrQuHsHNf5v3O5edb0vbmtgi02M35J073Q.jpg",
-   "score": 6
-  },
   {
    "id": "https://www.theverge.com/?p=1063985",
    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -1544,5 +1535,5 @@
   }
  ],
  "urgent_log": [],
- "last_regular": "2027-01-01T15:30:22.300917+00:00"
+ "last_regular": "2027-01-01T18:30:42.185295+00:00"
 }
