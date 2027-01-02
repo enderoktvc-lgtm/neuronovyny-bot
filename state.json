@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dev.ua/news/skyfall-v-mohyliantsi-1797504419",
-  "https://dev.ua/news/skyfall-v-mohyliantsi-1797504419",
-  "https://dev.ua/news/nova-digital-reorhanizatsiia-1797502491",
-  "https://dev.ua/news/nova-digital-reorhanizatsiia-1797502491",
   "https://dev.ua/news/inzhenery-navchylysia-vyluchaty-95-zolota-zi-staroi-elektroniky-1797502070",
   "https://dev.ua/news/inzhenery-navchylysia-vyluchaty-95-zolota-zi-staroi-elektroniky-1797502070",
   "finliandiia-buduje-sistemu-protidiyi-dronam-na-sxidnomu-kordoni-ta-uzberezzi-na-persii-etap-vidilili-eur76-mln",
@@ -1499,10 +1495,13 @@
   "tg:itcua/60621",
   "https://t.me/itcua/60621",
   "https://dev.ua/news/maistry-manikiuru-miltech-1798885551",
-  "https://dev.ua/news/maistry-manikiuru-miltech-1798885551"
+  "https://dev.ua/news/maistry-manikiuru-miltech-1798885551",
+  "https://dev.ua/news/na-biudzhet-vdruhe-1798896503",
+  "https://dev.ua/news/na-biudzhet-vdruhe-1798896503",
+  "ukrayinski-vojenni-dani-ta-superecka-anthropic-iz-pentagonom-shho-vidbuvalosia-v-derzavnomu-oboronnomu-si-u-2026-roci",
+  "https://ain.ua/2026/12/23/ukrayinski-vojenni-dani-ta-superecka-anthropic-iz-pentagonom-shho-vidbuvalosia-v-derzavnomu-oboronnomu-si-u-2026-roci/"
  ],
  "recent_titles": [
-  "🇺🇦 Китайський ШІ обійде США в розробці зброї?",
   "🛡 ШІ стежить за іншим ШІ в DeepMind",
   "⚖️ ШІ каратиме водіїв в Україні",
   "🔓 Хакер викрав код моделей Gemini від Google",
@@ -1521,9 +1520,10 @@
   "🔐 ШІ загрожує системі шифрування",
   "🤖 ШІ-світ для тренування роботів",
   "⚖️ На Anthropic подали до суду за приховане стеження в Claude",
-  "🚨 Дані чатів Claude роками передавали третім особам"
+  "🚨 Дані чатів Claude роками передавали третім особам",
+  "🛡 Україна відкрила воєнні дані розробникам ШІ"
  ],
  "queue": [],
  "urgent_log": [],
- "last_regular": "2027-01-02T06:00:27.668972+00:00"
+ "last_regular": "2027-01-02T14:00:31.144325+00:00"
 }
